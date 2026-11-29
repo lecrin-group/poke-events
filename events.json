@@ -107,45 +107,6 @@
    "en": "Odakyu Yama no Hotel Autumn Afternoon Tea (Hakone)"
   },
   {
-   "id": "aichinow-3879-hoyu-paraart",
-   "title": "ホーユーヘアカラーミュージアム 企画展「パラリンアート展2026」",
-   "pref": "23",
-   "area": "名古屋市",
-   "venue": "ホーユーヘアカラーミュージアム",
-   "cat": "展示会",
-   "start": "2026-09-04",
-   "end": "2026-11-29",
-   "url": "https://aichinow.pref.aichi.jp/events/detail/3879/",
-   "src": "Aichi Now（愛知県公式観光サイト）",
-   "en": "Hoyu Hair Color Museum: Paralym Art Exhibition"
-  },
-  {
-   "id": "aichinow-3622-iwase",
-   "title": "西尾市岩瀬文庫 企画展「岩瀬文庫の洋学２ 物産学への招待」",
-   "pref": "23",
-   "area": "西尾市",
-   "venue": "西尾市岩瀬文庫",
-   "cat": "展示会",
-   "start": "2026-09-05",
-   "end": "2026-11-29",
-   "url": "https://aichinow.pref.aichi.jp/events/detail/3622/",
-   "src": "Aichi Now（愛知県公式観光サイト）",
-   "en": "Nishio City Iwase Bunko Library Exhibition: Western Learning"
-  },
-  {
-   "id": "aichinow-4036-beachland-autumn",
-   "title": "南知多ビーチランド 秋のイベント",
-   "pref": "23",
-   "area": "美浜町",
-   "venue": "南知多ビーチランド＆南知多おもちゃ王国",
-   "cat": "商業施設",
-   "start": "2026-09-05",
-   "end": "2026-11-29",
-   "url": "https://aichinow.pref.aichi.jp/events/detail/4036/",
-   "src": "Aichi Now（愛知県公式観光サイト）",
-   "en": "Minamichita Beachland Autumn Events (Aquarium)"
-  },
-  {
    "id": "hamagin-20260905-conan-planetarium",
    "title": "プラネタリウム 名探偵コナン 閃光の宇宙船（ペイロード）",
    "pref": "14",
@@ -170,32 +131,6 @@
    "url": "https://www.yokohama-kagakukan.jp/event/detail/995/",
    "src": "はまぎん こども宇宙科学館",
    "en": "Yokai Folklore Exhibition: Disasters and Monsters (Hamagin)"
-  },
-  {
-   "id": "kawasakinikko-20260905-sweetsfair",
-   "title": "川崎日航ホテル 秋の味覚スイーツフェア「秋の味覚とチョコレートのアフタヌーンティー」",
-   "pref": "14",
-   "area": "川崎市川崎区",
-   "venue": "川崎日航ホテル",
-   "cat": "商業施設",
-   "start": "2026-09-05",
-   "end": "2026-11-29",
-   "url": "https://www.kanagawa-kankou.or.jp/event/7056",
-   "src": "神奈川県観光協会",
-   "en": "Autumn Sweets Fair (Hotel Nikko Kawasaki)"
-  },
-  {
-   "id": "momas-20260905-collection",
-   "title": "MOMASコレクション",
-   "pref": "11",
-   "area": "さいたま市浦和区",
-   "venue": "埼玉県立近代美術館",
-   "cat": "展示会",
-   "start": "2026-09-05",
-   "end": "2026-11-29",
-   "url": "https://pref.spec.ed.jp/momas/2026momas02",
-   "src": "埼玉県立近代美術館",
-   "en": "MOMAS Collection (Museum of Modern Art, Saitama)"
   },
   {
    "id": "fam-20260908-yamauchi",
@@ -263,19 +198,6 @@
    "en": "Meiji Mura Mystery Game: Edogawa Rampo"
   },
   {
-   "id": "newotani-makuhari-20260912-supersweets",
-   "title": "スーパースイーツビュッフェ2026 ～栗とぶどう～",
-   "pref": "12",
-   "area": "千葉市美浜区",
-   "venue": "ホテルニューオータニ幕張 SATSUKI",
-   "cat": "商業施設",
-   "start": "2026-09-12",
-   "end": "2026-11-29",
-   "url": "https://www.newotani.co.jp/makuhari/restaurant/satsuki/sa-buffet-chestnut-grape/",
-   "src": "ホテルニューオータニ幕張",
-   "en": "Super Sweets Buffet 2026: Chestnut and Grape (Hotel New Otani Makuhari)"
-  },
-  {
    "id": "intercon-yokohama-20260914-at",
    "title": "ヨコハマ グランド インターコンチネンタル ホテル「シャインマスカットと洋梨のアフタヌーンティー」",
    "pref": "14",
@@ -328,19 +250,6 @@
    "en": "Special Exhibition: South Asian Art (Fukuoka Asian Art Museum)"
   },
   {
-   "id": "nagoya-art-20260919-gogh",
-   "title": "ゴッホの跳ね橋と印象派の画家たち ヴァルラフ＝リヒャルツ美術館所蔵",
-   "pref": "23",
-   "area": "名古屋市中区",
-   "venue": "名古屋市美術館",
-   "cat": "展示会",
-   "start": "2026-09-19",
-   "end": "2026-11-29",
-   "url": "https://www.nagoya-info.jp/event/detail/1419/",
-   "src": "名古屋コンシェルジュ（名古屋観光コンベンションビューロー）",
-   "en": "Van Gogh's Drawbridge and the Impressionists (Nagoya City Art Museum)"
-  },
-  {
    "id": "minpaku-20260925-ainu",
    "title": "国立民族学博物館 特別展 アイヌ工芸品展",
    "pref": "27",
@@ -365,19 +274,6 @@
    "url": "https://www.tokyo-park.or.jp/event_search/jindai_tokyo_parks_play_20260930.html",
    "src": "東京都公園協会",
    "en": "Jindai Botanical Gardens Mystery Game 2026"
-  },
-  {
-   "id": "nagoyajo-shachi-20261001",
-   "title": "西の丸御蔵城宝館 開館5周年記念特別展「黄金をまとう鯱」",
-   "pref": "23",
-   "area": "名古屋市中区",
-   "venue": "名古屋城 西の丸御蔵城宝館",
-   "cat": "展示会",
-   "start": "2026-10-01",
-   "end": "2026-11-29",
-   "url": "https://aichinow.pref.aichi.jp/events/detail/3579/",
-   "src": "Aichi Now（愛知県公式観光サイト）",
-   "en": "Golden Shachi Special Exhibition (Nagoya Castle Nishinomaru Treasure Hall)"
   },
   {
    "id": "aham-wyeth-20261003",
@@ -456,19 +352,6 @@
    "url": "https://aichinow.pref.aichi.jp/events/detail/3792/",
    "src": "Aichi Now（愛知県公式観光サイト）",
    "en": "Painters and Models (Menard Art Museum)"
-  },
-  {
-   "id": "rekihaku-20261006-ainu-hakurankai",
-   "title": "アイヌ民族と博覧会―150年の経験―",
-   "pref": "12",
-   "area": "佐倉市",
-   "venue": "国立歴史民俗博物館",
-   "cat": "展示会",
-   "start": "2026-10-06",
-   "end": "2026-11-29",
-   "url": "https://www.rekihaku.ac.jp/",
-   "src": "国立歴史民俗博物館",
-   "en": "The Ainu and World Expositions: 150 Years (National Museum of Japanese History)"
   },
   {
    "id": "tokugawa-yoshichika-20261008",
@@ -653,19 +536,6 @@
    "en": "Cincinnati Art Museum Exhibition (Ueno Royal Museum)"
   },
   {
-   "id": "showakinen-jumoku-2026",
-   "title": "第30回「よみがえる樹々のいのち」展",
-   "pref": "13",
-   "area": "立川市",
-   "venue": "国営昭和記念公園",
-   "cat": "公園・庭園",
-   "start": "2026-10-13",
-   "end": "2026-11-29",
-   "url": "https://www.showakinen-koen.jp/event/",
-   "src": "https://www.showakinen-koen.jp/event/",
-   "en": "30th Reviving Life of Trees Exhibition (Showa Kinen Park)"
-  },
-  {
    "id": "shiodome-20261015-yoshida-shoya",
    "title": "吉田璋也のデザイン― 新作民藝運動がめざした未来",
    "pref": "13",
@@ -744,19 +614,6 @@
    "en": "Rikugien Garden Autumn Events"
   },
   {
-   "id": "iwasaki-20261018-akizora",
-   "title": "旧岩崎邸庭園「秋空の下で楽しむ旧岩崎邸庭園」",
-   "pref": "13",
-   "area": "台東区",
-   "venue": "旧岩崎邸庭園",
-   "cat": "公園・庭園",
-   "start": "2026-10-18",
-   "end": "2026-11-29",
-   "url": "https://www.tokyo-park.or.jp/event_search/10_11_11_24.html",
-   "src": "東京都公園協会",
-   "en": "Former Iwasaki House Garden Autumn Event"
-  },
-  {
    "id": "decks-godzilla-odaiba-2026",
    "title": "デックス東京ビーチ30周年記念 映画『ゴジラ-0.0』コラボイベント「ゴジラ襲来―お台場合同作戦」",
    "pref": "13",
@@ -807,19 +664,6 @@
    "url": "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw12721",
    "src": "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw12721",
    "en": "THE MOVEUM YOKOHAMA: Monet and Ukiyo-e"
-  },
-  {
-   "id": "showakinen-yorusanpo-2026",
-   "title": "秋の夜散歩2026",
-   "pref": "13",
-   "area": "立川市",
-   "venue": "国営昭和記念公園",
-   "cat": "公園・庭園",
-   "start": "2026-10-29",
-   "end": "2026-11-29",
-   "url": "https://www.showakinen-koen.jp/autumn-night-walk/",
-   "src": "https://www.showakinen-koen.jp/autumn-night-walk/",
-   "en": "Autumn Night Walk 2026 (Showa Kinen Park)"
   },
   {
    "id": "yomiuriland-jewellumination-2026",
@@ -1095,19 +939,6 @@
    "en": "Flower Miffy Pop-Up Marche (Yokohama Red Brick Warehouse)"
   },
   {
-   "id": "asobuild-ryugagotoku-2026",
-   "title": "ASOBUILD『龍が如く』冠婚贈祭展 -極-",
-   "pref": "14",
-   "area": "横浜市西区",
-   "venue": "ASOBUILD YOKOHAMA COAST",
-   "cat": "展示会",
-   "start": "2026-11-06",
-   "end": "2026-11-29",
-   "url": "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw13498",
-   "src": "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw13498",
-   "en": "Ryu ga Gotoku Exhibition -Kiwami- (ASOBUILD Yokohama)"
-  },
-  {
    "id": "hibiya-midtown-biteki-2026",
    "title": "美的祭 in 東京ミッドタウン日比谷",
    "pref": "13",
@@ -1119,19 +950,6 @@
    "url": "https://www.hibiya.tokyo-midtown.com/jp/event/",
    "src": "https://www.hibiya.tokyo-midtown.com/jp/event/",
    "en": "Biteki Festival in Tokyo Midtown Hibiya"
-  },
-  {
-   "id": "midtown-balmuda-holiday-2026",
-   "title": "【期間限定ショップ】BALMUDA Holiday Store",
-   "pref": "13",
-   "area": "港区",
-   "venue": "東京ミッドタウン",
-   "cat": "商業施設",
-   "start": "2026-11-06",
-   "end": "2026-11-29",
-   "url": "https://www.tokyo-midtown.com/jp/event/",
-   "src": "東京ミッドタウン",
-   "en": "BALMUDA Holiday Store Pop-up (Tokyo Midtown)"
   },
   {
    "id": "yomiuriland-jujutsu-2026",
@@ -1171,18 +989,6 @@
    "url": "https://yokanavi.com/events/256225",
    "src": "https://yokanavi.com/events",
    "en": "Oyster Hut at Bayside Place Hakata 2026-2027"
-  },
-  {
-   "id": "expo70-20261107-kouyoumatsuri",
-   "title": "紅葉まつり",
-   "pref": "27",
-   "area": "吹田市",
-   "venue": "万博記念公園",
-   "cat": "公園・庭園",
-   "start": "2026-11-07",
-   "end": "2026-11-29",
-   "url": "https://www.expo70-park.jp/event/77753/",
-   "src": "万博記念公園"
   },
   {
    "id": "fukuoka-christmasadvent-2026",
@@ -1235,19 +1041,6 @@
    "url": "https://www.nagoya-info.jp/event/detail/1101/",
    "src": "名古屋コンシェルジュ（名古屋観光コンベンションビューロー）",
    "en": "Marine Fantasia Illumination (Laguna Ten Bosch)"
-  },
-  {
-   "id": "kanayama-20261110-aichikoukogaku",
-   "title": "令和8年度考古学フェア あいちの考古学2026",
-   "pref": "23",
-   "area": "名古屋市中区",
-   "venue": "名古屋都市センター（金山南ビル11階）",
-   "cat": "展示会",
-   "start": "2026-11-10",
-   "end": "2026-11-29",
-   "url": "https://www.nagoya-info.jp/event/detail/1443/",
-   "src": "名古屋コンシェルジュ（名古屋市公式観光サイト）",
-   "en": "Aichi Archaeology Fair 2026"
   },
   {
    "id": "dainagoya-xmas-illumi-2026",
@@ -1339,19 +1132,6 @@
    "url": "https://www.nagoya-info.jp/event/detail/926/",
    "src": "https://www.nagoya-info.jp/event",
    "en": "Asunal Kanayama Winter Illumination 2026"
-  },
-  {
-   "id": "bunkamura-gallery-sasao-20261112",
-   "title": "笹尾光彦展 花のある風景",
-   "pref": "13",
-   "area": "渋谷区",
-   "venue": "Bunkamura Gallery 8/（渋谷ヒカリエ8F）",
-   "cat": "展示会",
-   "start": "2026-11-12",
-   "end": "2026-11-29",
-   "url": "https://www.hikarie.jp/event/",
-   "src": "https://www.hikarie.jp/event/",
-   "en": "Mitsuhiko Sasao Exhibition: Landscapes with Flowers (Bunkamura Gallery 8/)"
   },
   {
    "id": "divercity-20261112-apple-holidays",
@@ -1622,19 +1402,6 @@
    "url": "https://www.tokugawaen.aichi.jp/",
    "src": "https://www.tokugawaen.aichi.jp/",
    "en": "Tokugawaen Autumn Leaves Festival"
-  },
-  {
-   "id": "sunshine-pokepeace-twinkle-20261116",
-   "title": "ポケピース Meets サンシャインシティ「Twinkle Star Idol」",
-   "pref": "13",
-   "area": "豊島区",
-   "venue": "サンシャインシティ アルパ・噴水広場",
-   "cat": "商業施設",
-   "start": "2026-11-16",
-   "end": "2026-11-29",
-   "url": "https://sunshinecity.jp/file/official/pokepeace/",
-   "src": "https://www.sunshinecity.jp/event/",
-   "en": "Poke Peace Meets Sunshine City Twinkle Star Idol"
   },
   {
    "id": "showakinen-akigeshiki-photo-2026",
@@ -1949,32 +1716,6 @@
    "en": "ARTE TOKYO: exonemo \"Kiss, or Dual Monitors 2026\" (Tokyo International Forum)"
   },
   {
-   "id": "tif-20261126-toray-wonder",
-   "title": "東レ100周年企画展 WONDER!?展",
-   "pref": "13",
-   "area": "千代田区",
-   "venue": "東京国際フォーラム ホールE",
-   "cat": "展示会",
-   "start": "2026-11-26",
-   "end": "2026-11-29",
-   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261126_1116",
-   "src": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261126_1116",
-   "en": "Toray 100th Anniversary Exhibition WONDER!? (Tokyo International Forum)"
-  },
-  {
-   "id": "greensprings-toukiichi-2026",
-   "title": "空と大地の工藝マルシェ たちかわ陶器市",
-   "pref": "13",
-   "area": "立川市",
-   "venue": "GREEN SPRINGS",
-   "cat": "フェス・祭り",
-   "start": "2026-11-27",
-   "end": "2026-11-29",
-   "url": "https://greensprings.jp/event/",
-   "src": "https://greensprings.jp/event/",
-   "en": "Tachikawa Pottery Market (GREEN SPRINGS)"
-  },
-  {
    "id": "hanga-onchi-2026",
    "title": "ミニ企画展 恩地孝四郎と創作版画の作家たち",
    "pref": "13",
@@ -1986,19 +1727,6 @@
    "url": "https://hanga-museum.jp/exhibition/schedule/2026-638",
    "src": "https://hanga-museum.jp/exhibition/schedule/2026-638",
    "en": "Onchi Koshiro and Sosaku Hanga Artists (Machida City Museum of Graphic Arts)"
-  },
-  {
-   "id": "kyoceradome-20261127-bigbang",
-   "title": "BIGBANG 2026-2027 WORLD TOUR IN JAPAN",
-   "pref": "27",
-   "area": "大阪市西区",
-   "venue": "京セラドーム大阪",
-   "cat": "ライブ",
-   "start": "2026-11-27",
-   "end": "2026-11-29",
-   "url": "https://www.kyoceradome-osaka.jp/events/",
-   "src": "https://www.kyoceradome-osaka.jp/events/",
-   "en": "BIGBANG 2026-2027 WORLD TOUR IN JAPAN (Kyocera Dome Osaka)"
   },
   {
    "id": "ajiki-torinoichi-2026",
@@ -2027,32 +1755,6 @@
    "en": "Art Rink in Yokohama Red Brick Warehouse \"Ice Coming Together\""
   },
   {
-   "id": "ariake-20261128-glay",
-   "title": "GLAY ARENA TOUR 2026-2027 “EXOFIRE”",
-   "pref": "13",
-   "area": "江東区",
-   "venue": "有明アリーナ",
-   "cat": "ライブ",
-   "start": "2026-11-28",
-   "end": "2026-11-29",
-   "url": "https://ariake-arena.tokyo/event/",
-   "src": "有明アリーナ",
-   "en": "GLAY ARENA TOUR 2026-2027 \"EXOFIRE\""
-  },
-  {
-   "id": "ebisugp-gospel-2026",
-   "title": "恵比寿ゴスペル祭 2026",
-   "pref": "13",
-   "area": "渋谷区",
-   "venue": "恵比寿ガーデンプレイス センター広場",
-   "cat": "フェス・祭り",
-   "start": "2026-11-28",
-   "end": "2026-11-29",
-   "url": "https://gardenplace.jp/event/",
-   "src": "恵比寿ガーデンプレイス",
-   "en": "Yebisu Gospel Festival 2026"
-  },
-  {
    "id": "edohaku-okyo-2026",
    "title": "江戸東京博物館リニューアル記念特別展「円山応挙 リアルの先へ 空間革命」",
    "pref": "13",
@@ -2064,32 +1766,6 @@
    "url": "https://www.edo-tokyo-museum.or.jp/s-exhibition/okyo/",
    "src": "https://www.edo-tokyo-museum.or.jp/s-exhibition/okyo/",
    "en": "Maruyama Okyo Special Exhibition (Edo-Tokyo Museum)"
-  },
-  {
-   "id": "expo70-tetsudomatsuri-2026",
-   "title": "万博鉄道まつり2026 with 観光EXPO",
-   "pref": "27",
-   "area": "吹田市",
-   "venue": "万博記念公園 東の広場ほか",
-   "cat": "フェス・祭り",
-   "start": "2026-11-28",
-   "end": "2026-11-29",
-   "url": "https://www.expo70-park.jp/event/77988/",
-   "src": "https://www.expo70-park.jp/events/during-events/",
-   "en": "Banpaku Railway Festival 2026 with Tourism EXPO (Expo '70 Commemorative Park)"
-  },
-  {
-   "id": "momijihachimangu-20261128-matsuri",
-   "title": "紅葉八幡宮 もみじ祭",
-   "pref": "40",
-   "area": "福岡市早良区",
-   "venue": "紅葉八幡宮",
-   "cat": "フェス・祭り",
-   "start": "2026-11-28",
-   "end": "2026-11-29",
-   "url": "https://yokanavi.com/events/274558",
-   "src": "https://yokanavi.com/events",
-   "en": "Momiji Festival (Momiji Hachimangu Shrine)"
   },
   {
    "id": "nagoya-sci-20261128-hyogakiten",
@@ -2105,19 +1781,6 @@
    "en": "Special Exhibition \"Ice Age: The World 40,000 Years Ago\" (Nagoya City Science Museum)"
   },
   {
-   "id": "shimokita-butaongakusai-2026",
-   "title": "チャラン・ポ・ランタンpresents 秋のブタ音楽祭2026～空き地deランタンサーカス～",
-   "pref": "13",
-   "area": "世田谷区",
-   "venue": "下北線路街 空き地",
-   "cat": "フェス・祭り",
-   "start": "2026-11-28",
-   "end": "2026-11-29",
-   "url": "https://senrogai.com/",
-   "src": "https://senrogai.com/",
-   "en": "Charan-Po-Rantan presents Autumn Buta Music Festival 2026 (Shimokita Senrogai Akichi)"
-  },
-  {
    "id": "telepia-20261128-danganronpa",
    "title": "ダンガンロンパ15周年記念展",
    "pref": "23",
@@ -2131,84 +1794,6 @@
    "en": "Danganronpa 15th Anniversary Exhibition (Telepia Hall)"
   },
   {
-   "id": "tif-20261128-yakushimaru",
-   "title": "薬師丸ひろ子 Concert Tour 2026 〜明日が来る〜",
-   "pref": "13",
-   "area": "千代田区",
-   "venue": "東京国際フォーラム",
-   "cat": "ライブ",
-   "start": "2026-11-28",
-   "end": "2026-11-29",
-   "url": "https://www.t-i-forum.co.jp/visitors/event/",
-   "src": "https://www.t-i-forum.co.jp/visitors/event/",
-   "en": "Hiroko Yakushimaru Concert Tour 2026 (Tokyo International Forum)"
-  },
-  {
-   "id": "tokyodome-20261128-hypergame",
-   "title": "配信者ハイパーゲーム大会 FINAL",
-   "pref": "13",
-   "area": "文京区",
-   "venue": "東京ドーム",
-   "cat": "ライブ",
-   "start": "2026-11-28",
-   "end": "2026-11-29",
-   "url": "https://www.tokyo-dome.co.jp/dome/event/schedule.html",
-   "src": "東京ドーム",
-   "en": "Streamer Hyper Game Tournament FINAL (Tokyo Dome)"
-  },
-  {
-   "id": "yokoari-20261128-larc",
-   "title": "L'Arc-en-Ciel 35th L'Anniversary TOUR",
-   "pref": "14",
-   "area": "横浜市港北区",
-   "venue": "横浜アリーナ",
-   "cat": "ライブ",
-   "start": "2026-11-28",
-   "end": "2026-11-29",
-   "url": "https://www.yokohama-arena.co.jp/event/detail/larc-en-ciel-35th-lanniversary-tour",
-   "src": "https://www.yokohama-arena.co.jp/event/detail/larc-en-ciel-35th-lanniversary-tour",
-   "en": "L'Arc-en-Ciel 35th L'Anniversary TOUR (Yokohama Arena)"
-  },
-  {
-   "id": "comiccity-tokyo-153",
-   "title": "COMIC CITY 東京 153",
-   "pref": "13",
-   "area": "江東区",
-   "venue": "東京ビッグサイト",
-   "cat": "展示会",
-   "start": "2026-11-29",
-   "end": "2026-11-29",
-   "url": "https://www.akaboo.jp/event/",
-   "src": "https://www.akaboo.jp/event/",
-   "en": "COMIC CITY Tokyo 153 (Tokyo Big Sight)"
-  },
-  {
-   "id": "ebina-megumicho-fes-2026",
-   "title": "えびな めぐみ町 フェスティバル 2026",
-   "pref": "14",
-   "area": "海老名市",
-   "venue": "海老名市文化会館",
-   "cat": "フェス・祭り",
-   "start": "2026-11-29",
-   "end": "2026-11-29",
-   "url": "https://www.ebina-bunka.jp/event/46119/",
-   "src": "https://www.ebina-bunka.jp/event/46119/",
-   "en": "Ebina Megumicho Festival 2026 (Ebina Cultural Center)"
-  },
-  {
-   "id": "tif-20261129-noa-dance-impact",
-   "title": "NOA DANCE IMPACT 2026",
-   "pref": "13",
-   "area": "千代田区",
-   "venue": "東京国際フォーラム",
-   "cat": "ライブ",
-   "start": "2026-11-29",
-   "end": "2026-11-29",
-   "url": "https://www.t-i-forum.co.jp/visitors/event/",
-   "src": "https://www.t-i-forum.co.jp/visitors/event/",
-   "en": "NOA DANCE IMPACT 2026 (Tokyo International Forum)"
-  },
-  {
    "id": "togoshiginza-xmasstamp-2026",
    "title": "戸越銀座 クリスマススタンプ祭り",
    "pref": "13",
@@ -2220,71 +1805,6 @@
    "url": "https://www.togoshiginza.jp/archives/10373",
    "src": "https://www.togoshiginza.jp/archives/10373",
    "en": "Togoshi Ginza Christmas Stamp Festival (Togoshi Ginza Shopping Street)"
-  },
-  {
-   "id": "zepp-divercity-20261129-utsu",
-   "title": "宇都宮隆 LIVE UTSU BAR TOUR 2026「それゆけ歌酔曲!!」",
-   "pref": "13",
-   "area": "江東区",
-   "venue": "Zepp DiverCity(TOKYO)",
-   "cat": "ライブ",
-   "start": "2026-11-29",
-   "end": "2026-11-29",
-   "url": "https://www.zepp.co.jp/hall/divercity/schedule/single/?rid=153009",
-   "src": "https://www.zepp.co.jp/hall/divercity/schedule/",
-   "en": "Takashi Utsunomiya LIVE UTSU BAR TOUR 2026 (Zepp DiverCity Tokyo)"
-  },
-  {
-   "id": "zepp-fukuoka-20261129-heysmith",
-   "title": "HEY-SMITH ALL OVER JAPAN TOUR",
-   "pref": "40",
-   "area": "福岡市中央区",
-   "venue": "Zepp Fukuoka",
-   "cat": "ライブ",
-   "start": "2026-11-29",
-   "end": "2026-11-29",
-   "url": "https://www.zepp.co.jp/hall/fukuoka/schedule/single/?rid=157996",
-   "src": "https://www.zepp.co.jp/hall/fukuoka/schedule/",
-   "en": "HEY-SMITH ALL OVER JAPAN TOUR (Zepp Fukuoka)"
-  },
-  {
-   "id": "zepp-nagoya-20261129-kamisai",
-   "title": "神はサイコロを振らない Zepp Tour 2026 \"View From The Soyuz\"",
-   "pref": "23",
-   "area": "名古屋市中村区",
-   "venue": "Zepp Nagoya",
-   "cat": "ライブ",
-   "start": "2026-11-29",
-   "end": "2026-11-29",
-   "url": "https://www.zepp.co.jp/hall/nagoya/schedule/single/?rid=157597",
-   "src": "https://www.zepp.co.jp/hall/nagoya/schedule/",
-   "en": "Kami wa Saikoro wo Furanai Zepp Tour 2026 \"View From The Soyuz\" (Zepp Nagoya)"
-  },
-  {
-   "id": "zepp-osakabayside-20261129-japanimationrocks",
-   "title": "大阪国際文化芸術プロジェクト「JAPANIMATION ROCKS」",
-   "pref": "27",
-   "area": "大阪市此花区",
-   "venue": "Zepp Osaka Bayside",
-   "cat": "ライブ",
-   "start": "2026-11-29",
-   "end": "2026-11-29",
-   "url": "https://www.zepp.co.jp/hall/osakabayside/schedule/single/?rid=162293",
-   "src": "https://www.zepp.co.jp/hall/osakabayside/schedule/",
-   "en": "JAPANIMATION ROCKS (Zepp Osaka Bayside)"
-  },
-  {
-   "id": "zepp-yokohama-20261129-harukanaru",
-   "title": "ネオロマンス♡フェスタ 遙かなる時空の中で3 平泉の夢",
-   "pref": "14",
-   "area": "横浜市西区",
-   "venue": "KT Zepp Yokohama",
-   "cat": "ライブ",
-   "start": "2026-11-29",
-   "end": "2026-11-29",
-   "url": "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=165003",
-   "src": "https://www.zepp.co.jp/hall/yokohama/schedule/",
-   "en": "Neoromance Festa Harukanaru Toki no Naka de 3: Hiraizumi no Yume (KT Zepp Yokohama)"
   },
   {
    "id": "tif-20261130-funaki-kazuo",
