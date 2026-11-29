@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-11-28T15:47:00+09:00",
+ "updated": "2026-11-29T15:46:00+09:00",
  "events": [
   {
    "id": "expo70-20260314-beforeafter",
@@ -991,6 +991,19 @@
    "en": "Yokohama Port Photogenic Illumination 2026"
   },
   {
+   "id": "hakata-hikarinomachi-2026",
+   "title": "光の街・博多 2026",
+   "pref": "40",
+   "area": "福岡市博多区",
+   "venue": "JR博多シティ・JR博多駅前広場",
+   "cat": "商業施設",
+   "start": "2026-11-03",
+   "end": "2027-01-11",
+   "url": "https://www.jrhakatacity.com/contents/2026illumination/",
+   "src": "https://www.jrhakatacity.com/contents/2026illumination/",
+   "en": "Hikari no Machi Hakata 2026 (JR Hakata City Illumination)"
+  },
+  {
    "id": "nagoya-toshoki-20261103-xmas",
    "title": "海を渡ったクリスマス",
    "pref": "23",
@@ -1147,6 +1160,19 @@
    "en": "ARK HILLS CHRISTMAS 2026 (Ark Hills)"
   },
   {
+   "id": "bayside-kakigoya-2026",
+   "title": "かき小屋 in ベイサイド 2026-2027",
+   "pref": "40",
+   "area": "福岡市博多区",
+   "venue": "ベイサイドプレイス博多 海側屋外施設",
+   "cat": "商業施設",
+   "start": "2026-11-07",
+   "end": "2027-03-22",
+   "url": "https://yokanavi.com/events/256225",
+   "src": "https://yokanavi.com/events",
+   "en": "Oyster Hut at Bayside Place Hakata 2026-2027"
+  },
+  {
    "id": "expo70-20261107-kouyoumatsuri",
    "title": "紅葉まつり",
    "pref": "27",
@@ -1224,6 +1250,19 @@
    "en": "Aichi Archaeology Fair 2026"
   },
   {
+   "id": "dainagoya-xmas-illumi-2026",
+   "title": "大名古屋クリスマスイルミネーション「White Forest Fantasy」",
+   "pref": "23",
+   "area": "名古屋市中村区",
+   "venue": "大名古屋ビルヂング 5F スカイガーデン",
+   "cat": "商業施設",
+   "start": "2026-11-11",
+   "end": "2026-12-25",
+   "url": "https://dainagoyabuilding.com/article/skygarden/13366/",
+   "src": "https://dainagoyabuilding.com/article/skygarden/13366/",
+   "en": "Dai Nagoya Building Christmas Illumination \"White Forest Fantasy\""
+  },
+  {
    "id": "kitte-nagoya-xmas-2026",
    "title": "KITTE名古屋 Joy forward Christmas -よろこびは、つぎの誰かへ-",
    "pref": "23",
@@ -1235,6 +1274,32 @@
    "url": "https://www.nagoya-info.jp/event/detail/222/",
    "src": "https://www.nagoya-info.jp/event",
    "en": "KITTE Nagoya Joy forward Christmas 2026"
+  },
+  {
+   "id": "meieki-illumi-2026",
+   "title": "メイエキイルミ 2026",
+   "pref": "23",
+   "area": "名古屋市中村区",
+   "venue": "名古屋駅地区周辺",
+   "cat": "商業施設",
+   "start": "2026-11-11",
+   "end": "2027-02-28",
+   "url": "https://www.nagoya-info.jp/event/detail/378/",
+   "src": "https://www.nagoya-info.jp/event",
+   "en": "Meieki Illumination 2026 (Nagoya Station Area)"
+  },
+  {
+   "id": "midland-xmas-2026",
+   "title": "MIDLAND CHRISTMAS 2026",
+   "pref": "23",
+   "area": "名古屋市中村区",
+   "venue": "ミッドランドスクエア",
+   "cat": "商業施設",
+   "start": "2026-11-11",
+   "end": "2026-12-25",
+   "url": "https://www.midland-square.com/",
+   "src": "https://www.midland-square.com/",
+   "en": "Midland Christmas 2026 (Midland Square)"
   },
   {
    "id": "mm-winter-holiday-2026",
@@ -1352,6 +1417,32 @@
    "url": "https://www.marunouchi.com/",
    "src": "https://www.marunouchi.com/",
    "en": "Marunouchi Street Park 2026 Winter (Marunouchi Naka-dori)"
+  },
+  {
+   "id": "canalcity-illumi-2026",
+   "title": "キャナルイルミネーション2026",
+   "pref": "40",
+   "area": "福岡市博多区",
+   "venue": "キャナルシティ博多",
+   "cat": "商業施設",
+   "start": "2026-11-13",
+   "end": "2027-02-28",
+   "url": "https://canalcity.co.jp/event/detail/40",
+   "src": "https://canalcity.co.jp/event/detail/40",
+   "en": "Canal Illumination 2026 (Canal City Hakata)"
+  },
+  {
+   "id": "ikedakoen-illumi-2026",
+   "title": "池田公園イルミネーション",
+   "pref": "23",
+   "area": "名古屋市中区",
+   "venue": "池田公園",
+   "cat": "公園・庭園",
+   "start": "2026-11-13",
+   "end": "2027-02-04",
+   "url": "https://www.nagoya-info.jp/event/detail/731/",
+   "src": "https://www.nagoya-info.jp/event",
+   "en": "Ikeda Park Illumination"
   },
   {
    "id": "mm-christmas-market-2026",
@@ -1520,6 +1611,19 @@
    "en": "Seaparadise Christmas (Yokohama Hakkeijima Sea Paradise)"
   },
   {
+   "id": "tokugawaen-20261114-koyosai",
+   "title": "錦を纏う 徳川園紅葉祭",
+   "pref": "23",
+   "area": "名古屋市東区",
+   "venue": "徳川園",
+   "cat": "公園・庭園",
+   "start": "2026-11-14",
+   "end": "2026-12-06",
+   "url": "https://www.tokugawaen.aichi.jp/",
+   "src": "https://www.tokugawaen.aichi.jp/",
+   "en": "Tokugawaen Autumn Leaves Festival"
+  },
+  {
    "id": "sunshine-pokepeace-twinkle-20261116",
    "title": "ポケピース Meets サンシャインシティ「Twinkle Star Idol」",
    "pref": "13",
@@ -1637,6 +1741,19 @@
    "en": "Fukuoka Classical Music Festival 2026 (Tenjin & Yakuin)"
   },
   {
+   "id": "momochi-iceskate-2026",
+   "title": "シーサイドももち ICE SKATING PARK '26-'27",
+   "pref": "40",
+   "area": "福岡市早良区",
+   "venue": "福岡タワー前広場",
+   "cat": "フェス・祭り",
+   "start": "2026-11-20",
+   "end": "2027-01-06",
+   "url": "https://yokanavi.com/events/272025",
+   "src": "https://yokanavi.com/events",
+   "en": "Seaside Momochi Ice Skating Park '26-'27 (Fukuoka Tower)"
+  },
+  {
    "id": "tokyo-xmas-market-shintoyosu-2026",
    "title": "東京クリスマスマーケット2026 in 新豊洲",
    "pref": "13",
@@ -1661,6 +1778,19 @@
    "url": "https://www.expo70-park.jp/event/78407/",
    "src": "https://www.expo70-park.jp/events/during-events/",
    "en": "12th Ramen EXPO 2026 (Expo '70 Commemorative Park)"
+  },
+  {
+   "id": "fukuoka-sci-20261121-pingu",
+   "title": "特別展「可愛いだけじゃない！？ピングー展」",
+   "pref": "40",
+   "area": "福岡市中央区",
+   "venue": "福岡市科学館 3階企画展示室",
+   "cat": "展示会",
+   "start": "2026-11-21",
+   "end": "2027-01-11",
+   "url": "https://yokanavi.com/events/274566",
+   "src": "https://yokanavi.com/events",
+   "en": "Pingu Exhibition (Fukuoka City Science Museum)"
   },
   {
    "id": "itabashi-artmuseum-corraini-2026",
@@ -1962,6 +2092,19 @@
    "en": "Momiji Festival (Momiji Hachimangu Shrine)"
   },
   {
+   "id": "nagoya-sci-20261128-hyogakiten",
+   "title": "特別展「氷河期展 ～人類が見た4万年前の世界～」",
+   "pref": "23",
+   "area": "名古屋市中区",
+   "venue": "名古屋市科学館（FUJIなごや科学館） 理工館地下2階イベントホール",
+   "cat": "展示会",
+   "start": "2026-11-28",
+   "end": "2027-02-23",
+   "url": "https://www.nagoya-info.jp/event/detail/1434/",
+   "src": "https://www.nagoya-info.jp/event",
+   "en": "Special Exhibition \"Ice Age: The World 40,000 Years Ago\" (Nagoya City Science Museum)"
+  },
+  {
    "id": "shimokita-butaongakusai-2026",
    "title": "チャラン・ポ・ランタンpresents 秋のブタ音楽祭2026～空き地deランタンサーカス～",
    "pref": "13",
@@ -1973,6 +2116,19 @@
    "url": "https://senrogai.com/",
    "src": "https://senrogai.com/",
    "en": "Charan-Po-Rantan presents Autumn Buta Music Festival 2026 (Shimokita Senrogai Akichi)"
+  },
+  {
+   "id": "telepia-20261128-danganronpa",
+   "title": "ダンガンロンパ15周年記念展",
+   "pref": "23",
+   "area": "名古屋市東区",
+   "venue": "テレピアホール",
+   "cat": "展示会",
+   "start": "2026-11-28",
+   "end": "2026-12-27",
+   "url": "https://telepiahall.com/event/dangan15th_ex/",
+   "src": "https://telepiahall.com/event/dangan15th_ex/",
+   "en": "Danganronpa 15th Anniversary Exhibition (Telepia Hall)"
   },
   {
    "id": "tif-20261128-yakushimaru",
@@ -2259,6 +2415,32 @@
    "url": "https://www.m-messe.co.jp/event/",
    "src": "幕張メッセ",
    "en": "Furniture Messe Bazaar in Makuhari Messe"
+  },
+  {
+   "id": "nagoya-xmasmarket-2026",
+   "title": "名古屋クリスマスマーケット2026",
+   "pref": "23",
+   "area": "名古屋市中区",
+   "venue": "久屋大通公園 エディオン久屋広場・エンゼル広場",
+   "cat": "フェス・祭り",
+   "start": "2026-12-04",
+   "end": "2026-12-25",
+   "url": "https://www.nagoya-info.jp/event/detail/77/",
+   "src": "https://www.nagoya-info.jp/event",
+   "en": "Nagoya Christmas Market 2026"
+  },
+  {
+   "id": "nagoyaport-winter-illumi-2026",
+   "title": "NAGOYA PORT WINTER ILLUMINATION",
+   "pref": "23",
+   "area": "名古屋市港区",
+   "venue": "名古屋港 JETTY広場・名古屋港水族館正面入口階段",
+   "cat": "フェス・祭り",
+   "start": "2026-12-04",
+   "end": "2026-12-25",
+   "url": "https://www.nagoya-info.jp/event/detail/70/",
+   "src": "https://www.nagoya-info.jp/event",
+   "en": "Nagoya Port Winter Illumination"
   },
   {
    "id": "tif-20261204-crossover-japan",
@@ -2820,6 +3002,19 @@
    "en": "Pan Dorobo Exhibition"
   },
   {
+   "id": "kanayama-20261212-conanten",
+   "title": "放送30周年記念 TVアニメ「名探偵コナン」展（名古屋会場）",
+   "pref": "23",
+   "area": "名古屋市中区",
+   "venue": "金山南ビル美術館棟",
+   "cat": "展示会",
+   "start": "2026-12-12",
+   "end": "2027-01-11",
+   "url": "https://tvconanten-30th.jp/nagoya_venue.html",
+   "src": "https://tvconanten-30th.jp/nagoya_venue.html",
+   "en": "Detective Conan TV Anime 30th Anniversary Exhibition (Nagoya)"
+  },
+  {
    "id": "keyaki-20261212-marche",
    "title": "けやきの下のマルシェ",
    "pref": "11",
@@ -2857,6 +3052,32 @@
    "url": "https://www.m-messe.co.jp/event/detail/8911",
    "src": "https://www.m-messe.co.jp/event/detail/8911",
    "en": "Makuhari Handmade Festa 2026"
+  },
+  {
+   "id": "parco-nagoya-20261212-pandakopanda",
+   "title": "パンダコパンダ展 -名古屋PARCOの巻-",
+   "pref": "23",
+   "area": "名古屋市中区",
+   "venue": "名古屋PARCO 西館8F PARCO HALL",
+   "cat": "展示会",
+   "start": "2026-12-12",
+   "end": "2027-01-31",
+   "url": "https://www.nagoya-info.jp/event/detail/1452/",
+   "src": "https://www.nagoya-info.jp/event",
+   "en": "Panda! Go Panda! Exhibition at Nagoya PARCO"
+  },
+  {
+   "id": "uminaka-candlenight-2026",
+   "title": "うみなかキャンドルナイト2026",
+   "pref": "40",
+   "area": "福岡市東区",
+   "venue": "国営海の中道海浜公園",
+   "cat": "公園・庭園",
+   "start": "2026-12-12",
+   "end": "2026-12-25",
+   "url": "https://uminaka-park.jp/candle-night2026/",
+   "src": "https://uminaka-park.jp/candle-night2026/",
+   "en": "Uminaka Candle Night 2026 (Uminonakamichi Seaside Park)"
   },
   {
    "id": "zepp-159648",
@@ -2924,6 +3145,19 @@
    "en": "Rosy Chronicle Live Tour 2026 BOOKMARK FROST & FLAME (Zepp DiverCity Tokyo)"
   },
   {
+   "id": "fukuoka-shiminhall-20261213-daiku",
+   "title": "ホワイトハンドコーラス×九州交響楽団 みえる かんじる 新しい第九 2026",
+   "pref": "40",
+   "area": "福岡市中央区",
+   "venue": "福岡市民ホール 大ホール",
+   "cat": "ライブ",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "url": "https://www.ffac.or.jp/news/detail.php?id=322",
+   "src": "https://www.ffac.or.jp/news/detail.php?id=322",
+   "en": "White Hand Chorus x Kyushu Symphony Orchestra: A New Beethoven Ninth 2026"
+  },
+  {
    "id": "mmesse-compassfes-10th-2026",
    "title": "#コンパスフェス 10th ANNIVERSARY",
    "pref": "12",
@@ -2935,6 +3169,84 @@
    "url": "https://www.m-messe.co.jp/event/detail/8959",
    "src": "https://www.m-messe.co.jp/event/detail/8959",
    "en": "#COMPASS Fes 10th Anniversary"
+  },
+  {
+   "id": "zepp-157863",
+   "title": "NLA・ナキワラ！2026全国ライブ",
+   "pref": "23",
+   "area": "名古屋市中村区",
+   "venue": "Zepp Nagoya",
+   "cat": "ライブ",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "url": "https://www.zepp.co.jp/hall/nagoya/schedule/single/?rid=157863",
+   "src": "https://www.zepp.co.jp/hall/nagoya/schedule/single/?rid=157863",
+   "en": "NLA Nakiwara! 2026 National Live (Zepp Nagoya)"
+  },
+  {
+   "id": "zepp-158692",
+   "title": "¥ellow Bucks Zepp Tour 2026",
+   "pref": "40",
+   "area": "福岡市中央区",
+   "venue": "Zepp Fukuoka",
+   "cat": "ライブ",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "url": "https://www.zepp.co.jp/hall/fukuoka/schedule/single/?rid=158692",
+   "src": "https://www.zepp.co.jp/hall/fukuoka/schedule/single/?rid=158692",
+   "en": "Yellow Bucks Zepp Tour 2026 (Zepp Fukuoka)"
+  },
+  {
+   "id": "zepp-158975",
+   "title": "jo0ji one-man tour 2026「いかり」",
+   "pref": "13",
+   "area": "江東区",
+   "venue": "Zepp DiverCity(TOKYO)",
+   "cat": "ライブ",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "url": "https://www.zepp.co.jp/hall/divercity/schedule/single/?rid=158975",
+   "src": "https://www.zepp.co.jp/hall/divercity/schedule/single/?rid=158975",
+   "en": "jo0ji One-Man Tour 2026 \"Ikari\" (Zepp DiverCity Tokyo)"
+  },
+  {
+   "id": "zepp-160054",
+   "title": "H//PE Princess Fancon Tour「H//PY NEW YEAR」",
+   "pref": "13",
+   "area": "大田区",
+   "venue": "Zepp Haneda(TOKYO)",
+   "cat": "ライブ",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "url": "https://www.zepp.co.jp/hall/haneda/schedule/single/?rid=160054",
+   "src": "https://www.zepp.co.jp/hall/haneda/schedule/single/?rid=160054",
+   "en": "H//PE Princess Fancon Tour \"H//PY NEW YEAR\" (Zepp Haneda Tokyo)"
+  },
+  {
+   "id": "zepp-160186",
+   "title": "TAGRIGHT ZEPP TOUR 2026-2027",
+   "pref": "27",
+   "area": "大阪市此花区",
+   "venue": "Zepp Osaka Bayside",
+   "cat": "ライブ",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "url": "https://www.zepp.co.jp/hall/osakabayside/schedule/single/?rid=160186",
+   "src": "https://www.zepp.co.jp/hall/osakabayside/schedule/single/?rid=160186",
+   "en": "TAGRIGHT Zepp Tour 2026-2027 (Zepp Osaka Bayside)"
+  },
+  {
+   "id": "zepp-167024",
+   "title": "FMヨコハマ「深夜の音楽食堂」10th ANNIVERSARY 向井秀徳×松重豊〜地獄の諸行無常〜",
+   "pref": "14",
+   "area": "横浜市西区",
+   "venue": "KT Zepp Yokohama",
+   "cat": "ライブ",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "url": "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=167024",
+   "src": "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=167024",
+   "en": "FM Yokohama \"Shinya no Ongaku Shokudo\" 10th Anniversary: Shutoku Mukai x Yutaka Matsushige (KT Zepp Yokohama)"
   },
   {
    "id": "setagaya-boroichi-202612",
