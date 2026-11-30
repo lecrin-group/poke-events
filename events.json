@@ -81,32 +81,6 @@
    "en": "SEKAI Immersive Night Art (Ohori Park, Fukuoka)"
   },
   {
-   "id": "gorapark-20260901-autumn-at",
-   "title": "箱根強羅公園「オータムアフタヌーンティーと秋限定スイーツ」",
-   "pref": "14",
-   "area": "箱根町",
-   "venue": "箱根強羅公園",
-   "cat": "商業施設",
-   "start": "2026-09-01",
-   "end": "2026-11-30",
-   "url": "https://www.kanagawa-kankou.or.jp/event/7263",
-   "src": "神奈川県観光協会",
-   "en": "Hakone Gora Park Autumn Afternoon Tea & Seasonal Sweets"
-  },
-  {
-   "id": "yamanohotel-20260901-at",
-   "title": "小田急 山のホテル「今秋限定アフタヌーンティー」",
-   "pref": "14",
-   "area": "箱根町",
-   "venue": "小田急 山のホテル",
-   "cat": "商業施設",
-   "start": "2026-09-01",
-   "end": "2026-11-30",
-   "url": "https://www.kanagawa-kankou.or.jp/event/7829",
-   "src": "神奈川県観光協会",
-   "en": "Odakyu Yama no Hotel Autumn Afternoon Tea (Hakone)"
-  },
-  {
    "id": "hamagin-20260905-conan-planetarium",
    "title": "プラネタリウム 名探偵コナン 閃光の宇宙船（ペイロード）",
    "pref": "14",
@@ -118,19 +92,6 @@
    "url": "https://www.yokohama-kagakukan.jp/event/detail/973/",
    "src": "はまぎん こども宇宙科学館",
    "en": "Detective Conan Planetarium Show (Hamagin Space Science Center)"
-  },
-  {
-   "id": "hamagin-20260905-hyakkisoran",
-   "title": "百鬼騒乱 ～災いと妖怪伝承～",
-   "pref": "14",
-   "area": "横浜市磯子区",
-   "venue": "はまぎん こども宇宙科学館",
-   "cat": "商業施設",
-   "start": "2026-09-05",
-   "end": "2026-11-30",
-   "url": "https://www.yokohama-kagakukan.jp/event/detail/995/",
-   "src": "はまぎん こども宇宙科学館",
-   "en": "Yokai Folklore Exhibition: Disasters and Monsters (Hamagin)"
   },
   {
    "id": "fam-20260908-yamauchi",
@@ -196,19 +157,6 @@
    "url": "https://aichinow.pref.aichi.jp/events/detail/3143/",
    "src": "Aichi Now（愛知県公式観光サイト）",
    "en": "Meiji Mura Mystery Game: Edogawa Rampo"
-  },
-  {
-   "id": "intercon-yokohama-20260914-at",
-   "title": "ヨコハマ グランド インターコンチネンタル ホテル「シャインマスカットと洋梨のアフタヌーンティー」",
-   "pref": "14",
-   "area": "横浜市西区",
-   "venue": "ヨコハマ グランド インターコンチネンタル ホテル",
-   "cat": "商業施設",
-   "start": "2026-09-14",
-   "end": "2026-11-30",
-   "url": "https://www.kanagawa-kankou.or.jp/event/7238",
-   "src": "神奈川県観光協会",
-   "en": "InterContinental Yokohama Grand Afternoon Tea"
   },
   {
    "id": "kadcul-20260918-essaymanga",
@@ -549,19 +497,6 @@
    "en": "Yoshida Shoya Design Exhibition (Panasonic Shiodome Museum)"
   },
   {
-   "id": "baytokyu-20261016-kuri-at",
-   "title": "横浜ベイホテル東急「アフタヌーンティー ～栗～」",
-   "pref": "14",
-   "area": "横浜市西区",
-   "venue": "横浜ベイホテル東急",
-   "cat": "商業施設",
-   "start": "2026-10-16",
-   "end": "2026-11-30",
-   "url": "https://www.kanagawa-kankou.or.jp/event/7847",
-   "src": "神奈川県観光協会",
-   "en": "Chestnut Afternoon Tea (Yokohama Bay Hotel Tokyu)"
-  },
-  {
    "id": "asahiiseki-yayoi-20261017",
    "title": "あいち朝日遺跡ミュージアム企画展「弥生の顔と身体表現」",
    "pref": "23",
@@ -612,19 +547,6 @@
    "url": "https://www.tokyo-park.or.jp/event_search/rikugien_autumn.html",
    "src": "東京都公園協会",
    "en": "Rikugien Garden Autumn Events"
-  },
-  {
-   "id": "decks-godzilla-odaiba-2026",
-   "title": "デックス東京ビーチ30周年記念 映画『ゴジラ-0.0』コラボイベント「ゴジラ襲来―お台場合同作戦」",
-   "pref": "13",
-   "area": "港区",
-   "venue": "デックス東京ビーチ",
-   "cat": "商業施設",
-   "start": "2026-10-23",
-   "end": "2026-11-30",
-   "url": "https://www.odaiba-decks.com/event/detail/114",
-   "src": "https://www.odaiba-decks.com/event/detail/114",
-   "en": "Godzilla Invasion - Odaiba Joint Operation (DECKS Tokyo Beach)"
   },
   {
    "id": "mazak-20261023-washi",
@@ -770,19 +692,6 @@
    "en": "Mariko Mori Exhibition (Mori Art Museum)"
   },
   {
-   "id": "parco-nagoya-20261031-agito",
-   "title": "「仮面ライダーアギト」25周年記念 真アギト展",
-   "pref": "23",
-   "area": "名古屋市中区",
-   "venue": "名古屋PARCO 西館8F PARCO HALL",
-   "cat": "展示会",
-   "start": "2026-10-31",
-   "end": "2026-11-30",
-   "url": "https://www.nagoya-info.jp/event/detail/1403/",
-   "src": "名古屋コンシェルジュ（名古屋観光コンベンションビューロー）",
-   "en": "Kamen Rider Agito 25th Anniversary Exhibition (Nagoya PARCO)"
-  },
-  {
    "id": "tokyo-megaillumi-2026",
    "title": "東京メガイルミ2026-2027",
    "pref": "13",
@@ -794,19 +703,6 @@
    "url": "https://www.tokyomegaillumi.jp/",
    "src": "https://www.tokyomegaillumi.jp/",
    "en": "Tokyo Mega Illumination 2026-2027 (Oi Racecourse)"
-  },
-  {
-   "id": "chinatown-bishokusetsu-2026",
-   "title": "第19回「美食節」 横濵中華街フード・フェスティバル",
-   "pref": "14",
-   "area": "横浜市中区",
-   "venue": "横浜中華街",
-   "cat": "フェス・祭り",
-   "start": "2026-11-01",
-   "end": "2026-11-30",
-   "url": "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw9621",
-   "src": "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw9621",
-   "en": "19th Bishokusetsu Yokohama Chinatown Food Festival"
   },
   {
    "id": "chinatown-shunsetsu-touka-2027",
@@ -1417,19 +1313,6 @@
    "en": "Tokugawaen Autumn Leaves Festival"
   },
   {
-   "id": "showakinen-akigeshiki-photo-2026",
-   "title": "瀬戸豊彦写真展「昭和記念公園秋景色」",
-   "pref": "13",
-   "area": "立川市",
-   "venue": "国営昭和記念公園 花木園 展示棟",
-   "cat": "公園・庭園",
-   "start": "2026-11-17",
-   "end": "2026-11-30",
-   "url": "https://www.showakinen-koen.jp/event/43085/",
-   "src": "https://www.showakinen-koen.jp/event/43085/",
-   "en": "Toyohiko Seto Photo Exhibition: Autumn Scenery of Showa Kinen Park"
-  },
-  {
    "id": "bayquarter-sapphire-xmas-2026",
    "title": "横浜ベイクォーター「20th Anniversary Sapphire Blue Christmas」",
    "pref": "14",
@@ -1690,19 +1573,6 @@
    "en": "Chiikawa Christmas Market (Toyosuna Park, Makuhari)"
   },
   {
-   "id": "hikarie-yumegiwatone-cos-2026",
-   "title": "yumegiwatone「c.o.s.」リリース記念展",
-   "pref": "13",
-   "area": "渋谷区",
-   "venue": "渋谷ヒカリエ Creative Lounge MOV aiiima2",
-   "cat": "展示会",
-   "start": "2026-11-25",
-   "end": "2026-11-30",
-   "url": "https://www.hikarie.jp/event/detail/?cd=000989",
-   "src": "https://www.hikarie.jp/event/detail/?cd=000989",
-   "en": "yumegiwatone \"c.o.s.\" Release Exhibition (Shibuya Hikarie)"
-  },
-  {
    "id": "rikugien-20261125-night",
    "title": "庭紅葉の六義園 夜間特別観賞",
    "pref": "13",
@@ -1831,19 +1701,6 @@
    "url": "https://www.togoshiginza.jp/archives/10373",
    "src": "https://www.togoshiginza.jp/archives/10373",
    "en": "Togoshi Ginza Christmas Stamp Festival (Togoshi Ginza Shopping Street)"
-  },
-  {
-   "id": "tif-20261130-funaki-kazuo",
-   "title": "舟木一夫コンサート2026 ツアーファイナル",
-   "pref": "13",
-   "area": "千代田区",
-   "venue": "東京国際フォーラム",
-   "cat": "ライブ",
-   "start": "2026-11-30",
-   "end": "2026-11-30",
-   "url": "https://www.t-i-forum.co.jp/visitors/event/",
-   "src": "https://www.t-i-forum.co.jp/visitors/event/",
-   "en": "Kazuo Funaki Concert 2026 Tour Final (Tokyo International Forum)"
   },
   {
    "id": "momas-20261201-comingart",
