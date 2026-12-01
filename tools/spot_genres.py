@@ -21,7 +21,7 @@ QUERIES = [
       'nwr[waterway=waterfall][name](area.jp);nwr[natural~"^(beach|hot_spring|valley)$"][name](area.jp);'),
     Q('nwr[amenity=place_of_worship][religion~"^(shinto|buddhist|christian)$"][name]' + NOTE + '(area.jp);'
       'nwr[leisure=park][name]' + NOTE + '(area.jp);nwr[natural=peak][name][wikidata](area.jp);'),
-    Q('nwr[amenity=cafe][name][!brand]' + NOTE + '(area.jp);nwr[amenity=cafe][name~"猫|ねこ|ネコ|フクロウ|ふくろう|うさぎ|ハリネズミ|アニマル|メイド|コンセプト|ボードゲーム|蔦屋"](area.jp);'
+    Q('nwr[amenity=cafe][name][!brand]' + NOTE + '(area.jp);nwr[amenity=cafe][name~"猫|ねこ|ネコ|フクロウ|ふくろう|うさぎ|ハリネズミ|アニマル|メイド|コンセプト|ボードゲーム|蔦屋|ドッグ|犬|わんこ|豆柴|柴犬|ペンギン|カワウソ|小鳥|インコ|爬虫類|マイクロブタ|ミニブタ|チンチラ|[Cc]at [Cc]af|[Dd]og [Cc]af|[Oo]wl"](area.jp);'
       'nwr[amenity=public_bath][name](area.jp);'
       'nwr[landuse=retail][name~"ショッピングセンター|ショッピングプラザ|ショッピングモール|ショッピングタウン|SC$|モール|プラザ|タウン|ガーデン|テラス"](area.jp);'
       'nwr[building=retail][name~"ショッピングセンター|ショッピングプラザ|ショッピングモール|ショッピングタウン|SC$"](area.jp);'
@@ -38,6 +38,14 @@ QUERIES = [
 
 def nm(t):
     return t.get("name", "")
+
+ANIMAL_CAFE = (r"(猫|ねこ|ネコ|にゃん|ニャン|キャット|\b[Cc]at ?|CAT ?)(と?カフェ|cafe|Cafe|CAFE|喫茶|茶房|時間|の(家|部屋|時間|森|館|しっぽ|手ハウス))|保護(猫|ねこ|ネコ|犬)"
+    r"|(ふくろう|フクロウ|梟|\b[Oo]wl ?)(カフェ|cafe|Cafe|の(森|家|杜|時間))|アキバフクロウ|(うさぎ|ウサギ|兎)(カフェ|cafe|Cafe)|ハリネズミ|ハリネZOO"
+    r"|(犬|いぬ|イヌ|ドッグ|わんこ|ワンコ|\b[Dd]og ?)(カフェ|cafe|Cafe)|豆柴|柴犬|ペンギン(カフェ|cafe)|カワウソ|小鳥(カフェ|cafe)|インコ|爬虫類|マイクロブタ|ミニブタ|mipig|チンチラ|小動物|アニマル(カフェ|cafe|Cafe)")
+# 全国チェーンのカフェ（OSM に brand が付いていないことがあるので名前でも外す。2026-12-02 ナギサ「チェーン以外のお洒落カフェ」）
+CHAIN_CAFE = (r"スターバックス|[Ss]tarbucks|ドトール|[Dd]outor|タリーズ|[Tt]ully|コメダ|星乃珈琲|上島珈琲|エクセルシオール|サンマルク|プロント|PRONTO|ルノアール|ベローチェ|"
+    r"カフェ・?ド・?クリエ|^珈琲館|^珈琲館 |ブルーボトル|[Bb]lue [Bb]ottle|高倉町珈琲|むさしの森珈琲|倉式珈琲|椿屋|カフェ・?ベローチェ|ミスタードーナツ|コーヒーショップ ?ギャラン|"
+    r"喫茶室ルノアール|シアトルズベスト|セガフレード|ニューヨーカーズ|ハートブレッド|ウエシマ|UCC|猿田彦珈琲|ストリーマー|コナズ珈琲|ホノルルコーヒー|ゴンチャ|貢茶|[Gg]ong ?[Cc]ha|ネットカフェ|まんが喫茶|漫画喫茶")
 
 def has(rx, s):
     return re.search(rx, s) is not None
@@ -82,7 +90,8 @@ R = [
     ("生きもの", "ふれあい動物園", lambda t: t.get("tourism") == "zoo" and t.get("zoo") == "petting_zoo"),
     ("生きもの", "動物園", lambda t: t.get("tourism") == "zoo"),
     ("生きもの", "水族館", lambda t: t.get("tourism") == "aquarium"),
-    ("生きもの", "動物カフェ", lambda t: t.get("amenity") == "cafe" and has(r"猫|ねこ|ネコ|フクロウ|ふくろう|うさぎ|ハリネズミ|アニマル|ドッグ|わんこ", nm(t))),
+    # 2026-12-02 動物カフェは「本当に動物とふれあえる店」だけに絞った（前は「喫茶カネコ」「黒猫珈琲店」「カラオケ喫茶まねきねこ」なども入っていた）。犬・小動物も足した
+    ("生きもの", "動物カフェ", lambda t: t.get("amenity") == "cafe" and not has(r"カラオケ|漫画|まんが|ボードゲーム|養蜂", nm(t)) and has(ANIMAL_CAFE, nm(t))),
     ("生きもの", "釣り・釣り堀", lambda t: t.get("leisure") == "fishing"),
     ("公園・自然", "ドッグラン", lambda t: t.get("leisure") == "dog_park"),
     # ---- 見る・学ぶ
@@ -126,7 +135,7 @@ R = [
     ("カフェ・食べる", "コンセプトカフェ・メイドカフェ", lambda t: t.get("amenity") == "cafe" and has(r"メイド|コンセプト", nm(t))),
     ("ゲーム・アミューズメント", "ボードゲームカフェ", lambda t: has(r"ボードゲーム", nm(t))),
     ("カフェ・食べる", "ブックカフェ（大型書店）", lambda t: t.get("amenity") == "cafe" and has(r"蔦屋|ブックカフェ|BOOK", nm(t))),
-    ("カフェ・食べる", "カフェ・喫茶店", lambda t: t.get("amenity") == "cafe" and not t.get("brand")),
+    ("カフェ・食べる", "カフェ・喫茶店", lambda t: t.get("amenity") == "cafe" and not t.get("brand") and not has(CHAIN_CAFE, nm(t))),
     ("カフェ・食べる", "スイーツ", lambda t: t.get("shop") in ("confectionery", "pastry")),
     ("カフェ・食べる", "フードコート・屋台村", lambda t: t.get("amenity") == "food_court"),
     ("カフェ・食べる", "ビアガーデン", lambda t: t.get("amenity") == "biergarten"),
