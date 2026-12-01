@@ -27,7 +27,9 @@ def fetch():
             try:
                 els += json.loads(r.stdout)["elements"]; break
             except Exception:
-                print("取れなかった:", u, r.stderr.decode()[:120], " ".join(re.findall(r"<strong[^>]*>(.*?)</strong>\s*([^<]*)", r.stdout.decode("utf-8", "replace")) or [("", "")])[0]) if b"<strong" in r.stdout else r.stdout.decode("utf-8", "replace")[:120].replace("\n", " "), flush=True)
+                body = r.stdout.decode("utf-8", "replace")
+                msg = " ".join((re.findall(r"<strong[^>]*>(.*?)</strong>\s*([^<]*)", body) or [("", body[:120].replace("\n", " "))])[0])
+                print("取れなかった:", u, r.stderr.decode()[:120], msg, flush=True)
                 time.sleep(30)   # 混んでいるときは少し待つ
         else:
             sys.exit("Overpass から取れなかった（今のデータはそのまま）")
