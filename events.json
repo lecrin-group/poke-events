@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-11-30T15:47:00+09:00",
+ "updated": "2026-12-01T15:46:00+09:00",
  "events": [
   {
    "id": "expo70-20260314-beforeafter",
@@ -1768,6 +1768,19 @@
    "en": "Christmas Around the World 2026 at Yamate Western Houses"
   },
   {
+   "id": "yokohama-kakiten-55-2026",
+   "title": "第55回 横浜花き展覧会",
+   "pref": "14",
+   "area": "横浜市中区",
+   "venue": "横浜市役所 1階アトリウム",
+   "cat": "展示会",
+   "start": "2026-12-01",
+   "end": "2026-12-03",
+   "url": "https://www.city.yokohama.lg.jp/city-info/koho-kocho/press/kankyo/2026/1117kakiten.html",
+   "src": "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw9664",
+   "en": "55th Yokohama Flower Exhibition"
+  },
+  {
    "id": "chichibu-yomatsuri-2026",
    "title": "秩父夜祭（宵宮・本祭）",
    "pref": "11",
@@ -1779,6 +1792,19 @@
    "url": "https://www.chichibuji.gr.jp/yomatsuri/",
    "src": "秩父観光協会",
    "en": "Chichibu Night Festival 2026 (Chichibu Shrine)"
+  },
+  {
+   "id": "kyoceradome-20261202-number-i",
+   "title": "Number_i LIVE TOUR No.III",
+   "pref": "27",
+   "area": "大阪市西区",
+   "venue": "京セラドーム大阪",
+   "cat": "ライブ",
+   "start": "2026-12-02",
+   "end": "2026-12-02",
+   "url": "https://www.kyoceradome-osaka.jp/events/",
+   "src": "https://www.kyoceradome-osaka.jp/events/",
+   "en": "Number_i LIVE TOUR No.III (Kyocera Dome Osaka)"
   },
   {
    "id": "tif-20261202-minami-kosetsu",
@@ -1805,6 +1831,19 @@
    "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261202_0817",
    "src": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261202_0817",
    "en": "Yukinojo Mori 50th Anniversary Musical Concert (Tokyo International Forum)"
+  },
+  {
+   "id": "yokoari-20261202-mrchildren",
+   "title": "Mr.Children Tour 2026 “Saturday in the park”",
+   "pref": "14",
+   "area": "横浜市港北区",
+   "venue": "横浜アリーナ",
+   "cat": "ライブ",
+   "start": "2026-12-02",
+   "end": "2026-12-03",
+   "url": "https://www.yokohama-arena.co.jp/event/detail/mrchildren-tour-2026-%E2%80%9Csaturday-park%E2%80%9D",
+   "src": "https://www.yokohama-arena.co.jp/event/",
+   "en": "Mr.Children Tour 2026 \"Saturday in the park\" (Yokohama Arena)"
   },
   {
    "id": "tif-20261203-indigolaend",
@@ -1898,6 +1937,19 @@
    "en": "YORUNOYO 2026 Illumination (Yokohama Waterfront)"
   },
   {
+   "id": "zepp-160876",
+   "title": "川上洋平 Yoohei Kawakami TOUR #room665",
+   "pref": "23",
+   "area": "名古屋市中村区",
+   "venue": "Zepp Nagoya",
+   "cat": "ライブ",
+   "start": "2026-12-04",
+   "end": "2026-12-04",
+   "url": "https://www.zepp.co.jp/hall/nagoya/schedule/single/?rid=160876",
+   "src": "https://www.zepp.co.jp/hall/nagoya/schedule/",
+   "en": "Yoohei Kawakami TOUR #room665 (Zepp Nagoya)"
+  },
+  {
    "id": "zepp-divercity-20261204-laughinghick",
    "title": "Laughing Hick ONEMAN TOUR 2026 “DIAMOND LILY”",
    "pref": "13",
@@ -1948,6 +2000,19 @@
    "url": "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=167300",
    "src": "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=167300",
    "en": "BABY HEROINE PARTY (KT Zepp Yokohama)"
+  },
+  {
+   "id": "zounohana-futurescape-2026",
+   "title": "ZOU-NO-HANA FUTURESCAPE PROJECT 2026",
+   "pref": "14",
+   "area": "横浜市中区",
+   "venue": "象の鼻テラス・象の鼻パーク",
+   "cat": "フェス・祭り",
+   "start": "2026-12-04",
+   "end": "2026-12-31",
+   "url": "https://zounohana.com/events/post-13481/",
+   "src": "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw13536",
+   "en": "ZOU-NO-HANA FUTURESCAPE PROJECT 2026"
   },
   {
    "id": "americayama-remarche-20261205",
@@ -2015,6 +2080,19 @@
    "en": "Kiba Park Disaster Preparedness Festa 2026"
   },
   {
+   "id": "kyoceradome-20261205-exile",
+   "title": "EXILE 25th ANNIVERSARY BEST LIVE ～LDH PERFECT YEAR 2026～",
+   "pref": "27",
+   "area": "大阪市西区",
+   "venue": "京セラドーム大阪",
+   "cat": "ライブ",
+   "start": "2026-12-05",
+   "end": "2026-12-06",
+   "url": "https://www.ldh-liveschedule.jp/sys/exile-25th-anniversary-best-live/",
+   "src": "https://www.kyoceradome-osaka.jp/events/",
+   "en": "EXILE 25th Anniversary Best Live (Kyocera Dome Osaka)"
+  },
+  {
    "id": "kyonan-suisen-matsuri-2026",
    "title": "水仙まつり（鋸南町）",
    "pref": "12",
@@ -2052,6 +2130,19 @@
    "url": "https://www.nakano-kanko.com/event-info/event-3881/",
    "src": "https://www.nakano-kanko.com/event/",
    "en": "Nakano x Suginami x Toshima Anime & Manga Festival 2026 (Nakano ZERO)"
+  },
+  {
+   "id": "tako-komadasayo-20261205",
+   "title": "駒田早代 津軽三味線ワンマンライブ2026",
+   "pref": "12",
+   "area": "香取郡多古町",
+   "venue": "多古町コミュニティプラザ 文化ホール",
+   "cat": "ライブ",
+   "start": "2026-12-05",
+   "end": "2026-12-05",
+   "url": "https://www.town.tako.chiba.jp/docs/2026103000028/",
+   "src": "https://maruchiba.jp/event/detail_16142.html",
+   "en": "Sayo Komada Tsugaru Shamisen Live 2026"
   },
   {
    "id": "tif-20261205-human-rights-festa",
@@ -2338,6 +2429,19 @@
    "url": "https://www.cl-live.com/?lang=ja",
    "src": "https://ariake-arena.tokyo/event/next/",
    "en": "JIN presents CL 6th LDH Red & White Summit Battle (Ariake Arena)"
+  },
+  {
+   "id": "kyoceradome-20261210-fujiikaze",
+   "title": "藤井風 Fujii Kaze Prema World Tour",
+   "pref": "27",
+   "area": "大阪市西区",
+   "venue": "京セラドーム大阪",
+   "cat": "ライブ",
+   "start": "2026-12-10",
+   "end": "2026-12-13",
+   "url": "https://hehn.fujiikaze.com/pwt/",
+   "src": "https://www.kyoceradome-osaka.jp/events/",
+   "en": "Fujii Kaze Prema World Tour (Kyocera Dome Osaka, Dec 10, 12, 13)"
   },
   {
    "id": "omiya-hikawa-tokaichi-2026",
@@ -2899,6 +3003,19 @@
    "en": "BUZZ GOSPEL 2026 Gospel Christmas Concert (Keyaki Hiroba)"
   },
   {
+   "id": "kyoceradome-20261219-lesserafim",
+   "title": "2026 LE SSERAFIM TOUR 'PUREFLOW' IN KYOCERA DOME OSAKA",
+   "pref": "27",
+   "area": "大阪市西区",
+   "venue": "京セラドーム大阪",
+   "cat": "ライブ",
+   "start": "2026-12-19",
+   "end": "2026-12-20",
+   "url": "https://www.hybejapan-concert.com/statics/le-sserafim_pureflow_kyocera_dome_osaka",
+   "src": "https://www.kyoceradome-osaka.jp/events/",
+   "en": "LE SSERAFIM TOUR 'PUREFLOW' (Kyocera Dome Osaka)"
+  },
+  {
    "id": "shiroexpo-2026",
    "title": "お城EXPO 2026",
    "pref": "14",
@@ -2912,6 +3029,71 @@
    "en": "Oshiro EXPO 2026 (Japanese Castle Expo)"
   },
   {
+   "id": "matanobettei-teien-sanpo-20261220",
+   "title": "俣野別邸庭園 庭園散歩（冬）",
+   "pref": "14",
+   "area": "横浜市戸塚区",
+   "venue": "俣野別邸庭園",
+   "cat": "公園・庭園",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "url": "https://www.hama-midorinokyokai.or.jp/park/matanobettei/details/-20261012.php",
+   "src": "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw13546",
+   "en": "Winter Garden Walk at Matano Bettei Garden"
+  },
+  {
+   "id": "tako-daiku-2026",
+   "title": "TAKO de Freude プロジェクト「多古で第九 2026」",
+   "pref": "12",
+   "area": "香取郡多古町",
+   "venue": "多古町コミュニティプラザ 文化ホール",
+   "cat": "ライブ",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "url": "https://www.town.tako.chiba.jp/docs/2026092600025/",
+   "src": "https://maruchiba.jp/event/detail_16152.html",
+   "en": "Beethoven's Ninth in Tako 2026"
+  },
+  {
+   "id": "mm21-towers-milight-up-2026",
+   "title": "TOWERS Milight “UP”（タワーズミライト アップ）",
+   "pref": "14",
+   "area": "横浜市西区",
+   "venue": "みなとみらい全域",
+   "cat": "フェス・祭り",
+   "start": "2026-12-24",
+   "end": "2026-12-24",
+   "url": "https://minatomirai21.com/campaign/32771",
+   "src": "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw4740",
+   "en": "TOWERS Milight \"UP\" (Minato Mirai office tower light-up)"
+  },
+  {
+   "id": "kyoceradome-20261225-kismyft2",
+   "title": "Kis-My-Ft2 DOME TOUR 2026-2027 fan IS",
+   "pref": "27",
+   "area": "大阪市西区",
+   "venue": "京セラドーム大阪",
+   "cat": "ライブ",
+   "start": "2026-12-25",
+   "end": "2026-12-26",
+   "url": "https://www.kyoceradome-osaka.jp/events/",
+   "src": "https://www.kyoceradome-osaka.jp/events/",
+   "en": "Kis-My-Ft2 DOME TOUR 2026-2027 (Kyocera Dome Osaka)"
+  },
+  {
+   "id": "sawara-machinami-oshogatsu-2027",
+   "title": "佐原・町並み・お正月",
+   "pref": "12",
+   "area": "香取市",
+   "venue": "佐原まちぐるみ博物館 他",
+   "cat": "フェス・祭り",
+   "start": "2026-12-28",
+   "end": "2027-01-11",
+   "url": "https://www.sawaraokami.com/",
+   "src": "https://maruchiba.jp/event/detail_11530.html",
+   "en": "Sawara Townscape New Year"
+  },
+  {
    "id": "comiket-c109-2026",
    "title": "コミックマーケット109",
    "pref": "13",
@@ -2923,6 +3105,32 @@
    "url": "https://www.comiket.co.jp/",
    "src": "https://www.comiket.co.jp/",
    "en": "Comic Market 109 (Tokyo Big Sight)"
+  },
+  {
+   "id": "katsushikahachimangu-ooharae-2026",
+   "title": "年越しの大祓式（茅の輪神事）",
+   "pref": "12",
+   "area": "市川市",
+   "venue": "葛飾八幡宮",
+   "cat": "フェス・祭り",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "url": "https://www.katsushikahachimangu.com/",
+   "src": "https://maruchiba.jp/event/detail_13388.html",
+   "en": "Year-end Great Purification Ritual at Katsushika Hachimangu"
+  },
+  {
+   "id": "tokyoautosalon-2027",
+   "title": "東京オートサロン2027",
+   "pref": "12",
+   "area": "千葉市美浜区",
+   "venue": "幕張メッセ",
+   "cat": "展示会",
+   "start": "2027-01-15",
+   "end": "2027-01-17",
+   "url": "https://www.tokyoautosalon.jp/2027/",
+   "src": "https://www.tokyoautosalon.jp/2027/",
+   "en": "Tokyo Auto Salon 2027"
   },
   {
    "id": "akarenga-nabegoya-2027",
