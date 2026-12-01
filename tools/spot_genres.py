@@ -1,7 +1,8 @@
 # spot_genres.py — スポットのジャンル（ナギサが ○ を付けたもの。シート「ESJ スポットのジャンル案（202）」2026-11-26）
 # build_spots.py が読む。QUERIES で OpenStreetMap から取り、classify() でジャンルを決める
 # 大分類（grp）→ ジャンル（cat）の2段。サイトの絞り込みも2段
-# ×（図書館・銭湯・ゴルフ練習場・家電量販店・ドンキ・マッサージ・フィットネス・写真館・音楽スタジオ・
+# 家電量販店は 2026-12-01 ナギサ決定で「ターミナル駅の大型店だけ」○に変更（ヨドバシ・ビックカメラ・ヤマダの LABI。郊外店は入れない）
+# ×（図書館・銭湯・ゴルフ練習場・ドンキ・マッサージ・フィットネス・写真館・音楽スタジオ・
 #     ビジターセンター・レンタサイクル・カプセルホテル・旅館）は入れない
 # △ テニスコート・市民プールは保留（入れない）。ブックカフェはカフェ併設の大型書店だけ、ネカフェは大型の複合店だけ
 # 数がとても多いもの（神社・お寺・カフェ・バー・公園など）は「公式サイトか Wikidata があるもの」だけ
@@ -26,7 +27,7 @@ QUERIES = [
       'nwr[building=retail][name~"ショッピングセンター|ショッピングプラザ|ショッピングモール|ショッピングタウン|SC$"](area.jp);'
       'nwr[amenity=bar][name][!brand]' + NOTE + '(area.jp);nwr[amenity=bar][name~"ダーツ|ビリヤード|シーシャ|ポーカー|ジャズ|スポーツバー"](area.jp);'),
     Q('nwr[shop~"^(mall|department_store)$"][name](area.jp);nwr[shop~"^(confectionery|pastry)$"][name][!brand]' + NOTE + '(area.jp);'
-      'nwr[shop~"^(anime|games|model)$"][name](area.jp);nwr[shop=gift][name~"物産|土産|みやげ"](area.jp);'
+      'nwr[shop~"^(anime|games|model)$"][name](area.jp);nwr[shop][name~"ヨドバシ|ビックカメラ|LABI|Yodobashi|YODOBASHI|Bic ?Camera|BIC ?CAMERA"](area.jp);nwr[shop=gift][name~"物産|土産|みやげ"](area.jp);'
       'nwr[craft~"^(winery|brewery|distillery|sake_brewery|pottery|glassblower)$"][name](area.jp);'),
     Q('nwr[sport~"^(darts|billiards|climbing|surfing|scuba_diving|canoe|karting|motor|free_flying|airsoft|paintball|table_tennis)$"][name](area.jp);'
       'nwr[leisure=sports_centre][name]' + NOTE + '(area.jp);nwr[leisure=golf_course][name](area.jp);nwr[landuse=winter_sports][name](area.jp);'
@@ -68,6 +69,8 @@ R = [
     ("遊園地・テーマパーク", "謎解き・脱出ゲーム", lambda t: t.get("leisure") == "escape_game" or has(r"脱出ゲーム|謎解き", nm(t))),
     ("生きもの", "観光牧場", lambda t: has(r"牧場$|ファーム$", nm(t)) and (t.get("tourism") or t.get("website") or t.get("wikidata"))),
     ("見る・学ぶ", "工場見学", lambda t: has(r"工場見学|見学センター|ファクトリー", nm(t)) and (t.get("tourism") or t.get("website"))),
+    # 家電量販店（大型）：ターミナル駅の大型店だけ（ヨドバシ全店・ビックカメラ・ヤマダの LABI）。コジマ×ビックカメラ（郊外）・空港やアウトレットの小さい店は入れない
+    ("買う・街歩き", "家電量販店（大型）", lambda t: bool(t.get("shop")) and has(r"ヨドバシ|ビックカメラ|LABI|Yodobashi|YODOBASHI|Bic ?Camera|BIC ?CAMERA", nm(t)) and not has(r"コジマ|空港|アウトレット|ビックカメラ.*(店内|内)$|ソフマップ", nm(t))),
     ("神社・お寺", "大仏・観音像", lambda t: has(r"大仏$|観音$|観音像", nm(t)) and not t.get("amenity")),
     # ---- 遊園地・テーマパーク
     ("遊園地・テーマパーク", "テーマパーク・遊園地", lambda t: t.get("tourism") == "theme_park"),
