@@ -10,11 +10,11 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 OUT = os.path.join(ROOT, "spots")
 JST = datetime.timezone(datetime.timedelta(hours=9))
-# 2026-12-01 GitHub の Actions から overpass-api.de はつながらず、mail.ru・kumi も混んで全部失敗したので private.coffee を先頭に足した
-MIRRORS = ["https://overpass.private.coffee/api/interpreter",
-           "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+# 2026-12-02 混んでいて1回目は全部失敗しがち。2回目以降は mail.ru で取れていたので mail.ru を先頭に。private.coffee は予備で最後
+MIRRORS = ["https://maps.mail.ru/osm/tools/overpass/api/interpreter",
            "https://overpass-api.de/api/interpreter",
-           "https://overpass.kumi.systems/api/interpreter"]
+           "https://overpass.kumi.systems/api/interpreter",
+           "https://overpass.private.coffee/api/interpreter"]
 # ジャンルと取り方は spot_genres.py（2026-11-26 ナギサの ○△× に合わせて約100ジャンル・16大分類）
 sys.path.insert(0, HERE)
 from spot_genres import QUERIES, GROUPS, R as GENRE_RULES, classify
@@ -27,7 +27,7 @@ def fetch():
             try:
                 els += json.loads(r.stdout)["elements"]; break
             except Exception:
-                print("取れなかった:", u, r.stderr.decode()[:120], r.stdout.decode("utf-8", "replace")[:160].replace("\n", " "), flush=True)
+                print("取れなかった:", u, r.stderr.decode()[:120], " ".join(re.findall(r"<strong[^>]*>(.*?)</strong>\s*([^<]*)", r.stdout.decode("utf-8", "replace")) or [("", "")])[0]) if b"<strong" in r.stdout else r.stdout.decode("utf-8", "replace")[:120].replace("\n", " "), flush=True)
                 time.sleep(30)   # 混んでいるときは少し待つ
         else:
             sys.exit("Overpass から取れなかった（今のデータはそのまま）")

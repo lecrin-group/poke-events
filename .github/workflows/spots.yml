@@ -13,7 +13,7 @@ permissions:
 jobs:
   spots:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 180   # 2026-12-02 Overpass が混んでいて60分では最後まで取れなかった
     steps:
       - name: 日本時間で1日のときだけ動かす（UTC では前の月の最後の日）
         id: last
