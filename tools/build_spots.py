@@ -1,5 +1,6 @@
 # build_spots.py — 全国の常設スポット（spots/）を OpenStreetMap から作る
-# 使い方: python3 tools/build_spots.py [OSMのJSON]   （引数が無ければ Overpass から取る）
+# 使い方: python3 tools/build_spots.py --pbf japan-latest.osm.pbf   （2026-12-03〜 いつもはこれ。Geofabrik の日本全体のファイルを読む・tools/osm_pbf.py）
+#         python3 tools/build_spots.py [OSMのJSON]   （引数が無ければ Overpass から取る。Overpass は混んでいて全国分は取れないことが多い）
 # 出力: spots/<県コード>.json（その県のスポット）と spots/index.json（県ごとの件数・ジャンル）
 # データの出典: © OpenStreetMap contributors（ODbL 1.0）。spots/ は ODbL で公開する（spots/LICENSE.md）
 # 月1回くらい回せば、閉店（OSM から消えたもの）と新規開店（OSM に増えたもの）が入れかわる
@@ -160,7 +161,13 @@ def norm(s):
     return re.sub(r"[\s・･()（）「」『』]", "", s).lower()
 
 def main():
-    els = json.load(open(sys.argv[1]))["elements"] if len(sys.argv) > 1 else fetch()
+    if len(sys.argv) > 2 and sys.argv[1] == "--pbf":
+        from osm_pbf import fetch_pbf
+        els = fetch_pbf(sys.argv[2], QUERIES)
+    elif len(sys.argv) > 1:
+        els = json.load(open(sys.argv[1]))["elements"]
+    else:
+        els = fetch()
     print("OSM", len(els), "件", flush=True)
     pts = load_geo()
     rows = []
@@ -217,6 +224,13 @@ def main():
             continue
         seen.setdefault(k, []).append((s["lat"], s["lon"]))
         out.append(s)
+    # 前より半分未満に減ったら、取り方がおかしいので書きかえない（2026-12-03 地図ファイル方式に変えたときの安全装置）
+    try:
+        prev = sum(v["n"] for v in json.load(open(os.path.join(OUT, "index.json"), encoding="utf-8"))["prefs"].values())
+    except Exception:
+        prev = 0
+    if prev and len(out) < prev * 0.5 and not os.environ.get("FORCE_SPOTS"):
+        sys.exit(f"スポットが {prev} → {len(out)} 件に減りすぎ。取り方を確かめる（今のデータはそのまま。わざとなら FORCE_SPOTS=1）")
     os.makedirs(OUT, exist_ok=True)
     now = datetime.datetime.now(JST).isoformat(timespec="minutes")
     by = {}

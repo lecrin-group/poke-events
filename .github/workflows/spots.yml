@@ -1,5 +1,6 @@
 name: spots-monthly
 # 毎月1日 4:20（日本時間）に、全国の常設スポット（spots/）を OpenStreetMap から作り直す
+# 2026-12-03〜 Overpass（共有サーバー）ではなく、Geofabrik の日本全体の地図データ（約2GB）をダウンロードして読む（混雑で失敗しないように）
 # 閉店（OSM から消えたもの）は消え、新規開店（OSM に増えたもの）は入る
 on:
   schedule:
@@ -7,13 +8,13 @@ on:
   workflow_dispatch:
   push:   # ジャンルや取り方を変えたら、すぐ作り直す（2026-11-27）
     branches: [main]
-    paths: ["tools/spot_genres.py", "tools/build_spots.py", "tools/bad_sites.txt"]
+    paths: ["tools/spot_genres.py", "tools/build_spots.py", "tools/osm_pbf.py", "tools/bad_sites.txt", ".github/workflows/spots.yml"]
 permissions:
   contents: write
 jobs:
   spots:
     runs-on: ubuntu-latest
-    timeout-minutes: 180   # 2026-12-02 Overpass が混んでいて60分では最後まで取れなかった
+    timeout-minutes: 120
     steps:
       - name: 日本時間で1日のときだけ動かす（UTC では前の月の最後の日）
         id: last
@@ -21,8 +22,18 @@ jobs:
           if [ "$(TZ=Asia/Tokyo date +%d)" = "01" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "${{ github.event_name }}" = "push" ]; then echo "go=1" >> "$GITHUB_OUTPUT"; fi
       - uses: actions/checkout@v4
         if: steps.last.outputs.go == '1'
+      - uses: actions/setup-python@v5
+        if: steps.last.outputs.go == '1'
+        with:
+          python-version: "3.12"
+      - name: 日本全体の地図データをダウンロード（Geofabrik・毎日更新）
+        if: steps.last.outputs.go == '1'
+        run: |
+          python3 -m pip install osmium
+          for i in 1 2 3; do curl -fsSL --retry 3 -o /tmp/japan.osm.pbf https://download.geofabrik.de/asia/japan-latest.osm.pbf && break; sleep 60; done
+          ls -lh /tmp/japan.osm.pbf
       - if: steps.last.outputs.go == '1'
-        run: python3 tools/build_spots.py
+        run: python3 tools/build_spots.py --pbf /tmp/japan.osm.pbf
       - if: steps.last.outputs.go == '1'
         run: |
           git config user.name "poke-events-bot"
