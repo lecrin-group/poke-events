@@ -192,7 +192,12 @@ def main():
         if la is None:
             continue
         p = nearest(pts, la, lo)
-        s = {"id": f"{e['type'][0]}{e['id']}", "name": t["name"], "grp": g[0], "cat": g[1],
+        name = t["name"]
+        # チェーン店は名前が「ビックカメラ」だけのことが多いので、支店名（branch）があれば付ける（2026-12-03）
+        br = (t.get("branch") or "").strip()
+        if br and br not in name:
+            name = f"{name} {br}"
+        s = {"id": f"{e['type'][0]}{e['id']}", "name": name, "grp": g[0], "cat": g[1],
              "pref": p[2], "area": p[3], "lat": round(la, 5), "lon": round(lo, 5)}
         en = t.get("name:en")
         if en and en != t["name"]:
