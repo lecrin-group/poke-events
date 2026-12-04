@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-03T15:47:00+09:00",
+ "updated": "2026-12-04T15:46:00+09:00",
  "events": [
   {
    "id": "expo70-20260314-beforeafter",
@@ -1430,6 +1430,19 @@
    "en": "Seaside Momochi Ice Skating Park '26-'27 (Fukuoka Tower)"
   },
   {
+   "id": "sankeien-yaso-2026",
+   "title": "特別企画「横浜・三溪園 夜奏 -夜間式 回遊庭園-」",
+   "pref": "14",
+   "area": "横浜市中区",
+   "venue": "三溪園",
+   "cat": "公園・庭園",
+   "start": "2026-11-20",
+   "end": "2026-12-20",
+   "url": "https://www.sankeien.or.jp/event/10889/",
+   "src": "https://www.sankeien.or.jp/",
+   "en": "Sankeien Garden \"Yaso\" Night Garden Walk (Yokohama)"
+  },
+  {
    "id": "tokyo-xmas-market-shintoyosu-2026",
    "title": "東京クリスマスマーケット2026 in 新豊洲",
    "pref": "13",
@@ -1586,19 +1599,6 @@
    "en": "MIDTOWN CHRISTMAS 2026 (Tokyo Midtown)"
   },
   {
-   "id": "tif-20261126-arte-exonemo",
-   "title": "ARTE TOKYO／エキソニモ《Kiss, or Dual Monitors 2026》",
-   "pref": "13",
-   "area": "千代田区",
-   "venue": "東京国際フォーラム",
-   "cat": "展示会",
-   "start": "2026-11-26",
-   "end": "2026-12-03",
-   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261126_1030",
-   "src": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261126_1030",
-   "en": "ARTE TOKYO: exonemo \"Kiss, or Dual Monitors 2026\" (Tokyo International Forum)"
-  },
-  {
    "id": "hanga-onchi-2026",
    "title": "ミニ企画展 恩地孝四郎と創作版画の作家たち",
    "pref": "13",
@@ -1636,6 +1636,19 @@
    "url": "https://www.edo-tokyo-museum.or.jp/s-exhibition/okyo/",
    "src": "https://www.edo-tokyo-museum.or.jp/s-exhibition/okyo/",
    "en": "Maruyama Okyo Special Exhibition (Edo-Tokyo Museum)"
+  },
+  {
+   "id": "lito-leafart-mm21-2026",
+   "title": "Hello ! Leaf Art World in Yokohama リト＠葉っぱ切り絵展 in 横浜みなとみらい 〜4th Season〜",
+   "pref": "14",
+   "area": "横浜市西区",
+   "venue": "クロス・パティオ GREEN SPOT（グランモール公園）",
+   "cat": "展示会",
+   "start": "2026-11-28",
+   "end": "2027-03-14",
+   "url": "https://www.hama-midorinokyokai.or.jp/cross-patio/details/hello-leaf-art-world-in-yokohama-4th-season.php",
+   "src": "https://www.hama-midorinokyokai.or.jp/cross-patio/details/hello-leaf-art-world-in-yokohama-4th-season.php",
+   "en": "Hello! Leaf Art World in Yokohama - Lito Leaf Cutting Art Exhibition 4th Season (Minatomirai)"
   },
   {
    "id": "nagoya-sci-20261128-hyogakiten",
@@ -1716,56 +1729,17 @@
    "en": "Christmas Around the World 2026 at Yamate Western Houses"
   },
   {
-   "id": "yokohama-kakiten-55-2026",
-   "title": "第55回 横浜花き展覧会",
+   "id": "tutankhamen-night-museum-202612",
+   "title": "【ナイトミュージアム】MYSTERY OF TUTANKHAMEN～体感型古代エジプト展～",
    "pref": "14",
-   "area": "横浜市中区",
-   "venue": "横浜市役所 1階アトリウム",
+   "area": "横浜市西区",
+   "venue": "ツタンカーメン・ミュージアム（PLOT48）",
    "cat": "展示会",
-   "start": "2026-12-01",
-   "end": "2026-12-03",
-   "url": "https://www.city.yokohama.lg.jp/city-info/koho-kocho/press/kankyo/2026/1117kakiten.html",
-   "src": "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw9664",
-   "en": "55th Yokohama Flower Exhibition"
-  },
-  {
-   "id": "chichibu-yomatsuri-2026",
-   "title": "秩父夜祭（宵宮・本祭）",
-   "pref": "11",
-   "area": "秩父市",
-   "venue": "秩父神社・秩父市街",
-   "cat": "フェス・祭り",
    "start": "2026-12-02",
-   "end": "2026-12-03",
-   "url": "https://www.chichibuji.gr.jp/yomatsuri/",
-   "src": "秩父観光協会",
-   "en": "Chichibu Night Festival 2026 (Chichibu Shrine)"
-  },
-  {
-   "id": "yokoari-20261202-mrchildren",
-   "title": "Mr.Children Tour 2026 “Saturday in the park”",
-   "pref": "14",
-   "area": "横浜市港北区",
-   "venue": "横浜アリーナ",
-   "cat": "ライブ",
-   "start": "2026-12-02",
-   "end": "2026-12-03",
-   "url": "https://www.yokohama-arena.co.jp/event/detail/mrchildren-tour-2026-%E2%80%9Csaturday-park%E2%80%9D",
-   "src": "https://www.yokohama-arena.co.jp/event/",
-   "en": "Mr.Children Tour 2026 \"Saturday in the park\" (Yokohama Arena)"
-  },
-  {
-   "id": "tif-20261203-indigolaend",
-   "title": "indigo la End ONEMAN TOUR 2026「紫にて」",
-   "pref": "13",
-   "area": "千代田区",
-   "venue": "東京国際フォーラム ホールA",
-   "cat": "ライブ",
-   "start": "2026-12-03",
-   "end": "2026-12-03",
-   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261203_0202",
-   "src": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261203_0202",
-   "en": "indigo la End ONEMAN TOUR 2026 (Tokyo International Forum)"
+   "end": "2026-12-30",
+   "url": "https://tutankhamen.jp/4917/",
+   "src": "https://tutankhamen.jp/4917/",
+   "en": "Night Museum: Mystery of Tutankhamen Immersive Egypt Exhibition (PLOT48, Yokohama)"
   },
   {
    "id": "mmesse-kagubazaar-2026",
@@ -2028,6 +2002,19 @@
    "en": "Kyonan Narcissus Festival"
   },
   {
+   "id": "midori-midorin-marche-2026",
+   "title": "横浜グリーンエクスポ連携 開催100日前記念「ミドリンマルシェ 2026」",
+   "pref": "14",
+   "area": "横浜市緑区",
+   "venue": "緑区台村町（緑警察署跡地）",
+   "cat": "フェス・祭り",
+   "start": "2026-12-05",
+   "end": "2026-12-05",
+   "url": "https://www.city.yokohama.lg.jp/midori/event-bosyu/eco/1205marche.html",
+   "src": "https://www.city.yokohama.lg.jp/midori/event-bosyu/eco/1205marche.html",
+   "en": "Midorin Marche 2026 - 100 Days to GREEN x EXPO (Midori Ward, Yokohama)"
+  },
+  {
    "id": "midtown-icerink-2026",
    "title": "RALPH LAUREN MIDTOWN ICE RINK",
    "pref": "13",
@@ -2119,6 +2106,19 @@
    "en": "Winter Wonder Park Yokohama 2026-27 (Skating at Yamashita Park)"
   },
   {
+   "id": "yarena-20261205-ryokuoushoku",
+   "title": "緑黄色社会 ARENA TOUR 2026 \"あたまご\"",
+   "pref": "14",
+   "area": "横浜市港北区",
+   "venue": "横浜アリーナ",
+   "cat": "ライブ",
+   "start": "2026-12-05",
+   "end": "2026-12-06",
+   "url": "https://www.yokohama-arena.co.jp/event/detail/%E7%B7%91%E9%BB%84%E8%89%B2%E7%A4%BE%E4%BC%9A-arena-tour-2026-%E3%81%82%E3%81%9F%E3%81%BE%E3%81%94",
+   "src": "https://www.yokohama-arena.co.jp/event/",
+   "en": "Ryokuoushoku Shakai ARENA TOUR 2026 \"Atamago\" (Yokohama Arena)"
+  },
+  {
    "id": "zepp-156988",
    "title": "ねぐせ。ワンマンツアー2026「君を強く抱きしめたいんだ！」",
    "pref": "13",
@@ -2130,6 +2130,19 @@
    "url": "https://www.zepp.co.jp/hall/haneda/schedule/single/?rid=156988",
    "src": "https://www.zepp.co.jp/hall/haneda/schedule/single/?rid=156988",
    "en": "Neguse. One-Man Tour 2026 (Zepp Haneda Tokyo)"
+  },
+  {
+   "id": "zepp-158971",
+   "title": "jo0ji one-man tour 2026「いかり」",
+   "pref": "23",
+   "area": "名古屋市中村区",
+   "venue": "Zepp Nagoya",
+   "cat": "ライブ",
+   "start": "2026-12-05",
+   "end": "2026-12-05",
+   "url": "https://www.zepp.co.jp/hall/nagoya/schedule/single/?rid=158971",
+   "src": "https://www.zepp.co.jp/hall/nagoya/schedule/single/?rid=158971",
+   "en": "jo0ji One-Man Tour 2026 \"Ikari\" (Zepp Nagoya)"
   },
   {
    "id": "zepp-divercity-20261205-idlms",
@@ -2247,6 +2260,19 @@
    "url": "https://www.city.katori.lg.jp/sightseeing/gyoji/fuyu/y_sake.html",
    "src": "https://maruchiba.jp/event/detail_10822.html",
    "en": "Yamakura Salmon Festival"
+  },
+  {
+   "id": "yokohama-inclusive-machifes-2026",
+   "title": "インクルーシブなまちフェス in Yokohama 2026",
+   "pref": "14",
+   "area": "横浜市西区",
+   "venue": "新都市プラザ（そごう横浜店地下2階正面入口前）",
+   "cat": "フェス・祭り",
+   "start": "2026-12-06",
+   "end": "2026-12-06",
+   "url": "https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fukushi/kenkofukushi-joho/inclusivenamachi.html",
+   "src": "https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fukushi/kenkofukushi-joho/inclusivenamachi.html",
+   "en": "Inclusive Town Festival in Yokohama 2026"
   },
   {
    "id": "zepp-divercity-20261206-matsuri",
@@ -2468,6 +2494,19 @@
    "url": "https://www.pref.osaka.lg.jp/hodo/fumin/o070080/prs_51258.html",
    "src": "https://www.pref.osaka.lg.jp/hodo/fumin/o070080/prs_51258.html",
    "en": "Christmas Commons (Nakanoshima Park)"
+  },
+  {
+   "id": "seaparadise-wankojima-2026",
+   "title": "横浜・八景島シーパラダイス「わんこ島シーパラダイヌ」",
+   "pref": "14",
+   "area": "横浜市金沢区",
+   "venue": "横浜・八景島シーパラダイス",
+   "cat": "商業施設",
+   "start": "2026-12-11",
+   "end": "2026-12-13",
+   "url": "https://www.seaparadise.co.jp/event/wankojima2026/index.html",
+   "src": "https://www.seaparadise.co.jp/event/wankojima2026/index.html",
+   "en": "Wanko-jima Sea Paradinu - Dog-Friendly Days (Hakkeijima Sea Paradise)"
   },
   {
    "id": "tif-20261211-char50th",
@@ -2990,6 +3029,58 @@
    "en": "Rocky in Concert - 50th Anniversary (Tokyo International Forum)"
   },
   {
+   "id": "zepp-157847",
+   "title": "GKKJ CLIMAX OF THE YEAR 2026",
+   "pref": "14",
+   "area": "横浜市西区",
+   "venue": "KT Zepp Yokohama",
+   "cat": "ライブ",
+   "start": "2026-12-18",
+   "end": "2026-12-18",
+   "url": "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=157847",
+   "src": "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=157847",
+   "en": "GKKJ CLIMAX OF THE YEAR 2026 (KT Zepp Yokohama)"
+  },
+  {
+   "id": "zepp-160304",
+   "title": "PassCode UNLIMITED X -THE FINALE-",
+   "pref": "13",
+   "area": "江東区",
+   "venue": "Zepp DiverCity(TOKYO)",
+   "cat": "ライブ",
+   "start": "2026-12-18",
+   "end": "2026-12-18",
+   "url": "https://www.zepp.co.jp/hall/divercity/schedule/single/?rid=160304",
+   "src": "https://www.zepp.co.jp/hall/divercity/schedule/single/?rid=160304",
+   "en": "PassCode UNLIMITED X -THE FINALE- (Zepp DiverCity Tokyo)"
+  },
+  {
+   "id": "zepp-160874",
+   "title": "Onephony 4th Anniversary Live ~IDOL MODE ♡ ON~",
+   "pref": "13",
+   "area": "大田区",
+   "venue": "Zepp Haneda(TOKYO)",
+   "cat": "ライブ",
+   "start": "2026-12-18",
+   "end": "2026-12-18",
+   "url": "https://www.zepp.co.jp/hall/haneda/schedule/single/?rid=160874",
+   "src": "https://www.zepp.co.jp/hall/haneda/schedule/single/?rid=160874",
+   "en": "Onephony 4th Anniversary Live ~IDOL MODE ON~ (Zepp Haneda)"
+  },
+  {
+   "id": "zepp-162653",
+   "title": "ゲスの極み乙女 TOUR 2026「おかしなダンス」",
+   "pref": "27",
+   "area": "大阪市此花区",
+   "venue": "Zepp Osaka Bayside",
+   "cat": "ライブ",
+   "start": "2026-12-18",
+   "end": "2026-12-18",
+   "url": "https://www.zepp.co.jp/hall/osakabayside/schedule/single/?rid=162653",
+   "src": "https://www.zepp.co.jp/hall/osakabayside/schedule/single/?rid=162653",
+   "en": "Gesu no Kiwami Otome TOUR 2026 \"Okashina Dance\" (Zepp Osaka Bayside)"
+  },
+  {
    "id": "ariake-20261219-lunasea",
    "title": "LUNA SEA TOUR 2026 UNENDING JOURNEY -TO RISE-",
    "pref": "13",
@@ -3445,6 +3536,19 @@
    "en": "SUPER COMIC CITY Kansai (Doujinshi Fair, INTEX Osaka)"
   },
   {
+   "id": "akarenga-dezomeshiki-2027",
+   "title": "横浜消防出初式2027",
+   "pref": "14",
+   "area": "横浜市中区",
+   "venue": "横浜赤レンガ倉庫 イベント広場・赤レンガパーク",
+   "cat": "フェス・祭り",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "url": "https://www.yokohama-akarenga.jp/event/2027_0110/",
+   "src": "https://www.yokohama-akarenga.jp/event/",
+   "en": "Yokohama Fire Department New Year Parade 2027 (Yokohama Red Brick Warehouse)"
+  },
+  {
    "id": "ariake-20270110-ado",
    "title": "Ado「Adoの歌ってみたツアー2027」",
    "pref": "13",
@@ -3523,6 +3627,19 @@
    "en": "Nogizaka Star Tanjo! SIX LIVE (Ariake Arena)"
   },
   {
+   "id": "katori-hoshishizumesai-2027",
+   "title": "星鎮祭（香取神宮）",
+   "pref": "12",
+   "area": "香取市",
+   "venue": "香取神宮",
+   "cat": "フェス・祭り",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "url": "https://katori-jingu.or.jp/event/",
+   "src": "https://katori-jingu.or.jp/event/",
+   "en": "Hoshishizume Festival (Katori Jingu Shrine)"
+  },
+  {
    "id": "keyaki-20270116-daidogei",
    "title": "第22回さいたま新都心大道芸フェスティバル",
    "pref": "11",
@@ -3534,6 +3651,19 @@
    "url": "https://www.saitama-arena.co.jp/schedule/%e7%ac%ac22%e5%9b%9e%e3%81%95%e3%81%84%e3%81%9f%e3%81%be%e6%96%b0%e9%83%bd%e5%bf%83%e5%a4%a7%e9%81%93%e8%8a%b8%e3%83%95%e3%82%a7%e3%82%b9%e3%83%86%e3%82%a3%e3%83%90%e3%83%ab/",
    "src": "https://www.saitama-arena.co.jp/schedule/%e7%ac%ac22%e5%9b%9e%e3%81%95%e3%81%84%e3%81%9f%e3%81%be%e6%96%b0%e9%83%bd%e5%bf%83%e5%a4%a7%e9%81%93%e8%8a%b8%e3%83%95%e3%82%a7%e3%82%b9%e3%83%86%e3%82%a3%e3%83%90%e3%83%ab/",
    "en": "22nd Saitama Shintoshin Street Performance Festival"
+  },
+  {
+   "id": "akarenga-aozora-relay-2027",
+   "title": "第20回横浜あおぞらリレーマラソンin赤レンガ",
+   "pref": "14",
+   "area": "横浜市中区",
+   "venue": "赤レンガパーク",
+   "cat": "スポーツ",
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "url": "https://www.yokohama-akarenga.jp/event/2027_0124/",
+   "src": "https://www.yokohama-akarenga.jp/event/",
+   "en": "20th Yokohama Aozora Relay Marathon at Red Brick"
   },
   {
    "id": "ijt-20270127",
