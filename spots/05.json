@@ -1,4 +1,4 @@
-{"schema":1,"updated":"2026-12-03T03:58+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
+{"schema":1,"updated":"2026-12-04T22:06+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
 {"id":"n4380187991","name":"蚶満寺","grp":"神社・お寺","cat":"お寺","pref":"05","area":"にかほ市","lat":39.21625,"lon":139.90294,"wd":"Q11625496"},
 {"id":"n5168632964","name":"三崎公園キャンプ場","grp":"公園・自然","cat":"キャンプ・グランピング","pref":"05","area":"にかほ市","lat":39.12057,"lon":139.87278},
 {"id":"n5166966556","name":"象潟海水浴場キャンプ場","grp":"公園・自然","cat":"キャンプ・グランピング","pref":"05","area":"にかほ市","lat":39.20495,"lon":139.89488},
@@ -859,7 +859,7 @@
 {"id":"w847185682","name":"ギャラリー棟","grp":"見る・学ぶ","cat":"美術館・ギャラリー","pref":"05","area":"秋田市","lat":39.68534,"lon":140.09043},
 {"id":"n4568671983","name":"秋田市立千秋美術館","grp":"見る・学ぶ","cat":"美術館・ギャラリー","pref":"05","area":"秋田市","lat":39.71726,"lon":140.12438,"url":"https://www.city.akita.lg.jp/kanko/kanrenshisetsu/1003643/index.html","wd":"Q11595323"},
 {"id":"w461361664","name":"秋田県立美術館","grp":"見る・学ぶ","cat":"美術館・ギャラリー","pref":"05","area":"秋田市","lat":39.71741,"lon":140.12153,"en":"Akita Museum of Art","url":"https://www.akita-museum-of-art.jp/","hours":"Mo-Su 10:00-18:00","wd":"Q11483668"},
-{"id":"w173228754","name":"ラウンドワン","grp":"ゲーム・アミューズメント","cat":"複合アミューズメント","pref":"05","area":"秋田市","lat":39.70196,"lon":140.10959,"en":"ROUND1"},
+{"id":"w173228754","name":"ラウンドワン","grp":"ゲーム・アミューズメント","cat":"複合アミューズメント","pref":"05","area":"秋田市","lat":39.70196,"lon":140.10959,"also":["ボウリング","カラオケ","ゲームセンター","ダーツ","ビリヤード"],"en":"ROUND1"},
 {"id":"w484144176","name":"快活CLUB 秋田新国道店","grp":"ゲーム・アミューズメント","cat":"複合アミューズメント","pref":"05","area":"秋田市","lat":39.72917,"lon":140.10409,"en":"Kaikatsu Club","url":"https://www.kaikatsu.jp/shop/detail/20144.html"},
 {"id":"n5567912743","name":"快活club 秋田牛島店","grp":"ゲーム・アミューズメント","cat":"複合アミューズメント","pref":"05","area":"秋田市","lat":39.69883,"lon":140.11469,"url":"https://www.kaikatsu.jp/shop/detail/20142.html"},
 {"id":"w433848962","name":"道の駅あきた港","grp":"カフェ・食べる","cat":"道の駅","pref":"05","area":"秋田市","lat":39.75231,"lon":140.0614,"url":"https://www.selion-akita.com/","wd":"Q30004954"},

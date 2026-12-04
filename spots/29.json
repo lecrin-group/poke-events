@@ -1,4 +1,4 @@
-{"schema":1,"updated":"2026-12-03T03:58+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
+{"schema":1,"updated":"2026-12-04T22:06+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
 {"id":"w725749823","name":"平隆寺","grp":"神社・お寺","cat":"お寺","pref":"29","area":"三郷町","lat":34.60542,"lon":135.69874,"wd":"Q106837015"},
 {"id":"w525664305","name":"ウォーター パーク","grp":"遊園地・テーマパーク","cat":"ウォーターパーク","pref":"29","area":"三郷町","lat":34.60189,"lon":135.69721,"url":"http://sports.geocities.jp/sango_town_sports/"},
 {"id":"w627552528","name":"デイキャンプ場","grp":"公園・自然","cat":"バーベキュー場","pref":"29","area":"三郷町","lat":34.60338,"lon":135.66254},
@@ -650,7 +650,7 @@
 {"id":"n5309325549","name":"尾崎珈琲","grp":"見る・学ぶ","cat":"美術館・ギャラリー","pref":"29","area":"奈良市","lat":34.67967,"lon":135.82989},
 {"id":"n8447477865","name":"東大寺ミュージアム","grp":"見る・学ぶ","cat":"美術館・ギャラリー","pref":"29","area":"奈良市","lat":34.68647,"lon":135.83905,"en":"Tōdai-ji museum"},
 {"id":"n1423069654","name":"松伯美術館","grp":"見る・学ぶ","cat":"美術館・ギャラリー","pref":"29","area":"奈良市","lat":34.7102,"lon":135.74717,"url":"https://www.kintetsu-g-hd.co.jp/culture/shohaku/","hours":"Tu-Su 10:00-17:00","wd":"Q11529256"},
-{"id":"n12443745745","name":"ラウンドワン ラウンドワンスタジアム 奈良ミ・ナーラ店","grp":"ゲーム・アミューズメント","cat":"複合アミューズメント","pref":"29","area":"奈良市","lat":34.68536,"lon":135.80217,"en":"ROUND1"},
+{"id":"n12443745745","name":"ラウンドワン ラウンドワンスタジアム 奈良ミ・ナーラ店","grp":"ゲーム・アミューズメント","cat":"複合アミューズメント","pref":"29","area":"奈良市","lat":34.68536,"lon":135.80217,"also":["ボウリング","カラオケ","ゲームセンター","ダーツ","ビリヤード"],"en":"ROUND1"},
 {"id":"n1491274803","name":"快活CLUB 24号奈良店","grp":"ゲーム・アミューズメント","cat":"複合アミューズメント","pref":"29","area":"奈良市","lat":34.67652,"lon":135.80081,"en":"Kaikatsu Club"},
 {"id":"n2447751651","name":"ならまち格子の家","grp":"展望・景色","cat":"観光名所","pref":"29","area":"奈良市","lat":34.67502,"lon":135.83067,"en":"Koshi-no-Ie Residence (Naramachi Lattic House)","url":"https://www.japan-guide.com/e/e4108.html"},
 {"id":"w378251094","name":"朱雀門","grp":"展望・景色","cat":"観光名所","pref":"29","area":"奈良市","lat":34.68693,"lon":135.79428,"en":"Suzakumon Gate","wd":"Q211614"},

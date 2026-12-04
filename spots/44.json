@@ -1,4 +1,4 @@
-{"schema":1,"updated":"2026-12-03T03:58+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
+{"schema":1,"updated":"2026-12-04T22:06+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
 {"id":"w212726759","name":"ダイハツ九州アリーナ","grp":"スポーツ・体を動かす","cat":"アリーナ・体育館","pref":"44","area":"中津市","lat":33.56362,"lon":131.21086,"wd":"Q11366485"},
 {"id":"n4971505859","name":"耶馬溪アクアパーク","grp":"遊園地・テーマパーク","cat":"ウォーターパーク","pref":"44","area":"中津市","lat":33.44047,"lon":131.12947},
 {"id":"n4920614222","name":"豆岳珈琲","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"44","area":"中津市","lat":33.38927,"lon":131.11486,"en":"Mametake Caffee","url":"http://mametake.com/top","hours":"We-Su 10:00-19:00"},
@@ -244,7 +244,7 @@
 {"id":"w1385316939","name":"別府タワー","grp":"展望・景色","cat":"展望台・タワー","pref":"44","area":"別府市","lat":33.28171,"lon":131.50592,"en":"Beppu Tower","url":"https://bepputower.co.jp/","hours":"09:30-21:30","wd":"Q818646"},
 {"id":"n1692808270","name":"大平山","grp":"公園・自然","cat":"山","pref":"44","area":"別府市","lat":33.30393,"lon":131.43915,"wd":"Q11435282"},
 {"id":"n917959524","name":"鶴見岳","grp":"公園・自然","cat":"山","pref":"44","area":"別府市","lat":33.28658,"lon":131.42974,"en":"Mt. Tsurumi","wd":"Q6924219"},
-{"id":"n12827637793","name":"ダーツバーブレイクファクトリー","grp":"見る・学ぶ","cat":"工場見学","pref":"44","area":"別府市","lat":33.279,"lon":131.50593,"en":"Darts Bar Break Factory","hours":"Mo-Th 19:00-01:00; Fr 19:00-02:00; Sa 19:00-02:30; Su 19:30-24:00"},
+{"id":"n12827637793","name":"ダーツバーブレイクファクトリー","grp":"見る・学ぶ","cat":"工場見学","pref":"44","area":"別府市","lat":33.279,"lon":131.50593,"also":["ダーツ"],"en":"Darts Bar Break Factory","hours":"Mo-Th 19:00-01:00; Fr 19:00-02:00; Sa 19:00-02:30; Su 19:30-24:00"},
 {"id":"w1412494436","name":"カトリック別府教会","grp":"神社・お寺","cat":"教会・聖堂","pref":"44","area":"別府市","lat":33.27454,"lon":131.50196,"en":"Beppu Catholic Church","url":"http://www.ctb.ne.jp/~catbek/church.html","wd":"Q11294364"},
 {"id":"n11524004057","name":"別府ブルーバード劇場","grp":"観る・聴く","cat":"映画館","pref":"44","area":"別府市","lat":33.27905,"lon":131.50279,"en":"Bluebird Cinema","url":"http://www.beppu-bluebird.info/","hours":"Mo-Su 11:00-21:00","wd":"Q118129810"},
 {"id":"n12805098226","name":"別府南映劇場","grp":"観る・聴く","cat":"映画館","pref":"44","area":"別府市","lat":33.27868,"lon":131.50401,"en":"Beppu Nan'ei Theater"},

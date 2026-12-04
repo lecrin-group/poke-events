@@ -1,4 +1,4 @@
-{"schema":1,"updated":"2026-12-03T03:58+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
+{"schema":1,"updated":"2026-12-04T22:06+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
 {"id":"n5745365754","name":"サンゲームス","grp":"ゲーム・アミューズメント","cat":"ゲームセンター","pref":"46","area":"いちき串木野市","lat":31.72252,"lon":130.27283},
 {"id":"n6491061020","name":"冠岳温泉","grp":"温泉・リラックス","cat":"スーパー銭湯・日帰り温泉","pref":"46","area":"いちき串木野市","lat":31.74232,"lon":130.35422},
 {"id":"n6490942520","name":"市来ふれあい温泉センター","grp":"温泉・リラックス","cat":"スーパー銭湯・日帰り温泉","pref":"46","area":"いちき串木野市","lat":31.69402,"lon":130.28845},
@@ -1004,7 +1004,7 @@
 {"id":"n1423936189","name":"陽山美術館","grp":"見る・学ぶ","cat":"美術館・ギャラリー","pref":"46","area":"鹿児島市","lat":31.59568,"lon":130.55603},
 {"id":"n1423936530","name":"鹿児島国際大学博物館実習施設考古学ミュージアム","grp":"見る・学ぶ","cat":"美術館・ギャラリー","pref":"46","area":"鹿児島市","lat":31.49507,"lon":130.49613},
 {"id":"w304380174","name":"鹿児島市立美術館","grp":"見る・学ぶ","cat":"美術館・ギャラリー","pref":"46","area":"鹿児島市","lat":31.59578,"lon":130.5534,"en":"Kagoshima City Museum of Art","wd":"Q10854956","url":"https://www.city.kagoshima.lg.jp/artmuseum/"},
-{"id":"w121540716","name":"ラウンドワン 鹿児島宇宿店","grp":"ゲーム・アミューズメント","cat":"複合アミューズメント","pref":"46","area":"鹿児島市","lat":31.54463,"lon":130.54338,"en":"ROUND1","url":"https://www.round1.co.jp/shop/tenpo/kagoshima-kagoshima.html"},
+{"id":"w121540716","name":"ラウンドワン 鹿児島宇宿店","grp":"ゲーム・アミューズメント","cat":"複合アミューズメント","pref":"46","area":"鹿児島市","lat":31.54463,"lon":130.54338,"also":["ボウリング","カラオケ","ゲームセンター","ダーツ","ビリヤード"],"en":"ROUND1","url":"https://www.round1.co.jp/shop/tenpo/kagoshima-kagoshima.html"},
 {"id":"n14313160101","name":"快活CLUBアクロスプラザ与次郎店","grp":"ゲーム・アミューズメント","cat":"複合アミューズメント","pref":"46","area":"鹿児島市","lat":31.57004,"lon":130.56358,"url":"https://www.kaikatsu.jp/shop/detail/20874.html","hours":"24/7"},
 {"id":"n5090866421","name":"快活CLUB鹿児島天文館店","grp":"ゲーム・アミューズメント","cat":"複合アミューズメント","pref":"46","area":"鹿児島市","lat":31.59176,"lon":130.55638,"en":"Kaikatsu Club","url":"https://www.kaikatsu.jp/shop/detail/20872.html","hours":"24/7"},
 {"id":"w971293421","name":"快活CLUB鹿児島新栄店","grp":"ゲーム・アミューズメント","cat":"複合アミューズメント","pref":"46","area":"鹿児島市","lat":31.55016,"lon":130.54416,"en":"Kaikatsu Club","url":"https://www.kaikatsu.jp/shop/detail/20873.html","hours":"24/7"},

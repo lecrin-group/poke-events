@@ -1,4 +1,4 @@
-{"schema":1,"updated":"2026-12-03T03:58+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
+{"schema":1,"updated":"2026-12-04T22:06+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
 {"id":"n5115979330","name":"沖縄観音寺","grp":"神社・お寺","cat":"お寺","pref":"47","area":"うるま市","lat":26.34074,"lon":127.95655},
 {"id":"n11936491386","name":"波風コーヒー","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"47","area":"うるま市","lat":26.31265,"lon":127.96012,"url":"https://namikaze.okinawa/","hours":"Sa-Su 11:00-17:00"},
 {"id":"n5116149175","name":"貝がらショップ＆カフェ もんやー","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"47","area":"うるま市","lat":26.38591,"lon":127.9934,"url":"https://cafe-monya.jimdofree.com/"},
@@ -383,7 +383,7 @@
 {"id":"n7914430529","name":"金城哲夫資料館","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"47","area":"南風原町","lat":26.19156,"lon":127.71192,"en":"Kinjo Tetsuo Museum","url":"https://www.haebaru-kankou.jp/kinjo-web-museum/kinjo-museum/","hours":"Mo-Su 11:30-17:00"},
 {"id":"n7849776746","name":"FM沖縄新川送信所","grp":"展望・景色","cat":"展望台・タワー","pref":"47","area":"南風原町","lat":26.21711,"lon":127.73686,"wd":"Q11199446"},
 {"id":"w554275874","name":"サザンプレックス","grp":"観る・聴く","cat":"映画館","pref":"47","area":"南風原町","lat":26.20367,"lon":127.73613,"en":"Southern Plex"},
-{"id":"w538577670","name":"ラウンドワン 南風原店","grp":"ゲーム・アミューズメント","cat":"複合アミューズメント","pref":"47","area":"南風原町","lat":26.1951,"lon":127.721,"en":"ROUND1"},
+{"id":"w538577670","name":"ラウンドワン 南風原店","grp":"ゲーム・アミューズメント","cat":"複合アミューズメント","pref":"47","area":"南風原町","lat":26.1951,"lon":127.721,"also":["ボウリング","カラオケ","ゲームセンター","ダーツ","ビリヤード"],"en":"ROUND1"},
 {"id":"n5348088438","name":"久志観音堂","grp":"神社・お寺","cat":"お寺","pref":"47","area":"名護市","lat":26.51515,"lon":128.012,"en":"Kushi Kan'nondo Temple"},
 {"id":"n10596200558","name":"カラオケ まねきねこ","grp":"ゲーム・アミューズメント","cat":"カラオケ","pref":"47","area":"名護市","lat":26.58958,"lon":127.9844,"en":"Karaoke Manekineko"},
 {"id":"w416529848","name":"名護青少年の家","grp":"公園・自然","cat":"キャンプ・グランピング","pref":"47","area":"名護市","lat":26.58918,"lon":127.99788,"en":"Nago Youth House","hours":"Mo-Su 09:00-20:00"},
@@ -564,7 +564,7 @@
 {"id":"w541344393","name":"トロピカルビーチ","grp":"展望・景色","cat":"海岸・ビーチ","pref":"47","area":"宜野湾市","lat":26.28134,"lon":127.73151,"en":"Tropical Beach","wd":"Q11322192","url":"http://www.ginowantropicalbeach.jp/"},
 {"id":"w1017035026","name":"普天満宮","grp":"神社・お寺","cat":"神社","pref":"47","area":"宜野湾市","lat":26.29276,"lon":127.77723,"en":"Futenma Shrine","wd":"Q11514556","url":"http://futenmagu.or.jp/"},
 {"id":"w914792647","name":"佐喜真美術館","grp":"見る・学ぶ","cat":"美術館・ギャラリー","pref":"47","area":"宜野湾市","lat":26.27802,"lon":127.77493,"en":"Sakima Art Museum","url":"https://sakima.jp/","wd":"Q11383094"},
-{"id":"n5031016822","name":"ラウンドワン 宜野湾スタジアム","grp":"ゲーム・アミューズメント","cat":"複合アミューズメント","pref":"47","area":"宜野湾市","lat":26.27569,"lon":127.73087,"en":"ROUND1","url":"https://www.round1.co.jp/shop/tenpo/okinawa-ginowan.html"},
+{"id":"n5031016822","name":"ラウンドワン 宜野湾スタジアム","grp":"ゲーム・アミューズメント","cat":"複合アミューズメント","pref":"47","area":"宜野湾市","lat":26.27569,"lon":127.73087,"also":["ボウリング","カラオケ","ゲームセンター","ダーツ","ビリヤード"],"en":"ROUND1","url":"https://www.round1.co.jp/shop/tenpo/okinawa-ginowan.html"},
 {"id":"w541344394","name":"宜野湾市立野球場","grp":"スポーツ・体を動かす","cat":"野球場・サッカー場","pref":"47","area":"宜野湾市","lat":26.28215,"lon":127.73735,"en":"Ginowan Munisipal Baseball Stadium","url":"http://www.ginowankaihinkouen.jp/baseball-ground/","wd":"Q11452303"},
 {"id":"w718838471","name":"宮古馬飼育場","grp":"生きもの","cat":"ふれあい動物園","pref":"47","area":"宮古島市","lat":24.80134,"lon":125.31567,"en":"Miyako Horse Riding Experience"},
 {"id":"w682010698","name":"保良泉パラダイスビーチパーク","grp":"遊園地・テーマパーク","cat":"ウォーターパーク","pref":"47","area":"宮古島市","lat":24.7301,"lon":125.43217,"en":"Bora-Izumi Paradise Beach Park"},

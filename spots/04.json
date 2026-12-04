@@ -1,4 +1,4 @@
-{"schema":1,"updated":"2026-12-03T03:58+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
+{"schema":1,"updated":"2026-12-04T22:06+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
 {"id":"n8242080918","name":"七ヶ宿オートキャンプ場 きららの森","grp":"公園・自然","cat":"キャンプ・グランピング","pref":"04","area":"七ケ宿町","lat":37.99767,"lon":140.36729,"en":"Kirara no Mori"},
 {"id":"w481591203","name":"みやぎ蔵王七ヶ宿スキー場","grp":"スポーツ・体を動かす","cat":"スキー場","pref":"04","area":"七ケ宿町","lat":37.99637,"lon":140.37377,"en":"Miyagi Zao Shichikashuku","url":"http://www015.upp.so-net.ne.jp/ski-ski/"},
 {"id":"n10848325676","name":"七ヶ宿町水と歴史の館","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"04","area":"七ケ宿町","lat":37.98298,"lon":140.46729,"hours":"Tu-Su 09:00-16:30"},
@@ -268,7 +268,7 @@
 {"id":"n8288622018","name":"青麻神社","grp":"神社・お寺","cat":"神社","pref":"04","area":"仙台市宮城野区","lat":38.33527,"lon":140.93501,"en":"Aoso Jinja","wd":"Q11662833"},
 {"id":"n11039676958","name":"TFUギャラリーミニモリ","grp":"見る・学ぶ","cat":"美術館・ギャラリー","pref":"04","area":"仙台市宮城野区","lat":38.26006,"lon":140.88581,"en":"TFU Gallery Mini Mori"},
 {"id":"n3090575056","name":"仙台アンパンマンこどもミュージアム&モール","grp":"見る・学ぶ","cat":"美術館・ギャラリー","pref":"04","area":"仙台市宮城野区","lat":38.26418,"lon":140.8875,"en":"Sendai Anpanman Children's Museum and Mall","url":"https://www.sendai-anpanman.jp/","hours":"Mo-Su 09:30-17:00","wd":"Q17995372"},
-{"id":"n11076503361","name":"ラウンドワン","grp":"ゲーム・アミューズメント","cat":"複合アミューズメント","pref":"04","area":"仙台市宮城野区","lat":38.26812,"lon":140.91728,"en":"ROUND1"},
+{"id":"n11076503361","name":"ラウンドワン","grp":"ゲーム・アミューズメント","cat":"複合アミューズメント","pref":"04","area":"仙台市宮城野区","lat":38.26812,"lon":140.91728,"also":["ボウリング","カラオケ","ゲームセンター","ダーツ","ビリヤード"],"en":"ROUND1"},
 {"id":"n14357074642","name":"快活CLUB BiVi仙台駅東口店","grp":"ゲーム・アミューズメント","cat":"複合アミューズメント","pref":"04","area":"仙台市宮城野区","lat":38.26114,"lon":140.88358,"en":"Kaikatsu Club","url":"https://www.kaikatsu.jp/shop/detail/20898.html"},
 {"id":"n5911263844","name":"快活CLUB 東仙台店","grp":"ゲーム・アミューズメント","cat":"複合アミューズメント","pref":"04","area":"仙台市宮城野区","lat":38.28233,"lon":140.92719,"en":"Kaikatsu Club","url":"https://www.kaikatsu.jp/shop/detail/20137.html"},
 {"id":"n4537516597","name":"みんなの寺","grp":"神社・お寺","cat":"お寺","pref":"04","area":"仙台市泉区","lat":38.30779,"lon":140.83903,"en":"Minnano Tera","url":"http://mintera.info"},
@@ -342,7 +342,7 @@
 {"id":"w1013253533","name":"二柱神社","grp":"神社・お寺","cat":"神社","pref":"04","area":"仙台市泉区","lat":38.31901,"lon":140.88589,"wd":"Q110128368","url":"https://www.f-shrine.com/"},
 {"id":"n6853022786","name":"賀茂神社","grp":"神社・お寺","cat":"神社","pref":"04","area":"仙台市泉区","lat":38.32115,"lon":140.84899,"en":"Kamo Jinja","wd":"Q11634948"},
 {"id":"n4574964492","name":"金玉神社","grp":"神社・お寺","cat":"神社","pref":"04","area":"仙台市泉区","lat":38.35812,"lon":140.87498,"wd":"Q20043979"},
-{"id":"n13409935238","name":"ラウンドワン スタジアム 仙台泉店","grp":"ゲーム・アミューズメント","cat":"複合アミューズメント","pref":"04","area":"仙台市泉区","lat":38.3523,"lon":140.87968,"en":"ROUND1","url":"https://www.round1.co.jp/shop/tenpo/miyagi-izumi.html"},
+{"id":"n13409935238","name":"ラウンドワン スタジアム 仙台泉店","grp":"ゲーム・アミューズメント","cat":"複合アミューズメント","pref":"04","area":"仙台市泉区","lat":38.3523,"lon":140.87968,"also":["ボウリング","カラオケ","ゲームセンター","ダーツ","ビリヤード"],"en":"ROUND1","url":"https://www.round1.co.jp/shop/tenpo/miyagi-izumi.html"},
 {"id":"w1009410530","name":"快活CLUB 4号仙台泉店","grp":"ゲーム・アミューズメント","cat":"複合アミューズメント","pref":"04","area":"仙台市泉区","lat":38.32133,"lon":140.8978,"en":"Kaikatsu Club","url":"https://www.kaikatsu.jp/shop/detail/20135.html","hours":"24/7"},
 {"id":"w865848283","name":"アイリストレーニングフィールド ベガルタ仙台紫山サッカー場","grp":"スポーツ・体を動かす","cat":"野球場・サッカー場","pref":"04","area":"仙台市泉区","lat":38.34882,"lon":140.81465,"wd":"Q117085821"},
 {"id":"w110247721","name":"仏眼寺","grp":"神社・お寺","cat":"お寺","pref":"04","area":"仙台市若林区","lat":38.24755,"lon":140.88436,"wd":"Q11377569"},
@@ -547,7 +547,7 @@
 {"id":"n11370572922","name":"愛子天空の湯 そよぎの杜","grp":"温泉・リラックス","cat":"スーパー銭湯・日帰り温泉","pref":"04","area":"仙台市青葉区","lat":38.26112,"lon":140.76379,"url":"https://soyoginomori.site/"},
 {"id":"n13896301716","name":"日帰り温泉 作並ホテル","grp":"温泉・リラックス","cat":"スーパー銭湯・日帰り温泉","pref":"04","area":"仙台市青葉区","lat":38.33437,"lon":140.61182},
 {"id":"n4987972468","name":"ダイニングダーツバー ビー仙台店","grp":"夜・大人の遊び","cat":"ダーツ","pref":"04","area":"仙台市青葉区","lat":38.26303,"lon":140.87103,"en":"Bee","url":"https://www.bee-style.jp/shop/bee/sendai.html"},
-{"id":"n5146998550","name":"ビリヤード&ダーツ Winner","grp":"夜・大人の遊び","cat":"ダーツ","pref":"04","area":"仙台市青葉区","lat":38.25708,"lon":140.87344},
+{"id":"n5146998550","name":"ビリヤード&ダーツ Winner","grp":"夜・大人の遊び","cat":"ダーツ","pref":"04","area":"仙台市青葉区","lat":38.25708,"lon":140.87344,"also":["ビリヤード"]},
 {"id":"w1001598516","name":"西仙台バッティングセンター","grp":"ゲーム・アミューズメント","cat":"バッティングセンター","pref":"04","area":"仙台市青葉区","lat":38.26869,"lon":140.81015},
 {"id":"n4987991422","name":"Amber Rondo","grp":"夜・大人の遊び","cat":"バー","pref":"04","area":"仙台市青葉区","lat":38.26318,"lon":140.86941,"url":"https://www.beerterminal-amberrondo.com/"},
 {"id":"n4987987429","name":"Attic Bar & Dining","grp":"夜・大人の遊び","cat":"バー","pref":"04","area":"仙台市青葉区","lat":38.26254,"lon":140.86881,"url":"https://attic-sendai.owst.jp/","hours":"Mo 18:00-24:00; Tu-Sa 00:00-05:00,18:00-24:00; Su 00:00-05:00; PH off"},

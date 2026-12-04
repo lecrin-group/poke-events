@@ -1,4 +1,4 @@
-{"schema":1,"updated":"2026-12-03T03:58+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
+{"schema":1,"updated":"2026-12-04T22:06+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
 {"id":"n3399246722","name":"仏通寺","grp":"神社・お寺","cat":"お寺","pref":"34","area":"三原市","lat":34.45586,"lon":133.02652,"wd":"Q2928994","url":"https://buttsuji.or.jp/"},
 {"id":"n1962218195","name":"棲真寺","grp":"神社・お寺","cat":"お寺","pref":"34","area":"三原市","lat":34.45905,"lon":132.94207,"wd":"Q17220916"},
 {"id":"n3408996777","name":"楽音寺","grp":"神社・お寺","cat":"お寺","pref":"34","area":"三原市","lat":34.40277,"lon":132.96566,"wd":"Q131087437"},
@@ -344,6 +344,7 @@
 {"id":"n12424517301","name":"Bar Alegre","grp":"夜・大人の遊び","cat":"バー","pref":"34","area":"広島市中区","lat":34.3923,"lon":132.46537,"url":"https://bar-alegre.com","hours":"Mo-Sa 07:00-02:00; Su 07:00-00:00"},
 {"id":"n12399047391","name":"Bar Little Happiness","grp":"夜・大人の遊び","cat":"バー","pref":"34","area":"広島市中区","lat":34.38967,"lon":132.46396,"url":"https://little-happiness.jp","hours":"Mo-Th 19:00-25:00; Fr-Sa 19:00-26:00; Su 19:00-24:00; PH 19:00-24:00"},
 {"id":"n1365353097","name":"Kemby's Cafe","grp":"夜・大人の遊び","cat":"バー","pref":"34","area":"広島市中区","lat":34.39147,"lon":132.45514,"url":"https://www.kembysbrewpub.com/","hours":"Su-Th 17:00-00:30; Fr-Sa 17:00-01:00"},
+{"id":"n14447554269","name":"Revolution","grp":"夜・大人の遊び","cat":"バー","pref":"34","area":"広島市中区","lat":34.39008,"lon":132.46575,"url":"https://revolution.hyakka-group.com/","hours":"Mo-Fr 19:00-24:00; Sa 18:00-24:00; Su off"},
 {"id":"n12424517401","name":"The 50/50 Club","grp":"夜・大人の遊び","cat":"バー","pref":"34","area":"広島市中区","lat":34.38969,"lon":132.46345,"url":"https://the5050club.jp","hours":"Su, Tu-Th 18:00-02:00; Fr-Sa 18:00-04:00"},
 {"id":"n12712521001","name":"バックパッカーズバー　キャメル","grp":"夜・大人の遊び","cat":"バー","pref":"34","area":"広島市中区","lat":34.3909,"lon":132.46597,"en":"Backpackers Bar Camel","url":"https://www.hotpepper.jp/strJ000797370/","hours":"Fr-Sa 20:00-07:00; Su-Th 20:00-04:00"},
 {"id":"n12335120500","name":"THE BBQ GARDEN in HIROSHIMA","grp":"公園・自然","cat":"バーベキュー場","pref":"34","area":"広島市中区","lat":34.40255,"lon":132.45224},
@@ -427,7 +428,7 @@
 {"id":"n12259090152","name":"広島サッカーミュージアム","grp":"見る・学ぶ","cat":"美術館・ギャラリー","pref":"34","area":"広島市中区","lat":34.40121,"lon":132.45473,"en":"Hiroshima Soccer Museum","url":"https://hiroshima-stadiumpark.jp/peacewing/museum/","hours":"10:00-18:00"},
 {"id":"w69827597","name":"広島県立美術館","grp":"見る・学ぶ","cat":"美術館・ギャラリー","pref":"34","area":"広島市中区","lat":34.39999,"lon":132.46621,"en":"HIROSHIMA PREFECTURAL ART MUSEUM","url":"https://www.hpam.jp/museum/","hours":"Sa-Th,PH 09:00-17:00; Mo off; Dec 25-Jan 01 off","wd":"Q3330773"},
 {"id":"r20312086","name":"旧日本銀行広島支店","grp":"見る・学ぶ","cat":"美術館・ギャラリー","pref":"34","area":"広島市中区","lat":34.39147,"lon":132.45682,"en":"Former Hiroshima Branch of the Bank of Japan","hours":"10:00-17:00","wd":"Q11511065","url":"https://www3.boj.or.jp/hiroshima/atomic-bomb/"},
-{"id":"n4561715996","name":"ラウンドワン 広島店","grp":"ゲーム・アミューズメント","cat":"複合アミューズメント","pref":"34","area":"広島市中区","lat":34.39374,"lon":132.46012,"en":"ROUND1","url":"https://www.round1.co.jp/shop/tenpo/hiroshima-hiroshima.html","hours":"Mo 00:00-06:00,09:00-06:00; Tu-Th 10:00-06:00; Fr 10:00-24:00; Sa,Su 00:00-24:00; PH 00:00-24:00"},
+{"id":"n4561715996","name":"ラウンドワン 広島店","grp":"ゲーム・アミューズメント","cat":"複合アミューズメント","pref":"34","area":"広島市中区","lat":34.39374,"lon":132.46012,"also":["ゲームセンター","ボウリング","カラオケ","ダーツ","ビリヤード"],"en":"ROUND1","url":"https://www.round1.co.jp/shop/tenpo/hiroshima-hiroshima.html","hours":"Mo 00:00-06:00,09:00-06:00; Tu-Th 10:00-06:00; Fr 10:00-24:00; Sa,Su 00:00-24:00; PH 00:00-24:00"},
 {"id":"n13375880119","name":"快活CLUB","grp":"ゲーム・アミューズメント","cat":"複合アミューズメント","pref":"34","area":"広島市中区","lat":34.39266,"lon":132.46027,"en":"Kaikatsu Club"},
 {"id":"n13110202101","name":"Golden Garden","grp":"カフェ・食べる","cat":"酒蔵・ワイナリー・ブルワリー","pref":"34","area":"広島市中区","lat":34.39147,"lon":132.46243,"url":"http://golden-garden.tv","hours":"Su-Tu, Th-Fr 16:00-23:00; We 17:00-23:00; Sa 17:00-00:00"},
 {"id":"w1432539924","name":"レトロ雑貨 ･猫屋商会","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"34","area":"広島市佐伯区","lat":34.47442,"lon":132.2444},

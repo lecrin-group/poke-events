@@ -1,4 +1,4 @@
-{"schema":1,"updated":"2026-12-03T03:58+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
+{"schema":1,"updated":"2026-12-04T22:06+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
 {"id":"w712601242","name":"佐賀カントリー倶楽部","grp":"スポーツ・体を動かす","cat":"ゴルフ場","pref":"41","area":"みやき町","lat":33.33845,"lon":130.46948},
 {"id":"w1204128117","name":"豆津ゴルフ場","grp":"スポーツ・体を動かす","cat":"ゴルフ場","pref":"41","area":"みやき町","lat":33.31134,"lon":130.48352},
 {"id":"w1204608356","name":"ハイパーモールメルクス","grp":"買う・街歩き","cat":"ショッピングセンター（中規模）","pref":"41","area":"みやき町","lat":33.32789,"lon":130.47614,"ha":6.0},
@@ -127,7 +127,7 @@
 {"id":"w332128489","name":"佐賀県立美術館","grp":"見る・学ぶ","cat":"美術館・ギャラリー","pref":"41","area":"佐賀市","lat":33.24467,"lon":130.30016,"en":"Saga Prefectural Art Museum","hours":"Mo-Su,PH 09:30-18:00; Dec 29-Jan 1 off","wd":"Q22118826","url":"https://saga-museum.jp/museum/"},
 {"id":"w580105303","name":"岡田三郎助アトリエ","grp":"見る・学ぶ","cat":"美術館・ギャラリー","pref":"41","area":"佐賀市","lat":33.24509,"lon":130.30106,"en":"Okada Saburosuke Atelier","wd":"Q134823217"},
 {"id":"n12802737407","name":"立石春美記念美術館","grp":"見る・学ぶ","cat":"美術館・ギャラリー","pref":"41","area":"佐賀市","lat":33.32981,"lon":130.2687,"en":"Tateishi Harumi Memorial Art Museum"},
-{"id":"n1872387271","name":"ラウンドワン","grp":"ゲーム・アミューズメント","cat":"複合アミューズメント","pref":"41","area":"佐賀市","lat":33.2753,"lon":130.3012},
+{"id":"n1872387271","name":"ラウンドワン","grp":"ゲーム・アミューズメント","cat":"複合アミューズメント","pref":"41","area":"佐賀市","lat":33.2753,"lon":130.3012,"also":["ボウリング","カラオケ","ゲームセンター","ダーツ","ビリヤード"]},
 {"id":"n13773277434","name":"快活CLUB佐賀兵庫店","grp":"ゲーム・アミューズメント","cat":"複合アミューズメント","pref":"41","area":"佐賀市","lat":33.26295,"lon":130.31792,"en":"Kaikatsu Club","url":"https://www.kaikatsu.jp/shop/detail/20823.html","hours":"24/7"},
 {"id":"n14136514501","name":"快活CLUB佐賀本庄店","grp":"ゲーム・アミューズメント","cat":"複合アミューズメント","pref":"41","area":"佐賀市","lat":33.23965,"lon":130.28492,"url":"https://www.kaikatsu.jp/shop/detail/20821.html","hours":"24/7"},
 {"id":"n8371796117","name":"フィールド佐賀大和","grp":"展望・景色","cat":"観光名所","pref":"41","area":"佐賀市","lat":33.33684,"lon":130.27802,"url":"http://www2u.biglobe.ne.jp"},

@@ -1,4 +1,4 @@
-{"schema":1,"updated":"2026-12-03T03:58+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
+{"schema":1,"updated":"2026-12-04T22:06+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
 {"id":"n8064244285","name":"白猪谷オートキャンプ場","grp":"公園・自然","cat":"キャンプ・グランピング","pref":"39","area":"いの町","lat":33.75204,"lon":133.19792},
 {"id":"w690497249","name":"天然の湯;吾北むささび温泉","grp":"温泉・リラックス","cat":"スーパー銭湯・日帰り温泉","pref":"39","area":"いの町","lat":33.62677,"lon":133.30017},
 {"id":"w394661396","name":"いの町紙の博物館","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"39","area":"いの町","lat":33.54784,"lon":133.42328,"wd":"Q15228713","url":"https://kamihaku.com/"},
@@ -348,7 +348,7 @@
 {"id":"w589137557","name":"高知みらい科学館","grp":"見る・学ぶ","cat":"科学館","pref":"39","area":"高知市","lat":33.56093,"lon":133.53705},
 {"id":"w230471141","name":"高知競馬場 (Kōchi Racecourse)","grp":"スポーツ・体を動かす","cat":"競馬・競輪・競艇","pref":"39","area":"高知市","lat":33.50437,"lon":133.53157,"wd":"Q11672545","url":"http://www.keiba.or.jp/top.html"},
 {"id":"w695573884","name":"高知県立美術館","grp":"見る・学ぶ","cat":"美術館・ギャラリー","pref":"39","area":"高知市","lat":33.56123,"lon":133.57335,"wd":"Q2496483","url":"https://moak.jp/"},
-{"id":"w658355925","name":"ラウンドワン","grp":"ゲーム・アミューズメント","cat":"複合アミューズメント","pref":"39","area":"高知市","lat":33.55782,"lon":133.5545,"en":"ROUND1"},
+{"id":"w658355925","name":"ラウンドワン","grp":"ゲーム・アミューズメント","cat":"複合アミューズメント","pref":"39","area":"高知市","lat":33.55782,"lon":133.5545,"also":["ボウリング","カラオケ","ゲームセンター","ダーツ","ビリヤード"],"en":"ROUND1"},
 {"id":"w230426900","name":"高知県立春野運動公園野球場","grp":"スポーツ・体を動かす","cat":"野球場・サッカー場","pref":"39","area":"高知市","lat":33.50834,"lon":133.5035,"en":"Kochi Haruno Baseball Stadium","wd":"Q11672463"},
 {"id":"n11377109969","name":"入野松原キャンプ場","grp":"公園・自然","cat":"キャンプ・グランピング","pref":"39","area":"黒潮町","lat":33.03049,"lon":133.02311,"en":"Irinomatsubara Camping Ground","url":"http://iwk.ne.jp"},
 {"id":"n11531835669","name":"浮津キャンプ場","grp":"公園・自然","cat":"キャンプ・グランピング","pref":"39","area":"黒潮町","lat":33.03785,"lon":133.03993,"en":"Ukitsu Camping Ground","url":"https://kuroshio-kanko.net/info/ukitsucampjyo/"},

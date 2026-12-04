@@ -1,4 +1,4 @@
-{"schema":1,"updated":"2026-12-03T03:58+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
+{"schema":1,"updated":"2026-12-04T22:06+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
 {"id":"r9655893","name":"熊本クラウンゴルフ倶楽部","grp":"スポーツ・体を動かす","cat":"ゴルフ場","pref":"43","area":"あさぎり町","lat":32.2598,"lon":130.87072},
 {"id":"n6513452135","name":"あさぎり町ふれあい温泉;温華乃遥","grp":"温泉・リラックス","cat":"スーパー銭湯・日帰り温泉","pref":"43","area":"あさぎり町","lat":32.24012,"lon":130.92934},
 {"id":"n6513425244","name":"あさぎり町ヘルシーランド;薬師温泉","grp":"温泉・リラックス","cat":"スーパー銭湯・日帰り温泉","pref":"43","area":"あさぎり町","lat":32.2174,"lon":130.90042},
@@ -468,7 +468,7 @@
 {"id":"w489068359","name":"仏舎利塔","grp":"見る・学ぶ","cat":"歴史的建造物","pref":"43","area":"熊本市西区","lat":32.79652,"lon":130.68594,"en":"Hanaokayama Peace Pagoda","wd":"Q1456873"},
 {"id":"n2753126214","name":"北岡神社","grp":"神社・お寺","cat":"神社","pref":"43","area":"熊本市西区","lat":32.79297,"lon":130.69165,"wd":"Q11401505","url":"http://www.kitaoka-jinja.or.jp/"},
 {"id":"n1423802761","name":"島田美術館","grp":"見る・学ぶ","cat":"美術館・ギャラリー","pref":"43","area":"熊本市西区","lat":32.80973,"lon":130.68607,"en":"Shimada Museum of Arts","url":"https://www.shimada-museum.net/","wd":"Q17213009"},
-{"id":"w1027043614","name":"ラウンドワン","grp":"ゲーム・アミューズメント","cat":"複合アミューズメント","pref":"43","area":"熊本市西区","lat":32.785,"lon":130.67762,"en":"ROUND1"},
+{"id":"w1027043614","name":"ラウンドワン","grp":"ゲーム・アミューズメント","cat":"複合アミューズメント","pref":"43","area":"熊本市西区","lat":32.785,"lon":130.67762,"also":["ボウリング","カラオケ","ゲームセンター","ダーツ","ビリヤード"],"en":"ROUND1"},
 {"id":"n13205206004","name":"快活CLUB 熊本田崎店","grp":"ゲーム・アミューズメント","cat":"複合アミューズメント","pref":"43","area":"熊本市西区","lat":32.78438,"lon":130.68165,"en":"Kumamoto Tasaki branch, Kaikatsu CLUB","url":"https://www.kaikatsu.jp/shop/detail/20846.html","hours":"24/7"},
 {"id":"n14139566101","name":"快活CLUB上熊本店","grp":"ゲーム・アミューズメント","cat":"複合アミューズメント","pref":"43","area":"熊本市西区","lat":32.81505,"lon":130.69956,"url":"https://www.kaikatsu.jp/shop/detail/20843.html","hours":"24/7"},
 {"id":"w1238773104","name":"御霊廊　大仏","grp":"神社・お寺","cat":"お寺","pref":"43","area":"玉名市","lat":32.96339,"lon":130.52803},

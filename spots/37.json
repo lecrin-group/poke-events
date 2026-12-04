@@ -1,4 +1,4 @@
-{"schema":1,"updated":"2026-12-03T03:58+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
+{"schema":1,"updated":"2026-12-04T22:06+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
 {"id":"w773831608","name":"信光寺","grp":"神社・お寺","cat":"お寺","pref":"37","area":"さぬき市","lat":34.28242,"lon":134.26104,"wd":"Q134987465"},
 {"id":"w1126845000","name":"地蔵寺","grp":"神社・お寺","cat":"お寺","pref":"37","area":"さぬき市","lat":34.32379,"lon":134.17155,"en":"Jizo Temple","wd":"Q11424670"},
 {"id":"w578247782","name":"実相寺","grp":"神社・お寺","cat":"お寺","pref":"37","area":"さぬき市","lat":34.29387,"lon":134.24729,"wd":"Q134987814"},
@@ -662,7 +662,7 @@
 {"id":"n1423745215","name":"香川県立ミュージアム","grp":"見る・学ぶ","cat":"美術館・ギャラリー","pref":"37","area":"高松市","lat":34.34972,"lon":134.05329,"en":"The Kagawa Museum","hours":"Mo-Su 09:00-17:00","wd":"Q7743932","url":"https://www.pref.kagawa.lg.jp/kmuseum/kmuseum/"},
 {"id":"n1423746523","name":"高松市立塩江美術館","grp":"見る・学ぶ","cat":"美術館・ギャラリー","pref":"37","area":"高松市","lat":34.1756,"lon":134.08127,"wd":"Q123484301","url":"https://www.city.takamatsu.kagawa.jp/museum/shionoe/"},
 {"id":"w331774182","name":"高松市美術館","grp":"見る・学ぶ","cat":"美術館・ギャラリー","pref":"37","area":"高松市","lat":34.34405,"lon":134.04923,"en":"Takamatsu City Museum of Art","wd":"Q11670406","url":"https://www.city.takamatsu.kagawa.jp/museum/takamatsu/"},
-{"id":"n1990328693","name":"ラウンドワンスタジアム 高松店","grp":"ゲーム・アミューズメント","cat":"複合アミューズメント","pref":"37","area":"高松市","lat":34.33884,"lon":134.06714,"en":"ROUND1 STADIUM","url":"https://www.round1.co.jp/shop/tenpo/kagawa-takamatu.html"},
+{"id":"n1990328693","name":"ラウンドワンスタジアム 高松店","grp":"ゲーム・アミューズメント","cat":"複合アミューズメント","pref":"37","area":"高松市","lat":34.33884,"lon":134.06714,"also":["ボウリング","カラオケ","ゲームセンター","ダーツ","ビリヤード","バッティングセンター","卓球"],"en":"ROUND1 STADIUM","url":"https://www.round1.co.jp/shop/tenpo/kagawa-takamatu.html"},
 {"id":"n10920708004","name":"快活CLUB","grp":"ゲーム・アミューズメント","cat":"複合アミューズメント","pref":"37","area":"高松市","lat":34.33948,"lon":134.05227,"en":"Kaikatsu Club","url":"https://www.kaikatsu.jp/shop/detail/20664.html","hours":"24/7"},
 {"id":"w1310827157","name":"快活CLUB高松中央通り店","grp":"ゲーム・アミューズメント","cat":"複合アミューズメント","pref":"37","area":"高松市","lat":34.3209,"lon":134.0409,"en":"Kaikatsu Club","url":"https://www.kaikatsu.jp/shop/detail/20665.html","hours":"24/7"},
 {"id":"n10310735556","name":"快活CLUB高松福岡町店","grp":"ゲーム・アミューズメント","cat":"複合アミューズメント","pref":"37","area":"高松市","lat":34.34649,"lon":134.07246,"en":"Kaikatsu Club","url":"https://www.kaikatsu.jp/shop/detail/20663.html","hours":"24/7"},
