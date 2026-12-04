@@ -1781,19 +1781,6 @@
    "en": "Nagoya Port Winter Illumination"
   },
   {
-   "id": "tif-20261204-crossover-japan",
-   "title": "CROSSOVER JAPAN 2026",
-   "pref": "13",
-   "area": "千代田区",
-   "venue": "東京国際フォーラム ホールA",
-   "cat": "ライブ",
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261204_1126",
-   "src": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261204_1126",
-   "en": "CROSSOVER JAPAN 2026 (Tokyo International Forum)"
-  },
-  {
    "id": "tokyo-xmas-market-shibakoen-2026",
    "title": "東京クリスマスマーケット2026 in 芝公園",
    "pref": "13",
@@ -1820,32 +1807,6 @@
    "en": "YORUNOYO 2026 Illumination (Yokohama Waterfront)"
   },
   {
-   "id": "zepp-160876",
-   "title": "川上洋平 Yoohei Kawakami TOUR #room665",
-   "pref": "23",
-   "area": "名古屋市中村区",
-   "venue": "Zepp Nagoya",
-   "cat": "ライブ",
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "url": "https://www.zepp.co.jp/hall/nagoya/schedule/single/?rid=160876",
-   "src": "https://www.zepp.co.jp/hall/nagoya/schedule/",
-   "en": "Yoohei Kawakami TOUR #room665 (Zepp Nagoya)"
-  },
-  {
-   "id": "zepp-divercity-20261204-laughinghick",
-   "title": "Laughing Hick ONEMAN TOUR 2026 “DIAMOND LILY”",
-   "pref": "13",
-   "area": "江東区",
-   "venue": "Zepp DiverCity(TOKYO)",
-   "cat": "ライブ",
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "url": "https://www.zepp.co.jp/hall/divercity/schedule/single/?rid=160146",
-   "src": "https://www.zepp.co.jp/hall/divercity/schedule/single/?rid=160146",
-   "en": "Laughing Hick ONEMAN TOUR 2026 \"DIAMOND LILY\" (Zepp DiverCity Tokyo)"
-  },
-  {
    "id": "zepp-haneda-20261204-neguse",
    "title": "ねぐせ。ワンマンツアー2026「君を強く抱きしめたいんだ！」",
    "pref": "13",
@@ -1857,32 +1818,6 @@
    "url": "https://www.zepp.co.jp/hall/haneda/schedule/single/?rid=156987",
    "src": "https://www.zepp.co.jp/hall/haneda/schedule/single/?rid=156987",
    "en": "Neguse. One-man Tour 2026 (Zepp Haneda Tokyo)"
-  },
-  {
-   "id": "zepp-osakabayside-20261204-evanescence",
-   "title": "Evanescence ヘッドラインツアー",
-   "pref": "27",
-   "area": "大阪市此花区",
-   "venue": "Zepp Osaka Bayside",
-   "cat": "ライブ",
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "url": "https://www.zepp.co.jp/hall/osakabayside/schedule/single/?rid=162761",
-   "src": "https://www.zepp.co.jp/hall/osakabayside/schedule/single/?rid=162761",
-   "en": "Evanescence Headline Tour (Zepp Osaka Bayside)"
-  },
-  {
-   "id": "zepp-yokohama-20261204-babyheroine",
-   "title": "BABY HEROINE PARTY",
-   "pref": "14",
-   "area": "横浜市西区",
-   "venue": "KT Zepp Yokohama",
-   "cat": "ライブ",
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "url": "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=167300",
-   "src": "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=167300",
-   "en": "BABY HEROINE PARTY (KT Zepp Yokohama)"
   },
   {
    "id": "zounohana-futurescape-2026",
