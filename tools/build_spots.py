@@ -18,7 +18,7 @@ MIRRORS = ["https://maps.mail.ru/osm/tools/overpass/api/interpreter",
            "https://overpass.private.coffee/api/interpreter"]
 # ジャンルと取り方は spot_genres.py（2026-11-26 ナギサの ○△× に合わせて約100ジャンル・16大分類）
 sys.path.insert(0, HERE)
-from spot_genres import QUERIES, GROUPS, R as GENRE_RULES, classify
+from spot_genres import QUERIES, GROUPS, R as GENRE_RULES, classify, also
 
 def fetch():
     els = []
@@ -199,6 +199,9 @@ def main():
             name = f"{name} {br}"
         s = {"id": f"{e['type'][0]}{e['id']}", "name": name, "grp": g[0], "cat": g[1],
              "pref": p[2], "area": p[3], "lat": round(la, 5), "lon": round(lo, 5)}
+        ax = also(t, g[1])   # ほかのジャンルにも出す（2026-12-04）
+        if ax:
+            s["also"] = ax
         en = t.get("name:en")
         if en and en != t["name"]:
             s["en"] = en
@@ -263,6 +266,11 @@ def main():
     c = {}
     for s in out:
         c[s["cat"]] = c.get(s["cat"], 0) + 1
+    ca = {}
+    for s in out:
+        for x in s.get("also", []):
+            ca[x] = ca.get(x, 0) + 1
+    print("ほかのジャンルにも出す（also）:", " / ".join(f"{k} +{v}" for k, v in sorted(ca.items(), key=lambda x: -x[1])))
     print(" / ".join(f"{k} {v}" for k, v in sorted(c.items(), key=lambda x: -x[1])))
 
 if __name__ == "__main__":

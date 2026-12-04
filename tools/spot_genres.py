@@ -195,6 +195,36 @@ GROUPS = ["遊園地・テーマパーク", "生きもの", "見る・学ぶ", "
 for g, c, _ in R:
     assert g in GROUPS, g
 
+# 2026-12-04 1つのスポットを、ほかのジャンルの絞り込みにも出す（ナギサ決定。ラウンドワンが「ボウリング」で探しても出なかった）
+# ・ALSO_OK のジャンルは、R の条件に当たれば本来のジャンル（cat）とは別に also に入れる（例：「カラオケ＆ダーツ」→ カラオケ＋ダーツ）
+# ・CHAIN_ALSO は、中身が決まっているチェーン店（名前で判断）
+# ・サイト（event-station-japan の index.html）は cat か also に当たれば、そのジャンル・大分類で出す
+ALSO_OK = {"シーシャ", "ダーツ", "ビリヤード", "カラオケ", "ボウリング", "ゲームセンター", "卓球", "バッティングセンター",
+           "ボルダリング・クライミング", "スケートリンク", "ミニゴルフ", "ポーカー・アミューズメントカジノ", "スポーツバー", "ライブバー・ジャズバー"}
+CHAIN_ALSO = [
+    (r"ラウンドワン|ROUND1|Round1", ["ボウリング", "カラオケ", "ゲームセンター", "ダーツ", "ビリヤード"]),
+    (r"(ラウンドワン|ROUND1|Round1).*スタジアム|スポッチャ|SPO-CHA", ["バッティングセンター", "卓球"]),
+]
+ALL_CATS = {c for _, c, _ in R}
+for _rx, _cs in CHAIN_ALSO:
+    for _c in _cs:
+        assert _c in ALL_CATS, _c
+
+def also(t, cat):
+    out = []
+    for g, c, f in R:
+        if c == cat or c not in ALSO_OK or c in out:
+            continue
+        try:
+            if f(t):
+                out.append(c)
+        except Exception:
+            pass
+    for rx, cs in CHAIN_ALSO:
+        if has(rx, nm(t)):
+            out += [c for c in cs if c != cat and c not in out]
+    return out
+
 def classify(t):
     if not t.get("name"):
         return None
