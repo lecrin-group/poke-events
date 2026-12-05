@@ -1807,19 +1807,6 @@
    "en": "YORUNOYO 2026 Illumination (Yokohama Waterfront)"
   },
   {
-   "id": "zepp-haneda-20261204-neguse",
-   "title": "ねぐせ。ワンマンツアー2026「君を強く抱きしめたいんだ！」",
-   "pref": "13",
-   "area": "大田区",
-   "venue": "Zepp Haneda(TOKYO)",
-   "cat": "ライブ",
-   "start": "2026-12-04",
-   "end": "2026-12-05",
-   "url": "https://www.zepp.co.jp/hall/haneda/schedule/single/?rid=156987",
-   "src": "https://www.zepp.co.jp/hall/haneda/schedule/single/?rid=156987",
-   "en": "Neguse. One-man Tour 2026 (Zepp Haneda Tokyo)"
-  },
-  {
    "id": "zounohana-futurescape-2026",
    "title": "ZOU-NO-HANA FUTURESCAPE PROJECT 2026",
    "pref": "14",
@@ -1831,19 +1818,6 @@
    "url": "https://zounohana.com/events/post-13481/",
    "src": "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw13536",
    "en": "ZOU-NO-HANA FUTURESCAPE PROJECT 2026"
-  },
-  {
-   "id": "americayama-remarche-20261205",
-   "title": "アメリカ山公園「Re+Marché（リ・プラス・マルシェ）」",
-   "pref": "14",
-   "area": "横浜市中区",
-   "venue": "アメリカ山公園 屋上展望園地",
-   "cat": "公園・庭園",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "url": "https://www.seibu-la.co.jp/mt_america/event/202611191743487091.html",
-   "src": "https://www.seibu-la.co.jp/mt_america/event/202611191743487091.html",
-   "en": "Re+Marche at America-yama Park"
   },
   {
    "id": "ariake-20261205-macaroniempitsu",
@@ -1872,45 +1846,6 @@
    "en": "Higashi-Ginza Christmas Gift Market"
   },
   {
-   "id": "keyaki-20261205-obutai",
-   "title": "まちかどのおぶたいプロジェクト（「まちかど」を能舞台にするプロジェクト）",
-   "pref": "11",
-   "area": "さいたま市中央区",
-   "venue": "さいたま新都心 けやきひろば",
-   "cat": "フェス・祭り",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "url": "https://www.saitama-arena.co.jp/schedule/%e3%81%be%e3%81%a1%e3%81%8b%e3%81%a9%e3%81%ae%e3%81%8a%e3%81%b6%e3%81%9f%e3%81%84%e3%83%97%e3%83%ad%e3%82%b8%e3%82%a7%e3%82%af%e3%83%88%ef%bc%88%e3%80%8c%e3%81%be%e3%81%a1%e3%81%8b%e3%81%a9%e3%80%8d/",
-   "src": "https://www.saitama-arena.co.jp/schedule/%e3%81%be%e3%81%a1%e3%81%8b%e3%81%a9%e3%81%ae%e3%81%8a%e3%81%b6%e3%81%9f%e3%81%84%e3%83%97%e3%83%ad%e3%82%b8%e3%82%a7%e3%82%af%e3%83%88%ef%bc%88%e3%80%8c%e3%81%be%e3%81%a1%e3%81%8b%e3%81%a9%e3%80%8d/",
-   "en": "Machikado no Obutai Project: Street Noh Stage (Keyaki Hiroba)"
-  },
-  {
-   "id": "kiba-bousaifesta-2026",
-   "title": "木場公園防災フェスタ2026",
-   "pref": "13",
-   "area": "江東区",
-   "venue": "都立木場公園",
-   "cat": "公園・庭園",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "url": "https://www.tokyo-park.or.jp/park/kiba/",
-   "src": "東京都公園協会",
-   "en": "Kiba Park Disaster Preparedness Festa 2026"
-  },
-  {
-   "id": "kumagaya-20261205-humansquare",
-   "title": "ヒューマンスクウェア2026（みんなで人権を「楽しく」学ぼう！）",
-   "pref": "11",
-   "area": "熊谷市",
-   "venue": "ショッピングセンター ニットーモール",
-   "cat": "商業施設",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "url": "https://www.pref.saitama.lg.jp/a0309/library-info/2026120501.html",
-   "src": "https://www.pref.saitama.lg.jp/a0309/library-info/2026120501.html",
-   "en": "Human Square 2026 (Kumagaya)"
-  },
-  {
    "id": "kyoceradome-20261205-exile",
    "title": "EXILE 25th ANNIVERSARY BEST LIVE ～LDH PERFECT YEAR 2026～",
    "pref": "27",
@@ -1937,19 +1872,6 @@
    "en": "Kyonan Narcissus Festival"
   },
   {
-   "id": "midori-midorin-marche-2026",
-   "title": "横浜グリーンエクスポ連携 開催100日前記念「ミドリンマルシェ 2026」",
-   "pref": "14",
-   "area": "横浜市緑区",
-   "venue": "緑区台村町（緑警察署跡地）",
-   "cat": "フェス・祭り",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "url": "https://www.city.yokohama.lg.jp/midori/event-bosyu/eco/1205marche.html",
-   "src": "https://www.city.yokohama.lg.jp/midori/event-bosyu/eco/1205marche.html",
-   "en": "Midorin Marche 2026 - 100 Days to GREEN x EXPO (Midori Ward, Yokohama)"
-  },
-  {
    "id": "midtown-icerink-2026",
    "title": "RALPH LAUREN MIDTOWN ICE RINK",
    "pref": "13",
@@ -1961,32 +1883,6 @@
    "url": "https://www.tokyo-midtown.com/jp/event/8188/",
    "src": "https://www.tokyo-midtown.com/jp/event/8188/",
    "en": "RALPH LAUREN MIDTOWN ICE RINK (Tokyo Midtown)"
-  },
-  {
-   "id": "nakano-animangafes-2026",
-   "title": "中野×杉並×豊島アニメ・マンガフェス2026（中野区会場）",
-   "pref": "13",
-   "area": "中野区",
-   "venue": "なかのZERO西館",
-   "cat": "フェス・祭り",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "url": "https://www.nakano-kanko.com/event-info/event-3881/",
-   "src": "https://www.nakano-kanko.com/event/",
-   "en": "Nakano x Suginami x Toshima Anime & Manga Festival 2026 (Nakano ZERO)"
-  },
-  {
-   "id": "tako-komadasayo-20261205",
-   "title": "駒田早代 津軽三味線ワンマンライブ2026",
-   "pref": "12",
-   "area": "香取郡多古町",
-   "venue": "多古町コミュニティプラザ 文化ホール",
-   "cat": "ライブ",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "url": "https://www.town.tako.chiba.jp/docs/2026103000028/",
-   "src": "https://maruchiba.jp/event/detail_16142.html",
-   "en": "Sayo Komada Tsugaru Shamisen Live 2026"
   },
   {
    "id": "tif-20261205-human-rights-festa",
@@ -2078,84 +1974,6 @@
    "url": "https://www.yokohama-arena.co.jp/event/detail/%E7%B7%91%E9%BB%84%E8%89%B2%E7%A4%BE%E4%BC%9A-arena-tour-2026-%E3%81%82%E3%81%9F%E3%81%BE%E3%81%94",
    "src": "https://www.yokohama-arena.co.jp/event/",
    "en": "Ryokuoushoku Shakai ARENA TOUR 2026 \"Atamago\" (Yokohama Arena)"
-  },
-  {
-   "id": "zepp-156988",
-   "title": "ねぐせ。ワンマンツアー2026「君を強く抱きしめたいんだ！」",
-   "pref": "13",
-   "area": "大田区",
-   "venue": "Zepp Haneda(TOKYO)",
-   "cat": "ライブ",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "url": "https://www.zepp.co.jp/hall/haneda/schedule/single/?rid=156988",
-   "src": "https://www.zepp.co.jp/hall/haneda/schedule/single/?rid=156988",
-   "en": "Neguse. One-Man Tour 2026 (Zepp Haneda Tokyo)"
-  },
-  {
-   "id": "zepp-158971",
-   "title": "jo0ji one-man tour 2026「いかり」",
-   "pref": "23",
-   "area": "名古屋市中村区",
-   "venue": "Zepp Nagoya",
-   "cat": "ライブ",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "url": "https://www.zepp.co.jp/hall/nagoya/schedule/single/?rid=158971",
-   "src": "https://www.zepp.co.jp/hall/nagoya/schedule/single/?rid=158971",
-   "en": "jo0ji One-Man Tour 2026 \"Ikari\" (Zepp Nagoya)"
-  },
-  {
-   "id": "zepp-165142",
-   "title": "M-line Special 2026 Autumn 〜NOCTURNE FINALE〜",
-   "pref": "14",
-   "area": "横浜市西区",
-   "venue": "KT Zepp Yokohama",
-   "cat": "ライブ",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "url": "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=165142",
-   "src": "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=165142",
-   "en": "M-line Special 2026 Autumn ~NOCTURNE FINALE~ (KT Zepp Yokohama)"
-  },
-  {
-   "id": "zepp-divercity-20261205-idlms",
-   "title": "I Don't Like Mondays. FRIDAY MOOD JAPAN TOUR 2026",
-   "pref": "13",
-   "area": "江東区",
-   "venue": "Zepp DiverCity(TOKYO)",
-   "cat": "ライブ",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "url": "https://www.zepp.co.jp/hall/divercity/schedule/single/?rid=160314",
-   "src": "https://www.zepp.co.jp/hall/divercity/schedule/single/?rid=160314",
-   "en": "I Don't Like Mondays. FRIDAY MOOD JAPAN TOUR 2026 (Zepp DiverCity Tokyo)"
-  },
-  {
-   "id": "zepp-fukuoka-20261205-subaru",
-   "title": "渋谷すばる 30th Anniversary Asia Tour 2026",
-   "pref": "40",
-   "area": "福岡市中央区",
-   "venue": "Zepp Fukuoka",
-   "cat": "ライブ",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "url": "https://www.zepp.co.jp/hall/fukuoka/schedule/single/?rid=166064",
-   "src": "https://www.zepp.co.jp/hall/fukuoka/schedule/single/?rid=166064",
-   "en": "Subaru Shibutani 30th Anniversary Asia Tour 2026 (Zepp Fukuoka)"
-  },
-  {
-   "id": "zepp-osakabayside-20261205-shimasaka",
-   "title": "あほの坂田。、志麻 10th anniversary バースデーイベント",
-   "pref": "27",
-   "area": "大阪市此花区",
-   "venue": "Zepp Osaka Bayside",
-   "cat": "ライブ",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "url": "https://www.zepp.co.jp/hall/osakabayside/schedule/single/?rid=160660",
-   "src": "https://www.zepp.co.jp/hall/osakabayside/schedule/single/?rid=160660",
-   "en": "Aho no Sakata & Shima 10th Anniversary Birthday Event (Zepp Osaka Bayside)"
   },
   {
    "id": "chuo-20261206-tonyamatsuri",
