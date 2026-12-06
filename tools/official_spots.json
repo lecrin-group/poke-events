@@ -1216,5 +1216,115 @@
 "lon": 139.70358,
 "url": "https://mipig.cafe/locations/meguro/"
 }
+],
+"teamlab": [
+{
+"id": "of-teamlab-planets",
+"name": "チームラボプラネッツ TOKYO",
+"grp": "見る・学ぶ",
+"cat": "美術館・ギャラリー",
+"pref": "13",
+"area": "江東区",
+"lat": 35.64888,
+"lon": 139.79002,
+"url": "https://www.teamlab.art/jp/e/planets/",
+"en": "teamLab Planets TOKYO"
+},
+{
+"id": "of-teamlab-borderless",
+"name": "チームラボボーダレス（麻布台ヒルズ）",
+"grp": "見る・学ぶ",
+"cat": "美術館・ギャラリー",
+"pref": "13",
+"area": "港区",
+"lat": 35.66221,
+"lon": 139.74307,
+"url": "https://www.teamlab.art/jp/e/tokyo/",
+"en": "teamLab Borderless"
+},
+{
+"id": "of-teamlab-kyoto",
+"name": "チームラボ バイオヴォルテックス 京都",
+"grp": "見る・学ぶ",
+"cat": "美術館・ギャラリー",
+"pref": "26",
+"area": "京都市南区",
+"lat": 34.98357,
+"lon": 135.76533,
+"url": "https://www.teamlab.art/jp/e/kyoto/",
+"en": "teamLab Biovortex Kyoto"
+},
+{
+"id": "of-teamlab-botanical",
+"name": "チームラボ ボタニカルガーデン 大阪",
+"grp": "見る・学ぶ",
+"cat": "美術館・ギャラリー",
+"pref": "27",
+"area": "大阪市東住吉区",
+"lat": 34.60944,
+"lon": 135.52063,
+"url": "https://www.teamlab.art/jp/e/botanicalgarden/",
+"en": "teamLab Botanical Garden Osaka"
+},
+{
+"id": "of-teamlab-field",
+"name": "チームラボ：風と雨と太陽の草原",
+"grp": "見る・学ぶ",
+"cat": "美術館・ギャラリー",
+"pref": "27",
+"area": "東大阪市",
+"lat": 34.65884,
+"lon": 135.61006,
+"url": "https://www.teamlab.art/jp/e/field/",
+"en": "teamLab Field (Higashiosaka)"
+},
+{
+"id": "of-teamlab-forest",
+"name": "チームラボフォレスト 福岡",
+"grp": "見る・学ぶ",
+"cat": "美術館・ギャラリー",
+"pref": "40",
+"area": "福岡市中央区",
+"lat": 33.59434,
+"lon": 130.36241,
+"url": "https://www.teamlab.art/jp/e/forest/",
+"en": "teamLab Forest Fukuoka"
+},
+{
+"id": "of-teamlab-mifuneyama",
+"name": "チームラボ 廃墟と遺跡：淋汗茶の湯（御船山楽園）",
+"grp": "見る・学ぶ",
+"cat": "美術館・ギャラリー",
+"pref": "41",
+"area": "武雄市",
+"lat": 33.1861,
+"lon": 130.01775,
+"url": "https://www.teamlab.art/jp/e/mifuneyamarakuen-sauna/",
+"en": "teamLab Mifuneyama Rakuen"
+},
+{
+"id": "of-teamlab-matama",
+"name": "チームラボギャラリー真玉海岸",
+"grp": "見る・学ぶ",
+"cat": "美術館・ギャラリー",
+"pref": "44",
+"area": "豊後高田市",
+"lat": 33.62626,
+"lon": 131.49284,
+"url": "https://www.teamlab.art/jp/e/flowers_bungotakada/",
+"en": "teamLab Gallery Matama Beach"
+},
+{
+"id": "of-teamlab-okinawa",
+"name": "チームラボ 学ぶ！未来の遊園地 沖縄",
+"grp": "見る・学ぶ",
+"cat": "美術館・ギャラリー",
+"pref": "47",
+"area": "那覇市",
+"lat": 26.22319,
+"lon": 127.69727,
+"url": "https://www.teamlab.art/jp/e/futurepark-okinawa/",
+"en": "teamLab Future Park Okinawa"
+}
 ]
 }

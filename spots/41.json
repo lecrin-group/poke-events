@@ -386,6 +386,7 @@
 {"id":"w992250981","name":"武雄神社","grp":"神社・お寺","cat":"神社","pref":"41","area":"武雄市","lat":33.18837,"lon":130.02109,"en":"Takeo Shrine","wd":"Q24859553"},
 {"id":"w476235474","name":"佐賀県立宇宙科学館","grp":"見る・学ぶ","cat":"科学館","pref":"41","area":"武雄市","lat":33.1791,"lon":130.03537,"url":"https://www.yumeginga.jp/","hours":"09:15-17:15","wd":"Q11384745"},
 {"id":"w992250889","name":"武雄競輪場","grp":"スポーツ・体を動かす","cat":"競馬・競輪・競艇","pref":"41","area":"武雄市","lat":33.18334,"lon":130.0236,"en":"Takeo Bicycle Racetrack","wd":"Q11546636"},
+{"id":"of-teamlab-mifuneyama","name":"チームラボ 廃墟と遺跡：淋汗茶の湯（御船山楽園）","grp":"見る・学ぶ","cat":"美術館・ギャラリー","pref":"41","area":"武雄市","lat":33.1861,"lon":130.01775,"url":"https://www.teamlab.art/jp/e/mifuneyamarakuen-sauna/","en":"teamLab Mifuneyama Rakuen"},
 {"id":"w991959214","name":"陽光美術館","grp":"見る・学ぶ","cat":"美術館・ギャラリー","pref":"41","area":"武雄市","lat":33.18497,"lon":130.01431},
 {"id":"w991958955","name":"御船山楽園","grp":"展望・景色","cat":"観光名所","pref":"41","area":"武雄市","lat":33.18195,"lon":130.01804,"en":"Mifuneyama Rakuen","hours":"Mo-Su 08:00-17:00","wd":"Q30096249","url":"https://www.mifuneyamarakuen.jp/"},
 {"id":"w476875754","name":"道の駅 山内","grp":"カフェ・食べる","cat":"道の駅","pref":"41","area":"武雄市","lat":33.19168,"lon":129.95593,"hours":"08:30-18:00","wd":"Q11641281","url":"http://www.michinoeki-yamauchi.com/"},

@@ -101,7 +101,8 @@ R = [
     ("遊園地・テーマパーク", "キッズパーク・屋内遊び場", lambda t: t.get("leisure") == "indoor_play"),
     ("遊園地・テーマパーク", "トランポリンパーク", lambda t: t.get("leisure") == "trampoline_park"),
     # ---- 生きもの
-    ("生きもの", "サファリパーク", lambda t: t.get("tourism") == "zoo" and t.get("zoo") == "safari_park"),
+    # 2026-12-06 ナギサ「サファリパーク系も入ってない」：zoo=safari_park が付いていない所が多い（那須・群馬・東北・岩手・アフリカンサファリ・秋吉台）→ 名前でも拾う
+    ("生きもの", "サファリパーク", lambda t: t.get("tourism") == "zoo" and (t.get("zoo") == "safari_park" or has(r"サファリ|[Ss]afari", nm(t)))),
     ("生きもの", "ふれあい動物園", lambda t: t.get("tourism") == "zoo" and t.get("zoo") == "petting_zoo"),
     ("生きもの", "動物園", lambda t: t.get("tourism") == "zoo"),
     ("生きもの", "水族館", lambda t: t.get("tourism") == "aquarium"),

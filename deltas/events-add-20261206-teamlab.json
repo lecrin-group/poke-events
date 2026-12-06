@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "updated": "2026-12-06T21:00:00+09:00",
+ "add": [
+  {
+   "id": "tl26-hamarikyu",
+   "title": "チームラボ 浜離宮",
+   "pref": "13",
+   "area": "中央区",
+   "venue": "浜離宮恩賜庭園",
+   "cat": "公園・庭園",
+   "start": "2026-11-25",
+   "end": "2026-12-24",
+   "url": "https://www.teamlab.art/jp/e/hamarikyu/",
+   "src": "https://www.teamlab.art/jp/e/hamarikyu/",
+   "en": "teamLab Hamarikyu"
+  },
+  {
+   "id": "tl26-fukuoka-castle",
+   "title": "チームラボ 福岡城跡 光ノ祭",
+   "pref": "40",
+   "area": "福岡市中央区",
+   "venue": "舞鶴公園 福岡城跡",
+   "cat": "公園・庭園",
+   "start": "2026-10-30",
+   "end": "2027-01-11",
+   "url": "https://www.teamlab.art/jp/e/fukuoka-castle/",
+   "src": "https://www.teamlab.art/jp/e/fukuoka-castle/",
+   "en": "teamLab Fukuoka Castle Ruins Light Festival"
+  }
+ ]
+}

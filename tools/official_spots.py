@@ -5,6 +5,8 @@
 #   mocha  猫カフェ MOCHA https://catmocha.jp/shoplist/
 #   mipig  マイクロブタカフェ mipig cafe https://mipig.cafe/
 #   harry  ハリネズミカフェ HARRY https://harinezumi-cafe.com/store/
+#   teamlab チームラボの国内の常設展（https://www.teamlab.art/jp/e/ の「常設」）。2026-12-06 ナギサ「まさかのチームラボ入ってない」
+#           地図（OSM）は英語名だけで「チームラボ」で探せなかった → 日本語名で入れて、近くの地図側の teamLab は外す
 # しくみ
 # - 店舗ページの「住所」を国土地理院の住所検索で緯度経度にする（結果は tools/official_geocache.json にためる）
 # - 海外の店（住所が日本で見つからない）は入れない
@@ -89,8 +91,24 @@ def src_harry():
         out.append({"key": u.rstrip("/").split("/")[-1], "name": name_of(ti), "addr": find_addr(t), "url": u})
     return out
 
+# チームラボ：公式サイトの展示ページの「住所」をそのまま書いた（2026-12-06 に確認）。常設が増えたら足す・終わったら消す
+TEAMLAB = [
+    ("planets", "チームラボプラネッツ TOKYO", "teamLab Planets TOKYO", "東京都江東区豊洲6-1-16", "https://www.teamlab.art/jp/e/planets/"),
+    ("borderless", "チームラボボーダレス（麻布台ヒルズ）", "teamLab Borderless", "東京都港区虎ノ門5-9", "https://www.teamlab.art/jp/e/tokyo/"),
+    ("kyoto", "チームラボ バイオヴォルテックス 京都", "teamLab Biovortex Kyoto", "京都府京都市南区東九条東岩本町21-5", "https://www.teamlab.art/jp/e/kyoto/"),
+    ("botanical", "チームラボ ボタニカルガーデン 大阪", "teamLab Botanical Garden Osaka", "大阪府大阪市東住吉区長居公園1-23", "https://www.teamlab.art/jp/e/botanicalgarden/"),
+    ("field", "チームラボ：風と雨と太陽の草原", "teamLab Field (Higashiosaka)", "大阪府東大阪市若江東町1-1-15", "https://www.teamlab.art/jp/e/field/"),
+    ("forest", "チームラボフォレスト 福岡", "teamLab Forest Fukuoka", "福岡県福岡市中央区地行浜2-2-6", "https://www.teamlab.art/jp/e/forest/"),
+    ("mifuneyama", "チームラボ 廃墟と遺跡：淋汗茶の湯（御船山楽園）", "teamLab Mifuneyama Rakuen", "佐賀県武雄市武雄町大字武雄4100", "https://www.teamlab.art/jp/e/mifuneyamarakuen-sauna/"),
+    ("matama", "チームラボギャラリー真玉海岸", "teamLab Gallery Matama Beach", "大分県豊後高田市臼野4467-3", "https://www.teamlab.art/jp/e/flowers_bungotakada/"),
+    ("okinawa", "チームラボ 学ぶ！未来の遊園地 沖縄", "teamLab Future Park Okinawa", "沖縄県那覇市おもろまち4-1", "https://www.teamlab.art/jp/e/futurepark-okinawa/"),
+]
+def src_teamlab():
+    return [{"key": k, "name": n, "en": en, "addr": a, "url": u} for k, n, en, a, u in TEAMLAB]
+
 SOURCES = [("moff", src_moff, "生きもの", "動物カフェ"), ("mocha", src_mocha, "生きもの", "動物カフェ"),
-           ("mipig", src_mipig, "生きもの", "動物カフェ"), ("harry", src_harry, "生きもの", "動物カフェ")]
+           ("mipig", src_mipig, "生きもの", "動物カフェ"), ("harry", src_harry, "生きもの", "動物カフェ"),
+           ("teamlab", src_teamlab, "見る・学ぶ", "美術館・ギャラリー")]
 
 # ---------- 住所 → 緯度経度 ----------
 GC_PATH = os.path.join(HERE, "official_geocache.json")
@@ -138,6 +156,8 @@ def main():
                 print(f"{sid}：住所が合わない（入れない）", r["addr"], "→", g["title"]); continue
             spots.append({"id": f"of-{sid}-{r['key']}", "name": r["name"], "grp": grp, "cat": cat, "pref": pref, "area": area,
                           "lat": g["lat"], "lon": g["lon"], "url": r["url"]})
+            if r.get("en"):
+                spots[-1]["en"] = r["en"]
         if len(spots) < len(store.get(sid, [])) * 0.5:
             print(f"{sid}：{len(spots)} 件しか取れない（前回 {len(store[sid])} 件）→ 前回のまま"); continue
         store[sid] = spots
@@ -164,7 +184,8 @@ def main():
         for s in d["spots"]:
             if s["id"].startswith("of-"):
                 continue
-            if any(o["cat"] == s["cat"] and dist(o, s) < 150 for o in mine):
+            # 同じ店（150m 以内の同じジャンル）。チームラボは地図側のジャンルがばらばらなので、名前に teamLab があれば 600m 以内で外す
+            if any((o["cat"] == s["cat"] and dist(o, s) < 150) or (o["id"].startswith("of-teamlab-") and re.search(r"team ?lab|チームラボ", s["name"] + " " + s.get("en", ""), re.I) and dist(o, s) < 600) for o in mine):
                 removed += 1; continue
             keep.append(s)
         lst = sorted(keep + mine, key=lambda s: (s.get("area", ""), s["cat"], s["name"]))

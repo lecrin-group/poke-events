@@ -885,7 +885,7 @@
 {"id":"n5293768185","name":"T・ジョイ京都","grp":"観る・聴く","cat":"映画館","pref":"26","area":"京都市南区","lat":34.98227,"lon":135.75493,"en":"T-joy Kyoto"},
 {"id":"w379086092","name":"六孫王神社","grp":"神社・お寺","cat":"神社","pref":"26","area":"京都市南区","lat":34.98458,"lon":135.74523,"en":"Rokusonnō Shrine","hours":"24/7","wd":"Q11392320"},
 {"id":"n7385165200","name":"綾戸國中神社","grp":"神社・お寺","cat":"神社","pref":"26","area":"京都市南区","lat":34.96389,"lon":135.71599,"wd":"Q11607305"},
-{"id":"n13360558540","name":"teamLab BioVortex","grp":"展望・景色","cat":"観光名所","pref":"26","area":"京都市南区","lat":34.98375,"lon":135.76542,"url":"https://www.teamlab.art/e/kyoto/","hours":"Mo-Su 09:00-21:00"},
+{"id":"of-teamlab-kyoto","name":"チームラボ バイオヴォルテックス 京都","grp":"見る・学ぶ","cat":"美術館・ギャラリー","pref":"26","area":"京都市南区","lat":34.98357,"lon":135.76533,"url":"https://www.teamlab.art/jp/e/kyoto/","en":"teamLab Biovortex Kyoto"},
 {"id":"w189824919","name":"京都蒸溜所","grp":"カフェ・食べる","cat":"酒蔵・ワイナリー・ブルワリー","pref":"26","area":"京都市南区","lat":34.96183,"lon":135.73494,"en":"The Kyoto Distillery","url":"https://kyotodistillery.jp/"},
 {"id":"w922453517","name":"民芸 京みやげ　松里","grp":"買う・街歩き","cat":"お土産・物産館","pref":"26","area":"京都市右京区","lat":35.02205,"lon":135.66993},
 {"id":"n11283750093","name":"三寳寺","grp":"神社・お寺","cat":"お寺","pref":"26","area":"京都市右京区","lat":35.03523,"lon":135.7013,"wd":"Q30931103","url":"http://www.sanbouji-kyoto.or.jp/"},
