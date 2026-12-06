@@ -87,7 +87,6 @@
 {"id":"w909676593","name":"かまえインターパーク 海べの市","grp":"カフェ・食べる","cat":"サービスエリア","pref":"44","area":"佐伯市","lat":32.80569,"lon":131.89346},
 {"id":"w932432838","name":"さいき海の市場○","grp":"買う・街歩き","cat":"ショッピングセンター（中規模）","pref":"44","area":"佐伯市","lat":32.97671,"lon":131.90407,"en":"Saiki Umi no Ichiba ○","url":"https://uminoichiba.jp","hours":"Mo-Sa 08:30-18:00","ha":0.1},
 {"id":"w983154592","name":"しまむら 佐伯店","grp":"買う・街歩き","cat":"ショッピングセンター（中規模）","pref":"44","area":"佐伯市","lat":32.95989,"lon":131.90593,"en":"Shimamura","url":"https://ttps://sslimg.shimamura.gr.jp/shop/map_detail_2142.html","hours":"10:00-19:00","ha":0.2},
-{"id":"w931664352","name":"ローソン 佐伯池船","grp":"買う・街歩き","cat":"ショッピングセンター（中規模）","pref":"44","area":"佐伯市","lat":32.95095,"lon":131.89377,"en":"Lawson","url":"https://www.e-map.ne.jp/p/lawson/dtl/085210/?&his=cb%2Csw","hours":"24/7","ha":0.0},
 {"id":"w1089822414","name":"直川まるごと市場","grp":"買う・街歩き","cat":"ショッピングセンター（中規模）","pref":"44","area":"佐伯市","lat":32.89768,"lon":131.78047,"hours":"09:00-17:00","ha":0.1},
 {"id":"w932432844","name":"鮮度壱番","grp":"買う・街歩き","cat":"ショッピングセンター（中規模）","pref":"44","area":"佐伯市","lat":32.9764,"lon":131.90394,"en":"Sendo Ichiban","url":"https://uminoichiba.jp/ichiban/","hours":"Mo-Sa 09:30-18:00","ha":0.0},
 {"id":"w962145589","name":"アトレ","grp":"買う・街歩き","cat":"ショッピングモール","pref":"44","area":"佐伯市","lat":32.89877,"lon":131.78108},
@@ -177,7 +176,6 @@
 {"id":"w1409756585","name":"Apollo Station Self Beppu","grp":"買う・街歩き","cat":"ショッピングセンター（中規模）","pref":"44","area":"別府市","lat":33.27228,"lon":131.50771,"url":"https://www.idex.co.jp/ss/search/detail.php?id=225","hours":"24/7","ha":0.2},
 {"id":"w1393662206","name":"ENEOS 東別府","grp":"買う・街歩き","cat":"ショッピングセンター（中規模）","pref":"44","area":"別府市","lat":33.27209,"lon":131.50849,"en":"ENEOS Higashibeppu","url":"https://eneos-ss.com/search/ss/pc/detail.php?SCODE=020529","hours":"Mo-Su 06:00-24:00","ha":0.2},
 {"id":"w364551973","name":"HIヒロセ別府店","grp":"買う・街歩き","cat":"ショッピングセンター（中規模）","pref":"44","area":"別府市","lat":33.29228,"lon":131.50174,"en":"Hirose Beppu","url":"https://www.hihirose.com/","hours":"Mo-Fr 09:00-21:00","ha":0.7},
-{"id":"w364597068","name":"Lawson","grp":"買う・街歩き","cat":"ショッピングセンター（中規模）","pref":"44","area":"別府市","lat":33.30084,"lon":131.47618,"url":"https://www.lawson.co.jp/","ha":0.1},
 {"id":"w1393229723","name":"apollostation シーサイド別府SS","grp":"買う・街歩き","cat":"ショッピングセンター（中規模）","pref":"44","area":"別府市","lat":33.27447,"lon":131.50753,"en":"Apollo Station Seaside Beppu","url":"https://www.pitinplus.com/ServiceSelect?shop_key=1489&cpid=990006","hours":"Mo-Su 06:30-24:00","ha":0.1},
 {"id":"w364565882","name":"オートバックス大分別府店","grp":"買う・街歩き","cat":"ショッピングセンター（中規模）","pref":"44","area":"別府市","lat":33.31255,"lon":131.48327,"en":"Autobacs Oitabeppu","url":"https://www.autobacs.com/","ha":0.3},
 {"id":"w1416205766","name":"コインランドリーグロリア南町店","grp":"買う・街歩き","cat":"ショッピングセンター（中規模）","pref":"44","area":"別府市","lat":33.27305,"lon":131.50364,"en":"Coin Laundry Gloria Minamimachi","url":"http://coinlaundrygloria.com/shop.html","ha":0.1},
@@ -832,7 +830,7 @@
 {"id":"n8863378669","name":"屋山","grp":"公園・自然","cat":"山","pref":"44","area":"豊後高田市","lat":33.56723,"lon":131.55317,"en":"Mt. Yayama","wd":"Q55521870"},
 {"id":"n2720076773","name":"猪群山","grp":"公園・自然","cat":"山","pref":"44","area":"豊後高田市","lat":33.60648,"lon":131.51666,"wd":"Q11571932"},
 {"id":"n6094203855","name":"田笛神社","grp":"神社・お寺","cat":"神社","pref":"44","area":"豊後高田市","lat":33.54834,"lon":131.42909},
-{"id":"of-teamlab-matama","name":"チームラボギャラリー真玉海岸","grp":"見る・学ぶ","cat":"美術館・ギャラリー","pref":"44","area":"豊後高田市","lat":33.62626,"lon":131.49284,"url":"https://www.teamlab.art/jp/e/flowers_bungotakada/","en":"teamLab Gallery Matama Beach"},
+{"id":"of-teamlab-matama","name":"チームラボギャラリー真玉海岸","grp":"見る・学ぶ","cat":"美術館・ギャラリー","pref":"44","area":"豊後高田市","lat":33.62626,"lon":131.49284,"url":"https://www.teamlab.art/jp/e/flowers_bungotakada/","en":"teamLab Gallery Matama Beach","aka":"チームラボ teamLab"},
 {"id":"n6784724144","name":"熊野摩崖仏","grp":"展望・景色","cat":"観光名所","pref":"44","area":"豊後高田市","lat":33.47832,"lon":131.52605,"en":"Kumano Magaibutsu","wd":"Q3200358"},
 {"id":"n6773442547","name":"真玉海岸","grp":"展望・景色","cat":"観光名所","pref":"44","area":"豊後高田市","lat":33.62114,"lon":131.47173,"wd":"Q11583313"}
 ]}

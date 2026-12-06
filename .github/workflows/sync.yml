@@ -7,7 +7,7 @@ on:
   push:
     # 毎日のタスクが deltas/ に差分を置いたら、すぐ取り込む
     branches: [main]
-    paths: ["deltas/**", "tools/flea.py", "tools/official_spots.py"]
+    paths: ["deltas/**", "tools/flea.py", "tools/official_spots.py", "tools/aliases.json", "tools/build_search.py"]
 permissions:
   contents: write
 jobs:

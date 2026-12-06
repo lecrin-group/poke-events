@@ -1228,7 +1228,8 @@
 "lat": 35.64888,
 "lon": 139.79002,
 "url": "https://www.teamlab.art/jp/e/planets/",
-"en": "teamLab Planets TOKYO"
+"en": "teamLab Planets TOKYO",
+"aka": "チームラボ teamLab"
 },
 {
 "id": "of-teamlab-borderless",
@@ -1240,7 +1241,8 @@
 "lat": 35.66221,
 "lon": 139.74307,
 "url": "https://www.teamlab.art/jp/e/tokyo/",
-"en": "teamLab Borderless"
+"en": "teamLab Borderless",
+"aka": "チームラボ teamLab"
 },
 {
 "id": "of-teamlab-kyoto",
@@ -1252,7 +1254,8 @@
 "lat": 34.98357,
 "lon": 135.76533,
 "url": "https://www.teamlab.art/jp/e/kyoto/",
-"en": "teamLab Biovortex Kyoto"
+"en": "teamLab Biovortex Kyoto",
+"aka": "チームラボ teamLab"
 },
 {
 "id": "of-teamlab-botanical",
@@ -1264,7 +1267,8 @@
 "lat": 34.60944,
 "lon": 135.52063,
 "url": "https://www.teamlab.art/jp/e/botanicalgarden/",
-"en": "teamLab Botanical Garden Osaka"
+"en": "teamLab Botanical Garden Osaka",
+"aka": "チームラボ teamLab"
 },
 {
 "id": "of-teamlab-field",
@@ -1276,7 +1280,8 @@
 "lat": 34.65884,
 "lon": 135.61006,
 "url": "https://www.teamlab.art/jp/e/field/",
-"en": "teamLab Field (Higashiosaka)"
+"en": "teamLab Field (Higashiosaka)",
+"aka": "チームラボ teamLab"
 },
 {
 "id": "of-teamlab-forest",
@@ -1288,7 +1293,8 @@
 "lat": 33.59434,
 "lon": 130.36241,
 "url": "https://www.teamlab.art/jp/e/forest/",
-"en": "teamLab Forest Fukuoka"
+"en": "teamLab Forest Fukuoka",
+"aka": "チームラボ teamLab"
 },
 {
 "id": "of-teamlab-mifuneyama",
@@ -1300,7 +1306,8 @@
 "lat": 33.1861,
 "lon": 130.01775,
 "url": "https://www.teamlab.art/jp/e/mifuneyamarakuen-sauna/",
-"en": "teamLab Mifuneyama Rakuen"
+"en": "teamLab Mifuneyama Rakuen",
+"aka": "チームラボ teamLab"
 },
 {
 "id": "of-teamlab-matama",
@@ -1312,7 +1319,8 @@
 "lat": 33.62626,
 "lon": 131.49284,
 "url": "https://www.teamlab.art/jp/e/flowers_bungotakada/",
-"en": "teamLab Gallery Matama Beach"
+"en": "teamLab Gallery Matama Beach",
+"aka": "チームラボ teamLab"
 },
 {
 "id": "of-teamlab-okinawa",
@@ -1324,7 +1332,337 @@
 "lat": 26.22319,
 "lon": 127.69727,
 "url": "https://www.teamlab.art/jp/e/futurepark-okinawa/",
-"en": "teamLab Future Park Okinawa"
+"en": "teamLab Future Park Okinawa",
+"aka": "チームラボ teamLab"
+}
+],
+"boatrace": [
+{
+"id": "of-boatrace-01",
+"name": "桐生ボートレース場",
+"grp": "スポーツ・体を動かす",
+"cat": "競馬・競輪・競艇",
+"pref": "10",
+"area": "みどり市",
+"lat": 36.39693,
+"lon": 139.30315,
+"url": "https://www.kiryu-kyotei.com/",
+"en": "Boat Race 桐生",
+"aka": "ボートレース桐生 競艇 桐生競艇 BOAT RACE"
+},
+{
+"id": "of-boatrace-02",
+"name": "戸田ボートレース場",
+"grp": "スポーツ・体を動かす",
+"cat": "競馬・競輪・競艇",
+"pref": "11",
+"area": "戸田市",
+"lat": 35.80259,
+"lon": 139.65784,
+"url": "https://www.boatrace-toda.jp/",
+"en": "Boat Race 戸田",
+"aka": "ボートレース戸田 競艇 戸田競艇 BOAT RACE"
+},
+{
+"id": "of-boatrace-03",
+"name": "江戸川ボートレース場",
+"grp": "スポーツ・体を動かす",
+"cat": "競馬・競輪・競艇",
+"pref": "13",
+"area": "江戸川区",
+"lat": 35.69224,
+"lon": 139.86153,
+"url": "https://www.boatrace-edogawa.com/",
+"en": "Boat Race 江戸川",
+"aka": "ボートレース江戸川 競艇 江戸川競艇 BOAT RACE"
+},
+{
+"id": "of-boatrace-04",
+"name": "平和島ボートレース場",
+"grp": "スポーツ・体を動かす",
+"cat": "競馬・競輪・競艇",
+"pref": "13",
+"area": "大田区",
+"lat": 35.5844,
+"lon": 139.74075,
+"url": "https://www.heiwajima.gr.jp/",
+"en": "Boat Race 平和島",
+"aka": "ボートレース平和島 競艇 平和島競艇 BOAT RACE"
+},
+{
+"id": "of-boatrace-05",
+"name": "多摩川ボートレース場",
+"grp": "スポーツ・体を動かす",
+"cat": "競馬・競輪・競艇",
+"pref": "13",
+"area": "府中市",
+"lat": 35.6585,
+"lon": 139.49902,
+"url": "https://www.boatrace-tamagawa.com/",
+"en": "Boat Race 多摩川",
+"aka": "ボートレース多摩川 競艇 多摩川競艇 BOAT RACE"
+},
+{
+"id": "of-boatrace-06",
+"name": "浜名湖ボートレース場",
+"grp": "スポーツ・体を動かす",
+"cat": "競馬・競輪・競艇",
+"pref": "22",
+"area": "湖西市",
+"lat": 34.69858,
+"lon": 137.56667,
+"url": "https://www.boatrace-hamanako.jp/",
+"en": "Boat Race 浜名湖",
+"aka": "ボートレース浜名湖 競艇 浜名湖競艇 BOAT RACE"
+},
+{
+"id": "of-boatrace-07",
+"name": "蒲郡ボートレース場",
+"grp": "スポーツ・体を動かす",
+"cat": "競馬・競輪・競艇",
+"pref": "23",
+"area": "蒲郡市竹谷町",
+"lat": 34.82291,
+"lon": 137.20853,
+"url": "https://www.gamagori-kyotei.com/",
+"en": "Boat Race 蒲郡",
+"aka": "ボートレース蒲郡 競艇 蒲郡競艇 BOAT RACE"
+},
+{
+"id": "of-boatrace-08",
+"name": "常滑ボートレース場",
+"grp": "スポーツ・体を動かす",
+"cat": "競馬・競輪・競艇",
+"pref": "23",
+"area": "常滑市",
+"lat": 34.88528,
+"lon": 136.83333,
+"url": "https://www.boatrace-tokoname.jp/",
+"en": "Boat Race 常滑",
+"aka": "ボートレース常滑 競艇 常滑競艇 BOAT RACE"
+},
+{
+"id": "of-boatrace-09",
+"name": "津ボートレース場",
+"grp": "スポーツ・体を動かす",
+"cat": "競馬・競輪・競艇",
+"pref": "24",
+"area": "津市",
+"lat": 34.68235,
+"lon": 136.52234,
+"url": "https://www.boatrace-tsu.com/",
+"en": "Boat Race 津",
+"aka": "ボートレース津 競艇 津競艇 BOAT RACE"
+},
+{
+"id": "of-boatrace-10",
+"name": "三国ボートレース場",
+"grp": "スポーツ・体を動かす",
+"cat": "競馬・競輪・競艇",
+"pref": "18",
+"area": "坂井市",
+"lat": 36.23407,
+"lon": 136.18597,
+"url": "https://www.boatrace-mikuni.jp/",
+"en": "Boat Race 三国",
+"aka": "ボートレース三国 競艇 三国競艇 BOAT RACE"
+},
+{
+"id": "of-boatrace-11",
+"name": "びわこボートレース場",
+"grp": "スポーツ・体を動かす",
+"cat": "競馬・競輪・競艇",
+"pref": "25",
+"area": "大津市",
+"lat": 35.01847,
+"lon": 135.86128,
+"url": "https://www.boatrace-biwako.jp/",
+"en": "Boat Race びわこ",
+"aka": "ボートレースびわこ 競艇 びわこ競艇 BOAT RACE"
+},
+{
+"id": "of-boatrace-12",
+"name": "住之江ボートレース場",
+"grp": "スポーツ・体を動かす",
+"cat": "競馬・競輪・競艇",
+"pref": "27",
+"area": "大阪市住之江区",
+"lat": 34.60944,
+"lon": 135.47087,
+"url": "https://www.boatrace-suminoe.jp/",
+"en": "Boat Race 住之江",
+"aka": "ボートレース住之江 競艇 住之江競艇 BOAT RACE"
+},
+{
+"id": "of-boatrace-13",
+"name": "尼崎ボートレース場",
+"grp": "スポーツ・体を動かす",
+"cat": "競馬・競輪・競艇",
+"pref": "28",
+"area": "尼崎市",
+"lat": 34.71932,
+"lon": 135.39401,
+"url": "https://www.boatrace-amagasaki.jp/",
+"en": "Boat Race 尼崎",
+"aka": "ボートレース尼崎 競艇 尼崎競艇 BOAT RACE"
+},
+{
+"id": "of-boatrace-14",
+"name": "鳴門ボートレース場",
+"grp": "スポーツ・体を動かす",
+"cat": "競馬・競輪・競艇",
+"pref": "36",
+"area": "鳴門市",
+"lat": 34.18721,
+"lon": 134.61203,
+"url": "https://www.n14.jp/",
+"en": "Boat Race 鳴門",
+"aka": "ボートレース鳴門 競艇 鳴門競艇 BOAT RACE"
+},
+{
+"id": "of-boatrace-15",
+"name": "丸亀ボートレース場",
+"grp": "スポーツ・体を動かす",
+"cat": "競馬・競輪・競艇",
+"pref": "37",
+"area": "丸亀市",
+"lat": 34.30192,
+"lon": 133.79797,
+"url": "https://www.marugameboat.jp/",
+"en": "Boat Race 丸亀",
+"aka": "ボートレース丸亀 競艇 丸亀競艇 BOAT RACE"
+},
+{
+"id": "of-boatrace-16",
+"name": "児島ボートレース場",
+"grp": "スポーツ・体を動かす",
+"cat": "競馬・競輪・競艇",
+"pref": "33",
+"area": "倉敷市",
+"lat": 34.45245,
+"lon": 133.8092,
+"url": "https://www.kojimaboat.jp/",
+"en": "Boat Race 児島",
+"aka": "ボートレース児島 競艇 児島競艇 BOAT RACE"
+},
+{
+"id": "of-boatrace-17",
+"name": "宮島ボートレース場",
+"grp": "スポーツ・体を動かす",
+"cat": "競馬・競輪・競艇",
+"pref": "34",
+"area": "廿日市市",
+"lat": 34.31618,
+"lon": 132.30701,
+"url": "https://www.boatrace-miyajima.com",
+"en": "Boat Race 宮島",
+"aka": "ボートレース宮島 競艇 宮島競艇 BOAT RACE"
+},
+{
+"id": "of-boatrace-18",
+"name": "徳山ボートレース場",
+"grp": "スポーツ・体を動かす",
+"cat": "競馬・競輪・競艇",
+"pref": "35",
+"area": "周南市",
+"lat": 34.01174,
+"lon": 131.83478,
+"url": "https://www.boatrace-tokuyama.jp/",
+"en": "Boat Race 徳山",
+"aka": "ボートレース徳山 競艇 徳山競艇 BOAT RACE"
+},
+{
+"id": "of-boatrace-19",
+"name": "下関ボートレース場",
+"grp": "スポーツ・体を動かす",
+"cat": "競馬・競輪・競艇",
+"pref": "35",
+"area": "下関市",
+"lat": 34.01851,
+"lon": 131.00262,
+"url": "https://www.boatrace-shimonoseki.jp/",
+"en": "Boat Race 下関",
+"aka": "ボートレース下関 競艇 下関競艇 BOAT RACE"
+},
+{
+"id": "of-boatrace-20",
+"name": "若松ボートレース場",
+"grp": "スポーツ・体を動かす",
+"cat": "競馬・競輪・競艇",
+"pref": "40",
+"area": "北九州市若松区",
+"lat": 33.88753,
+"lon": 130.76453,
+"url": "https://www.wmb.jp/",
+"en": "Boat Race 若松",
+"aka": "ボートレース若松 競艇 若松競艇 BOAT RACE"
+},
+{
+"id": "of-boatrace-21",
+"name": "芦屋ボートレース場",
+"grp": "スポーツ・体を動かす",
+"cat": "競馬・競輪・競艇",
+"pref": "40",
+"area": "芦屋町",
+"lat": 33.8842,
+"lon": 130.6519,
+"url": "https://www.boatrace-ashiya.com/",
+"en": "Boat Race 芦屋",
+"aka": "ボートレース芦屋 競艇 芦屋競艇 BOAT RACE"
+},
+{
+"id": "of-boatrace-22",
+"name": "福岡ボートレース場",
+"grp": "スポーツ・体を動かす",
+"cat": "競馬・競輪・競艇",
+"pref": "40",
+"area": "福岡市中央区",
+"lat": 33.59719,
+"lon": 130.39632,
+"url": "https://www.boatrace-fukuoka.com/",
+"en": "Boat Race 福岡",
+"aka": "ボートレース福岡 競艇 福岡競艇 BOAT RACE"
+},
+{
+"id": "of-boatrace-23",
+"name": "唐津ボートレース場",
+"grp": "スポーツ・体を動かす",
+"cat": "競馬・競輪・競艇",
+"pref": "41",
+"area": "唐津市",
+"lat": 33.42468,
+"lon": 129.99696,
+"url": "https://www.boatrace-karatsu.jp/",
+"en": "Boat Race 唐津",
+"aka": "ボートレース唐津 競艇 唐津競艇 BOAT RACE"
+},
+{
+"id": "of-boatrace-24",
+"name": "大村ボートレース場",
+"grp": "スポーツ・体を動かす",
+"cat": "競馬・競輪・競艇",
+"pref": "42",
+"area": "大村",
+"lat": 32.89963,
+"lon": 129.95502,
+"url": "https://omurakyotei.jp/",
+"en": "Boat Race 大村",
+"aka": "ボートレース大村 競艇 大村競艇 BOAT RACE"
+}
+],
+"major": [
+{
+"id": "of-major-hawaiians",
+"name": "スパリゾートハワイアンズ",
+"grp": "遊園地・テーマパーク",
+"cat": "ウォーターパーク",
+"pref": "07",
+"area": "いわき市",
+"lat": 36.99587,
+"lon": 140.81586,
+"url": "https://www.hawaiians.co.jp/",
+"en": "Spa Resort Hawaiians",
+"aka": "ハワイアンズ 温泉 プール"
 }
 ]
 }

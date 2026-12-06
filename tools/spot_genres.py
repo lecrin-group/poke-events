@@ -245,10 +245,15 @@ def also(t, cat):
             out += [c for c in cs if c != cat and c not in out]
     return out
 
+CVS = r"ローソン|セブン-?イレブン|セブンイレブン|ファミリーマート|ファミマ|ミニストップ|デイリーヤマザキ|ヤマザキショップ|ポプラ(?!並木)|セイコーマート|NewDays|ニューデイズ|サークルK|サンクス|LAWSON|Lawson|FamilyMart|7-Eleven|7-ELEVEN|MINISTOP"
+
 def classify(t):
     if not t.get("name"):
         return None
     if t.get("disused") or t.get("abandoned") or t.get("access") == "private":
+        return None
+    # 2026-12-06 コンビニ（ローソン・セブン など 約590件）が「ショッピングセンター」や「映画館」に入っていた → どのジャンルにも入れない
+    if t.get("shop") == "convenience" or has(CVS, nm(t)):
         return None
     for g, c, f in R:
         try:

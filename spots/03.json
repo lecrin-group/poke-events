@@ -144,7 +144,6 @@
 {"id":"w443125293","name":"田山PA (下り)","grp":"カフェ・食べる","cat":"サービスエリア","pref":"03","area":"八幡平市","lat":40.13658,"lon":140.96148,"en":"Tayama PA (outbound)"},
 {"id":"w440388070","name":"畑PA (上り)","grp":"カフェ・食べる","cat":"サービスエリア","pref":"03","area":"八幡平市","lat":40.05754,"lon":141.019,"en":"Hatake PA (inbound)"},
 {"id":"w440388071","name":"畑PA (下り)","grp":"カフェ・食べる","cat":"サービスエリア","pref":"03","area":"八幡平市","lat":40.05851,"lon":141.01828,"en":"Hatake PA (outbound)"},
-{"id":"w261307123","name":"ローソン 安比高原店","grp":"買う・街歩き","cat":"ショッピングセンター（中規模）","pref":"03","area":"八幡平市","lat":40.01492,"lon":140.99091,"en":"Lawson","url":"https://www.lawson.co.jp/","ha":0.0},
 {"id":"w960915602","name":"八幡平リゾート","grp":"スポーツ・体を動かす","cat":"スキー場","pref":"03","area":"八幡平市","lat":39.89708,"lon":140.94438,"en":"Hachimantai Resort Shimokura Ski area","url":"https://www.hachimantai.co.jp"},
 {"id":"w1201572807","name":"八幡平リゾート パノラマスキー場","grp":"スポーツ・体を動かす","cat":"スキー場","pref":"03","area":"八幡平市","lat":39.88387,"lon":140.97774,"en":"Hachimantai Resort Panorama Ski Are","url":"https://www.hachimantai.co.jp/winter/"},
 {"id":"w1128421476","name":"八幡平市田山スキー場","grp":"スポーツ・体を動かす","cat":"スキー場","pref":"03","area":"八幡平市","lat":40.13103,"lon":140.9497,"en":"Tayama Ski Area (Hachimantai City)","url":"https://www.city.hachimantai.lg.jp/soshiki/shisho-a/2021.html"},

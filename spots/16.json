@@ -125,7 +125,6 @@
 {"id":"w444014265","name":"流杉PA (上り)","grp":"カフェ・食べる","cat":"サービスエリア","pref":"16","area":"富山市","lat":36.66404,"lon":137.26879,"en":"Nagaresugi PA"},
 {"id":"w444014585","name":"流杉PA (下り)","grp":"カフェ・食べる","cat":"サービスエリア","pref":"16","area":"富山市","lat":36.66465,"lon":137.26867,"en":"Nagaresugi PA"},
 {"id":"w201377297","name":"コジマ×ビックカメラ NEW 富山店","grp":"買う・街歩き","cat":"ショッピングセンター（中規模）","pref":"16","area":"富山市","lat":36.67554,"lon":137.24807,"en":"Kojima × Bic Camera","ha":0.3},
-{"id":"w366243575","name":"ローソン 富山大学前","grp":"買う・街歩き","cat":"ショッピングセンター（中規模）","pref":"16","area":"富山市","lat":36.70057,"lon":137.18939,"en":"Lawson","url":"https://www.e-map.ne.jp/p/lawson/dtl/207221/","ha":0.0},
 {"id":"w198882471","name":"大和 富山店","grp":"買う・街歩き","cat":"ショッピングセンター（中規模）","pref":"16","area":"富山市","lat":36.6894,"lon":137.21309,"en":"Daiwa","url":"https://www.daiwa-dp.co.jp/toyama/","hours":"10:00-19:00","ha":0.7},
 {"id":"w74271206","name":"（株）村尾地研","grp":"買う・街歩き","cat":"ショッピングセンター（中規模）","pref":"16","area":"富山市","lat":36.65922,"lon":137.19478,"en":"Murao Chiken Co., Ltd","url":"https://www.muraochiken.co.jp/","ha":0.2},
 {"id":"n13758881357","name":"とやマルシェ","grp":"買う・街歩き","cat":"ショッピングモール","pref":"16","area":"富山市","lat":36.70117,"lon":137.21435,"wd":"Q106690015","url":"https://www.toyamarche.jp/"},

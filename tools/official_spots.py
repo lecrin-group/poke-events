@@ -104,11 +104,49 @@ TEAMLAB = [
     ("okinawa", "チームラボ 学ぶ！未来の遊園地 沖縄", "teamLab Future Park Okinawa", "沖縄県那覇市おもろまち4-1", "https://www.teamlab.art/jp/e/futurepark-okinawa/"),
 ]
 def src_teamlab():
-    return [{"key": k, "name": n, "en": en, "addr": a, "url": u} for k, n, en, a, u in TEAMLAB]
+    return [{"key": k, "name": n, "en": en, "addr": a, "url": u, "aka": "チームラボ teamLab"} for k, n, en, a, u in TEAMLAB]
+
+# ボートレース場（全国24場）：BOAT RACE オフィシャル https://www.boatrace.jp/owpc/pc/site/place/stadium/ の各場の「所在地」と「WEBサイト」
+# 2026-12-06 ナギサ「戸田ボートレースも入ってない」（地図側は 6 場だけ・「川遊び」「展望」に入っていた）
+def src_boatrace():
+    out = []
+    for i in range(1, 25):
+        u = f"https://www.boatrace.jp/owpc/pc/site/place/stadium/br{i:02d}/"
+        h, t, _ = page(u)
+        if not h:
+            continue
+        nm_ = re.search(r"([^\s]{1,6}ボートレース場)", t)
+        ad = re.search(r"所在地\s*〒?\s*[\d‐-]+\s*([^\s]+)", t)
+        web = re.search(r"WEBサイト\s*(https?://[^\s]+)", t)
+        if not (nm_ and ad):
+            print("boatrace：読めなかった", u); continue
+        place = nm_.group(1).replace("ボートレース場", "")
+        site = web.group(1) if web else u
+        if site.startswith("http://"):
+            site = "https://" + site[7:]
+        out.append({"key": f"{i:02d}", "name": nm_.group(1), "en": f"Boat Race {place}", "addr": ad.group(1), "url": site,
+                    "aka": f"ボートレース{place} 競艇 {place}競艇 BOAT RACE"})
+    return out
+
+# 有名なのに地図側に無い・名前が違う所（公式サイトの住所）。2026-12-06 ナギサ「ハワイアンズも入ってない」
+MAJOR = [
+    ("hawaiians", "スパリゾートハワイアンズ", "Spa Resort Hawaiians", "福島県いわき市常磐藤原町蕨平50", "https://www.hawaiians.co.jp/", "遊園地・テーマパーク", "ウォーターパーク", "ハワイアンズ 温泉 プール"),
+]
+def src_major():
+    return [{"key": k, "name": n, "en": en, "addr": a, "url": u, "grp": g, "cat": c, "aka": aka} for k, n, en, a, u, g, c, aka in MAJOR]
 
 SOURCES = [("moff", src_moff, "生きもの", "動物カフェ"), ("mocha", src_mocha, "生きもの", "動物カフェ"),
            ("mipig", src_mipig, "生きもの", "動物カフェ"), ("harry", src_harry, "生きもの", "動物カフェ"),
-           ("teamlab", src_teamlab, "見る・学ぶ", "美術館・ギャラリー")]
+           ("teamlab", src_teamlab, "見る・学ぶ", "美術館・ギャラリー"),
+           ("boatrace", src_boatrace, "スポーツ・体を動かす", "競馬・競輪・競艇"),
+           ("major", src_major, "", "")]
+# 近くの地図側（OSM）の同じ所を外すときの名前（ジャンルが違っていても外す）
+DEDUPE = {"teamlab": (r"team ?lab|チームラボ", 600), "boatrace": (r"ボートレース|競艇|BOAT ?RACE|Boat ?Race|ボート ?レース", 900),
+          "major": (r"ハワイアンズ$|^スパリゾートハワイアンズ$|Spa Resort Hawaiians", 500)}
+
+# 別名（呼び名・カタカナ・略称）。地図側の名前がぴったり同じスポットに aka として付ける → 検索で当たる
+# 2026-12-06 ナギサ「宮下パークも英語で検索しないと出ない」「アメ横もない」
+ALIAS_P = os.path.join(HERE, "aliases.json")
 
 # ---------- 住所 → 緯度経度 ----------
 GC_PATH = os.path.join(HERE, "official_geocache.json")
@@ -134,6 +172,13 @@ def geocode(a):
 def dist(a, b):
     return math.hypot((a["lat"] - b["lat"]) * 111000, (a["lon"] - b["lon"]) * 91000)
 
+def dup_named(o, s):
+    sid = o["id"].split("-")[1]
+    if sid not in DEDUPE:
+        return False
+    rx, m = DEDUPE[sid]
+    return bool(re.search(rx, s["name"] + " " + s.get("en", ""), re.I)) and dist(o, s) < m
+
 def main():
     store_p = os.path.join(HERE, "official_spots.json")
     store = json.load(open(store_p, encoding="utf-8")) if os.path.exists(store_p) else {}
@@ -154,10 +199,12 @@ def main():
             city = re.sub(r"^.+?[郡市](?=.+[区町村]$)", "", area) if area else ""
             if not pref or not (g["title"][:3] in r["addr"] or (city and city in r["addr"])):
                 print(f"{sid}：住所が合わない（入れない）", r["addr"], "→", g["title"]); continue
-            spots.append({"id": f"of-{sid}-{r['key']}", "name": r["name"], "grp": grp, "cat": cat, "pref": pref, "area": area,
+            spots.append({"id": f"of-{sid}-{r['key']}", "name": r["name"], "grp": r.get("grp") or grp, "cat": r.get("cat") or cat, "pref": pref, "area": area,
                           "lat": g["lat"], "lon": g["lon"], "url": r["url"]})
             if r.get("en"):
                 spots[-1]["en"] = r["en"]
+            if r.get("aka"):
+                spots[-1]["aka"] = r["aka"]
         if len(spots) < len(store.get(sid, [])) * 0.5:
             print(f"{sid}：{len(spots)} 件しか取れない（前回 {len(store[sid])} 件）→ 前回のまま"); continue
         store[sid] = spots
@@ -167,6 +214,8 @@ def main():
 
     # spots/<県>.json に入れる
     allo = [s for v in store.values() for s in v]
+    global ALIAS
+    ALIAS = {k: v for k, v in json.load(open(ALIAS_P, encoding="utf-8")).items() if not k.startswith("_")} if os.path.exists(ALIAS_P) else {}
     by = {}
     for s in allo:
         by.setdefault(s["pref"], []).append(s)
@@ -185,9 +234,15 @@ def main():
             if s["id"].startswith("of-"):
                 continue
             # 同じ店（150m 以内の同じジャンル）。チームラボは地図側のジャンルがばらばらなので、名前に teamLab があれば 600m 以内で外す
-            if any((o["cat"] == s["cat"] and dist(o, s) < 150) or (o["id"].startswith("of-teamlab-") and re.search(r"team ?lab|チームラボ", s["name"] + " " + s.get("en", ""), re.I) and dist(o, s) < 600) for o in mine):
+            if any((o["cat"] == s["cat"] and dist(o, s) < 150) or dup_named(o, s) for o in mine):
                 removed += 1; continue
             keep.append(s)
+        for s in keep:
+            a = ALIAS.get(s["name"])
+            if a:
+                s["aka"] = a
+            elif "aka" in s:
+                del s["aka"]
         lst = sorted(keep + mine, key=lambda s: (s.get("area", ""), s["cat"], s["name"]))
         if lst == d["spots"]:
             continue
