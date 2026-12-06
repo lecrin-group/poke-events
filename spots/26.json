@@ -541,6 +541,7 @@
 {"id":"n4857595069","name":"ギア専用劇場","grp":"観る・聴く","cat":"劇場・ホール","pref":"26","area":"京都市中京区","lat":35.00845,"lon":135.76654,"en":"GEAR Theater","url":"http://www.gear.ac/","wd":"Q11298062"},
 {"id":"w229625213","name":"先斗町歌舞練場","grp":"観る・聴く","cat":"劇場・ホール","pref":"26","area":"京都市中京区","lat":35.008,"lon":135.77123},
 {"id":"n4290946096","name":"Cat Cafe","grp":"生きもの","cat":"動物カフェ","pref":"26","area":"京都市中京区","lat":35.00653,"lon":135.76634},
+{"id":"of-mocha-kawaramachi","name":"猫カフェ MOCHA 京都河原町店","grp":"生きもの","cat":"動物カフェ","pref":"26","area":"京都市中京区","lat":35.01,"lon":135.75139,"url":"https://catmocha.jp/shop/kawaramachi/"},
 {"id":"n13982204321","name":"猫カフェMOCHA","grp":"生きもの","cat":"動物カフェ","pref":"26","area":"京都市中京区","lat":35.00797,"lon":135.76885,"en":"Cat Cafe Mocha Kyoto","url":"https://catmocha.jp/shop/kawaramachi/"},
 {"id":"n4782783521","name":"Kyoto Seishu Netsuke Art Museum","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"26","area":"京都市中京区","lat":35.00146,"lon":135.74462,"hours":"Mo-Su 10:00-17:00","wd":"Q118145425","url":"https://www.netsukekan.jp/"},
 {"id":"w579761964","name":"Kyoto Shibori Museum","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"26","area":"京都市中京区","lat":35.01017,"lon":135.75373,"wd":"Q132529270","url":"https://en.shibori.jp"},
