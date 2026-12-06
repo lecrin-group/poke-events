@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-06T19:30:00+09:00",
+ "updated": "2026-12-06T21:00:00+09:00",
  "events": [
   {
    "id": "expo70-20260314-beforeafter",
@@ -521,6 +521,19 @@
    "url": "https://www.imes.boj.or.jp/cm/exhibition/article.html?20261030",
    "src": "https://www.chuo-kanko.or.jp/blogs/event/202610191800",
    "en": "Kuniyoshi \"Fortune\" Collection - Currency Museum, Bank of Japan"
+  },
+  {
+   "id": "tl26-fukuoka-castle",
+   "title": "チームラボ 福岡城跡 光ノ祭",
+   "pref": "40",
+   "area": "福岡市中央区",
+   "venue": "舞鶴公園 福岡城跡",
+   "cat": "公園・庭園",
+   "start": "2026-10-30",
+   "end": "2027-01-11",
+   "url": "https://www.teamlab.art/jp/e/fukuoka-castle/",
+   "src": "https://www.teamlab.art/jp/e/fukuoka-castle/",
+   "en": "teamLab Fukuoka Castle Ruins Light Festival"
   },
   {
    "id": "hirokoji-express-illumi-2026",
@@ -1624,6 +1637,19 @@
    "url": "https://contents-abema.com/chiikawa-christmas-market/",
    "src": "ちいかわクリスマスマーケット公式（日時指定チケット制・11:00〜21:00）",
    "en": "Chiikawa Christmas Market (Toyosuna Park, Makuhari)"
+  },
+  {
+   "id": "tl26-hamarikyu",
+   "title": "チームラボ 浜離宮",
+   "pref": "13",
+   "area": "中央区",
+   "venue": "浜離宮恩賜庭園",
+   "cat": "公園・庭園",
+   "start": "2026-11-25",
+   "end": "2026-12-24",
+   "url": "https://www.teamlab.art/jp/e/hamarikyu/",
+   "src": "https://www.teamlab.art/jp/e/hamarikyu/",
+   "en": "teamLab Hamarikyu"
   },
   {
    "id": "midtown-christmas-2026",
