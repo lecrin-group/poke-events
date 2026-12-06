@@ -28,6 +28,8 @@ QUERIES = [
       'nwr[amenity=bar][name][!brand]' + NOTE + '(area.jp);nwr[amenity=bar][name~"ダーツ|ビリヤード|シーシャ|ポーカー|ジャズ|スポーツバー"](area.jp);'),
     Q('nwr[shop~"^(mall|department_store)$"][name](area.jp);nwr[shop~"^(confectionery|pastry)$"][name][!brand]' + NOTE + '(area.jp);'
       'nwr[shop~"^(anime|games|model)$"][name](area.jp);nwr[shop][name~"ヨドバシ|ビックカメラ|LABI|Yodobashi|YODOBASHI|Bic ?Camera|BIC ?CAMERA"](area.jp);nwr[shop=gift][name~"物産|土産|みやげ"](area.jp);'
+      'nwr[name~"アウトレット|OUTLET|Outlet"][~"^(shop|landuse|building)$"~"^(mall|department_store|retail|commercial|outlet)$"](area.jp);'
+      'nwr[shop][name~"IKEA|イケア|ロフト|LOFT|Loft|ハンズ|HANDS|Hands"](area.jp);'
       'nwr[craft~"^(winery|brewery|distillery|sake_brewery|pottery|glassblower)$"][name](area.jp);'),
     Q('nwr[sport~"^(darts|billiards|climbing|surfing|scuba_diving|canoe|karting|motor|free_flying|airsoft|paintball|table_tennis)$"][name](area.jp);'
       'nwr[leisure=sports_centre][name]' + NOTE + '(area.jp);nwr[leisure=golf_course][name](area.jp);nwr[landuse=winter_sports][name](area.jp);'
@@ -46,6 +48,12 @@ ANIMAL_CAFE = (r"(猫|ねこ|ネコ|にゃん|ニャン|キャット|\b[Cc]at ?|
 CHAIN_CAFE = (r"スターバックス|[Ss]tarbucks|ドトール|[Dd]outor|タリーズ|[Tt]ully|コメダ|星乃珈琲|上島珈琲|エクセルシオール|サンマルク|プロント|PRONTO|ルノアール|ベローチェ|"
     r"カフェ・?ド・?クリエ|^珈琲館|^珈琲館 |ブルーボトル|[Bb]lue [Bb]ottle|高倉町珈琲|むさしの森珈琲|倉式珈琲|椿屋|カフェ・?ベローチェ|ミスタードーナツ|コーヒーショップ ?ギャラン|"
     r"喫茶室ルノアール|シアトルズベスト|セガフレード|ニューヨーカーズ|ハートブレッド|ウエシマ|UCC|猿田彦珈琲|ストリーマー|コナズ珈琲|ホノルルコーヒー|ゴンチャ|貢茶|[Gg]ong ?[Cc]ha|ネットカフェ|まんが喫茶|漫画喫茶")
+
+OUTLET_MALL = (r"アウトレットパーク|プレミアム・?アウトレット|[Pp]remium [Oo]utlets|PREMIUM OUTLETS|アウトレット ?モール|[Oo]utlet [Mm]all|OUTLET MALL|[Oo]utlet [Pp]ark|OUTLET PARK|"
+    r"ジャズドリーム|リゾートアウトレット|レイクタウン ?(アウトレット|OUTLET)|ふかや花園プレミアム|酒々井プレミアム|マリノアシティ")
+ZAKKA = r"^(IKEA|イケア)|^(ロフト|LOFT|Loft)(\b|\s|$|[^a-zA-Z])|(ロフト|LOFT)$|^(東急)?ハンズ|^(Tokyu )?Hands|^HANDS"
+# ドン・キホーテ・無印良品は百貨店（shop=department_store）で登録されていることがあるが、ジャンル表で×・対象外なので百貨店から外す
+NOT_DEPT = r"ドン・?キホーテ|ドンキ|無印良品|MUJI|ロフト|LOFT|ディスクユニオン|ダイソー|DAISO|しまむら|ユニクロ|UNIQLO|ニトリ"
 
 def has(rx, s):
     return re.search(rx, s) is not None
@@ -77,6 +85,11 @@ R = [
     ("遊園地・テーマパーク", "謎解き・脱出ゲーム", lambda t: t.get("leisure") == "escape_game" or has(r"脱出ゲーム|謎解き", nm(t))),
     ("生きもの", "観光牧場", lambda t: has(r"牧場$|ファーム$", nm(t)) and (t.get("tourism") or t.get("website") or t.get("wikidata"))),
     ("見る・学ぶ", "工場見学", lambda t: has(r"工場見学|見学センター|ファクトリー", nm(t)) and (t.get("tourism") or t.get("website"))),
+    # 2026-12-07 ナギサ「三井アウトレットパークが1か所しかない。IKEA・ロフトもない」
+    # アウトレットは shop=mall 以外（百貨店・landuse=retail など）で登録されていることが多いので、名前で先に拾う（中のお店「○○ アウトレット」は入れない）
+    ("買う・街歩き", "アウトレット", lambda t: has(OUTLET_MALL, nm(t)) and (t.get("shop") in ("mall", "department_store", "outlet") or t.get("landuse") in ("retail", "commercial") or t.get("building") in ("retail", "commercial"))),
+    # 雑貨・インテリア（大型）：IKEA・ロフト・ハンズ
+    ("買う・街歩き", "雑貨・インテリア（大型）", lambda t: bool(t.get("shop")) and has(ZAKKA, nm(t)) and not has(r"ディスクユニオン|セカンドハンズ|ハンズオン", nm(t))),
     # 家電量販店（大型）：ターミナル駅の大型店だけ（ヨドバシ全店・ビックカメラ・ヤマダの LABI）。コジマ×ビックカメラ（郊外）・空港やアウトレットの小さい店は入れない
     ("買う・街歩き", "家電量販店（大型）", lambda t: bool(t.get("shop")) and has(r"ヨドバシ|ビックカメラ|LABI|Yodobashi|YODOBASHI|Bic ?Camera|BIC ?CAMERA", nm(t)) and not has(r"コジマ|空港|アウトレット|ビックカメラ.*(店内|内)$|ソフマップ", nm(t))),
     ("神社・お寺", "大仏・観音像", lambda t: has(r"大仏$|観音$|観音像", nm(t)) and not t.get("amenity")),
@@ -180,9 +193,9 @@ R = [
     ("観る・聴く", "イベントホール・展示場", lambda t: t.get("amenity") == "exhibition_centre"),
     # ---- 買う・街歩き
     ("買う・街歩き", "アウトレット", lambda t: t.get("shop") == "mall" and has(r"アウトレット|OUTLET|Outlet", nm(t))),
-    ("買う・街歩き", "ショッピングモール", lambda t: t.get("shop") == "mall"),
+    ("買う・街歩き", "ショッピングモール", lambda t: t.get("shop") == "mall" and not has(r"ドン・?キホーテ|ドンキ", nm(t))),
     ("買う・街歩き", "ショッピングセンター（中規模）", lambda t: t.get("landuse") == "retail" or t.get("building") == "retail"),
-    ("買う・街歩き", "百貨店", lambda t: t.get("shop") == "department_store"),
+    ("買う・街歩き", "百貨店", lambda t: t.get("shop") == "department_store" and not has(NOT_DEPT, nm(t))),
     ("ポップカルチャー", "アニメ・ホビーショップ", lambda t: t.get("shop") in ("anime", "games", "model")),
     ("買う・街歩き", "お土産・物産館", lambda t: t.get("shop") == "gift"),
     # ---- 観光名所（どれにも当たらない tourism=attraction）
