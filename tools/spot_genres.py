@@ -36,7 +36,8 @@ QUERIES = [
       'nwr[leisure=sports_centre][name]' + NOTE + '(area.jp);nwr[leisure=golf_course][name](area.jp);nwr[landuse=winter_sports][name](area.jp);'
       'nwr[leisure=pitch][sport~"^(baseball|soccer)$"][name][wikidata](area.jp);nwr[amenity=bbq][name](area.jp);nwr[highway=services][name](area.jp);'
       'nwr[aerialway~"^(cable_car|gondola)$"][name](area.jp);nwr[railway=funicular][name](area.jp);nwr[amenity=internet_cafe][name~"ダーツ|カラオケ|ビリヤード|快活|自遊空間"](area.jp);'),
-    Q('nwr[name~"商店街|横丁|道の駅|中華街|屋形船|水上バス|遊覧船|足湯|いちご狩り|ぶどう狩り|果物狩り|観光農園|着物レンタル|レンタル着物|浴衣レンタル|きものレンタル|人力車|忍者|NINJA|Ninja|侍|サムライ|SAMURAI|Samurai|茶道体験|書道体験|和菓子作り|和菓子づくり|寿司体験|寿司教室|料理体験|相撲|SUMO|Sumo|ちゃんこ|公道カート|ストリートカート|ストリート カート|STREET KART|Street Kart|カート体験|寄席|演芸場|能楽堂|コスプレ|バッティングセンター|ラウンドワン|脱出ゲーム|謎解き|牧場|工場見学|大仏|観音"](area.jp);'),
+    Q('nwr[name~"猫カフェ|ねこカフェ|ネコカフェ|猫喫茶|ねこ喫茶|保護猫|保護ねこ|保護ネコ|キャットカフェ|[Cc]at ?[Cc]af|CAT ?CAF|ふくろうカフェ|フクロウカフェ|[Oo]wl ?[Cc]af|うさぎカフェ|ウサギカフェ|ドッグカフェ|犬カフェ|[Dd]og ?[Cc]af|ハリネズミカフェ|豆柴カフェ|柴犬カフェ|カワウソカフェ|小動物カフェ"](area.jp);'
+      'nwr[name~"商店街|横丁|道の駅|中華街|屋形船|水上バス|遊覧船|足湯|いちご狩り|ぶどう狩り|果物狩り|観光農園|着物レンタル|レンタル着物|浴衣レンタル|きものレンタル|人力車|忍者|NINJA|Ninja|侍|サムライ|SAMURAI|Samurai|茶道体験|書道体験|和菓子作り|和菓子づくり|寿司体験|寿司教室|料理体験|相撲|SUMO|Sumo|ちゃんこ|公道カート|ストリートカート|ストリート カート|STREET KART|Street Kart|カート体験|寄席|演芸場|能楽堂|コスプレ|バッティングセンター|ラウンドワン|脱出ゲーム|謎解き|牧場|工場見学|大仏|観音"](area.jp);'),
 ]
 
 def nm(t):
@@ -106,6 +107,8 @@ R = [
     ("生きもの", "水族館", lambda t: t.get("tourism") == "aquarium"),
     # 2026-12-02 動物カフェは「本当に動物とふれあえる店」だけに絞った（前は「喫茶カネコ」「黒猫珈琲店」「カラオケ喫茶まねきねこ」なども入っていた）。犬・小動物も足した
     ("生きもの", "動物カフェ", lambda t: t.get("amenity") == "cafe" and not has(r"カラオケ|漫画|まんが|ボードゲーム|養蜂", nm(t)) and has(ANIMAL_CAFE, nm(t))),
+    # 2026-12-07 ナギサ「猫カフェが全国4件」：amenity=cafe 以外（shop=pet・建物だけ など）で登録された動物カフェも名前で拾う
+    ("生きもの", "動物カフェ", lambda t: has(r"(猫|ねこ|ネコ)(カフェ|喫茶)|保護(猫|ねこ|ネコ)(カフェ|の家|ハウス)|キャットカフェ|[Cc]at ?[Cc]af|CAT ?CAF|(ふくろう|フクロウ|うさぎ|ウサギ|ハリネズミ|豆柴|柴犬|カワウソ|小動物|ドッグ|犬)カフェ|[Oo]wl ?[Cc]af|[Dd]og ?[Cc]af", nm(t)) and not has(r"カラオケ|漫画|まんが", nm(t)) and t.get("amenity") not in ("veterinary", "animal_shelter") and t.get("shop") not in ("pet_grooming",)),
     ("生きもの", "釣り・釣り堀", lambda t: t.get("leisure") == "fishing"),
     ("公園・自然", "ドッグラン", lambda t: t.get("leisure") == "dog_park"),
     # ---- 見る・学ぶ
