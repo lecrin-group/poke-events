@@ -1,4 +1,4 @@
-{"schema":1,"updated":"2026-12-07T04:03+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
+{"schema":1,"updated":"2026-12-07T04:38+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
 {"id":"w426287810","name":"かすみがうらOGMゴルフクラブ","grp":"スポーツ・体を動かす","cat":"ゴルフ場","pref":"08","area":"かすみがうら市","lat":36.08927,"lon":140.36232},
 {"id":"w426537979","name":"セゴビアゴルフクラブ イン チヨダ【PGM】","grp":"スポーツ・体を動かす","cat":"ゴルフ場","pref":"08","area":"かすみがうら市","lat":36.20441,"lon":140.22345},
 {"id":"w426273080","name":"ワンウエイゴルフクラブ","grp":"スポーツ・体を動かす","cat":"ゴルフ場","pref":"08","area":"かすみがうら市","lat":36.09074,"lon":140.26615},
@@ -130,6 +130,7 @@
 {"id":"of-moff-tsukuba","name":"Moff animal cafe イーアスつくば店","grp":"生きもの","cat":"動物カフェ","pref":"08","area":"つくば市","lat":36.08859,"lon":140.08458,"url":"https://moff-moff.jp/animal-cafe/shop/tsukuba/"},
 {"id":"n5606304621","name":"ふくろうの家","grp":"生きもの","cat":"動物カフェ","pref":"08","area":"つくば市","lat":36.04403,"lon":140.11391},
 {"id":"n5553869322","name":"AIST-Cube","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"08","area":"つくば市","lat":36.06121,"lon":140.13371},
+{"id":"w381413091","name":"スペースドーム","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"08","area":"つくば市","lat":36.06814,"lon":140.13051,"en":"Space Dome","url":"https://visit-tsukuba.jaxa.jp/exhibition.html","hours":"10:00-17:00"},
 {"id":"n5553857721","name":"地質標本館","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"08","area":"つくば市","lat":36.06192,"lon":140.13274,"en":"Geological Museum","url":"https://www.gsj.jp/Muse/","wd":"Q11424701"},
 {"id":"n5551374723","name":"小田城跡案内所","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"08","area":"つくば市","lat":36.15327,"lon":140.10915},
 {"id":"w144053824","name":"松見公園","grp":"公園・自然","cat":"大きな公園","pref":"08","area":"つくば市","lat":36.09075,"lon":140.10759,"en":"Matsumi Park","wd":"Q17209328","ha":7.4,"url":"https://www.city.tsukuba.lg.jp/shisetsu/kouensports/kouen/1002834.html"},

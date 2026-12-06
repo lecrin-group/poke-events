@@ -1,4 +1,4 @@
-{"schema":1,"updated":"2026-12-07T04:03+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
+{"schema":1,"updated":"2026-12-07T04:38+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
 {"id":"n5115979330","name":"沖縄観音寺","grp":"神社・お寺","cat":"お寺","pref":"47","area":"うるま市","lat":26.34074,"lon":127.95655},
 {"id":"n11936491386","name":"波風コーヒー","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"47","area":"うるま市","lat":26.31265,"lon":127.96012,"url":"https://namikaze.okinawa/","hours":"Sa-Su 11:00-17:00"},
 {"id":"n5116149175","name":"貝がらショップ＆カフェ もんやー","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"47","area":"うるま市","lat":26.38591,"lon":127.9934,"url":"https://cafe-monya.jimdofree.com/"},
@@ -305,7 +305,7 @@
 {"id":"n12357446756","name":"北谷町立博物館","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"47","area":"北谷町","lat":26.32386,"lon":127.75946,"en":"Chatan Museum","url":"https://museum.chatan.jp/","hours":"Tu-Su 09:00-17:00","wd":"Q132151557"},
 {"id":"r5611228","name":"北谷公園","grp":"公園・自然","cat":"大きな公園","pref":"47","area":"北谷町","lat":26.31164,"lon":127.75833,"en":"Chatan Park","wd":"Q11404088","ha":25.9,"url":"https://ccdc.jp/facility/free-park-facilities/sports-parks/chatan-park/"},
 {"id":"n5885062661","name":"宮城海岸","grp":"展望・景色","cat":"展望スポット・夜景","pref":"47","area":"北谷町","lat":26.32915,"lon":127.74398,"en":"Miyagi Coast"},
-{"id":"w189827104","name":"ミハマ７プレックス","grp":"観る・聴く","cat":"映画館","pref":"47","area":"北谷町","lat":26.31537,"lon":127.7569,"en":"Miahama 7 Plex"},
+{"id":"w189827104","name":"ミハマ７プレックス","grp":"観る・聴く","cat":"映画館","pref":"47","area":"北谷町","lat":26.31537,"lon":127.75692,"en":"Miahama 7 Plex"},
 {"id":"w541344402","name":"アラハビーチ","grp":"展望・景色","cat":"海岸・ビーチ","pref":"47","area":"北谷町","lat":26.30432,"lon":127.75832,"en":"Araha Beach"},
 {"id":"w188840514","name":"サンセットビーチ","grp":"展望・景色","cat":"海岸・ビーチ","pref":"47","area":"北谷町","lat":26.31344,"lon":127.75488,"en":"Sunset Beach"},
 {"id":"w395199849","name":"砂辺ビーチ","grp":"展望・景色","cat":"海岸・ビーチ","pref":"47","area":"北谷町","lat":26.33522,"lon":127.7453,"en":"Sunabe Beach"},
@@ -375,6 +375,7 @@
 {"id":"n2568407088","name":"大池","grp":"展望・景色","cat":"展望スポット・夜景","pref":"47","area":"南大東村","lat":25.85921,"lon":131.23913},
 {"id":"w1387545215","name":"展望台","grp":"展望・景色","cat":"展望スポット・夜景","pref":"47","area":"南大東村","lat":25.83236,"lon":131.2666},
 {"id":"n2568407091","name":"日の丸山展望台","grp":"展望・景色","cat":"展望スポット・夜景","pref":"47","area":"南大東村","lat":25.82125,"lon":131.24299,"en":"Hinomaruyama Observatory","url":"http://www.vill.minamidaito.okinawa.jp/sight_06.html"},
+{"id":"n5986615659","name":"沖ノ鳥島灯台","grp":"展望・景色","cat":"灯台","pref":"47","area":"南大東村","lat":20.42394,"lon":136.07571,"wd":"Q17224489"},
 {"id":"n4269647026","name":"大東神社","grp":"神社・お寺","cat":"神社","pref":"47","area":"南大東村","lat":25.84242,"lon":131.22658,"wd":"Q11436160"},
 {"id":"n12844319583","name":"バリバリ岩","grp":"展望・景色","cat":"観光名所","pref":"47","area":"南大東村","lat":25.86867,"lon":131.23869,"en":"Baribariiwa","url":"https://www.okinawastory.jp/spot/600010426"},
 {"id":"n2568407100","name":"海軍棒プール","grp":"展望・景色","cat":"観光名所","pref":"47","area":"南大東村","lat":25.83254,"lon":131.26726,"en":"Navy Bar Pool","url":"https://www.okinawastory.jp/spot/600010487"},

@@ -1,4 +1,4 @@
-{"schema":1,"updated":"2026-12-07T04:03+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
+{"schema":1,"updated":"2026-12-07T04:38+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
 {"id":"w643092740","name":"多賀グリーン倶楽部","grp":"スポーツ・体を動かす","cat":"ゴルフ場","pref":"25","area":"多賀町","lat":35.21408,"lon":136.30247},
 {"id":"w406000422","name":"多賀SA (上り)","grp":"カフェ・食べる","cat":"サービスエリア","pref":"25","area":"多賀町","lat":35.21817,"lon":136.28373},
 {"id":"w406000424","name":"多賀SA (下り)","grp":"カフェ・食べる","cat":"サービスエリア","pref":"25","area":"多賀町","lat":35.21942,"lon":136.28499},
@@ -866,7 +866,7 @@
 {"id":"r16787815","name":"朽木ゴルフ倶楽部","grp":"スポーツ・体を動かす","cat":"ゴルフ場","pref":"25","area":"高島市","lat":35.35191,"lon":135.93818},
 {"id":"w395111156","name":"まつもと整形外科","grp":"買う・街歩き","cat":"ショッピングセンター（中規模）","pref":"25","area":"高島市","lat":35.35511,"lon":136.03634,"url":"https://matsumoto-seikei.net/","ha":0.0},
 {"id":"w992147276","name":"今津ヴォーリズ資料館","grp":"買う・街歩き","cat":"ショッピングモール","pref":"25","area":"高島市","lat":35.40212,"lon":136.03558,"wd":"Q11377288"},
-{"id":"n9797576951","name":"淡海堂","grp":"カフェ・食べる","cat":"スイーツ","pref":"25","area":"高島市","lat":35.29558,"lon":136.01222,"en":"Oumido","url":"https://www.tankaisu.co.jp/","hours":"Th-Tu 09:00-18:00"},
+{"id":"w406597088","name":"淡海堂","grp":"カフェ・食べる","cat":"スイーツ","pref":"25","area":"高島市","lat":35.29558,"lon":136.01225,"en":"Oumido","url":"https://www.tankaisu.co.jp/","hours":"Th-Tu 09:00-18:00"},
 {"id":"w1201639229","name":"Ohana Resort","grp":"スポーツ・体を動かす","cat":"スキー場","pref":"25","area":"高島市","lat":35.53503,"lon":136.08936,"url":"https://ohana-shiga.com/"},
 {"id":"r17590123","name":"朽木スキー場","grp":"スポーツ・体を動かす","cat":"スキー場","pref":"25","area":"高島市","lat":35.3276,"lon":135.93961,"en":"Kutsuki Snow Park","url":"https://kutsuki-snowpark.com/"},
 {"id":"w1201638581","name":"箱館山スキー場","grp":"スポーツ・体を動かす","cat":"スキー場","pref":"25","area":"高島市","lat":35.43862,"lon":135.98473,"en":"Hakodateyama Ski Resort","url":"https://www.hakodateyama.com/winter/","wd":"Q11603412"},

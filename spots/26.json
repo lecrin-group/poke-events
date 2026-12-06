@@ -1,4 +1,4 @@
-{"schema":1,"updated":"2026-12-07T04:03+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
+{"schema":1,"updated":"2026-12-07T04:38+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
 {"id":"n10607219545","name":"メルヘンⅡ","grp":"ゲーム・アミューズメント","cat":"カラオケ","pref":"26","area":"与謝野町","lat":35.54474,"lon":135.1272},
 {"id":"n10598175517","name":"プレイランド","grp":"ゲーム・アミューズメント","cat":"ゲームセンター","pref":"26","area":"与謝野町","lat":35.51239,"lon":135.1013},
 {"id":"w1197713113","name":"お菓子の館はしだて","grp":"カフェ・食べる","cat":"スイーツ","pref":"26","area":"与謝野町","lat":35.57381,"lon":135.17106,"url":"https://www.asita.co.jp/okashi/okashinoyakata-hashidate.html"},
@@ -1229,6 +1229,7 @@
 {"id":"w357060585","name":"花の庭","grp":"公園・自然","cat":"植物園・フラワーパーク","pref":"26","area":"京都市左京区","lat":35.06488,"lon":135.82939,"en":"FLOWER GARDEN","url":"http://www.garden-museum-hiei.co.jp/map/03flowergarden.html"},
 {"id":"w556216450","name":"駒井家住宅","grp":"見る・学ぶ","cat":"歴史的建造物","pref":"26","area":"京都市左京区","lat":35.03551,"lon":135.78883,"wd":"Q11668303","url":"http://www.national-trust.or.jp/protection/index.php?c=protection_view&pk=1490651710"},
 {"id":"w319198717","name":"くらま温泉","grp":"温泉・リラックス","cat":"温泉","pref":"26","area":"京都市左京区","lat":35.11926,"lon":135.77654,"en":"Kurama Onsen","url":"http://www.kurama-onsen.co.jp/","wd":"Q52153500"},
+{"id":"n14454440001","name":"不動温泉","grp":"温泉・リラックス","cat":"温泉","pref":"26","area":"京都市左京区","lat":35.03817,"lon":135.80914},
 {"id":"n9724379038","name":"一度の滝","grp":"展望・景色","cat":"滝","pref":"26","area":"京都市左京区","lat":35.0257,"lon":135.80945},
 {"id":"n9328981009","name":"中尾の滝","grp":"展望・景色","cat":"滝","pref":"26","area":"京都市左京区","lat":35.02645,"lon":135.80751,"en":"Nakao Falls"},
 {"id":"n9724379037","name":"幻ノ滝","grp":"展望・景色","cat":"滝","pref":"26","area":"京都市左京区","lat":35.02368,"lon":135.80953,"en":"Maboroshi Falls"},
