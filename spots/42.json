@@ -1,4 +1,4 @@
-{"schema":1,"updated":"2026-12-07T02:12+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
+{"schema":1,"updated":"2026-12-07T04:03+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
 {"id":"n13926185098","name":"つるた土産物店","grp":"買う・街歩き","cat":"お土産・物産館","pref":"42","area":"五島市","lat":32.69593,"lon":128.85112},
 {"id":"w731837705","name":"五島CC","grp":"スポーツ・体を動かす","cat":"ゴルフ場","pref":"42","area":"五島市","lat":32.66525,"lon":128.86023},
 {"id":"n1423798273","name":"五島観光歴史資料館","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"42","area":"五島市","lat":32.69394,"lon":128.84694,"wd":"Q11372346","url":"http://www.city.goto.nagasaki.jp/contents/special/index059.php"},
@@ -173,7 +173,6 @@
 {"id":"w442879410","name":"天手長男神社","grp":"神社・お寺","cat":"神社","pref":"42","area":"壱岐市","lat":33.76404,"lon":129.70244,"wd":"Q11442606"},
 {"id":"n4154989009","name":"新城神社","grp":"神社・お寺","cat":"神社","pref":"42","area":"壱岐市","lat":33.83324,"lon":129.71808,"wd":"Q17993923"},
 {"id":"n4160817200","name":"興神社","grp":"神社・お寺","cat":"神社","pref":"42","area":"壱岐市","lat":33.76968,"lon":129.73182,"wd":"Q11613437"},
-{"id":"of-boatrace-24","name":"大村ボートレース場","grp":"スポーツ・体を動かす","cat":"競馬・競輪・競艇","pref":"42","area":"大村","lat":32.89963,"lon":129.95502,"url":"https://omurakyotei.jp/","en":"Boat Race 大村","aka":"ボートレース大村 競艇 大村競艇 BOAT RACE"},
 {"id":"w831196145","name":"大村市民プール","grp":"遊園地・テーマパーク","cat":"ウォーターパーク","pref":"42","area":"大村市","lat":32.92079,"lon":129.94},
 {"id":"w415922228","name":"大村湾カントリー倶楽部","grp":"スポーツ・体を動かす","cat":"ゴルフ場","pref":"42","area":"大村市","lat":32.9827,"lon":129.99092},
 {"id":"w443763022","name":"今村PA (上り)","grp":"カフェ・食べる","cat":"サービスエリア","pref":"42","area":"大村市","lat":32.86109,"lon":130.00155,"en":"Imamura PA"},
@@ -417,7 +416,7 @@
 {"id":"w469897140","name":"長崎新地中華街","grp":"買う・街歩き","cat":"中華街","pref":"42","area":"長崎市","lat":32.74155,"lon":129.87537,"en":"Nagasaki Shinchi Chinatown","url":"https://nagasaki-chinatown.com","wd":"Q63229"},
 {"id":"w319581099","name":"長崎ブリックホール","grp":"観る・聴く","cat":"劇場・ホール","pref":"42","area":"長崎市","lat":32.76318,"lon":129.86275,"wd":"Q11652374"},
 {"id":"n14056721731","name":"Kameyama Shachu Memorial Museum","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"42","area":"長崎市","lat":32.74875,"lon":129.88681},
-{"id":"n6380332926","name":"Twenty-Six Martyrs Museum","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"42","area":"長崎市","lat":32.75451,"lon":129.87163,"hours":"09:00-17:00","wd":"Q84029","url":"http://www.26martyrs.com/","aka":"日本二十六聖人記念館"},
+{"id":"n6380332926","name":"Twenty-Six Martyrs Museum","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"42","area":"長崎市","lat":32.75451,"lon":129.87163,"hours":"09:00-17:00","wd":"Q84029","url":"http://www.26martyrs.com/"},
 {"id":"n2503923838","name":"グラスロード1571","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"42","area":"長崎市","lat":32.73506,"lon":129.87002,"en":"Glass Road 1571","url":"https://www.1571.jp/"},
 {"id":"n1423797426","name":"シーボルト記念館","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"42","area":"長崎市","lat":32.75586,"lon":129.89223,"en":"Siebold Memorial Museum","url":"https://city.nagasaki.lg.jp","hours":"Tu-Su 09:00-17:00","wd":"Q1049762"},
 {"id":"w793726175","name":"ド・ロ神父記念館（出津救助院いわし網工場）","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"42","area":"長崎市","lat":32.84392,"lon":129.70092,"en":"name=Memorial House for Father de Rotzthe Reverend Father ：Sardine-fishing net: Shitsu relief Institut Sardine-fishing net Workshop","wd":"Q107323093","url":"https://www.city.nagasaki.lg.jp/kanko/820000/828000/p000827.html"},

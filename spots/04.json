@@ -1,4 +1,4 @@
-{"schema":1,"updated":"2026-12-07T02:12+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
+{"schema":1,"updated":"2026-12-07T04:03+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
 {"id":"n8242080918","name":"七ヶ宿オートキャンプ場 きららの森","grp":"公園・自然","cat":"キャンプ・グランピング","pref":"04","area":"七ケ宿町","lat":37.99767,"lon":140.36729,"en":"Kirara no Mori"},
 {"id":"w481591203","name":"みやぎ蔵王七ヶ宿スキー場","grp":"スポーツ・体を動かす","cat":"スキー場","pref":"04","area":"七ケ宿町","lat":37.99637,"lon":140.37377,"en":"Miyagi Zao Shichikashuku","url":"http://www015.upp.so-net.ne.jp/ski-ski/"},
 {"id":"n10848325676","name":"七ヶ宿町水と歴史の館","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"04","area":"七ケ宿町","lat":37.98298,"lon":140.46729,"hours":"Tu-Su 09:00-16:30"},
@@ -745,7 +745,6 @@
 {"id":"n4976801835","name":"電力ホール","grp":"観る・聴く","cat":"劇場・ホール","pref":"04","area":"仙台市青葉区","lat":38.26179,"lon":140.87327,"en":"Denryoku Hall","url":"https://hall.d-biru.com/"},
 {"id":"w1230090821","name":"音楽堂けやきホール","grp":"観る・聴く","cat":"劇場・ホール","pref":"04","area":"仙台市青葉区","lat":38.2801,"lon":140.84787},
 {"id":"n5736271621","name":"魅知国定席 花座","grp":"観る・聴く","cat":"劇場・ホール","pref":"04","area":"仙台市青葉区","lat":38.26465,"lon":140.87045,"en":"Michinoku-Joseki Hanaza","url":"https://hanaza.jp/","wd":"Q85883348"},
-{"id":"of-moff-sendai","name":"Cat Café MOFF 仙台PARCO店","grp":"生きもの","cat":"動物カフェ","pref":"04","area":"仙台市青葉区","lat":38.2617,"lon":140.88194,"url":"https://moff-moff.jp/cat-cafe/shop/sendai/"},
 {"id":"n6734664485","name":"ふくろうカフェ Ricky 仙台店","grp":"生きもの","cat":"動物カフェ","pref":"04","area":"仙台市青葉区","lat":38.2582,"lon":140.87247,"en":"Owl Cafe Ricky","hours":"Mo-Su 11:00-20:00"},
 {"id":"n5519537634","name":"三居沢電気百年館","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"04","area":"仙台市青葉区","lat":38.26709,"lon":140.84027,"hours":"Tu-Su 10:00-16:00"},
 {"id":"w226829544","name":"仙台市博物館","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"04","area":"仙台市青葉区","lat":38.25599,"lon":140.85682,"en":"Sendai City Museum","url":"https://www.city.sendai.jp/museum/","hours":"Tu-Su,PH 09:00-16:45; Dec 28 - Jan 04 off","wd":"Q3330092"},
@@ -867,7 +866,6 @@
 {"id":"w978834173","name":"南館 新利府 南館","grp":"買う・街歩き","cat":"ショッピングモール","pref":"04","area":"利府町","lat":38.32286,"lon":140.97225,"en":"South Building","url":"https://shinrifu-aeonmall.com/"},
 {"id":"w103894920","name":"キューアンドエースタジアムみやぎ","grp":"スポーツ・体を動かす","cat":"スタジアム","pref":"04","area":"利府町","lat":38.33538,"lon":140.95029,"en":"Q&A Stadium Miyagi","wd":"Q494773","url":"https://www.mspf.jp/grande21/index.php?action=sisetu_shoukai_stadium"},
 {"id":"n8292472322","name":"利府森郷乗馬クラブ","grp":"スポーツ・体を動かす","cat":"乗馬","pref":"04","area":"利府町","lat":38.35962,"lon":140.98692},
-{"id":"of-moff-shinrifu","name":"Moff animal cafe イオンモール新利府店","grp":"生きもの","cat":"動物カフェ","pref":"04","area":"利府町","lat":38.32262,"lon":140.97235,"url":"https://moff-moff.jp/animal-cafe/shop/shinrifu/"},
 {"id":"n8282325217","name":"利府町郷土資料館","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"04","area":"利府町","lat":38.32997,"lon":140.98088},
 {"id":"n5124049836","name":"利府城跡（館山公園）","grp":"見る・学ぶ","cat":"城・城跡","pref":"04","area":"利府町","lat":38.33627,"lon":140.98112},
 {"id":"w80625724","name":"モリリン加瀬沼公園","grp":"公園・自然","cat":"大きな公園","pref":"04","area":"利府町","lat":38.31136,"lon":140.98243,"en":"Moririn Kasenuma Park","url":"https://tohokudaiken-management.com/kasenuma/","hours":"Apr 01-Sep 30 08:00-18:00; Oct 01-Mar 31 08:00-17:00","wd":"Q11398714","ha":39.1},
@@ -991,8 +989,6 @@
 {"id":"n11780031286","name":"スターBOWL","grp":"ゲーム・アミューズメント","cat":"ボウリング","pref":"04","area":"名取市","lat":38.1611,"lon":140.85686,"en":"Star Bowl","url":"https://sbowl.jp/","hours":"Mo,We,Su 09:30-19:30; Tu,Fr,Sa 09:30-22:00"},
 {"id":"r15559727","name":"タイハクホール名取（名取市文化会館）","grp":"観る・聴く","cat":"劇場・ホール","pref":"04","area":"名取市","lat":38.16812,"lon":140.89146,"en":"Taihaku Hall Natori (Natori Performing Arts Center)"},
 {"id":"w245186836","name":"多目的ホール 希望の家","grp":"観る・聴く","cat":"劇場・ホール","pref":"04","area":"名取市","lat":38.16742,"lon":140.89094,"en":"HOUSE OF HOPE","url":"https://bunka.natori.or.jp/kibou/"},
-{"id":"of-moff-natori","name":"Moff animal cafe イオンモール名取店","grp":"生きもの","cat":"動物カフェ","pref":"04","area":"名取市","lat":38.16373,"lon":140.89578,"url":"https://moff-moff.jp/animal-cafe/shop/natori/"},
-{"id":"of-mipig-sendai-natori","name":"mipig cafe イオンモール名取店","grp":"生きもの","cat":"動物カフェ","pref":"04","area":"名取市","lat":38.16373,"lon":140.89578,"url":"https://mipig.cafe/locations/sendai-natori/"},
 {"id":"w835220218","name":"名取市歴史民俗資料館","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"04","area":"名取市","lat":38.16543,"lon":140.88813,"en":"Natori City Museum of History and Folklore","url":"https://natori-shiryokan.jp/"},
 {"id":"w915688181","name":"名取市震災復興伝承館","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"04","area":"名取市","lat":38.17681,"lon":140.95384,"en":"Natori City Earthquake Reconstruction Museum","url":"https://www.natori-denshoukan.jp/","wd":"Q109265542"},
 {"id":"w483573663","name":"小塚古墳","grp":"見る・学ぶ","cat":"史跡・遺跡","pref":"04","area":"名取市","lat":38.15203,"lon":140.88033},

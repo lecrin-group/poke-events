@@ -1,4 +1,4 @@
-{"schema":1,"updated":"2026-12-07T02:12+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
+{"schema":1,"updated":"2026-12-07T04:03+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
 {"id":"w643092740","name":"多賀グリーン倶楽部","grp":"スポーツ・体を動かす","cat":"ゴルフ場","pref":"25","area":"多賀町","lat":35.21408,"lon":136.30247},
 {"id":"w406000422","name":"多賀SA (上り)","grp":"カフェ・食べる","cat":"サービスエリア","pref":"25","area":"多賀町","lat":35.21817,"lon":136.28373},
 {"id":"w406000424","name":"多賀SA (下り)","grp":"カフェ・食べる","cat":"サービスエリア","pref":"25","area":"多賀町","lat":35.21942,"lon":136.28499},
@@ -217,7 +217,6 @@
 {"id":"n2567367907","name":"近江神宮","grp":"神社・お寺","cat":"神社","pref":"25","area":"大津市","lat":35.03244,"lon":135.85131,"wd":"Q385407","url":"https://oumijingu.org/"},
 {"id":"n5835795704","name":"那波加神社","grp":"神社・お寺","cat":"神社","pref":"25","area":"大津市","lat":35.08371,"lon":135.88973,"wd":"Q11642755"},
 {"id":"w1384353499","name":"関蝉丸神社下社","grp":"神社・お寺","cat":"神社","pref":"25","area":"大津市","lat":35.00277,"lon":135.85906,"wd":"Q134577706"},
-{"id":"of-boatrace-11","name":"びわこボートレース場","grp":"スポーツ・体を動かす","cat":"競馬・競輪・競艇","pref":"25","area":"大津市","lat":35.01847,"lon":135.86128,"url":"https://www.boatrace-biwako.jp/","en":"Boat Race びわこ","aka":"ボートレースびわこ 競艇 びわこ競艇 BOAT RACE"},
 {"id":"w425516017","name":"ギャラリー唐橋","grp":"見る・学ぶ","cat":"美術館・ギャラリー","pref":"25","area":"大津市","lat":34.97351,"lon":135.90572},
 {"id":"n1422943270","name":"木下美術館","grp":"見る・学ぶ","cat":"美術館・ギャラリー","pref":"25","area":"大津市","lat":35.02225,"lon":135.86184},
 {"id":"n1422943892","name":"滋賀県立美術館","grp":"見る・学ぶ","cat":"美術館・ギャラリー","pref":"25","area":"大津市","lat":34.97051,"lon":135.94212,"en":"Shiga Prefectural Museum of Modern Art","url":"https://www.shigamuseum.jp/","wd":"Q11564683"},
@@ -866,7 +865,7 @@
 {"id":"r16787815","name":"朽木ゴルフ倶楽部","grp":"スポーツ・体を動かす","cat":"ゴルフ場","pref":"25","area":"高島市","lat":35.35191,"lon":135.93818},
 {"id":"w395111156","name":"まつもと整形外科","grp":"買う・街歩き","cat":"ショッピングセンター（中規模）","pref":"25","area":"高島市","lat":35.35511,"lon":136.03634,"url":"https://matsumoto-seikei.net/","ha":0.0},
 {"id":"w992147276","name":"今津ヴォーリズ資料館","grp":"買う・街歩き","cat":"ショッピングモール","pref":"25","area":"高島市","lat":35.40212,"lon":136.03558,"wd":"Q11377288"},
-{"id":"w406597088","name":"淡海堂","grp":"カフェ・食べる","cat":"スイーツ","pref":"25","area":"高島市","lat":35.29558,"lon":136.01225,"en":"Oumido","url":"https://www.tankaisu.co.jp/","hours":"Th-Tu 09:00-18:00"},
+{"id":"n9797576951","name":"淡海堂","grp":"カフェ・食べる","cat":"スイーツ","pref":"25","area":"高島市","lat":35.29558,"lon":136.01222,"en":"Oumido","url":"https://www.tankaisu.co.jp/","hours":"Th-Tu 09:00-18:00"},
 {"id":"w1201639229","name":"Ohana Resort","grp":"スポーツ・体を動かす","cat":"スキー場","pref":"25","area":"高島市","lat":35.53503,"lon":136.08936,"url":"https://ohana-shiga.com/"},
 {"id":"r17590123","name":"朽木スキー場","grp":"スポーツ・体を動かす","cat":"スキー場","pref":"25","area":"高島市","lat":35.3276,"lon":135.93961,"en":"Kutsuki Snow Park","url":"https://kutsuki-snowpark.com/"},
 {"id":"w1201638581","name":"箱館山スキー場","grp":"スポーツ・体を動かす","cat":"スキー場","pref":"25","area":"高島市","lat":35.43862,"lon":135.98473,"en":"Hakodateyama Ski Resort","url":"https://www.hakodateyama.com/winter/","wd":"Q11603412"},

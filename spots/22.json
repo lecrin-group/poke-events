@@ -1,4 +1,4 @@
-{"schema":1,"updated":"2026-12-07T02:12+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
+{"schema":1,"updated":"2026-12-07T04:03+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
 {"id":"n11014938535","name":"伊豆国分寺","grp":"神社・お寺","cat":"お寺","pref":"22","area":"三島市","lat":35.1201,"lon":138.90991,"en":"Izu Kokubunji Temple","wd":"Q1096698"},
 {"id":"n6634771245","name":"光安寺","grp":"神社・お寺","cat":"お寺","pref":"22","area":"三島市","lat":35.12178,"lon":138.92263,"en":"Koanji Temple","wd":"Q134917483"},
 {"id":"n10174944194","name":"円明寺","grp":"神社・お寺","cat":"お寺","pref":"22","area":"三島市","lat":35.12106,"lon":138.91536,"wd":"Q134917927"},
@@ -1726,8 +1726,7 @@
 {"id":"w614855796","name":"劇団からっかぜ","grp":"観る・聴く","cat":"劇場・ホール","pref":"22","area":"浜松市中央区","lat":34.68597,"lon":137.66892},
 {"id":"w250886577","name":"屋外ステージ","grp":"観る・聴く","cat":"劇場・ホール","pref":"22","area":"浜松市中央区","lat":34.71402,"lon":137.60038,"en":"Waterside Stage"},
 {"id":"w168719471","name":"浜松市教育文化会館 (はまホール)","grp":"観る・聴く","cat":"劇場・ホール","pref":"22","area":"浜松市中央区","lat":34.70581,"lon":137.72509},
-{"id":"of-moff-hamamatsu","name":"Cat Café MOFF イオンモール浜松志都呂店","grp":"生きもの","cat":"動物カフェ","pref":"22","area":"浜松市中央区","lat":34.69695,"lon":137.65088,"url":"https://moff-moff.jp/cat-cafe/shop/hamamatsu/"},
-{"id":"of-mocha-hamamatsuichino","name":"猫カフェ MOCHA イオンモール浜松市野店","grp":"生きもの","cat":"動物カフェ","pref":"22","area":"浜松市中央区","lat":34.73864,"lon":137.76373,"url":"https://catmocha.jp/shop/hamamatsuichino/"},
+{"id":"n13997680718","name":"Cat Café MOFF","grp":"生きもの","cat":"動物カフェ","pref":"22","area":"浜松市中央区","lat":34.6968,"lon":137.65147},
 {"id":"n1420992434","name":"浜松市動物園","grp":"生きもの","cat":"動物園","pref":"22","area":"浜松市中央区","lat":34.76614,"lon":137.63308,"en":"Hamamatsu Zoological Gardens","url":"https://www.hamazoo.net/","wd":"Q11557788"},
 {"id":"n7629419455","name":"パキラ浜松西山店","grp":"ゲーム・アミューズメント","cat":"卓球","pref":"22","area":"浜松市中央区","lat":34.74082,"lon":137.69857},
 {"id":"w684948815","name":"こんちゅう館","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"22","area":"浜松市中央区","lat":34.76586,"lon":137.63062},
@@ -2171,7 +2170,7 @@
 {"id":"n5542377214","name":"笠子神社","grp":"神社・お寺","cat":"神社","pref":"22","area":"湖西市","lat":34.70713,"lon":137.50244,"wd":"Q134956937"},
 {"id":"n4220050338","name":"若磯神社","grp":"神社・お寺","cat":"神社","pref":"22","area":"湖西市","lat":34.74181,"lon":137.51513,"wd":"Q134956635"},
 {"id":"n3812233048","name":"諏訪神社","grp":"神社・お寺","cat":"神社","pref":"22","area":"湖西市","lat":34.69403,"lon":137.55727,"wd":"Q134957276"},
-{"id":"of-boatrace-06","name":"浜名湖ボートレース場","grp":"スポーツ・体を動かす","cat":"競馬・競輪・競艇","pref":"22","area":"湖西市","lat":34.69858,"lon":137.56667,"url":"https://www.boatrace-hamanako.jp/","en":"Boat Race 浜名湖","aka":"ボートレース浜名湖 競艇 浜名湖競艇 BOAT RACE"},
+{"id":"w645135541","name":"ボートレース浜名湖","grp":"スポーツ・体を動かす","cat":"競馬・競輪・競艇","pref":"22","area":"湖西市","lat":34.69795,"lon":137.57184,"wd":"Q11557605"},
 {"id":"n9831097005","name":"トキワマンサク群生地","grp":"展望・景色","cat":"観光名所","pref":"22","area":"湖西市","lat":34.74172,"lon":137.4968,"url":"https://www.city.kosai.shizuoka.jp/soshikiichiran/kanko/spot/1278.html"},
 {"id":"n4398799892","name":"ドッグラン グリーンリーフ","grp":"展望・景色","cat":"観光名所","pref":"22","area":"湖西市","lat":34.7669,"lon":137.5014,"url":"https://www.dogrun-greenleaf.net/","hours":"Sa-Su 10:00-16:00"},
 {"id":"n6501325595","name":"足湯潮見坂","grp":"温泉・リラックス","cat":"足湯","pref":"22","area":"湖西市","lat":34.67706,"lon":137.49918},
@@ -2978,7 +2977,6 @@
 {"id":"n3694840685","name":"Bar VINCENT","grp":"夜・大人の遊び","cat":"ライブバー・ジャズバー","pref":"22","area":"静岡市葵区","lat":34.97137,"lon":138.38396,"url":"https://www.bar-vincent.net/"},
 {"id":"n3700569325","name":"LIFETIME","grp":"夜・大人の遊び","cat":"ライブバー・ジャズバー","pref":"22","area":"静岡市葵区","lat":34.97235,"lon":138.38521,"url":"https://www.lifetime-shizuoka.com/"},
 {"id":"n1509437993","name":"静岡市民文化会館","grp":"観る・聴く","cat":"劇場・ホール","pref":"22","area":"静岡市葵区","lat":34.98084,"lon":138.38688},
-{"id":"of-moff-shizuoka","name":"Cat Café MOFF 静岡PARCO店","grp":"生きもの","cat":"動物カフェ","pref":"22","area":"静岡市葵区","lat":34.97287,"lon":138.3857,"url":"https://moff-moff.jp/cat-cafe/shop/shizuoka/"},
 {"id":"n1420976417","name":"中勘助文学記念館（杓子庵）","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"22","area":"静岡市葵区","lat":34.98518,"lon":138.31752},
 {"id":"n839992072","name":"井川展示館","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"22","area":"静岡市葵区","lat":35.21154,"lon":138.22251},
 {"id":"n13159444714","name":"東御門・巽櫓","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"22","area":"静岡市葵区","lat":34.9779,"lon":138.38494},

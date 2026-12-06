@@ -1,4 +1,4 @@
-{"schema":1,"updated":"2026-12-07T02:12+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
+{"schema":1,"updated":"2026-12-07T04:03+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
 {"id":"r9655893","name":"熊本クラウンゴルフ倶楽部","grp":"スポーツ・体を動かす","cat":"ゴルフ場","pref":"43","area":"あさぎり町","lat":32.2598,"lon":130.87072},
 {"id":"n6513452135","name":"あさぎり町ふれあい温泉;温華乃遥","grp":"温泉・リラックス","cat":"スーパー銭湯・日帰り温泉","pref":"43","area":"あさぎり町","lat":32.24012,"lon":130.92934},
 {"id":"n6513425244","name":"あさぎり町ヘルシーランド;薬師温泉","grp":"温泉・リラックス","cat":"スーパー銭湯・日帰り温泉","pref":"43","area":"あさぎり町","lat":32.2174,"lon":130.90042},
@@ -141,7 +141,6 @@
 {"id":"n5603129123","name":"トンカラリン","grp":"展望・景色","cat":"観光名所","pref":"43","area":"和水町","lat":32.96821,"lon":130.60347,"wd":"Q7821526"},
 {"id":"n3816488157","name":"道の駅きくすい","grp":"カフェ・食べる","cat":"道の駅","pref":"43","area":"和水町","lat":32.97349,"lon":130.60226},
 {"id":"w313839162","name":"イオンモール 熊本","grp":"買う・街歩き","cat":"ショッピングモール","pref":"43","area":"嘉島町","lat":32.73818,"lon":130.74356,"en":"AEON MALL","url":"https://kumamoto-aeonmall.com/","wd":"Q11286159"},
-{"id":"of-moff-kumamoto","name":"Cat Café MOFF イオンモール熊本店","grp":"生きもの","cat":"動物カフェ","pref":"43","area":"嘉島町","lat":32.73794,"lon":130.74399,"url":"https://moff-moff.jp/cat-cafe/shop/kumamoto/"},
 {"id":"n6168053569","name":"イオンシネマ 熊本","grp":"観る・聴く","cat":"映画館","pref":"43","area":"嘉島町","lat":32.73858,"lon":130.7431,"en":"AEON Cinema","url":"https://cinema.aeoncinema.com/wm/kumamoto/"},
 {"id":"w825345741","name":"HSR九州カントリーコース","grp":"スポーツ・体を動かす","cat":"カート・サーキット","pref":"43","area":"大津町","lat":32.90083,"lon":130.87773},
 {"id":"w134862680","name":"HSR九州サーキットコース","grp":"スポーツ・体を動かす","cat":"カート・サーキット","pref":"43","area":"大津町","lat":32.89779,"lon":130.87884},

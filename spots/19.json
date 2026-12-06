@@ -1,4 +1,4 @@
-{"schema":1,"updated":"2026-12-07T02:12+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
+{"schema":1,"updated":"2026-12-07T04:03+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
 {"id":"n6905249859","name":"さかざわキャンプ場","grp":"公園・自然","cat":"キャンプ・グランピング","pref":"19","area":"上野原市","lat":35.5755,"lon":139.0703},
 {"id":"n1918393733","name":"アオゲラの森キャンプ場","grp":"公園・自然","cat":"キャンプ・グランピング","pref":"19","area":"上野原市","lat":35.57513,"lon":139.03718},
 {"id":"w793492199","name":"Maple Point Golf Club","grp":"スポーツ・体を動かす","cat":"ゴルフ場","pref":"19","area":"上野原市","lat":35.60207,"lon":139.11054},
@@ -428,7 +428,6 @@
 {"id":"w385792899","name":"イオンモール 甲府昭和","grp":"買う・街歩き","cat":"ショッピングモール","pref":"19","area":"昭和町","lat":35.62264,"lon":138.52701,"en":"AEON Mall","url":"https://kofushowa.aeonmall.jp/","hours":"08:00-23:00","wd":"Q11286162"},
 {"id":"w684551092","name":"フカサワ温泉","grp":"温泉・リラックス","cat":"スーパー銭湯・日帰り温泉","pref":"19","area":"昭和町","lat":35.63638,"lon":138.53599,"wd":"Q11333038"},
 {"id":"w684549889","name":"源泉かけ流し温泉;桜湯","grp":"温泉・リラックス","cat":"スーパー銭湯・日帰り温泉","pref":"19","area":"昭和町","lat":35.6315,"lon":138.54986},
-{"id":"of-mocha-kofushowa","name":"猫カフェ MOCHA イオンモール甲府昭和店","grp":"生きもの","cat":"動物カフェ","pref":"19","area":"昭和町","lat":35.62281,"lon":138.5222,"url":"https://catmocha.jp/shop/kofushowa/"},
 {"id":"w410218596","name":"押原公園","grp":"公園・自然","cat":"大きな公園","pref":"19","area":"昭和町","lat":35.63066,"lon":138.54052,"wd":"Q11497660","ha":12.7},
 {"id":"n6167811584","name":"TOHOシネマズ 甲府","grp":"観る・聴く","cat":"映画館","pref":"19","area":"昭和町","lat":35.62213,"lon":138.52748,"en":"Toho Cinemas","url":"https://hlo.tohotheater.jp/"},
 {"id":"n13788623362","name":"ハンズ","grp":"買う・街歩き","cat":"雑貨・インテリア（大型）","pref":"19","area":"昭和町","lat":35.62222,"lon":138.52805,"en":"Hands"},

@@ -1,4 +1,4 @@
-{"schema":1,"updated":"2026-12-07T02:12+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
+{"schema":1,"updated":"2026-12-07T04:03+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
 {"id":"n6481073731","name":"剣山木綿麻温泉","grp":"温泉・リラックス","cat":"スーパー銭湯・日帰り温泉","pref":"36","area":"つるぎ町","lat":34.00077,"lon":134.08437},
 {"id":"n1423658363","name":"旧永井家庄屋屋敷","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"36","area":"つるぎ町","lat":34.03572,"lon":134.06214},
 {"id":"n11454172769","name":"石堂神社","grp":"展望・景色","cat":"展望スポット・夜景","pref":"36","area":"つるぎ町","lat":34.02818,"lon":134.00603},
@@ -221,7 +221,6 @@
 {"id":"n3755414047","name":"日の出","grp":"夜・大人の遊び","cat":"ビリヤード","pref":"36","area":"徳島市","lat":34.06891,"lon":134.55167,"also":["ゲームセンター"]},
 {"id":"w361994949","name":"川内ゴルフセンター","grp":"ゲーム・アミューズメント","cat":"ミニゴルフ","pref":"36","area":"徳島市","lat":34.09268,"lon":134.58244},
 {"id":"w198777733","name":"あわぎん眉山ロープウエイ","grp":"展望・景色","cat":"ロープウェイ・ケーブルカー","pref":"36","area":"徳島市","lat":34.06876,"lon":134.54146},
-{"id":"of-mocha-tokushima","name":"猫カフェ MOCHA イオンモール徳島店","grp":"生きもの","cat":"動物カフェ","pref":"36","area":"徳島市","lat":34.06305,"lon":134.57314,"url":"https://catmocha.jp/shop/tokushima/"},
 {"id":"w226031840","name":"とくしま動物園","grp":"生きもの","cat":"動物園","pref":"36","area":"徳島市","lat":34.01483,"lon":134.52132,"en":"Tokushimia Zoo","wd":"Q11273093","url":"http://www.city.tokushima.tokushima.jp/zoo/"},
 {"id":"n1423653755","name":"モラエス館","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"36","area":"徳島市","lat":34.06711,"lon":134.53775,"en":"Moraes Museum","wd":"Q11344565"},
 {"id":"n1423657888","name":"徳島市天狗久資料館","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"36","area":"徳島市","lat":34.07227,"lon":134.49279,"wd":"Q11489720","url":"https://www.city.tokushima.tokushima.jp/smph/shisetsu/bunka_art/tenguhisa/index.html"},
@@ -368,7 +367,7 @@
 {"id":"n3353604430","name":"焼山寺山","grp":"公園・自然","cat":"山","pref":"36","area":"神山町","lat":33.98206,"lon":134.30405,"wd":"Q11567640"},
 {"id":"n756479349","name":"雨乞の滝","grp":"展望・景色","cat":"滝","pref":"36","area":"神山町","lat":33.95052,"lon":134.33535},
 {"id":"n9575083646","name":"宇佐八幡神社","grp":"神社・お寺","cat":"神社","pref":"36","area":"神山町","lat":33.96209,"lon":134.31073,"wd":"Q106852648"},
-{"id":"w313680091","name":"道の駅 温泉の里神山","grp":"カフェ・食べる","cat":"道の駅","pref":"36","area":"神山町","lat":33.97357,"lon":134.36779,"wd":"Q11641380","url":"https://kamiyama-spa.sakura.ne.jp/michi/?page_id=16"},
+{"id":"w24764340","name":"道の駅 温泉の里神山","grp":"カフェ・食べる","cat":"道の駅","pref":"36","area":"神山町","lat":33.97359,"lon":134.36754},
 {"id":"n369741886","name":"第23番札所 薬王寺 (Yakuo-ji)","grp":"神社・お寺","cat":"お寺","pref":"36","area":"美波町","lat":33.7323,"lon":134.52759,"en":"23 Yakuo-ji","url":"http://www.88shikokuhenro.jp/tokushima/23yakuoji/index.html","wd":"Q11622491"},
 {"id":"n11531409472","name":"恵比須浜キャンプ村","grp":"公園・自然","cat":"キャンプ・グランピング","pref":"36","area":"美波町","lat":33.74232,"lon":134.55571,"en":"Ebisuhama Camp Village","url":"https://ebisuhama.web.fc2.com/"},
 {"id":"w313517448","name":"美波町体験活動施設南阿波サンラインモビレージ","grp":"公園・自然","cat":"キャンプ・グランピング","pref":"36","area":"美波町","lat":33.69248,"lon":134.48935,"en":"Akimaru Yamagawachi Camping Ground","url":"http://www.awasun.com/"},
@@ -553,7 +552,6 @@
 {"id":"w772422582","name":"大麻比古神社","grp":"神社・お寺","cat":"神社","pref":"36","area":"鳴門市","lat":34.17031,"lon":134.50246,"url":"https://www.ooasahikojinja.jp/"},
 {"id":"n12645387081","name":"妙見神社","grp":"神社・お寺","cat":"神社","pref":"36","area":"鳴門市","lat":34.17834,"lon":134.61823,"wd":"Q65260227"},
 {"id":"n265072840","name":"瓶浦神社","grp":"神社・お寺","cat":"神社","pref":"36","area":"鳴門市","lat":34.23202,"lon":134.63541,"wd":"Q119929726"},
-{"id":"of-boatrace-14","name":"鳴門ボートレース場","grp":"スポーツ・体を動かす","cat":"競馬・競輪・競艇","pref":"36","area":"鳴門市","lat":34.18721,"lon":134.61203,"url":"https://www.n14.jp/","en":"Boat Race 鳴門","aka":"ボートレース鳴門 競艇 鳴門競艇 BOAT RACE"},
 {"id":"w1365530516","name":"NFT鳴門美術館","grp":"見る・学ぶ","cat":"美術館・ギャラリー","pref":"36","area":"鳴門市","lat":34.17835,"lon":134.62027,"wd":"Q123561299","url":"https://nftjp.org"},
 {"id":"r4205190","name":"大塚国際美術館","grp":"見る・学ぶ","cat":"美術館・ギャラリー","pref":"36","area":"鳴門市","lat":34.23257,"lon":134.63755,"en":"Ōtsuka Museum of Art","url":"https://www.o-museum.or.jp/","wd":"Q3329659"},
 {"id":"n6287820989","name":"鳴門の渦潮","grp":"展望・景色","cat":"観光名所","pref":"36","area":"鳴門市","lat":34.23663,"lon":134.65105,"en":"Naruto Whirlpools","wd":"Q1350120"},

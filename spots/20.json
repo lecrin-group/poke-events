@@ -1,4 +1,4 @@
-{"schema":1,"updated":"2026-12-07T02:12+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
+{"schema":1,"updated":"2026-12-07T04:03+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
 {"id":"n1674105081","name":"玉林院","grp":"神社・お寺","cat":"お寺","pref":"20","area":"上松町","lat":35.7861,"lon":137.69622,"wd":"Q128866148"},
 {"id":"n1674105077","name":"臨川寺","grp":"神社・お寺","cat":"お寺","pref":"20","area":"上松町","lat":35.77257,"lon":137.70142,"wd":"Q128866145"},
 {"id":"n1675292430","name":"滑川第砂防公園","grp":"遊園地・テーマパーク","cat":"テーマパーク・遊園地","pref":"20","area":"上松町","lat":35.78492,"lon":137.74859},
@@ -1204,7 +1204,6 @@
 {"id":"w380397290","name":"キッセイ文化ホール","grp":"観る・聴く","cat":"劇場・ホール","pref":"20","area":"松本市","lat":36.25768,"lon":137.98189,"wd":"Q11654335","url":"https://www.matsubun.jp"},
 {"id":"n5586954160","name":"ザ・ハーモニーホール","grp":"観る・聴く","cat":"劇場・ホール","pref":"20","area":"松本市","lat":36.24547,"lon":137.94514,"en":"The Harmony Hall"},
 {"id":"n5220559938","name":"主ホール","grp":"観る・聴く","cat":"劇場・ホール","pref":"20","area":"松本市","lat":36.22961,"lon":137.97464,"en":"Main Hall"},
-{"id":"of-mocha-matsumoto","name":"猫カフェ MOCHA イオンモール松本店","grp":"生きもの","cat":"動物カフェ","pref":"20","area":"松本市","lat":36.23363,"lon":137.97833,"url":"https://catmocha.jp/shop/matsumoto/"},
 {"id":"w955325761","name":"小鳥と小動物の森","grp":"生きもの","cat":"動物園","pref":"20","area":"松本市","lat":36.26249,"lon":137.95541},
 {"id":"n4405235990","name":"The Takahashi Family Residence","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"20","area":"松本市","lat":36.24384,"lon":137.97041},
 {"id":"n4631063845","name":"安曇資料館","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"20","area":"松本市","lat":36.15492,"lon":137.7534,"url":"http://youkoso.city.matsumoto.nagano.jp/wordpress_index-p_145-htm"},
@@ -1522,7 +1521,6 @@
 {"id":"n9432992972","name":"笹見平のしだれ桜","grp":"展望・景色","cat":"観光名所","pref":"20","area":"豊丘村","lat":35.55316,"lon":137.93005,"en":"Sasamidaira Weeping Cherry Tree (Shidarezakura)","url":"https://www.vill-nagano-toyooka-kanko.jp/2016/04/01/toyooka_sakura_2016/"},
 {"id":"n9598872283","name":"鬼面山麓トチノキ","grp":"展望・景色","cat":"観光名所","pref":"20","area":"豊丘村","lat":35.49811,"lon":137.98376,"en":"Kimenzan-fumoto Tochinoki (Old chestnut tree at the foot of Mt. Kimenzan)","url":"https://www.vill-nagano-toyooka-kanko.jp/2014/12/18/kimenzan_tochinoki/"},
 {"id":"w746047539","name":"道の駅 南信州とよおかマルシェ","grp":"カフェ・食べる","cat":"道の駅","pref":"20","area":"豊丘村","lat":35.54443,"lon":137.89108,"en":"Toyooka Marche","url":"https://toyooka-marche.jp/","wd":"Q55234354"},
-{"id":"n11219110937","name":"道の駅とよおか","grp":"カフェ・食べる","cat":"道の駅","pref":"20","area":"豊丘村","lat":35.54435,"lon":137.89088},
 {"id":"n11509739269","name":"道の駅とよおかマルシェ","grp":"カフェ・食べる","cat":"道の駅","pref":"20","area":"豊丘村","lat":35.54445,"lon":137.89106,"en":"TOYOOKA Marche"},
 {"id":"n2609160659","name":"神宮寺","grp":"神社・お寺","cat":"お寺","pref":"20","area":"軽井沢町","lat":36.36035,"lon":138.63625,"wd":"Q11589482"},
 {"id":"w607907779","name":"スカップ軽井沢","grp":"スポーツ・体を動かす","cat":"アリーナ・体育館","pref":"20","area":"軽井沢町","lat":36.32266,"lon":138.59803,"url":"https://www.kazakoshi-park.jp/scap-karuizawa/","hours":"Tu-Su 09:00-21:00"},
@@ -1859,7 +1857,6 @@
 {"id":"w1068689713","name":"快活CLUB 長野昭和通り店","grp":"ゲーム・アミューズメント","cat":"複合アミューズメント","pref":"20","area":"長野市","lat":36.64911,"lon":138.18837,"en":"Kaikatsu Club"},
 {"id":"n6484591327","name":"妻科の足湯","grp":"温泉・リラックス","cat":"足湯","pref":"20","area":"長野市","lat":36.6538,"lon":138.17405},
 {"id":"w435144604","name":"道の駅中条","grp":"カフェ・食べる","cat":"道の駅","pref":"20","area":"長野市","lat":36.60392,"lon":138.01618,"wd":"Q11641122","url":"https://michinoekinakajo.eternal-story.com/"},
-{"id":"n14337638826","name":"道の駅中条","grp":"カフェ・食べる","cat":"道の駅","pref":"20","area":"長野市","lat":36.70568,"lon":138.14187},
 {"id":"w435145205","name":"道の駅信州新町","grp":"カフェ・食べる","cat":"道の駅","pref":"20","area":"長野市","lat":36.58481,"lon":138.05258,"wd":"Q11641149","url":"https://nagano-michinoeki.jp/"},
 {"id":"w224300724","name":"南長野運動公園相撲場","grp":"スポーツ・体を動かす","cat":"野球場・サッカー場","pref":"20","area":"長野市","lat":36.57912,"lon":138.16198},
 {"id":"n13164847281","name":"ハンズ","grp":"買う・街歩き","cat":"雑貨・インテリア（大型）","pref":"20","area":"長野市","lat":36.64386,"lon":138.18888,"en":"Hands","hours":"Mo-Su 10:00-20:00"},
@@ -1966,7 +1963,6 @@
 {"id":"w438943220","name":"信州ラーメン人力車 須坂インター店","grp":"体験・インバウンド","cat":"人力車","pref":"20","area":"須坂市","lat":36.63737,"lon":138.27354,"hours":"Mo-Su 11:00-24:00"},
 {"id":"n2708058503","name":"ホール光臨閣","grp":"観る・聴く","cat":"劇場・ホール","pref":"20","area":"須坂市","lat":36.65525,"lon":138.30887},
 {"id":"w476115545","name":"須坂市文化会館 メセナホール","grp":"観る・聴く","cat":"劇場・ホール","pref":"20","area":"須坂市","lat":36.64377,"lon":138.30328,"wd":"Q110820422"},
-{"id":"of-moff-suzaka","name":"Cat Café MOFF イオンモール須坂店","grp":"生きもの","cat":"動物カフェ","pref":"20","area":"須坂市","lat":36.64619,"lon":138.26514,"url":"https://moff-moff.jp/cat-cafe/shop/suzaka/"},
 {"id":"w161124901","name":"須坂市動物園・南園","grp":"生きもの","cat":"動物園","pref":"20","area":"須坂市","lat":36.64141,"lon":138.31429},
 {"id":"w476299361","name":"須坂市動物園・本園","grp":"生きもの","cat":"動物園","pref":"20","area":"須坂市","lat":36.6424,"lon":138.31153},
 {"id":"w265892116","name":"ふれあい館まゆぐら","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"20","area":"須坂市","lat":36.65466,"lon":138.3097,"hours":"Apr-Oct 09:30-17:00; Nov-Feb 10:00-16:00; Mar 10:00-17:00"},

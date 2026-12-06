@@ -1,4 +1,4 @@
-{"schema":1,"updated":"2026-12-07T02:12+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
+{"schema":1,"updated":"2026-12-07T04:03+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
 {"id":"w421215991","name":"永宮寺","grp":"神社・お寺","cat":"お寺","pref":"18","area":"あわら市","lat":36.21467,"lon":136.23003,"wd":"Q11549959"},
 {"id":"w421234306","name":"照厳寺","grp":"神社・お寺","cat":"お寺","pref":"18","area":"あわら市","lat":36.23725,"lon":136.2264,"wd":"Q22119010"},
 {"id":"n11581857616","name":"龍沢寺","grp":"神社・お寺","cat":"お寺","pref":"18","area":"あわら市","lat":36.1963,"lon":136.26148,"wd":"Q21655167"},
@@ -124,7 +124,6 @@
 {"id":"n1420945040","name":"三國神社","grp":"神社・お寺","cat":"神社","pref":"18","area":"坂井市","lat":36.20917,"lon":136.15764,"wd":"Q11354793","url":"http://www.mikunijinja.jp/"},
 {"id":"w713729224","name":"國神神社","grp":"神社・お寺","cat":"神社","pref":"18","area":"坂井市","lat":36.15043,"lon":136.27167,"wd":"Q43594557","url":"http://www.kunigamijinja.jp/"},
 {"id":"n2304744793","name":"福井県児童科学館","grp":"見る・学ぶ","cat":"科学館","pref":"18","area":"坂井市","lat":36.13141,"lon":136.2167,"wd":"Q11591435","url":"https://www.angelland.or.jp/"},
-{"id":"of-boatrace-10","name":"三国ボートレース場","grp":"スポーツ・体を動かす","cat":"競馬・競輪・競艇","pref":"18","area":"坂井市","lat":36.23407,"lon":136.18597,"url":"https://www.boatrace-mikuni.jp/","en":"Boat Race 三国","aka":"ボートレース三国 競艇 三国競艇 BOAT RACE"},
 {"id":"n12432957202","name":"なかよしとんがり牧場","grp":"生きもの","cat":"観光牧場","pref":"18","area":"坂井市","lat":36.24148,"lon":136.17248},
 {"id":"w587596627","name":"遊覧船きっぷ売り場","grp":"乗る・移動を楽しむ","cat":"遊覧船・水上バス","pref":"18","area":"坂井市","lat":36.23762,"lon":136.1266},
 {"id":"w1360471399","name":"道の駅 みくに","grp":"カフェ・食べる","cat":"道の駅","pref":"18","area":"坂井市","lat":36.19019,"lon":136.13882,"wd":"Q11640935","url":"https://www.sanrihama.co.jp/"},
@@ -203,7 +202,6 @@
 {"id":"w753373169","name":"山川登美子記念館","grp":"展望・景色","cat":"観光名所","pref":"18","area":"小浜市","lat":35.49854,"lon":135.74702,"wd":"Q11468309","url":"https://www1.city.obama.fukui.jp/obm/rekisi/tomiko/"},
 {"id":"n5675973622","name":"蘇洞門","grp":"展望・景色","cat":"観光名所","pref":"18","area":"小浜市","lat":35.56696,"lon":135.71271,"en":"Sotomo","url":"http://city.obama.fukui.jp"},
 {"id":"w442988939","name":"道の駅若狭おばま","grp":"カフェ・食べる","cat":"道の駅","pref":"18","area":"小浜市","lat":35.49231,"lon":135.76264,"wd":"Q11641481","url":"https://michinoeki-obama.jp/"},
-{"id":"w134212241","name":"道の駅若狭おばま　売店","grp":"カフェ・食べる","cat":"道の駅","pref":"18","area":"小浜市","lat":35.49198,"lon":135.76314},
 {"id":"n12107998776","name":"妙顕寺","grp":"神社・お寺","cat":"お寺","pref":"18","area":"敦賀市","lat":35.65687,"lon":136.07209,"wd":"Q30931169"},
 {"id":"n1420949877","name":"西福寺","grp":"神社・お寺","cat":"お寺","pref":"18","area":"敦賀市","lat":35.65699,"lon":136.03219,"wd":"Q11629351"},
 {"id":"n6412164585","name":"カフェ茶屋 珈夢","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"18","area":"敦賀市","lat":35.65033,"lon":136.08058,"url":"https://cafechaya-kamu.com/","hours":"Mo-Su 12:00-18:00"},

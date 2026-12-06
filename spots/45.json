@@ -1,4 +1,4 @@
-{"schema":1,"updated":"2026-12-07T02:12+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
+{"schema":1,"updated":"2026-12-07T04:03+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
 {"id":"n5852486121","name":"予約ランチ&カフェの店　ストーブハウス","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"45","area":"えびの市","lat":32.03703,"lon":130.84094,"url":"https://www.stovehouse.cafe","hours":"Th-Sa 11:30-16:00"},
 {"id":"n2836037178","name":"えびの高原キャンプ村","grp":"公園・自然","cat":"キャンプ・グランピング","pref":"45","area":"えびの市","lat":31.94381,"lon":130.83904,"en":"Ebino Plateau Camp Village","url":"https://ebino-village.com/"},
 {"id":"n4752126640","name":"矢岳高原ベルトンオートキャンプ場","grp":"公園・自然","cat":"キャンプ・グランピング","pref":"45","area":"えびの市","lat":32.08577,"lon":130.77498},
@@ -91,7 +91,6 @@
 {"id":"n5535914050","name":"TMC ステーブルス","grp":"スポーツ・体を動かす","cat":"乗馬","pref":"45","area":"宮崎市","lat":31.84541,"lon":131.44593},
 {"id":"n5052412977","name":"アイザックスターンホール","grp":"観る・聴く","cat":"劇場・ホール","pref":"45","area":"宮崎市","lat":31.9333,"lon":131.4205,"en":"Isaac Stern Hall"},
 {"id":"w732503262","name":"屋外ステージ","grp":"観る・聴く","cat":"劇場・ホール","pref":"45","area":"宮崎市","lat":31.89895,"lon":131.40185},
-{"id":"of-mocha-miyazaki","name":"猫カフェ MOCHA 宮崎橘通店","grp":"生きもの","cat":"動物カフェ","pref":"45","area":"宮崎市","lat":31.91587,"lon":131.42294,"url":"https://catmocha.jp/shop/miyazaki/"},
 {"id":"w706564040","name":"猫カフェうたたね","grp":"生きもの","cat":"動物カフェ","pref":"45","area":"宮崎市","lat":31.89489,"lon":131.39623},
 {"id":"w740163856","name":"宮崎市フェニックス自然動物園","grp":"生きもの","cat":"動物園","pref":"45","area":"宮崎市","lat":31.98228,"lon":131.47854,"wd":"Q11454261","url":"http://www.miyazaki-city-zoo.jp/"},
 {"id":"w707193568","name":"はにわ館","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"45","area":"宮崎市","lat":31.94876,"lon":131.41476},

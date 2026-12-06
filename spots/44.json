@@ -1,4 +1,4 @@
-{"schema":1,"updated":"2026-12-07T02:12+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
+{"schema":1,"updated":"2026-12-07T04:03+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
 {"id":"w212726759","name":"ダイハツ九州アリーナ","grp":"スポーツ・体を動かす","cat":"アリーナ・体育館","pref":"44","area":"中津市","lat":33.56362,"lon":131.21086,"wd":"Q11366485"},
 {"id":"n4971505859","name":"耶馬溪アクアパーク","grp":"遊園地・テーマパーク","cat":"ウォーターパーク","pref":"44","area":"中津市","lat":33.44047,"lon":131.12947},
 {"id":"n4920614222","name":"豆岳珈琲","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"44","area":"中津市","lat":33.38927,"lon":131.11486,"en":"Mametake Caffee","url":"http://mametake.com/top","hours":"We-Su 10:00-19:00"},
@@ -830,7 +830,6 @@
 {"id":"n8863378669","name":"屋山","grp":"公園・自然","cat":"山","pref":"44","area":"豊後高田市","lat":33.56723,"lon":131.55317,"en":"Mt. Yayama","wd":"Q55521870"},
 {"id":"n2720076773","name":"猪群山","grp":"公園・自然","cat":"山","pref":"44","area":"豊後高田市","lat":33.60648,"lon":131.51666,"wd":"Q11571932"},
 {"id":"n6094203855","name":"田笛神社","grp":"神社・お寺","cat":"神社","pref":"44","area":"豊後高田市","lat":33.54834,"lon":131.42909},
-{"id":"of-teamlab-matama","name":"チームラボギャラリー真玉海岸","grp":"見る・学ぶ","cat":"美術館・ギャラリー","pref":"44","area":"豊後高田市","lat":33.62626,"lon":131.49284,"url":"https://www.teamlab.art/jp/e/flowers_bungotakada/","en":"teamLab Gallery Matama Beach","aka":"チームラボ teamLab"},
 {"id":"n6784724144","name":"熊野摩崖仏","grp":"展望・景色","cat":"観光名所","pref":"44","area":"豊後高田市","lat":33.47832,"lon":131.52605,"en":"Kumano Magaibutsu","wd":"Q3200358"},
 {"id":"n6773442547","name":"真玉海岸","grp":"展望・景色","cat":"観光名所","pref":"44","area":"豊後高田市","lat":33.62114,"lon":131.47173,"wd":"Q11583313"}
 ]}
