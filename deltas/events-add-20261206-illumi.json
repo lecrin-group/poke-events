@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "updated": "2026-12-06T19:00:00+09:00",
+ "add": [
+  {
+   "id": "illumi26-sagamiko",
+   "title": "さがみ湖イルミリオン 2026-2027",
+   "pref": "14",
+   "area": "相模原市緑区",
+   "venue": "さがみ湖MORI MORI",
+   "cat": "公園・庭園",
+   "start": "2026-11-14",
+   "end": "2027-05-09",
+   "url": "https://www.sagamiko-resort.jp/illumillion/",
+   "src": "https://www.sagamiko-resort.jp/illumillion/",
+   "en": "Sagamiko Illumillion 2026-2027 (illumination)"
+  },
+  {
+   "id": "illumi26-nabana",
+   "title": "なばなの里イルミネーション 2026-2027",
+   "pref": "24",
+   "area": "桑名市",
+   "venue": "なばなの里",
+   "cat": "公園・庭園",
+   "start": "2026-10-17",
+   "end": "2027-05-31",
+   "url": "https://www.kankomie.or.jp/event/33294",
+   "src": "https://www.kankomie.or.jp/event/33294",
+   "en": "Nabana no Sato Winter Illumination 2026-2027"
+  }
+ ]
+}
