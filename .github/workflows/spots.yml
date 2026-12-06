@@ -30,7 +30,14 @@ jobs:
         if: steps.last.outputs.go == '1'
         run: |
           python3 -m pip install osmium
-          for i in 1 2 3; do curl -fsSL --retry 3 -o /tmp/japan.osm.pbf https://download.geofabrik.de/asia/japan-latest.osm.pbf && break; sleep 60; done
+          # 2026-12-07 Geofabrik につながらない日があったので、予備に openstreetmap.fr（同じ OSM の日本全体）を足した
+          for i in 1 2 3; do
+            for u in https://download.geofabrik.de/asia/japan-latest.osm.pbf https://download.openstreetmap.fr/extracts/asia/japan-latest.osm.pbf; do
+              curl -fsSL --retry 3 --connect-timeout 30 -o /tmp/japan.osm.pbf "$u" && echo "取れた: $u" && break 2
+              rm -f /tmp/japan.osm.pbf
+            done
+            sleep 120
+          done
           ls -lh /tmp/japan.osm.pbf
       - if: steps.last.outputs.go == '1'
         run: python3 tools/build_spots.py --pbf /tmp/japan.osm.pbf

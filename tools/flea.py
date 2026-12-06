@@ -1,17 +1,22 @@
-# flea.py — フリーマーケットを主催者の公式スケジュールから自動で取り込む（2026-12-07 ナギサ「フリマが0件。大井競馬場のが入ってない」）
-# 今は 東京リサイクル運動市民の会（https://trx.jp/schejule）だけ：大井競馬場 TokyoCityFleaMarket（ほぼ毎週土日）・イケ・サンパーク・中野セントラルパークなど
+# flea.py — フリーマーケットを主催者の公式スケジュールから自動で取り込む（2026-12-07 ナギサ「フリマが0件。大井競馬場のが入ってない」→「全国にあるっしょ」）
 # sync.yml が sync.py のあとに毎日動かして、events.json に直接入れる（AI・トークン不要）
-# - id は trx-<会場>-<開始日>。土日つづけて同じ会場なら1件にまとめる
-# - 【canceled】は入れない。前に入れた trx- のイベントが公式から消えたら（中止など）外す
-# - 取れなかったときは何もしない（今のデータはそのまま）
-import json, re, sys, datetime, hashlib, urllib.request
+# 取り先（主催者の公式だけ。まとめサイトは使わない）
+#   trx-  東京リサイクル運動市民の会 https://trx.jp/schejule（大井競馬場 TokyoCityFleaMarket・イケ・サンパーク・中野セントラルパークなど。東京）
+#   fj-   フリマジャパン https://www.fmfm-king.com/（大阪・京都・兵庫・奈良・滋賀・和歌山・三重・愛知・岐阜・香川・長野・富山の公園やモール）
+# 決まり
+# - 60日先まで。同じ会場で日付がつづいていたら1件にまとめる
+# - 中止（canceled・中止）は入れない。前に入れたものが公式から消えたら外す（その取り先が取れたときだけ）
+# - 取り先が取れなかったときは、その取り先のイベントはそのまま
+# 取り先を足すときは SOURCES に (id の頭, 関数) を足す
+import json, re, sys, datetime, hashlib, urllib.request, urllib.parse
 
-SRC = "https://trx.jp/schejule"
 JST = datetime.timezone(datetime.timedelta(hours=9))
 TODAY = datetime.datetime.now(JST).date()
-DAYS = 60   # 60日先まで
-PREF = {"品川区": "13", "豊島区": "13", "中野区": "13", "武蔵野市": "13", "武蔵村山市": "13"}   # 開催地 → 県（無い市区町村は東京として扱い、ログに出す）
-EN = {"大井競馬場": "Tokyo City Flea Market (Oi Racecourse)"}
+DAYS = 60
+PREFS = ["北海道", "青森県", "岩手県", "宮城県", "秋田県", "山形県", "福島県", "茨城県", "栃木県", "群馬県", "埼玉県", "千葉県", "東京都", "神奈川県",
+         "新潟県", "富山県", "石川県", "福井県", "山梨県", "長野県", "岐阜県", "静岡県", "愛知県", "三重県", "滋賀県", "京都府", "大阪府", "兵庫県",
+         "奈良県", "和歌山県", "鳥取県", "島根県", "岡山県", "広島県", "山口県", "徳島県", "香川県", "愛媛県", "高知県", "福岡県", "佐賀県", "長崎県",
+         "熊本県", "大分県", "宮崎県", "鹿児島県", "沖縄県"]
 
 def get(url):
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 poke-events-flea"})
@@ -22,66 +27,179 @@ def text(h):
     h = re.sub(r"(?s)<(script|style).*?</\1>", "", h)
     return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", h))
 
-def rows():
-    t = text(get(SRC))
-    t = t.split("イベント一覧", 1)[-1]
-    out = []
-    for m in re.finditer(r"(\d{2})/(\d{2})（.）\s+(\S+?[区市町村])\s+(.+?)(?=\s+\d{2}/\d{2}（|\s+フリーマーケット開催情報|$)", t):
-        mo, da, area, name = int(m.group(1)), int(m.group(2)), m.group(3), m.group(4).strip()
-        y = TODAY.year + (1 if mo < TODAY.month - 1 else 0)
-        try:
-            d = datetime.date(y, mo, da)
-        except ValueError:
-            continue
-        out.append((d, area, name))
-    return out
+def year_of(mo):
+    return TODAY.year + (1 if mo < TODAY.month - 1 else 0)
 
-def title_of(name):
+CITY_PREF = {"札幌市": "01", "仙台市": "04", "さいたま市": "11", "千葉市": "12", "横浜市": "14", "川崎市": "14", "相模原市": "14", "新潟市": "15",
+             "静岡市": "22", "浜松市": "22", "名古屋市": "23", "京都市": "26", "大阪市": "27", "堺市": "27", "神戸市": "28", "岡山市": "33",
+             "広島市": "34", "北九州市": "40", "福岡市": "40", "熊本市": "43"}
+
+def addr(s):
+    # 住所 → (県コード, 市区町村)
+    s = re.sub(r"〒?\s*\d{3}-?\d{4}\s*", "", s).strip()
+    for i, p in enumerate(PREFS):
+        if s.startswith(p):
+            rest = s[len(p):]
+            m = re.match(r"(.+?市.+?区|.+?郡.+?[町村]|.+?[市区町村])", rest)
+            a = m.group(1) if m else ""
+            if a.endswith("市") and rest[len(a):len(a) + 1] == "市":   # 四日市市・廿日市市・野々市市
+                a += "市"
+            return "%02d" % (i + 1), a
+    # 県名が書いていない住所（「京都市下京区…」など）は政令市から決める
+    for city, code in CITY_PREF.items():
+        if s.startswith(city):
+            m = re.match(r"(.+?市.+?区|.+?市)", s)
+            return code, (m.group(1) if m else city)
+    return None, ""
+
+def key(s):
+    return hashlib.md5(s.encode()).hexdigest()[:6]
+
+# ---------- 東京リサイクル運動市民の会 ----------
+TRX = "https://trx.jp/schejule"
+TRX_PREF = {"品川区": "13", "豊島区": "13", "中野区": "13", "武蔵野市": "13", "武蔵村山市": "13"}
+TRX_EN = {"大井競馬場": "Tokyo City Flea Market (Oi Racecourse)"}
+
+def trx_title(name):
     n = re.sub(r"^【[^】]*】\s*", "", name)
     n = n.replace("TokyoCityFleaMarket", " 東京シティフリーマーケット")
     if "フリーマーケット" not in n and "フリマ" not in n:
         n = re.sub(r"(〈[^〉]*〉)?$", lambda m: " フリーマーケット" + (m.group(1) or ""), n, count=1)
     return re.sub(r"\s+", " ", n).strip()
 
-def main():
-    try:
-        rs = rows()
-    except Exception as ex:
-        print("trx.jp が取れなかった（何もしない）:", ex); return
-    if not rs:
-        print("trx.jp の表が読めなかった（何もしない）"); return
-    end = TODAY + datetime.timedelta(days=DAYS)
-    live = [(d, a, n) for d, a, n in rs if TODAY <= d <= end and not re.search(r"cancel|中止", n, re.I)]
-    # 同じ会場で日付がつづいていたら1件にまとめる
-    live.sort(key=lambda r: (title_of(r[2]), r[0]))
-    evs = []
-    for d, a, n in live:
-        t = title_of(n)
-        if evs and evs[-1]["title"] == t and datetime.date.fromisoformat(evs[-1]["end"]) + datetime.timedelta(days=1) == d:
-            evs[-1]["end"] = d.isoformat(); continue
-        venue = re.sub(r"\s*(TokyoCityFleaMarket|〈[^〉]*〉)", "", re.sub(r"^【[^】]*】\s*", "", n)).strip()
-        if a not in PREF:
-            print("県が分からない開催地（東京として入れた）:", a, n)
-        key = hashlib.md5(venue.encode()).hexdigest()[:6]
-        e = {"id": f"trx-{key}-{d.strftime('%Y%m%d')}", "title": t, "pref": PREF.get(a, "13"), "area": a, "venue": venue,
-             "cat": "フェス・祭り", "start": d.isoformat(), "end": d.isoformat(), "url": SRC, "src": SRC}
-        for k, v in EN.items():
+def src_trx():
+    t = text(get(TRX)).split("イベント一覧", 1)[-1]
+    out = []
+    for m in re.finditer(r"(\d{2})/(\d{2})（.）\s+(\S+?[区市町村])\s+(.+?)(?=\s+\d{2}/\d{2}（|\s+フリーマーケット開催情報|$)", t):
+        mo, da, area, name = int(m.group(1)), int(m.group(2)), m.group(3), m.group(4).strip()
+        try:
+            d = datetime.date(year_of(mo), mo, da)
+        except ValueError:
+            continue
+        if re.search(r"cancel|中止", name, re.I):
+            continue
+        venue = re.sub(r"\s*(TokyoCityFleaMarket|〈[^〉]*〉)", "", re.sub(r"^【[^】]*】\s*", "", name)).strip()
+        if area not in TRX_PREF:
+            print("trx：県が分からない開催地（東京として入れた）:", area, name)
+        e = {"title": trx_title(name), "pref": TRX_PREF.get(area, "13"), "area": area, "venue": venue, "url": TRX, "dates": [d]}
+        for k, v in TRX_EN.items():
             if k in venue:
                 e["en"] = v
+        out.append(e)
+    return out
+
+# ---------- フリマジャパン ----------
+FJ = "https://www.fmfm-king.com"
+FJ_AREAS = ["", "osaka", "kyoto", "hyogo", "nara", "shiga", "wakayama", "mie", "aichi", "gifu", "kagawa", "nagano", "toyama"]
+
+def fj_dates(s):
+    # 「2026年12月19日（土）・20日（日）」「2026年12月26日（土）・1月9日（土）」などを日付の並びに
+    m = re.match(r"\s*(20\d\d)年\s*(\d{1,2})月\s*(\d{1,2})日", s)
+    if not m:
+        return []
+    y, mo, da = int(m.group(1)), int(m.group(2)), int(m.group(3))
+    ds = [datetime.date(y, mo, da)]
+    rest = s[m.end():]
+    while True:
+        m2 = re.match(r"\s*（[^）]*）\s*[・、,]\s*(?:(\d{1,2})月)?\s*(\d{1,2})日", rest)
+        if not m2:
+            break
+        if m2.group(1):
+            nmo = int(m2.group(1)); y = y + (1 if nmo < mo else 0); mo = nmo
+        try:
+            ds.append(datetime.date(y, mo, int(m2.group(2))))
+        except ValueError:
+            break
+        rest = rest[m2.end():]
+    return ds
+
+def src_fj():
+    links = set()
+    ok = 0
+    for a in FJ_AREAS:
+        try:
+            h = get(f"{FJ}/{a}/" if a else FJ + "/")
+            ok += 1
+        except Exception as ex:
+            print("fj：一覧が取れなかった", a, ex); continue
+        links |= set(re.findall(r'href="(?:https://www\.fmfm-king\.com)?/([a-z0-9_-]*?\d{1,2}-\d{1,2}(?:-\d{1,2})*)/"', h))
+    if not ok:
+        raise RuntimeError("フリマジャパンの一覧が1つも取れなかった")
+    out = []
+    for p in sorted(links):
+        u = f"{FJ}/{p}/"
+        try:
+            h = get(u)
+        except Exception as ex:
+            print("fj：取れなかった", u, ex); continue
+        t = text(h)
+        i = t.find("イベント情報詳細")
+        if i < 0:
+            continue
+        t = t[i:i + 600]
+        g = lambda k: (re.search(k + r"\s*[：:]\s*(.+?)\s+(?=開催場所|会場住所|開催日時|《|※|$)", t) or [None, ""])[1].strip()
+        place, ad, when = g("開催場所"), g("会場住所"), (re.search(r"開催日時\s*[：:]\s*(.+?)(?:《|$)", t) or [None, ""])[1]
+        pref, area = addr(ad)
+        ds = [d for d in fj_dates(when)]
+        head = h[:h.find("イベント情報詳細")] if "イベント情報詳細" in h else ""
+        if not pref or not ds or re.search(r"【[^】]*(中止|延期)[^】]*】|開催中止|中止となりました|中止になりました", text(head) + when.split("※")[0], re.I):
+            print("fj：読めなかった", u, ad[:30], when[:40]); continue
+        ti = re.search(r"<title>(.*?)</title>", h, re.S)
+        title = re.sub(r"\s*-\s*フリマジャパン\s*$", "", ti.group(1).strip()) if ti else place
+        title = re.sub(r"\s+", " ", re.sub(r"【[^】]*】", " ", title).replace("｜", " ")).strip()
+        venue = re.sub(r"\s*[（(][^）)]*[）)]\s*$", "", place).strip() or title
+        out.append({"title": title, "pref": pref, "area": area, "venue": venue, "url": u, "dates": ds})
+    return out
+
+SOURCES = [("trx", src_trx), ("fj", src_fj)]
+
+def build(prefix, raw):
+    end = TODAY + datetime.timedelta(days=DAYS)
+    one = []
+    for r in raw:
+        for d in r["dates"]:
+            if TODAY <= d <= end:
+                one.append((r, d))
+    one.sort(key=lambda x: (x[0]["title"], x[0]["venue"], x[1]))
+    evs = []
+    for r, d in one:
+        if evs and evs[-1]["title"] == r["title"] and evs[-1]["venue"] == r["venue"] and datetime.date.fromisoformat(evs[-1]["end"]) + datetime.timedelta(days=1) == d:
+            evs[-1]["end"] = d.isoformat(); continue
+        if evs and evs[-1]["title"] == r["title"] and evs[-1]["venue"] == r["venue"] and evs[-1]["end"] >= d.isoformat():
+            continue
+        e = {"id": f"{prefix}-{key(r['venue'])}-{d.strftime('%Y%m%d')}", "title": r["title"], "pref": r["pref"], "area": r["area"], "venue": r["venue"],
+             "cat": "フェス・祭り", "start": d.isoformat(), "end": d.isoformat(), "url": r["url"], "src": r["url"]}
+        if r.get("en"):
+            e["en"] = r["en"]
         evs.append(e)
+    return evs
+
+def main():
     cur = json.load(open("events.json", encoding="utf-8"))
-    keep = [e for e in cur["events"] if not e["id"].startswith("trx-")]
-    old = {e["id"] for e in cur["events"] if e["id"].startswith("trx-")}
-    new = {e["id"] for e in evs}
-    allev = sorted(keep + evs, key=lambda e: (e["start"], e["id"]))
-    if old == new and all(e in cur["events"] for e in evs):
-        print(f"フリマ {len(evs)} 件（変わりなし）"); return
+    events = cur["events"]
+    changed = False
+    for prefix, fn in SOURCES:
+        try:
+            raw = fn()
+        except Exception as ex:
+            print(f"{prefix}：取れなかった（そのまま）:", ex); continue
+        if not raw:
+            print(f"{prefix}：0件（読めなかったかも。そのまま）"); continue
+        evs = build(prefix, raw)
+        old = [e for e in events if e["id"].startswith(prefix + "-")]
+        if sorted(old, key=lambda e: e["id"]) == sorted(evs, key=lambda e: e["id"]):
+            print(f"{prefix}：{len(evs)} 件（変わりなし）"); continue
+        events = [e for e in events if not e["id"].startswith(prefix + "-")] + evs
+        changed = True
+        print(f"{prefix}：{len(evs)} 件（新しく {len({e['id'] for e in evs} - {e['id'] for e in old})}・外した {len({e['id'] for e in old} - {e['id'] for e in evs})}）")
+        for e in sorted(evs, key=lambda e: e["start"]):
+            print("  ", e["start"], e["end"], e["pref"], e["area"], e["title"])
+    if not changed:
+        return
+    events.sort(key=lambda e: (e["start"], e["id"]))
     with open("events.json", "w", encoding="utf-8") as f:   # sync.py と同じ書き方
-        json.dump({"schema": 1, "updated": cur.get("updated", ""), "events": allev}, f, ensure_ascii=False, indent=1)
+        json.dump({"schema": 1, "updated": cur.get("updated", ""), "events": events}, f, ensure_ascii=False, indent=1)
         f.write("\n")
-    print(f"フリマ {len(evs)} 件（新しく {len(new - old)}・外した {len(old - new)}）")
-    for e in evs:
-        print(" ", e["start"], e["end"], e["title"])
 
 if __name__ == "__main__":
     main()
