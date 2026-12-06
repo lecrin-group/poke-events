@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-06T18:30:00+09:00",
+ "updated": "2026-12-06T19:00:00+09:00",
  "events": [
   {
    "id": "expo70-20260314-beforeafter",
@@ -404,6 +404,19 @@
    "url": "https://aichinow.pref.aichi.jp/events/detail/3620/",
    "src": "Aichi Now（愛知県公式観光サイト）",
    "en": "Foreigners in Paris: Utrillo and Others (Furukawa Art Museum)"
+  },
+  {
+   "id": "illumi26-nabana",
+   "title": "なばなの里イルミネーション 2026-2027",
+   "pref": "24",
+   "area": "桑名市",
+   "venue": "なばなの里",
+   "cat": "公園・庭園",
+   "start": "2026-10-17",
+   "end": "2027-05-31",
+   "url": "https://www.kankomie.or.jp/event/33294",
+   "src": "https://www.kankomie.or.jp/event/33294",
+   "en": "Nabana no Sato Winter Illumination 2026-2027"
   },
   {
    "id": "kadcul-20261017-mushihen",
@@ -1260,6 +1273,19 @@
    "end": "2027-02-28",
    "url": "https://www.nagoya-info.jp/event/detail/547/",
    "src": "名古屋コンシェルジュ"
+  },
+  {
+   "id": "illumi26-sagamiko",
+   "title": "さがみ湖イルミリオン 2026-2027",
+   "pref": "14",
+   "area": "相模原市緑区",
+   "venue": "さがみ湖MORI MORI",
+   "cat": "公園・庭園",
+   "start": "2026-11-14",
+   "end": "2027-05-09",
+   "url": "https://www.sagamiko-resort.jp/illumillion/",
+   "src": "https://www.sagamiko-resort.jp/illumillion/",
+   "en": "Sagamiko Illumillion 2026-2027 (illumination)"
   },
   {
    "id": "seaparadise-christmas-2026",
