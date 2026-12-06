@@ -11,6 +11,10 @@ on:
     paths: ["tools/spot_genres.py", "tools/build_spots.py", "tools/osm_pbf.py", "tools/bad_sites.txt", ".github/workflows/spots.yml"]
 permissions:
   contents: write
+# 2026-12-07 続けて push したとき、前の作り直しは止めて新しい方だけ動かす（2つが同時に spots/ を書くとぶつかるため）
+concurrency:
+  group: spots
+  cancel-in-progress: true
 jobs:
   spots:
     runs-on: ubuntu-latest

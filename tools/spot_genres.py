@@ -23,7 +23,8 @@ QUERIES = [
       'nwr[leisure=park][name]' + NOTE + '(area.jp);nwr[natural=peak][name][wikidata](area.jp);'),
     Q('nwr[amenity=cafe][name][!brand]' + NOTE + '(area.jp);nwr[amenity=cafe][name~"猫|ねこ|ネコ|フクロウ|ふくろう|うさぎ|ハリネズミ|アニマル|メイド|コンセプト|ボードゲーム|蔦屋|ドッグ|犬|わんこ|豆柴|柴犬|ペンギン|カワウソ|小鳥|インコ|爬虫類|マイクロブタ|ミニブタ|チンチラ|[Cc]at [Cc]af|[Dd]og [Cc]af|[Oo]wl"](area.jp);'
       'nwr[amenity=public_bath][name](area.jp);'
-      'nwr[landuse=retail][name~"ショッピングセンター|ショッピングプラザ|ショッピングモール|ショッピングタウン|SC$|モール|プラザ|タウン|ガーデン|テラス"](area.jp);'
+      'nwr[landuse=retail][name~"ショッピングセンター|ショッピングプラザ|ショッピングモール|ショッピングタウン|SC$|モール|プラザ|タウン|ガーデン|テラス|パーク|PARK|ウォーク|WALK|スクエア|ヒルズ|モリタウン|ららぽーと|LaLaport|イオン"](area.jp);'
+      'nwr[~"^(landuse|building)$"~"^(retail|commercial)$"][name]' + NOTE + '(area.jp);'
       'nwr[building=retail][name~"ショッピングセンター|ショッピングプラザ|ショッピングモール|ショッピングタウン|SC$"](area.jp);'
       'nwr[amenity=bar][name][!brand]' + NOTE + '(area.jp);nwr[amenity=bar][name~"ダーツ|ビリヤード|シーシャ|ポーカー|ジャズ|スポーツバー"](area.jp);'),
     Q('nwr[shop~"^(mall|department_store)$"][name](area.jp);nwr[shop~"^(confectionery|pastry)$"][name][!brand]' + NOTE + '(area.jp);'
@@ -194,7 +195,9 @@ R = [
     # ---- 買う・街歩き
     ("買う・街歩き", "アウトレット", lambda t: t.get("shop") == "mall" and has(r"アウトレット|OUTLET|Outlet", nm(t))),
     ("買う・街歩き", "ショッピングモール", lambda t: t.get("shop") == "mall" and not has(r"ドン・?キホーテ|ドンキ", nm(t))),
-    ("買う・街歩き", "ショッピングセンター（中規模）", lambda t: t.get("landuse") == "retail" or t.get("building") == "retail"),
+    # 2026-12-07 ナギサ「中央林間のグランベリーパークが出ない」：大きな商業施設は landuse=retail だけで登録されていることがある。Wikidata があるものはショッピングモール扱い
+    ("買う・街歩き", "ショッピングモール", lambda t: (t.get("landuse") in ("retail", "commercial") or t.get("building") in ("retail", "commercial")) and t.get("wikidata") and not has(r"ドン・?キホーテ|ドンキ|商店街", nm(t))),
+    ("買う・街歩き", "ショッピングセンター（中規模）", lambda t: (t.get("landuse") == "retail" or t.get("building") == "retail" or ((t.get("landuse") == "commercial" or t.get("building") == "commercial") and (t.get("website") or t.get("contact:website")))) and not has(r"ドン・?キホーテ|ドンキ", nm(t))),
     ("買う・街歩き", "百貨店", lambda t: t.get("shop") == "department_store" and not has(NOT_DEPT, nm(t))),
     ("ポップカルチャー", "アニメ・ホビーショップ", lambda t: t.get("shop") in ("anime", "games", "model")),
     ("買う・街歩き", "お土産・物産館", lambda t: t.get("shop") == "gift"),
