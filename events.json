@@ -2428,6 +2428,18 @@
    "en": "Panda! Go Panda! Exhibition at Nagoya PARCO"
   },
   {
+   "id": "rec-2f9258-20261212",
+   "title": "錦糸公園 フリーマーケット",
+   "pref": "13",
+   "area": "墨田区",
+   "venue": "錦糸公園",
+   "cat": "フェス・祭り",
+   "start": "2026-12-12",
+   "end": "2026-12-13",
+   "url": "https://www2.recycler.jp/hall_detail.php?eventautonum=040261212",
+   "src": "https://www2.recycler.jp/hall_detail.php?eventautonum=040261212"
+  },
+  {
    "id": "tif-20261212-mai-kuraki",
    "title": "Mai Kuraki Live Project 2026 ハレルヤ〜Circle of JOY!!〜",
    "pref": "13",
@@ -2633,6 +2645,30 @@
    "url": "https://www.m-messe.co.jp/event/detail/8959",
    "src": "https://www.m-messe.co.jp/event/detail/8959",
    "en": "#COMPASS Fes 10th Anniversary"
+  },
+  {
+   "id": "rec-1e4964-20261213",
+   "title": "福生ベースサイドストリート フリーマーケット",
+   "pref": "13",
+   "area": "福生市",
+   "venue": "福生ベースサイドストリート",
+   "cat": "フェス・祭り",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "url": "https://www2.recycler.jp/hall_detail.php?eventautonum=042261213",
+   "src": "https://www2.recycler.jp/hall_detail.php?eventautonum=042261213"
+  },
+  {
+   "id": "rec-30f451-20261213",
+   "title": "味の素スタジアム フリーマーケット",
+   "pref": "13",
+   "area": "調布市",
+   "venue": "味の素スタジアム",
+   "cat": "フェス・祭り",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "url": "https://www2.recycler.jp/hall_detail.php?eventautonum=004261213",
+   "src": "https://www2.recycler.jp/hall_detail.php?eventautonum=004261213"
   },
   {
    "id": "tif-20261213-one-n-only",
@@ -3034,6 +3070,30 @@
    "en": "White Christmas Vol.4 at Nagai Park"
   },
   {
+   "id": "rec-cf0c4c-20261219",
+   "title": "東京国際フォーラム フリーマーケット",
+   "pref": "13",
+   "area": "千代田区",
+   "venue": "東京国際フォーラム",
+   "cat": "フェス・祭り",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "url": "https://www2.recycler.jp/hall_detail.php?eventautonum=904261219",
+   "src": "https://www2.recycler.jp/hall_detail.php?eventautonum=904261219"
+  },
+  {
+   "id": "rec-f9f66f-20261219",
+   "title": "光が丘公園 Hikari Pageant Festa フリーマーケット",
+   "pref": "13",
+   "area": "練馬区",
+   "venue": "光が丘公園 Hikari Pageant Festa",
+   "cat": "フェス・祭り",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "url": "https://www2.recycler.jp/hall_detail.php?eventautonum=050261219",
+   "src": "https://www2.recycler.jp/hall_detail.php?eventautonum=050261219"
+  },
+  {
    "id": "saitamakaikan-20261219-opentheater",
    "title": "埼玉会館オープンシアター～ホップ！ステップ！100周年",
    "pref": "11",
@@ -3252,6 +3312,42 @@
    "url": "https://www.hama-midorinokyokai.or.jp/park/matanobettei/details/-20261012.php",
    "src": "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw13546",
    "en": "Winter Garden Walk at Matano Bettei Garden"
+  },
+  {
+   "id": "rec-2f9258-20261220",
+   "title": "錦糸公園 フリーマーケット",
+   "pref": "13",
+   "area": "墨田区",
+   "venue": "錦糸公園",
+   "cat": "フェス・祭り",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "url": "https://www2.recycler.jp/hall_detail.php?eventautonum=013261220",
+   "src": "https://www2.recycler.jp/hall_detail.php?eventautonum=013261220"
+  },
+  {
+   "id": "rec-3b3577-20261220",
+   "title": "都立木場公園 フリーマーケット",
+   "pref": "13",
+   "area": "江東区",
+   "venue": "都立木場公園",
+   "cat": "フェス・祭り",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "url": "https://www2.recycler.jp/hall_detail.php?eventautonum=045261220",
+   "src": "https://www2.recycler.jp/hall_detail.php?eventautonum=045261220"
+  },
+  {
+   "id": "rec-c9006f-20261220",
+   "title": "世田谷公園 フリーマーケット",
+   "pref": "13",
+   "area": "世田谷区",
+   "venue": "世田谷公園",
+   "cat": "フェス・祭り",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "url": "https://www2.recycler.jp/hall_detail.php?eventautonum=011261220",
+   "src": "https://www2.recycler.jp/hall_detail.php?eventautonum=011261220"
   },
   {
    "id": "tako-daiku-2026",
@@ -3614,6 +3710,18 @@
    "src": "https://www.fmfm-king.com/amaiseki12-27/"
   },
   {
+   "id": "rec-6ac476-20261227",
+   "title": "小金井公園 フリーマーケット",
+   "pref": "13",
+   "area": "小金井市",
+   "venue": "小金井公園",
+   "cat": "フェス・祭り",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "url": "https://www2.recycler.jp/hall_detail.php?eventautonum=053261227",
+   "src": "https://www2.recycler.jp/hall_detail.php?eventautonum=053261227"
+  },
+  {
    "id": "tif-20261227-0424",
    "title": "大神 20周年記念コンサート ～大神 音絵巻～",
    "pref": "13",
@@ -3920,6 +4028,18 @@
    "en": "Ado Utattemita Tour 2027 (Ariake Arena)"
   },
   {
+   "id": "rec-cf0c4c-20270110",
+   "title": "東京国際フォーラム フリーマーケット",
+   "pref": "13",
+   "area": "千代田区",
+   "venue": "東京国際フォーラム",
+   "cat": "フェス・祭り",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "url": "https://www2.recycler.jp/hall_detail.php?eventautonum=904270110",
+   "src": "https://www2.recycler.jp/hall_detail.php?eventautonum=904270110"
+  },
+  {
    "id": "teppozu-20270110-kanchumisogi",
    "title": "第72回 鐵砲洲稲荷神社寒中水浴大会「寒中禊」",
    "pref": "13",
@@ -4073,6 +4193,18 @@
    "en": "Tokyo City Flea Market (Oi Racecourse)"
   },
   {
+   "id": "rec-30f451-20270117",
+   "title": "味の素スタジアム フリーマーケット",
+   "pref": "13",
+   "area": "調布市",
+   "venue": "味の素スタジアム",
+   "cat": "フェス・祭り",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "url": "https://www2.recycler.jp/hall_detail.php?eventautonum=004270117",
+   "src": "https://www2.recycler.jp/hall_detail.php?eventautonum=004270117"
+  },
+  {
    "id": "fj-56cbc9-20270123",
    "title": "大阪 安満遺跡公園 にぎわい祭り（マーケット＆マルシェ＆キッチンカ―イベント）",
    "pref": "27",
@@ -4083,6 +4215,18 @@
    "end": "2027-01-24",
    "url": "https://www.fmfm-king.com/amamaturi1-23-24/",
    "src": "https://www.fmfm-king.com/amamaturi1-23-24/"
+  },
+  {
+   "id": "rec-74341f-20270123",
+   "title": "府中の森公園 フリーマーケット",
+   "pref": "13",
+   "area": "府中市",
+   "venue": "府中の森公園",
+   "cat": "フェス・祭り",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "url": "https://www2.recycler.jp/hall_detail.php?eventautonum=047270123",
+   "src": "https://www2.recycler.jp/hall_detail.php?eventautonum=047270123"
   },
   {
    "id": "trx-c3f3c4-20270123",
@@ -4133,6 +4277,18 @@
    "end": "2027-01-24",
    "url": "https://www.fmfm-king.com/fukuoka1-24/",
    "src": "https://www.fmfm-king.com/fukuoka1-24/"
+  },
+  {
+   "id": "rec-2f9258-20270124",
+   "title": "錦糸公園 フリーマーケット",
+   "pref": "13",
+   "area": "墨田区",
+   "venue": "錦糸公園",
+   "cat": "フェス・祭り",
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "url": "https://www2.recycler.jp/hall_detail.php?eventautonum=013270124",
+   "src": "https://www2.recycler.jp/hall_detail.php?eventautonum=013270124"
   },
   {
    "id": "fj-1aa437-20270127",
@@ -4210,6 +4366,18 @@
    "url": "https://www.keyaki-marche.com/",
    "src": "https://www.saitama-arena.co.jp/schedule/2027/01/",
    "en": "Keyaki no Shita Marche (Keyaki Hiroba)"
+  },
+  {
+   "id": "rec-3b3577-20270131",
+   "title": "都立木場公園 フリーマーケット",
+   "pref": "13",
+   "area": "江東区",
+   "venue": "都立木場公園",
+   "cat": "フェス・祭り",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "url": "https://www2.recycler.jp/hall_detail.php?eventautonum=045270131",
+   "src": "https://www2.recycler.jp/hall_detail.php?eventautonum=045270131"
   },
   {
    "id": "trx-9142eb-20270131",
