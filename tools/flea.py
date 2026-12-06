@@ -3,6 +3,7 @@
 # 取り先（主催者の公式だけ。まとめサイトは使わない）
 #   trx-  東京リサイクル運動市民の会 https://trx.jp/schejule（大井競馬場 TokyoCityFleaMarket・イケ・サンパーク・中野セントラルパークなど。東京）
 #   fj-   フリマジャパン https://www.fmfm-king.com/（大阪・京都・兵庫・奈良・滋賀・和歌山・三重・愛知・岐阜・香川・長野・富山の公園やモール）
+#   rec-  リサイクル運動市民の会 https://www2.recycler.jp/（味の素スタジアム・東京国際フォーラム・世田谷公園・木場公園・錦糸公園・光が丘公園など。東京）2026-12-06 足した
 # 決まり
 # - 60日先まで。同じ会場で日付がつづいていたら1件にまとめる
 # - 中止（canceled・中止）は入れない。前に入れたものが公式から消えたら外す（その取り先が取れたときだけ）
@@ -151,7 +152,46 @@ def src_fj():
         out.append({"title": title, "pref": pref, "area": area, "venue": venue, "url": u, "dates": ds})
     return out
 
-SOURCES = [("trx", src_trx), ("fj", src_fj)]
+# ---------- リサイクル運動市民の会 ----------
+REC = "https://www2.recycler.jp/"
+
+def src_rec():
+    ids = set()
+    for u in (REC, REC + "schedule.php"):
+        ids |= set(re.findall(r"eventautonum=(\d{9})", get(u)))
+    if not ids:
+        raise RuntimeError("リサイクル運動市民の会の予定が読めなかった")
+    out = []
+    for i in sorted(ids):
+        y, mo, da = 2000 + int(i[3:5]), int(i[5:7]), int(i[7:9])
+        try:
+            d = datetime.date(y, mo, da)
+        except ValueError:
+            continue
+        u = f"{REC}hall_detail.php?eventautonum={i}"
+        try:
+            h = get(u)
+        except Exception as ex:
+            print("rec：取れなかった", u, ex); continue
+        h1 = re.search(r"<h1>(.*?)</h1>", h, re.S)
+        venue = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", h1.group(1))).strip() if h1 else ""
+        t = text(h)
+        m0 = re.search(r"開催日[:：]\s*(\d{4}-\d{2}-\d{2})", t)
+        if m0 and m0.group(1) != d.isoformat():
+            continue   # 雨の日の順延日のページ（本当の開催日は別）
+        m = re.search(r"住所\s+(?:〒?\s*\d{3}-?\d{4}\s*)?(\S+)", t)
+        ad = m.group(1) if m else ""
+        if ad and not ad.startswith(tuple(PREFS)) and re.match(r"[^\s]{1,5}?[区市町村]", ad):
+            ad = "東京都" + ad   # この会は東京の会。県名なしの「江東区…」「福生市…」は東京都
+        pref, area = addr(ad)
+        if not venue or not pref or re.search(r"【[^】]*(中止|延期)[^】]*】|開催中止", venue):
+            print("rec：読めなかった", u, venue[:30], ad[:30]); continue
+        place = re.sub(r"^＜([^＞]+)＞.*$", r"\1", venue)
+        title = venue if re.search(r"フリマ|フリーマーケット|マーケット|蚤の市", venue) else place + " フリーマーケット"
+        out.append({"title": title, "pref": pref, "area": area, "venue": place, "url": u, "dates": [d]})
+    return out
+
+SOURCES = [("trx", src_trx), ("fj", src_fj), ("rec", src_rec)]
 
 def build(prefix, raw):
     end = TODAY + datetime.timedelta(days=DAYS)
