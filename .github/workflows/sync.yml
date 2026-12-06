@@ -7,7 +7,7 @@ on:
   push:
     # 毎日のタスクが deltas/ に差分を置いたら、すぐ取り込む
     branches: [main]
-    paths: ["deltas/**", "tools/flea.py"]
+    paths: ["deltas/**", "tools/flea.py", "tools/official_spots.py"]
 permissions:
   contents: write
 jobs:
@@ -18,10 +18,12 @@ jobs:
       - run: python3 .github/sync.py
       - name: フリーマーケット（東京リサイクル運動市民の会の公式スケジュール）を入れる
         run: python3 tools/flea.py
+      - name: 公式の店舗一覧から動物カフェなどを足す（tools/official_spots.py。地図の作り直しのあとも毎日入れ直す）
+        run: python3 tools/official_spots.py
       - name: スポットの全国検索の索引（spots/search.json）を作り直す
         run: python3 tools/build_search.py
       - run: |
           git config user.name "poke-events-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add events.json spots/search.json
+          git add events.json spots tools/official_spots.json tools/official_geocache.json
           git diff --cached --quiet || (git commit -m "daily sync $(date -u +%F)" && (git push || (git pull --rebase && git push)))
