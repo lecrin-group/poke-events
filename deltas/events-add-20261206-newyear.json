@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "updated": "2026-12-06T19:30:00+09:00",
+ "add": [
+  {
+   "id": "ny26-chionin-joya",
+   "title": "知恩院 除夜の鐘（要拝観券）",
+   "pref": "26",
+   "area": "京都市東山区",
+   "venue": "知恩院 大鐘楼",
+   "cat": "フェス・祭り",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "url": "https://www.chion-in.or.jp/special/joya",
+   "src": "https://www.chion-in.or.jp/special/joya",
+   "en": "New Year's Eve Bell at Chion-in (ticket required)"
+  }
+ ]
+}
