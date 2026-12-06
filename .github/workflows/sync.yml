@@ -7,7 +7,7 @@ on:
   push:
     # 毎日のタスクが deltas/ に差分を置いたら、すぐ取り込む
     branches: [main]
-    paths: ["deltas/**"]
+    paths: ["deltas/**", "tools/flea.py"]
 permissions:
   contents: write
 jobs:
@@ -16,6 +16,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 .github/sync.py
+      - name: フリーマーケット（東京リサイクル運動市民の会の公式スケジュール）を入れる
+        run: python3 tools/flea.py
       - run: |
           git config user.name "poke-events-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
