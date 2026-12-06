@@ -1769,6 +1769,18 @@
    "en": "EXILE TAKAHIRO BIRTHDAY & CHRISTMAS LIVE 2026 \"Knit\" (Tokyo International Forum)"
   },
   {
+   "id": "fj-2a115c-20261209",
+   "title": "大阪 花博鶴見緑地公園 フリーマーケット＆マルシェ",
+   "pref": "27",
+   "area": "大阪市鶴見区",
+   "venue": "花博記念公園｜鶴見緑地内 水の館（ハナミズキホール）付属展示場 屋外",
+   "cat": "フェス・祭り",
+   "start": "2026-12-09",
+   "end": "2026-12-09",
+   "url": "https://www.fmfm-king.com/turu12-9/",
+   "src": "https://www.fmfm-king.com/turu12-9/"
+  },
+  {
    "id": "tif-20261209-upia",
    "title": "U&pia 4th ワンマンライブ -Garden of Eden-",
    "pref": "13",
@@ -2029,6 +2041,42 @@
    "en": "KAWAII LAB. Christmas SESSION 2026 (Ariake Arena)"
   },
   {
+   "id": "fj-06e747-20261212",
+   "title": "大和西大寺駅前広場 フリーマーケット・ハンドメイドマルシェ",
+   "pref": "29",
+   "area": "奈良市",
+   "venue": "大和西大寺駅前北側芝生広場",
+   "cat": "フェス・祭り",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "url": "https://www.fmfm-king.com/saidaiji12-12/",
+   "src": "https://www.fmfm-king.com/saidaiji12-12/"
+  },
+  {
+   "id": "fj-0a4123-20261212",
+   "title": "兵庫 尼崎中央公園（セントラルパーク） フリーマーケット＆ハンドメイドマルシェ",
+   "pref": "28",
+   "area": "尼崎市",
+   "venue": "尼崎中央公園",
+   "cat": "フェス・祭り",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "url": "https://www.fmfm-king.com/ama12-12/",
+   "src": "https://www.fmfm-king.com/ama12-12/"
+  },
+  {
+   "id": "fj-7ac840-20261212",
+   "title": "四日市市民公園 フリマ＆マルシェ",
+   "pref": "24",
+   "area": "四日市市",
+   "venue": "四日市市民公園",
+   "cat": "フェス・祭り",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "url": "https://www.fmfm-king.com/yoxtukaichi12-12/",
+   "src": "https://www.fmfm-king.com/yoxtukaichi12-12/"
+  },
+  {
    "id": "kanayama-20261212-conanten",
    "title": "放送30周年記念 TVアニメ「名探偵コナン」展（名古屋会場）",
    "pref": "23",
@@ -2235,6 +2283,18 @@
    "url": "https://www.zepp.co.jp/hall/divercity/schedule/single/?rid=169302",
    "src": "https://www.zepp.co.jp/hall/divercity/schedule/single/?rid=169302",
    "en": "Rosy Chronicle Live Tour 2026 BOOKMARK FROST & FLAME (Zepp DiverCity Tokyo)"
+  },
+  {
+   "id": "fj-168e10-20261213",
+   "title": "大阪 みのおキューズモール フリーマーケット＆マルシェ",
+   "pref": "27",
+   "area": "箕面市",
+   "venue": "みのおキューズモール",
+   "cat": "フェス・祭り",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "url": "https://www.fmfm-king.com/mino12-13/",
+   "src": "https://www.fmfm-king.com/mino12-13/"
   },
   {
    "id": "fukuoka-shiminhall-20261213-daiku",
@@ -2587,6 +2647,42 @@
    "en": "LUNA SEA TOUR 2026 UNENDING JOURNEY -TO RISE- (Ariake Arena)"
   },
   {
+   "id": "fj-2f79d8-20261219",
+   "title": "大阪 深北緑地公園 にぎわいまつり・フリーマーケット＆マルシェ",
+   "pref": "27",
+   "area": "大東市",
+   "venue": "大東市・深北緑地公園",
+   "cat": "フェス・祭り",
+   "start": "2026-12-19",
+   "end": "2026-12-20",
+   "url": "https://www.fmfm-king.com/fukakitamaturi12-19-20/",
+   "src": "https://www.fmfm-king.com/fukakitamaturi12-19-20/"
+  },
+  {
+   "id": "fj-809789-20261219",
+   "title": "野洲川親水公園 秋まつり（フリマ・マルシェ・キッチンカ―イベント（フリーマーケット・マルシェ）",
+   "pref": "25",
+   "area": "湖南市",
+   "venue": "野洲川親水公園",
+   "cat": "フェス・祭り",
+   "start": "2026-12-19",
+   "end": "2026-12-20",
+   "url": "https://www.fmfm-king.com/shinsui12-19-20/",
+   "src": "https://www.fmfm-king.com/shinsui12-19-20/"
+  },
+  {
+   "id": "fj-b97dce-20261219",
+   "title": "大阪 山田池公園 にぎわい祭りフリーマーケット＆マルシェ",
+   "pref": "27",
+   "area": "枚方市",
+   "venue": "枚方市・山田池公園",
+   "cat": "フェス・祭り",
+   "start": "2026-12-19",
+   "end": "2026-12-20",
+   "url": "https://www.fmfm-king.com/yamada12-19-20/",
+   "src": "https://www.fmfm-king.com/yamada12-19-20/"
+  },
+  {
    "id": "jumpfesta-2027",
    "title": "ジャンプフェスタ2027",
    "pref": "12",
@@ -2795,6 +2891,18 @@
    "en": "DOZEN ROSE FES 2026 (Doujinshi Fair, Tokyo Big Sight)"
   },
   {
+   "id": "fj-06e747-20261220",
+   "title": "大和西大寺駅前広場 フリーマーケット・ハンドメイドマルシェ",
+   "pref": "29",
+   "area": "奈良市",
+   "venue": "大和西大寺駅前北側芝生広場",
+   "cat": "フェス・祭り",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "url": "https://www.fmfm-king.com/saidaiji12-20/",
+   "src": "https://www.fmfm-king.com/saidaiji12-20/"
+  },
+  {
    "id": "kawahaku-20261220-xmasmarche",
    "title": "かわはくクリスマスマルシェ",
    "pref": "11",
@@ -2910,6 +3018,18 @@
    "url": "https://www.zepp.co.jp/hall/osakabayside/schedule/single/?rid=160373",
    "src": "https://www.zepp.co.jp/hall/osakabayside/schedule/single/?rid=160373",
    "en": "Gen'in wa Jibun ni Aru. GNJB FC Limited Tour (Zepp Osaka Bayside)"
+  },
+  {
+   "id": "fj-1aa437-20261223",
+   "title": "京都 お東さん広場 フリーマーケット＆ハンドメイドマルシェ＆キッチンカー",
+   "pref": "26",
+   "area": "京都市下京区",
+   "venue": "東本願寺前・お東さん広場",
+   "cat": "フェス・祭り",
+   "start": "2026-12-23",
+   "end": "2026-12-23",
+   "url": "https://www.fmfm-king.com/ohigashi12-23/",
+   "src": "https://www.fmfm-king.com/ohigashi12-23/"
   },
   {
    "id": "tif-20261223-1023",
@@ -3029,6 +3149,30 @@
    "en": "Quantum Science Caravan 2026 in Nagoya"
   },
   {
+   "id": "fj-42922e-20261226",
+   "title": "三重総合文化センター にぎわいまつり",
+   "pref": "24",
+   "area": "津市",
+   "venue": "三重県総合文化センター 祝祭広場",
+   "cat": "フェス・祭り",
+   "start": "2026-12-26",
+   "end": "2026-12-27",
+   "url": "https://www.fmfm-king.com/kenbunmaturi12-26-27/",
+   "src": "https://www.fmfm-king.com/kenbunmaturi12-26-27/"
+  },
+  {
+   "id": "fj-b559b5-20261226",
+   "title": "大阪 安満遺跡公園 にぎわい祭り（フリーマーケット＆マルシェ＆キッチンカ―イベント）",
+   "pref": "27",
+   "area": "高槻市",
+   "venue": "安満遺跡公園 東の広場",
+   "cat": "フェス・祭り",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "url": "https://www.fmfm-king.com/amaiseki12-26/",
+   "src": "https://www.fmfm-king.com/amaiseki12-26/"
+  },
+  {
    "id": "isogai-hanabi-nagoyako-2026",
    "title": "BERITA presents ISOGAI花火劇場 in 名古屋港",
    "pref": "23",
@@ -3092,6 +3236,18 @@
    "url": "https://www.expo70-park.jp/event/78764/",
    "src": "https://www.expo70-park.jp/event/78764/",
    "en": "Expo Flea Market (Expo '70 Commemorative Park)"
+  },
+  {
+   "id": "fj-56cbc9-20261227",
+   "title": "大阪 安満遺跡公園 にぎわい祭り（マーケット＆マルシェ＆キッチンカ―イベント）",
+   "pref": "27",
+   "area": "高槻市",
+   "venue": "安満遺跡公園 西エリア",
+   "cat": "フェス・祭り",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "url": "https://www.fmfm-king.com/amaiseki12-27/",
+   "src": "https://www.fmfm-king.com/amaiseki12-27/"
   },
   {
    "id": "tif-20261227-0424",
@@ -3172,6 +3328,18 @@
    "en": "Comic Market 109 (Tokyo Big Sight)"
   },
   {
+   "id": "fj-3fe4e9-20261229",
+   "title": "岡崎公園 フリーマーケット＆マルシェ",
+   "pref": "26",
+   "area": "京都市左京区",
+   "venue": "岡崎公園",
+   "cat": "フェス・祭り",
+   "start": "2026-12-29",
+   "end": "2026-12-30",
+   "url": "https://www.fmfm-king.com/okazaki12-29-30/",
+   "src": "https://www.fmfm-king.com/okazaki12-29-30/"
+  },
+  {
    "id": "tokyodome-20261229-heysayjump",
    "title": "Hey! Say! JUMP DOME TOUR 2026-2027 Juliet",
    "pref": "13",
@@ -3183,6 +3351,18 @@
    "url": "https://starto.jp/s/p/live/10602",
    "src": "https://www.tokyo-dome.co.jp/dome/event/schedule.html",
    "en": "Hey! Say! JUMP DOME TOUR 2026-2027 Juliet (Tokyo Dome)"
+  },
+  {
+   "id": "fj-7ac840-20261230",
+   "title": "四日市市民公園 フリマ＆マルシェ",
+   "pref": "24",
+   "area": "四日市市",
+   "venue": "四日市市民公園",
+   "cat": "フェス・祭り",
+   "start": "2026-12-30",
+   "end": "2026-12-30",
+   "url": "https://www.fmfm-king.com/yoxtukaichi12-30/",
+   "src": "https://www.fmfm-king.com/yoxtukaichi12-30/"
   },
   {
    "id": "tif-20261230-0714",
@@ -3273,6 +3453,42 @@
    "end": "2027-01-03",
    "url": "https://trx.jp/schejule",
    "src": "https://trx.jp/schejule"
+  },
+  {
+   "id": "fj-1aa437-20270105",
+   "title": "京都 お東さん広場 フリーマーケット＆ハンドメイドマルシェ＆キッチンカー",
+   "pref": "26",
+   "area": "京都市下京区",
+   "venue": "東本願寺前・お東さん広場",
+   "cat": "フェス・祭り",
+   "start": "2027-01-05",
+   "end": "2027-01-05",
+   "url": "https://www.fmfm-king.com/ohigashi1-5/",
+   "src": "https://www.fmfm-king.com/ohigashi1-5/"
+  },
+  {
+   "id": "fj-2a115c-20270105",
+   "title": "大阪 花博鶴見緑地公園 フリーマーケット＆マルシェ",
+   "pref": "27",
+   "area": "大阪市鶴見区",
+   "venue": "花博記念公園｜鶴見緑地内 水の館（ハナミズキホール）付属展示場 屋外",
+   "cat": "フェス・祭り",
+   "start": "2027-01-05",
+   "end": "2027-01-05",
+   "url": "https://www.fmfm-king.com/turimi1-5/",
+   "src": "https://www.fmfm-king.com/turimi1-5/"
+  },
+  {
+   "id": "fj-3fe4e9-20270108",
+   "title": "京都 岡崎公園 フリーマーケット＆ハンドメイドマルシェイベント",
+   "pref": "26",
+   "area": "京都市左京区",
+   "venue": "岡崎公園",
+   "cat": "フェス・祭り",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "url": "https://www.fmfm-king.com/fukuoka1-8/",
+   "src": "https://www.fmfm-king.com/fukuoka1-8/"
   },
   {
    "id": "trx-c3f3c4-20270109",
@@ -3480,6 +3696,18 @@
    "en": "Tokyo City Flea Market (Oi Racecourse)"
   },
   {
+   "id": "fj-56cbc9-20270123",
+   "title": "大阪 安満遺跡公園 にぎわい祭り（マーケット＆マルシェ＆キッチンカ―イベント）",
+   "pref": "27",
+   "area": "高槻市",
+   "venue": "安満遺跡公園 西エリア",
+   "cat": "フェス・祭り",
+   "start": "2027-01-23",
+   "end": "2027-01-24",
+   "url": "https://www.fmfm-king.com/amamaturi1-23-24/",
+   "src": "https://www.fmfm-king.com/amamaturi1-23-24/"
+  },
+  {
    "id": "trx-c3f3c4-20270123",
    "title": "大井競馬場 東京シティフリーマーケット",
    "pref": "13",
@@ -3504,6 +3732,42 @@
    "url": "https://www.yokohama-akarenga.jp/event/2027_0124/",
    "src": "https://www.yokohama-akarenga.jp/event/",
    "en": "20th Yokohama Aozora Relay Marathon at Red Brick"
+  },
+  {
+   "id": "fj-13c10c-20270124",
+   "title": "城陽市 ファミリーフェスタ手作りハンドメイドマルシェ・企業イベント",
+   "pref": "26",
+   "area": "城陽市",
+   "venue": "文化パルク城陽 西館 市民プラザ",
+   "cat": "フェス・祭り",
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "url": "https://www.fmfm-king.com/jyouyou1-24/",
+   "src": "https://www.fmfm-king.com/jyouyou1-24/"
+  },
+  {
+   "id": "fj-3fe4e9-20270124",
+   "title": "京都 岡崎公園 フリーマーケット＆ハンドメイドマルシェイベント",
+   "pref": "26",
+   "area": "京都市左京区",
+   "venue": "岡崎公園",
+   "cat": "フェス・祭り",
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "url": "https://www.fmfm-king.com/fukuoka1-24/",
+   "src": "https://www.fmfm-king.com/fukuoka1-24/"
+  },
+  {
+   "id": "fj-1aa437-20270127",
+   "title": "京都 お東さん広場 フリーマーケット＆ハンドメイドマルシェ＆キッチンカ―",
+   "pref": "26",
+   "area": "京都市下京区",
+   "venue": "東本願寺前・お東さん広場",
+   "cat": "フェス・祭り",
+   "start": "2027-01-27",
+   "end": "2027-01-27",
+   "url": "https://www.fmfm-king.com/fukuhigashi1-27/",
+   "src": "https://www.fmfm-king.com/fukuhigashi1-27/"
   },
   {
    "id": "ijt-20270127",
