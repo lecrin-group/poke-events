@@ -1665,19 +1665,6 @@
    "en": "MIDTOWN CHRISTMAS 2026 (Tokyo Midtown)"
   },
   {
-   "id": "shumokukan-karuizaki-2026",
-   "title": "華道家 假屋崎省吾の世界展 in 文化のみち橦木館",
-   "pref": "23",
-   "area": "名古屋市東区",
-   "venue": "文化のみち橦木館",
-   "cat": "展示会",
-   "start": "2026-11-26",
-   "end": "2026-12-07",
-   "url": "https://shumokukan.jp/",
-   "src": "https://shumokukan.jp/",
-   "en": "Shogo Kariyazaki Ikebana Exhibition at Shumokukan"
-  },
-  {
    "id": "hanga-onchi-2026",
    "title": "ミニ企画展 恩地孝四郎と創作版画の作家たち",
    "pref": "13",
@@ -1977,19 +1964,6 @@
    "en": "Winter Wonder Park Yokohama 2026-27 (Skating at Yamashita Park)"
   },
   {
-   "id": "katori-dangosai-2026",
-   "title": "団碁祭（香取神宮）",
-   "pref": "12",
-   "area": "香取市",
-   "venue": "香取神宮",
-   "cat": "フェス・祭り",
-   "start": "2026-12-07",
-   "end": "2026-12-07",
-   "url": "https://maruchiba.jp/event/detail_11475.html",
-   "src": "https://maruchiba.jp/event/detail_11475.html",
-   "en": "Dangosai Festival at Katori Jingu Shrine"
-  },
-  {
    "id": "omiya-20261207-selpbazaar",
    "title": "セルプバザールin大宮駅コンコース",
    "pref": "11",
@@ -2001,19 +1975,6 @@
    "url": "https://www.pref.saitama.lg.jp/a0605/library-info/2026120702.html",
    "src": "https://www.pref.saitama.lg.jp/a0605/library-info/2026120702.html",
    "en": "Selp Bazaar at Omiya Station Concourse"
-  },
-  {
-   "id": "tif-20261207-akuyaku-kaigishitsu",
-   "title": "さらば！悪役会議室",
-   "pref": "13",
-   "area": "千代田区",
-   "venue": "東京国際フォーラム ホールA",
-   "cat": "ライブ",
-   "start": "2026-12-07",
-   "end": "2026-12-07",
-   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261207_1109",
-   "src": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261207_1109",
-   "en": "Saraba! Akuyaku Kaigishitsu (TBS Radio live event) (Tokyo International Forum)"
   },
   {
    "id": "bigsight-20261208-yoishigoto-fair",
@@ -4481,6 +4442,31 @@
    "end": "2027-01-31",
    "url": "https://trx.jp/schejule",
    "src": "https://trx.jp/schejule"
+  },
+  {
+   "id": "fj-2a115c-20270206",
+   "title": "大阪 花博鶴見緑地公園 フリーマーケット＆マルシェ",
+   "pref": "27",
+   "area": "大阪市鶴見区",
+   "venue": "花博記念公園｜鶴見緑地内 水の館（ハナミズキホール）付属展示場 屋外",
+   "cat": "フェス・祭り",
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "url": "https://www.fmfm-king.com/turumi2-6/",
+   "src": "https://www.fmfm-king.com/turumi2-6/"
+  },
+  {
+   "id": "trx-c3f3c4-20270206",
+   "title": "大井競馬場 東京シティフリーマーケット",
+   "pref": "13",
+   "area": "品川区",
+   "venue": "大井競馬場",
+   "cat": "フェス・祭り",
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "url": "https://trx.jp/schejule",
+   "src": "https://trx.jp/schejule",
+   "en": "Tokyo City Flea Market (Oi Racecourse)"
   },
   {
    "id": "cosmeweek-20270217",
