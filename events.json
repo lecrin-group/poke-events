@@ -757,19 +757,6 @@
    "en": "TOKYO SKYTREE Dream Christmas 2026"
   },
   {
-   "id": "akarenga-flower-miffy-popup-2026",
-   "title": "Flower Miffy Pop-Up Marche",
-   "pref": "14",
-   "area": "横浜市中区",
-   "venue": "横浜赤レンガ倉庫",
-   "cat": "商業施設",
-   "start": "2026-11-06",
-   "end": "2026-12-08",
-   "url": "https://www.yokohama-akarenga.jp/",
-   "src": "https://www.yokohama-akarenga.jp/",
-   "en": "Flower Miffy Pop-Up Marche (Yokohama Red Brick Warehouse)"
-  },
-  {
    "id": "hibiya-midtown-biteki-2026",
    "title": "美的祭 in 東京ミッドタウン日比谷",
    "pref": "13",
@@ -1795,19 +1782,6 @@
    "en": "Night Museum: Mystery of Tutankhamen Immersive Egypt Exhibition (PLOT48, Yokohama)"
   },
   {
-   "id": "hakata-dentou-ichigoichie-2026",
-   "title": "人形師・西山陽一個展「苺一会」",
-   "pref": "40",
-   "area": "福岡市博多区",
-   "venue": "はかた伝統工芸館",
-   "cat": "展示会",
-   "start": "2026-12-03",
-   "end": "2026-12-08",
-   "url": "https://hakata-dentou-kougeikan.jp/",
-   "src": "https://hakata-dentou-kougeikan.jp/",
-   "en": "Doll Artist Yoichi Nishiyama Solo Exhibition 'Ichigo Ichie'"
-  },
-  {
    "id": "america-yama-winter-illumi-2026",
    "title": "アメリカ山公園 ウインターイルミネーション",
    "pref": "14",
@@ -2001,19 +1975,6 @@
    "url": "https://yoishigotookoshifair.jp/exhibition-detail/c8axqjqrc9mdqo4e6obto5d5y",
    "src": "https://www.bigsight.jp/visitor/event/",
    "en": "Yoi Shigoto Okoshi Fair 2026 (Shinkin Banks' Manufacturing & Food Trade Show)"
-  },
-  {
-   "id": "tif-20261208-exile-takahiro",
-   "title": "EXILE TAKAHIRO BIRTHDAY & CHRISTMAS LIVE 2026 \"Knit\"",
-   "pref": "13",
-   "area": "千代田区",
-   "venue": "東京国際フォーラム ホールA",
-   "cat": "ライブ",
-   "start": "2026-12-08",
-   "end": "2026-12-08",
-   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261208_0928",
-   "src": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261208_0928",
-   "en": "EXILE TAKAHIRO BIRTHDAY & CHRISTMAS LIVE 2026 \"Knit\" (Tokyo International Forum)"
   },
   {
    "id": "bigsight-20261209-semicon-japan",
@@ -4554,10 +4515,34 @@
    "venue": "大井競馬場",
    "cat": "フェス・祭り",
    "start": "2027-02-06",
-   "end": "2027-02-06",
+   "end": "2027-02-07",
    "url": "https://trx.jp/schejule",
    "src": "https://trx.jp/schejule",
    "en": "Tokyo City Flea Market (Oi Racecourse)"
+  },
+  {
+   "id": "fj-1aa437-20270207",
+   "title": "京都 お東さん広場 フリーマーケット＆ハンドメイドマルシェ＆キッチンカー",
+   "pref": "26",
+   "area": "京都市下京区",
+   "venue": "東本願寺前・お東さん広場",
+   "cat": "フェス・祭り",
+   "start": "2027-02-07",
+   "end": "2027-02-07",
+   "url": "https://www.fmfm-king.com/ohigashi2-7/",
+   "src": "https://www.fmfm-king.com/ohigashi2-7/"
+  },
+  {
+   "id": "trx-2e0912-20270207",
+   "title": "イケ・サンパーク フリーマーケット",
+   "pref": "13",
+   "area": "豊島区",
+   "venue": "イケ・サンパーク",
+   "cat": "フェス・祭り",
+   "start": "2027-02-07",
+   "end": "2027-02-07",
+   "url": "https://trx.jp/schejule",
+   "src": "https://trx.jp/schejule"
   },
   {
    "id": "cosmeweek-20270217",
