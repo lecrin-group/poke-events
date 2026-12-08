@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-07T15:46:00+09:00",
+ "updated": "2026-12-08T15:46:00+09:00",
  "events": [
   {
    "id": "expo70-20260314-beforeafter",
@@ -1808,6 +1808,19 @@
    "en": "Doll Artist Yoichi Nishiyama Solo Exhibition 'Ichigo Ichie'"
   },
   {
+   "id": "america-yama-winter-illumi-2026",
+   "title": "アメリカ山公園 ウインターイルミネーション",
+   "pref": "14",
+   "area": "横浜市中区",
+   "venue": "アメリカ山公園",
+   "cat": "公園・庭園",
+   "start": "2026-12-04",
+   "end": "2027-02-28",
+   "url": "https://www.seibu-la.co.jp/mt_america/event/202612020901307127.html",
+   "src": "https://www.seibu-la.co.jp/mt_america/event/202612020901307127.html",
+   "en": "America-yama Park Winter Illumination"
+  },
+  {
    "id": "nagoya-xmasmarket-2026",
    "title": "名古屋クリスマスマーケット2026",
    "pref": "23",
@@ -2249,6 +2262,19 @@
    "en": "Kurashiki Christmas Market 2026 (Ivy Square)"
   },
   {
+   "id": "yokoarena-mm26-oda-final-20261211",
+   "title": "モーニング娘。'26 コンサートツアー秋「超 Heartful 11 コスモス」～小田さくら FINAL～",
+   "pref": "14",
+   "area": "横浜市港北区",
+   "venue": "横浜アリーナ",
+   "cat": "ライブ",
+   "start": "2026-12-11",
+   "end": "2026-12-11",
+   "url": "https://www.yokohama-arena.co.jp/event/",
+   "src": "https://www.yokohama-arena.co.jp/event/",
+   "en": "Morning Musume。'26 Concert Tour Autumn \"Cho Heartful 11 Cosmos\" - Sakura Oda FINAL"
+  },
+  {
    "id": "zepp-159251",
    "title": "¥ellow Bucks Zepp Tour 2026",
    "pref": "23",
@@ -2542,6 +2568,19 @@
    "url": "https://hiroshima-christmas.com/index.html",
    "src": "https://hiroshima-christmas.com/index.html",
    "en": "Hiroshima Christmas Market 2026"
+  },
+  {
+   "id": "yokohama-nightflowers-20261212",
+   "title": "横浜ナイトフラワーズ（12月12日）",
+   "pref": "14",
+   "area": "横浜市中区",
+   "venue": "新港ふ頭（打ち上げ場所）",
+   "cat": "フェス・祭り",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "url": "https://www.yokohama-nightflowers.com/",
+   "src": "https://www.yokohama-nightflowers.com/",
+   "en": "Yokohama Night Flowers Fireworks (Dec 12)"
   },
   {
    "id": "zepp-159648",
@@ -3340,6 +3379,19 @@
    "en": "Winter Garden Walk at Matano Bettei Garden"
   },
   {
+   "id": "matsudo-mansaku-odori-2026",
+   "title": "第55回 万作踊り松戸保存会と伝統芸能のつどい",
+   "pref": "12",
+   "area": "松戸市",
+   "venue": "松戸市民劇場 ホール",
+   "cat": "フェス・祭り",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "url": "https://www.city.matsudo.chiba.jp/miryoku/kankoumiryokubunka/odekakemap/odekakemap/bunkazai-map/kensitei/odori.html",
+   "src": "https://www.city.matsudo.chiba.jp/miryoku/kankoumiryokubunka/odekakemap/odekakemap/bunkazai-map/kensitei/odori.html",
+   "en": "Matsudo Mansaku Dance & Traditional Performing Arts Gathering"
+  },
+  {
    "id": "rec-2f9258-20261220",
    "title": "錦糸公園 フリーマーケット",
    "pref": "13",
@@ -3568,6 +3620,19 @@
    "url": "https://ja.kyoto.travel/event/single.php?event_id=15957",
    "src": "https://ja.kyoto.travel/event/single.php?event_id=15957",
    "en": "Christmas Night Sky Lantern in Kyoto"
+  },
+  {
+   "id": "yokohama-nightflowers-20261224",
+   "title": "横浜ナイトフラワーズ（12月24日）",
+   "pref": "14",
+   "area": "横浜市中区",
+   "venue": "新港ふ頭（打ち上げ場所）",
+   "cat": "フェス・祭り",
+   "start": "2026-12-24",
+   "end": "2026-12-24",
+   "url": "https://www.yokohama-nightflowers.com/",
+   "src": "https://www.yokohama-nightflowers.com/",
+   "en": "Yokohama Night Flowers Fireworks (Christmas Eve)"
   },
   {
    "id": "expo70-drone-show-2026",
@@ -3928,6 +3993,19 @@
    "en": "COUNTDOWN CONCERT 2026-2027 STARTO to WORLD (Tokyo Dome)"
   },
   {
+   "id": "yokohama-nightflowers-20261231",
+   "title": "横浜ナイトフラワーズ（12月31日）",
+   "pref": "14",
+   "area": "横浜市中区",
+   "venue": "新港ふ頭・大さん橋（打ち上げ場所）",
+   "cat": "フェス・祭り",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "url": "https://www.yokohama-nightflowers.com/",
+   "src": "https://www.yokohama-nightflowers.com/",
+   "en": "Yokohama Night Flowers Fireworks (New Year's Eve)"
+  },
+  {
    "id": "gmoarena-20270102-acosta",
    "title": "acosta!＠GMOアリーナさいたま",
    "pref": "11",
@@ -4245,6 +4323,19 @@
    "en": "Tokyo City Flea Market (Oi Racecourse)"
   },
   {
+   "id": "konodai-tsujikiri-2027",
+   "title": "国府台辻切り",
+   "pref": "12",
+   "area": "市川市",
+   "venue": "国府台天満神社",
+   "cat": "フェス・祭り",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "url": "https://www.city.ichikawa.lg.jp/edu09/1541000011.html",
+   "src": "https://www.city.ichikawa.lg.jp/edu09/1541000011.html",
+   "en": "Konodai Tsujikiri (Straw Serpent Ritual)"
+  },
+  {
    "id": "rec-30f451-20270117",
    "title": "味の素スタジアム フリーマーケット",
    "pref": "13",
@@ -4480,6 +4571,19 @@
    "url": "https://www.cosme-week.jp/tokyo/ja-jp.html",
    "src": "https://www.cosme-week.jp/tokyo/ja-jp.html",
    "en": "COSME Week Tokyo 2027 (Tokyo Big Sight)"
+  },
+  {
+   "id": "akarenga-pannofes-2027",
+   "title": "パンのフェス2027 in 横浜赤レンガ",
+   "pref": "14",
+   "area": "横浜市中区",
+   "venue": "横浜赤レンガ倉庫 イベント広場・赤レンガパーク",
+   "cat": "フェス・祭り",
+   "start": "2027-03-05",
+   "end": "2027-03-07",
+   "url": "https://www.yokohama-akarenga.jp/event/2027_0305~0307/",
+   "src": "https://www.yokohama-akarenga.jp/event/2027_0305~0307/",
+   "en": "Bread Festival 2027 at Yokohama Red Brick Warehouse"
   }
  ]
 }
