@@ -1951,32 +1951,6 @@
    "en": "Winter Wonder Park Yokohama 2026-27 (Skating at Yamashita Park)"
   },
   {
-   "id": "omiya-20261207-selpbazaar",
-   "title": "セルプバザールin大宮駅コンコース",
-   "pref": "11",
-   "area": "さいたま市大宮区",
-   "venue": "JR大宮駅 コンコース中央通路",
-   "cat": "商業施設",
-   "start": "2026-12-07",
-   "end": "2026-12-09",
-   "url": "https://www.pref.saitama.lg.jp/a0605/library-info/2026120702.html",
-   "src": "https://www.pref.saitama.lg.jp/a0605/library-info/2026120702.html",
-   "en": "Selp Bazaar at Omiya Station Concourse"
-  },
-  {
-   "id": "bigsight-20261208-yoishigoto-fair",
-   "title": "2026“よい仕事おこし”フェア",
-   "pref": "13",
-   "area": "江東区",
-   "venue": "東京ビッグサイト 南3・4ホール",
-   "cat": "展示会",
-   "start": "2026-12-08",
-   "end": "2026-12-09",
-   "url": "https://yoishigotookoshifair.jp/exhibition-detail/c8axqjqrc9mdqo4e6obto5d5y",
-   "src": "https://www.bigsight.jp/visitor/event/",
-   "en": "Yoi Shigoto Okoshi Fair 2026 (Shinkin Banks' Manufacturing & Food Trade Show)"
-  },
-  {
    "id": "bigsight-20261209-semicon-japan",
    "title": "SEMICON Japan 2026",
    "pref": "13",
@@ -1988,19 +1962,6 @@
    "url": "https://www.semiconjapan.org/jp",
    "src": "https://www.bigsight.jp/visitor/event/",
    "en": "SEMICON Japan 2026"
-  },
-  {
-   "id": "tif-20261209-upia",
-   "title": "U&pia 4th ワンマンライブ -Garden of Eden-",
-   "pref": "13",
-   "area": "千代田区",
-   "venue": "東京国際フォーラム ホールA",
-   "cat": "ライブ",
-   "start": "2026-12-09",
-   "end": "2026-12-09",
-   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261209_0501",
-   "src": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261209_0501",
-   "en": "U&pia 4th One-man Live -Garden of Eden- (Tokyo International Forum)"
   },
   {
    "id": "tokyodome-20261209-number-i",
