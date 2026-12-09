@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-08T15:46:00+09:00",
+ "updated": "2026-12-09T15:46:00+09:00",
  "events": [
   {
    "id": "expo70-20260314-beforeafter",
@@ -1990,18 +1990,6 @@
    "en": "SEMICON Japan 2026"
   },
   {
-   "id": "fj-2a115c-20261209",
-   "title": "大阪 花博鶴見緑地公園 フリーマーケット＆マルシェ",
-   "pref": "27",
-   "area": "大阪市鶴見区",
-   "venue": "花博記念公園｜鶴見緑地内 水の館（ハナミズキホール）付属展示場 屋外",
-   "cat": "フェス・祭り",
-   "start": "2026-12-09",
-   "end": "2026-12-09",
-   "url": "https://www.fmfm-king.com/turu12-9/",
-   "src": "https://www.fmfm-king.com/turu12-9/"
-  },
-  {
    "id": "tif-20261209-upia",
    "title": "U&pia 4th ワンマンライブ -Garden of Eden-",
    "pref": "13",
@@ -2492,6 +2480,19 @@
    "en": "Tokyo City Flea Market (Oi Racecourse)"
   },
   {
+   "id": "tsurumi-seseragi-marche-20261212",
+   "title": "鶴見緑地 せせらぎマルシェ",
+   "pref": "27",
+   "area": "大阪市鶴見区",
+   "venue": "花博記念公園鶴見緑地",
+   "cat": "フェス・祭り",
+   "start": "2026-12-12",
+   "end": "2026-12-13",
+   "url": "https://www.tsurumi-ryokuchi.jp/events/28952/",
+   "src": "https://www.tsurumi-ryokuchi.jp/",
+   "en": "Seseragi Marche at Tsurumi Ryokuchi Park"
+  },
+  {
    "id": "uminaka-candlenight-2026",
    "title": "うみなかキャンドルナイト2026",
    "pref": "40",
@@ -2902,6 +2903,19 @@
    "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261217_0519",
    "src": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261217_0519",
    "en": "PARK YUCHUN CONCERT 2026 (Tokyo International Forum)"
+  },
+  {
+   "id": "keyaki-20261218-reactionthebuddha",
+   "title": "リアクション ザ ブッタ Road to Zepp DiverCity “SAITAMA FREE EDITION”（観覧無料）",
+   "pref": "11",
+   "area": "さいたま市中央区",
+   "venue": "さいたま新都心 けやきひろば",
+   "cat": "ライブ",
+   "start": "2026-12-18",
+   "end": "2026-12-18",
+   "url": "https://www.saitama-arena.co.jp/schedule/2026/12/",
+   "src": "https://www.saitama-arena.co.jp/schedule/2026/12/",
+   "en": "Reaction the Buddha Free Live at Keyaki Hiroba"
   },
   {
    "id": "soniccity-20261218-daiku",
@@ -3492,6 +3506,19 @@
    "src": "https://www.fmfm-king.com/ohigashi12-23/"
   },
   {
+   "id": "keyaki-20261223-jamheads",
+   "title": "JAM HEADS“ふゆキュン”リリース記念フリーライブ @ けやきひろば",
+   "pref": "11",
+   "area": "さいたま市中央区",
+   "venue": "さいたま新都心 けやきひろば",
+   "cat": "ライブ",
+   "start": "2026-12-23",
+   "end": "2026-12-23",
+   "url": "https://www.saitama-arena.co.jp/schedule/2026/12/",
+   "src": "https://www.saitama-arena.co.jp/schedule/2026/12/",
+   "en": "JAM HEADS Free Live at Keyaki Hiroba"
+  },
+  {
    "id": "tif-20261223-1023",
    "title": "明治ミルクチョコレート100周年展",
    "pref": "13",
@@ -3915,6 +3942,19 @@
    "en": "Year-end Great Purification Ritual at Katsushika Hachimangu"
   },
   {
+   "id": "kyoceradome-20261231-naniwadanshi",
+   "title": "なにわ男子 DOME LIVE 2026-2027「ND⁵+」～あけおめぇ 初夢ぇ Stay with MEE～",
+   "pref": "27",
+   "area": "大阪市西区",
+   "venue": "京セラドーム大阪",
+   "cat": "ライブ",
+   "start": "2026-12-31",
+   "end": "2027-01-01",
+   "url": "https://www.kyoceradome-osaka.jp/events/?yearId=2026&monthId=12&cat=",
+   "src": "https://www.kyoceradome-osaka.jp/events/?yearId=2026&monthId=12&cat=",
+   "en": "Naniwa Danshi DOME LIVE 2026-2027 ND5+ (Kyocera Dome Osaka)"
+  },
+  {
    "id": "ny26-chionin-joya",
    "title": "知恩院 除夜の鐘（要拝観券）",
    "pref": "26",
@@ -4005,6 +4045,32 @@
    "src": "https://trx.jp/schejule"
   },
   {
+   "id": "kyoceradome-20270104-snowman",
+   "title": "Snow Man DOME TOUR 2026-2027 ALL SUITE",
+   "pref": "27",
+   "area": "大阪市西区",
+   "venue": "京セラドーム大阪",
+   "cat": "ライブ",
+   "start": "2027-01-04",
+   "end": "2027-01-07",
+   "url": "https://www.kyoceradome-osaka.jp/events/?yearId=2027&monthId=1&cat=",
+   "src": "https://www.kyoceradome-osaka.jp/events/?yearId=2027&monthId=1&cat=",
+   "en": "Snow Man DOME TOUR 2026-2027 ALL SUITE (Kyocera Dome Osaka)"
+  },
+  {
+   "id": "sumiyoshi-touka-2027",
+   "title": "住吉大社 踏歌神事",
+   "pref": "27",
+   "area": "大阪市住吉区",
+   "venue": "住吉大社",
+   "cat": "フェス・祭り",
+   "start": "2027-01-04",
+   "end": "2027-01-04",
+   "url": "https://www.sumiyoshitaisha.net/events/annualevents/01.html",
+   "src": "https://www.sumiyoshitaisha.net/events/annualevents/01.html",
+   "en": "Toka Shinji New Year Ritual at Sumiyoshi Taisha"
+  },
+  {
    "id": "fj-1aa437-20270105",
    "title": "京都 お東さん広場 フリーマーケット＆ハンドメイドマルシェ＆キッチンカー",
    "pref": "26",
@@ -4029,6 +4095,32 @@
    "src": "https://www.fmfm-king.com/turimi1-5/"
   },
   {
+   "id": "dazaifu-usokae-onisube-2027",
+   "title": "太宰府天満宮 鷽かえ・鬼すべ神事",
+   "pref": "40",
+   "area": "太宰府市",
+   "venue": "太宰府天満宮",
+   "cat": "フェス・祭り",
+   "start": "2027-01-07",
+   "end": "2027-01-07",
+   "url": "https://www.dazaifutenmangu.or.jp/omatsuri/usokae-onisube",
+   "src": "https://www.dazaifutenmangu.or.jp/",
+   "en": "Usokae and Onisube Rituals at Dazaifu Tenmangu"
+  },
+  {
+   "id": "sumiyoshi-aouma-2027",
+   "title": "住吉大社 白馬神事",
+   "pref": "27",
+   "area": "大阪市住吉区",
+   "venue": "住吉大社",
+   "cat": "フェス・祭り",
+   "start": "2027-01-07",
+   "end": "2027-01-07",
+   "url": "https://www.sumiyoshitaisha.net/events/annualevents/01.html",
+   "src": "https://www.sumiyoshitaisha.net/events/annualevents/01.html",
+   "en": "Aouma Shinji (White Horse Ritual) at Sumiyoshi Taisha"
+  },
+  {
    "id": "fj-3fe4e9-20270108",
    "title": "京都 岡崎公園 フリーマーケット＆ハンドメイドマルシェイベント",
    "pref": "26",
@@ -4039,6 +4131,19 @@
    "end": "2027-01-08",
    "url": "https://www.fmfm-king.com/fukuoka1-8/",
    "src": "https://www.fmfm-king.com/fukuoka1-8/"
+  },
+  {
+   "id": "kyoto-ebisu-tooka-2027",
+   "title": "京都ゑびす神社 十日ゑびす大祭（初ゑびす）",
+   "pref": "26",
+   "area": "京都市東山区",
+   "venue": "京都ゑびす神社",
+   "cat": "フェス・祭り",
+   "start": "2027-01-08",
+   "end": "2027-01-12",
+   "url": "https://www.kyoto-ebisu.jp/tooka.html",
+   "src": "https://www.kyoto-ebisu.jp/",
+   "en": "Toka Ebisu Grand Festival at Kyoto Ebisu Shrine"
   },
   {
    "id": "imamiya-tokaebisu-2027",
@@ -4119,6 +4224,19 @@
    "en": "Ado Utattemita Tour 2027 (Ariake Arena)"
   },
   {
+   "id": "kyoceradome-20270110-heysayjump",
+   "title": "Hey! Say! JUMP DOME TOUR 2026-2027 Juliet",
+   "pref": "27",
+   "area": "大阪市西区",
+   "venue": "京セラドーム大阪",
+   "cat": "ライブ",
+   "start": "2027-01-10",
+   "end": "2027-01-12",
+   "url": "https://www.kyoceradome-osaka.jp/events/?yearId=2027&monthId=1&cat=",
+   "src": "https://www.kyoceradome-osaka.jp/events/?yearId=2027&monthId=1&cat=",
+   "en": "Hey! Say! JUMP DOME TOUR 2026-2027 Juliet (Kyocera Dome Osaka)"
+  },
+  {
    "id": "rec-cf0c4c-20270110",
    "title": "東京国際フォーラム フリーマーケット",
    "pref": "13",
@@ -4142,6 +4260,19 @@
    "url": "https://yayoikai.sakura.ne.jp/",
    "src": "https://yayoikai.sakura.ne.jp/",
    "en": "72nd Teppozu Inari Shrine Midwinter Cold Water Purification (Kanchu Misogi)"
+  },
+  {
+   "id": "tsurumi-uma-fureai-20270110",
+   "title": "馬のふれあいイベント（鶴見緑地乗馬苑）",
+   "pref": "27",
+   "area": "大阪市鶴見区",
+   "venue": "花博記念公園鶴見緑地 乗馬苑",
+   "cat": "公園・庭園",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "url": "https://www.tsurumi-ryokuchi.jp/events/27855/",
+   "src": "https://www.tsurumi-ryokuchi.jp/",
+   "en": "Horse Petting Event at Tsurumi Ryokuchi Riding Ground"
   },
   {
    "id": "trx-2e0912-20270111",
@@ -4259,6 +4390,19 @@
    "en": "22nd Saitama Shintoshin Street Performance Festival"
   },
   {
+   "id": "kyoceradome-20270116-befirst",
+   "title": "BE:FIRST 5th Anniversary DOME TOUR 2027",
+   "pref": "27",
+   "area": "大阪市西区",
+   "venue": "京セラドーム大阪",
+   "cat": "ライブ",
+   "start": "2027-01-16",
+   "end": "2027-01-17",
+   "url": "https://www.kyoceradome-osaka.jp/events/?yearId=2027&monthId=1&cat=",
+   "src": "https://www.kyoceradome-osaka.jp/events/?yearId=2027&monthId=1&cat=",
+   "en": "BE:FIRST 5th Anniversary DOME TOUR 2027 (Kyocera Dome Osaka)"
+  },
+  {
    "id": "trx-9142eb-20270116",
    "title": "中野セントラルパーク フリーマーケット〈MOTTAINAI〉",
    "pref": "13",
@@ -4309,6 +4453,19 @@
    "src": "https://www2.recycler.jp/hall_detail.php?eventautonum=004270117"
   },
   {
+   "id": "kyoceradome-20270119-brunomars",
+   "title": "Bruno Mars : The Romantic Tour in Japan",
+   "pref": "27",
+   "area": "大阪市西区",
+   "venue": "京セラドーム大阪",
+   "cat": "ライブ",
+   "start": "2027-01-19",
+   "end": "2027-01-20",
+   "url": "https://www.kyoceradome-osaka.jp/events/?yearId=2027&monthId=1&cat=",
+   "src": "https://www.kyoceradome-osaka.jp/events/?yearId=2027&monthId=1&cat=",
+   "en": "Bruno Mars: The Romantic Tour in Japan (Kyocera Dome Osaka)"
+  },
+  {
    "id": "fj-56cbc9-20270123",
    "title": "大阪 安満遺跡公園 にぎわい祭り（マーケット＆マルシェ＆キッチンカ―イベント）",
    "pref": "27",
@@ -4319,6 +4476,19 @@
    "end": "2027-01-24",
    "url": "https://www.fmfm-king.com/amamaturi1-23-24/",
    "src": "https://www.fmfm-king.com/amamaturi1-23-24/"
+  },
+  {
+   "id": "kyoceradome-20270123-bump",
+   "title": "BUMP OF CHICKEN TOUR 2026-2027 Ratio Clavis",
+   "pref": "27",
+   "area": "大阪市西区",
+   "venue": "京セラドーム大阪",
+   "cat": "ライブ",
+   "start": "2027-01-23",
+   "end": "2027-01-24",
+   "url": "https://www.kyoceradome-osaka.jp/events/?yearId=2027&monthId=1&cat=",
+   "src": "https://www.kyoceradome-osaka.jp/events/?yearId=2027&monthId=1&cat=",
+   "en": "BUMP OF CHICKEN TOUR 2026-2027 Ratio Clavis (Kyocera Dome Osaka)"
   },
   {
    "id": "rec-74341f-20270123",
@@ -4446,6 +4616,19 @@
    "en": "Furusato Nabe Grand Prix 2027 in Hibiya Park (Regional Hot Pot Festival)"
   },
   {
+   "id": "kyoceradome-20270130-txt",
+   "title": "TOMORROW X TOGETHER WORLD TOUR ＜STEAL THE WIND＞ IN JAPAN",
+   "pref": "27",
+   "area": "大阪市西区",
+   "venue": "京セラドーム大阪",
+   "cat": "ライブ",
+   "start": "2027-01-30",
+   "end": "2027-01-31",
+   "url": "https://www.kyoceradome-osaka.jp/events/?yearId=2027&monthId=1&cat=",
+   "src": "https://www.kyoceradome-osaka.jp/events/?yearId=2027&monthId=1&cat=",
+   "en": "TOMORROW X TOGETHER WORLD TOUR STEAL THE WIND IN JAPAN (Kyocera Dome Osaka)"
+  },
+  {
    "id": "trx-c3f3c4-20270130",
    "title": "大井競馬場 東京シティフリーマーケット",
    "pref": "13",
@@ -4543,6 +4726,19 @@
    "end": "2027-02-07",
    "url": "https://trx.jp/schejule",
    "src": "https://trx.jp/schejule"
+  },
+  {
+   "id": "sakuyakonohana-christmasrose-2027",
+   "title": "クリスマスローズフェア 2027（咲くやこの花館）",
+   "pref": "27",
+   "area": "大阪市鶴見区",
+   "venue": "咲くやこの花館（花博記念公園鶴見緑地）",
+   "cat": "公園・庭園",
+   "start": "2027-02-13",
+   "end": "2027-02-14",
+   "url": "https://www.tsurumi-ryokuchi.jp/events/28844/",
+   "src": "https://www.tsurumi-ryokuchi.jp/",
+   "en": "Christmas Rose Fair 2027 at Sakuya Konohana Kan"
   },
   {
    "id": "cosmeweek-20270217",
