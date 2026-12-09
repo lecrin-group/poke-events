@@ -1664,6 +1664,8 @@
 {"id":"n13829891419","name":"Live Bar Alfie","grp":"夜・大人の遊び","cat":"ライブバー・ジャズバー","pref":"28","area":"神戸市中央区","lat":34.69642,"lon":135.19308,"url":"https://www.alfie-web.com/"},
 {"id":"n13118866230","name":"ソネ","grp":"夜・大人の遊び","cat":"ライブバー・ジャズバー","pref":"28","area":"神戸市中央区","lat":34.6974,"lon":135.19152,"en":"Sone","url":"https://kobe-sone.com/","hours":"17:00-23:00"},
 {"id":"w288605657","name":"神戸布引ロープウェイ","grp":"展望・景色","cat":"ロープウェイ・ケーブルカー","pref":"28","area":"神戸市中央区","lat":34.71076,"lon":135.19235,"en":"Kobe Nunobiki Ropeway","url":"https://www.kobeherb.com/view/ropeway/","wd":"Q7497110"},
+{"id":"of-donguri-3-a2-e3-82-b6-e3-82-a4-e3-82-af-e5-ba-97","name":"ジブリがいっぱい どんぐり共和国 神戸モザイク店（神戸ハーバーランドMOSAIC 2F）","grp":"ポップカルチャー","cat":"公式キャラクターショップ","pref":"28","area":"神戸市中央区","lat":34.67936,"lon":135.18469,"url":"https://www.benelic.com/donguri/shop-list/","aka":"どんぐり共和国 ジブリ トトロ"},
+{"id":"of-disney-204","name":"ディズニーストア 三宮クレフィ店（クレフィ三宮 5F）","grp":"ポップカルチャー","cat":"公式キャラクターショップ","pref":"28","area":"神戸市中央区","lat":34.69085,"lon":135.19315,"url":"https://www.disney.co.jp/store/storeinfo/204","aka":"ディズニーストア ディズニー Disney Store"},
 {"id":"n6897758403","name":"BIG APPLE","grp":"観る・聴く","cat":"劇場・ホール","pref":"28","area":"神戸市中央区","lat":34.697,"lon":135.18646},
 {"id":"n4461015765","name":"こくさいホール","grp":"観る・聴く","cat":"劇場・ホール","pref":"28","area":"神戸市中央区","lat":34.6922,"lon":135.19601,"en":"Kokusai Hall"},
 {"id":"w441152913","name":"ジーベックホール","grp":"観る・聴く","cat":"劇場・ホール","pref":"28","area":"神戸市中央区","lat":34.66931,"lon":135.2163,"url":"https://www.xebec.co.jp/xebec-hall/"},

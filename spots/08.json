@@ -440,6 +440,7 @@
 {"id":"w92716032","name":"三菱自動車（旧土浦市役所）","grp":"買う・街歩き","cat":"ショッピングモール","pref":"08","area":"土浦市","lat":36.07187,"lon":140.19602},
 {"id":"n5551329023","name":"国民宿舎水郷;霞浦の湯","grp":"温泉・リラックス","cat":"スーパー銭湯・日帰り温泉","pref":"08","area":"土浦市","lat":36.06524,"lon":140.22024,"en":"Kaho no Yu","url":"https://suigo.jp/","hours":"Tu-Su 14:00-19:45"},
 {"id":"n6816278485","name":"湯楽の里 土浦店","grp":"温泉・リラックス","cat":"スーパー銭湯・日帰り温泉","pref":"08","area":"土浦市","lat":36.08871,"lon":140.20781,"en":"Yuranosato","url":"https://www.yurakirari.com/yura/tsuchiura/","hours":"Mo-Su 09:00-01:00"},
+{"id":"of-disney-224","name":"ディズニーストア 土浦イオンモール店（イオンモール土浦 1F）","grp":"ポップカルチャー","cat":"公式キャラクターショップ","pref":"08","area":"土浦市","lat":36.08086,"lon":140.17955,"url":"https://www.disney.co.jp/store/storeinfo/224","aka":"ディズニーストア ディズニー Disney Store"},
 {"id":"n5551374722","name":"ネイチャーセンター","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"08","area":"土浦市","lat":36.06389,"lon":140.22094,"en":"Nature Center"},
 {"id":"n5553901022","name":"上高津貝塚ふるさと歴史の広場","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"08","area":"土浦市","lat":36.07617,"lon":140.16804,"en":"Archaeology Museum","wd":"Q65248041","url":"https://www.city.tsuchiura.lg.jp/page/dir000569.html"},
 {"id":"w741347722","name":"亀城プラザ","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"08","area":"土浦市","lat":36.08557,"lon":140.19904,"en":"Kijo Plaza"},

@@ -14,7 +14,7 @@
 # - 取り先が取れなかったときは、その取り先の前回の分をそのまま残す（tools/official_spots.json に前回の結果をためている）
 # - sync.yml（毎日）と spots.yml（地図の作り直しのあと）で動く
 # 取り先を足すときは SOURCES に足す
-import json, os, re, sys, math, time, urllib.request, urllib.parse
+import json, os, re, sys, math, time, urllib.request, urllib.parse, html
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -135,14 +135,135 @@ MAJOR = [
 def src_major():
     return [{"key": k, "name": n, "en": en, "addr": a, "url": u, "grp": g, "cat": c, "aka": aka} for k, n, en, a, u, g, c, aka in MAJOR]
 
+
+# ---------- キャラクター・コンテンツの公式ショップ（2026-12-09 ナギサ「渋谷PARCOのポケモンセンター・CAPCOM・ゴジラ・Nintendo・ジャンプ…全国の入れといて」）
+# どれも各ブランドの公式サイトの店舗ページ・店舗一覧から。ジャンル「公式キャラクターショップ」（ポップカルチャー）
+CHARA = ("ポップカルチャー", "公式キャラクターショップ")
+
+def lines_of(h):
+    h = re.sub(r"(?s)<(script|style).*?</\1>", "", h)
+    h = re.sub(r"<br\s*/?>", "\n", h, flags=re.I)
+    t = re.sub(r"<[^>]+>", "\n", h).replace("&nbsp;", " ").replace("&amp;", "&")
+    t = re.sub(r"[ \t　]+", " ", t)
+    return [l.strip() for l in t.split("\n") if l.strip()]
+
+LP_STOP = re.compile(r"住所|営業時間|定休日|電話|TEL|^〒|^※|\d{1,2}\s*[:：]\s*\d{2}|準じ|^[（(]|施設面積|坪|MORE|アプリ|^ジャンプショップ$|ADDRESS|ACCESS|^\d|年中無休|不定休|休み|Google|地図|MAP|^-|徒歩|分$")
+LP_ADDR = re.compile(r"(?:〒\s*\d{3}-?\d{4}\s*)?((?:北海道|東京都|京都府|大阪府|[^\s\d]{2,3}県)[^\s]{2,}\d[^\s]*)")
+
+def listpage(url, back=8):
+    """店舗一覧ページ：住所の行の少し上にある店名をとる → [(店名, 住所, 住所の次の行=建物・階)]"""
+    L = lines_of(get(url)); out = []
+    for i, l in enumerate(L):
+        m = LP_ADDR.search(l)
+        if not m:
+            continue
+        nm_ = None
+        for j in range(i - 1, max(-1, i - back), -1):
+            c = L[j]
+            if LP_ADDR.search(c):
+                break
+            if LP_STOP.search(c) or len(c) > 40:
+                continue
+            nm_ = c; break
+        if nm_:
+            rest = l[m.end():].strip() or (L[i + 1] if i + 1 < len(L) and len(L[i + 1]) < 40 and re.search(r"\d\s*[FＦ階]|館|ビル|モール|PARCO|パルコ", L[i + 1]) else "")
+            out.append((nm_, m.group(1), rest))
+    return out
+
+def keyof(s):
+    return re.sub(r"[^0-9a-z]+", "-", urllib.parse.quote(s).lower())[-40:].strip("-")
+
+def chara(prefix, rows, url, aka, must=""):
+    out, seen = [], set()
+    for nm_, ad, bld in rows:
+        n = nm_ if (must and re.search(must, nm_)) else f"{prefix} {nm_}"
+        if bld:
+            n += f"（{bld[:30]}）"
+        if n in seen:
+            continue
+        seen.add(n)
+        out.append({"key": keyof(nm_), "name": n, "addr": ad, "url": url, "aka": aka, "grp": CHARA[0], "cat": CHARA[1]})
+    return out
+
+def src_pokemon():
+    out = []
+    for u in links("https://www.pokemon.co.jp/shop/", r"^https://shop\.pokemon\.co\.jp/ja/shop/pokemon(center|store|cafe)-[a-z0-9-]+/$"):
+        _, t, ti = page(u)
+        out.append({"key": u.rstrip("/").split("/")[-1], "name": re.split(r"\s*[｜|]\s*", ti)[0], "addr": find_addr(t), "url": u,
+                    "aka": "ポケモンセンター ポケセン ポケモン Pokemon Center", "grp": CHARA[0], "cat": CHARA[1]})
+    return out
+
+# 任天堂のオフィシャルストア（https://www.nintendo.com/jp/officialstore/index.html の ADDRESS）
+NINTENDO = [("tokyo", "Nintendo TOKYO（渋谷PARCO 6F）", "東京都渋谷区宇田川町15-1"), ("osaka", "Nintendo OSAKA（ルクア サウス 13F）", "大阪府大阪市北区梅田3-1-1"),
+            ("kyoto", "Nintendo KYOTO（京都髙島屋S.C.［T8］7F）", "京都府京都市下京区御旅町35"), ("fukuoka", "Nintendo FUKUOKA（アミュプラザ博多 8F）", "福岡県福岡市博多区博多駅中央街1-1")]
+def src_nintendo():
+    return [{"key": k, "name": n, "addr": a, "url": "https://www.nintendo.com/jp/officialstore/index.html", "aka": "ニンテンドー 任天堂 Nintendo マリオ", "grp": CHARA[0], "cat": CHARA[1]} for k, n, a in NINTENDO]
+
+# ガンダムベース（https://www.gundam-base.net/ の施設案内）
+GUNDAM = [("tokyo", "THE GUNDAM BASE TOKYO（ダイバーシティ東京 プラザ 7F）", "東京都江東区青海1-1-10"), ("fukuoka", "THE GUNDAM BASE FUKUOKA（キャナルシティ博多 サウスビル 1F）", "福岡県福岡市博多区住吉1-2"),
+          ("chitose", "THE GUNDAM BASE 新千歳空港（国内線ターミナル 4F）", "北海道千歳市美々"), ("shizuoka", "THE GUNDAM BASE BHCPDII（バンダイホビーセンター新工場）", "静岡県静岡市葵区長沼500-15"),
+          ("shibuya", "ガンダムベース渋谷（渋谷PARCO 5F）", "東京都渋谷区宇田川町15-1"), ("nagoya", "THE GUNDAM BASE SATELLITE NAGOYA（イオンモールナゴヤドーム前 3F）", "愛知県名古屋市東区矢田南4-102-3"),
+          ("kyoto", "THE GUNDAM BASE SATELLITE KYOTO（イオンモールKYOTO Sakura館 4F）", "京都府京都市南区西九条鳥居口町1"), ("sendai", "THE GUNDAM BASE SATELLITE SENDAI（仙台PARCO1 7F）", "宮城県仙台市青葉区中央1-2-3"),
+          ("hiroshima", "THE GUNDAM BASE SATELLITE HIROSHIMA（イオンモール広島府中 3F）", "広島県安芸郡府中町大須2丁目1-1"), ("kanazawa", "THE GUNDAM BASE SATELLITE KANAZAWA（金沢フォーラス 4F）", "石川県金沢市堀川新町3-1")]
+def src_gundam():
+    return [{"key": k, "name": n, "addr": a, "url": "https://www.gundam-base.net/", "aka": "ガンダムベース ガンダム ガンプラ GUNDAM BASE", "grp": CHARA[0], "cat": CHARA[1]} for k, n, a in GUNDAM]
+
+# ゴジラ・ストア（東宝の公式 https://tohoentertainmentonline.com/shop/pages/godzilla-officialstore.aspx 。販売店・POPUP は入れない）
+GODZILLA = [("tokyo", "ゴジラ・ストア Tokyo（新宿マルイ アネックス 1F）", "東京都新宿区新宿3丁目1-26"), ("daiba", "ゴジラ・ストア Daiba（ダイバーシティ東京 プラザ 5F）", "東京都江東区青海1丁目1-10"),
+            ("shibuya", "ゴジラ・ストア Shibuya（渋谷PARCO 6F）", "東京都渋谷区宇田川町15-1"), ("nagoya", "ゴジラ・ストア Nagoya（名古屋パルコ 西館 8F）", "愛知県名古屋市中区栄3丁目29-1"),
+            ("osaka", "ゴジラ・ストア Osaka（心斎橋PARCO 6F）", "大阪府大阪市中央区心斎橋筋1丁目8-3"), ("umeda", "ゴジラ・ストア Umeda（NU茶屋町 7F）", "大阪府大阪市北区茶屋町10-12"),
+            ("hakata", "ゴジラ・ストア Hakata（博多マルイ 2F）", "福岡県福岡市博多区博多駅中央街9-1")]
+def src_godzilla():
+    return [{"key": k, "name": n, "addr": a, "url": "https://tohoentertainmentonline.com/shop/pages/godzilla-officialstore.aspx", "aka": "ゴジラストア ゴジラ GODZILLA", "grp": CHARA[0], "cat": CHARA[1]} for k, n, a in GODZILLA]
+
+def src_jump():
+    return chara("ジャンプショップ", listpage("https://jumpshop-online.com/pages/shop"), "https://jumpshop-online.com/pages/shop", "ジャンプショップ JUMP SHOP 少年ジャンプ ジャンプ")
+def src_mugiwara():
+    rows = [r for r in listpage("https://www.mugiwara-store.com/shop/") if "出張" not in r[0]]
+    return chara("ONE PIECE 麦わらストア", rows, "https://www.mugiwara-store.com/shop/", "麦わらストア ワンピース ONE PIECE")
+def src_donguri():
+    return chara("どんぐり共和国", listpage("https://www.benelic.com/donguri/shop-list/"), "https://www.benelic.com/donguri/shop-list/", "どんぐり共和国 ジブリ トトロ", must="どんぐり")
+def src_disney():
+    out = []
+    for u in links("https://www.disney.co.jp/store/storeinfo", r"^https://www\.disney\.co\.jp/store/storeinfo/\d+/?$"):
+        try:
+            h = get(u)
+        except Exception as e:
+            print("店のページが取れなかった:", u, e); continue
+        ti = re.search(r"<title>(.*?)</title>", h, re.S)
+        n = re.split(r"\s*[｜|]\s*", html.unescape(ti.group(1)).strip())[0] if ti else ""
+        ad = bld = ""
+        m = re.search(r"〒\s*\d{3}-?\d{4}(.{0,700}?)(?:</a>|\(外部リンク)", h, re.S)
+        if m:
+            ls = [html.unescape(x).strip() for x in re.split(r"<[^>]+>|\n", m.group(1))]
+            ls = [x for x in ls if x]
+            for i, x in enumerate(ls):
+                if re.match(r"(北海道|東京都|京都府|大阪府|.{2,3}県)", x):
+                    ad = re.sub(r"\s+", "", x)
+                    bld = ls[i + 1] if i + 1 < len(ls) and len(ls[i + 1]) <= 40 else ""
+                    break
+        if not n:
+            continue
+        if "ディズニーストア" not in n:
+            n = "ディズニーストア " + n
+        if bld and not re.search(r"外部|※", bld):
+            n += f"（{bld[:30]}）"
+        out.append({"key": u.rstrip("/").split("/")[-1], "name": n, "addr": ad, "url": u, "aka": "ディズニーストア ディズニー Disney Store", "grp": CHARA[0], "cat": CHARA[1]})
+    return out
+
 SOURCES = [("moff", src_moff, "生きもの", "動物カフェ"), ("mocha", src_mocha, "生きもの", "動物カフェ"),
            ("mipig", src_mipig, "生きもの", "動物カフェ"), ("harry", src_harry, "生きもの", "動物カフェ"),
            ("teamlab", src_teamlab, "見る・学ぶ", "美術館・ギャラリー"),
            ("boatrace", src_boatrace, "スポーツ・体を動かす", "競馬・競輪・競艇"),
-           ("major", src_major, "", "")]
+           ("major", src_major, "", ""),
+           ("pokemon", src_pokemon, "", ""), ("nintendo", src_nintendo, "", ""), ("gundam", src_gundam, "", ""), ("godzilla", src_godzilla, "", ""),
+           ("jump", src_jump, "", ""), ("mugiwara", src_mugiwara, "", ""), ("donguri", src_donguri, "", ""), ("disney", src_disney, "", "")]
 # 近くの地図側（OSM）の同じ所を外すときの名前（ジャンルが違っていても外す）
 DEDUPE = {"teamlab": (r"team ?lab|チームラボ", 600), "boatrace": (r"ボートレース|競艇|BOAT ?RACE|Boat ?Race|ボート ?レース", 900),
-          "major": (r"ハワイアンズ$|^スパリゾートハワイアンズ$|Spa Resort Hawaiians", 500)}
+          "major": (r"ハワイアンズ$|^スパリゾートハワイアンズ$|Spa Resort Hawaiians", 500),
+          "pokemon": (r"ポケモン|Pok[eé]mon", 200), "nintendo": (r"Nintendo|任天堂", 200), "gundam": (r"GUNDAM BASE|ガンダムベース", 200),
+          "godzilla": (r"ゴジラ|Godzilla", 200), "jump": (r"ジャンプ ?ショップ|JUMP ?SHOP", 200), "mugiwara": (r"麦わら|ONE PIECE", 200),
+          "donguri": (r"どんぐり", 200), "disney": (r"ディズニー|Disney", 200)}
 
 # 別名（呼び名・カタカナ・略称）。地図側の名前がぴったり同じスポットに aka として付ける → 検索で当たる
 # 2026-12-06 ナギサ「宮下パークも英語で検索しないと出ない」「アメ横もない」
@@ -166,6 +287,10 @@ def geocode(a):
     except Exception as ex:
         print("住所検索できなかった:", a, ex)
         return None
+    if r is None and re.search(r"(東|西)入|[上下]ル|[上下]る", a):   # 京都の「〇〇通△△東入」は国土地理院で引けない → 町名だけで引き直す
+        b = re.sub(r"(?<=[区市])[^区市]*?通[^区市]*?(?:東入|西入|上ル|下ル|上る|下る)(?:\d+丁目)?", "", a, count=1)
+        if b != a:
+            r = geocode(b)
     GC[a] = r
     return r
 
@@ -221,6 +346,12 @@ def main():
         by.setdefault(s["pref"], []).append(s)
     idx_p = os.path.join(ROOT, "spots", "index.json")
     idx = json.load(open(idx_p, encoding="utf-8"))
+    for s in allo:   # 公式の店だけのジャンル（公式キャラクターショップなど）も、大分類と絞り込みに出す
+        g = idx["groups"].setdefault(s["grp"], [])
+        if s["cat"] not in g:
+            g.append(s["cat"])
+        if s["cat"] not in idx["genres"]:
+            idx["genres"].append(s["cat"])
     removed = 0
     for f in sorted(os.listdir(os.path.join(ROOT, "spots"))):
         if not re.fullmatch(r"\d\d\.json", f):

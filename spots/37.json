@@ -654,6 +654,8 @@
 {"id":"n4782273321","name":"シーサイドボウル高松","grp":"ゲーム・アミューズメント","cat":"ボウリング","pref":"37","area":"高松市","lat":34.34975,"lon":134.03874,"en":"Sea Side Bowl Takamatsu","url":"http://seasidebowl.jp","hours":"Su-Th 09:00-01:00; Fr-Sa 09:00-05:00"},
 {"id":"n2349140728","name":"太洋ボウル","grp":"ゲーム・アミューズメント","cat":"ボウリング","pref":"37","area":"高松市","lat":34.33563,"lon":134.05788,"en":"Taiyō Bowl","url":"http://www.taiyo-group.net/bowling/","hours":"Mo-Su 09:00-00:00"},
 {"id":"w24410392","name":"八栗ケーブル","grp":"展望・景色","cat":"ロープウェイ・ケーブルカー","pref":"37","area":"高松市","lat":34.35659,"lon":134.13668,"wd":"Q8047242","url":"http://www.shikoku-cable.co.jp/yakuri/"},
+{"id":"of-donguri-5-9b-bd-20zoo-e9-ab-98-e6-9d-be-e5-ba-97","name":"ジブリがいっぱい どんぐり共和国 ZOO高松店","grp":"ポップカルチャー","cat":"公式キャラクターショップ","pref":"37","area":"高松市","lat":34.34001,"lon":134.04948,"url":"https://www.benelic.com/donguri/shop-list/","aka":"どんぐり共和国 ジブリ トトロ"},
+{"id":"of-pokemon-pokemoncenter-kagawa","name":"ポケモンセンターカガワ","grp":"ポップカルチャー","cat":"公式キャラクターショップ","pref":"37","area":"高松市","lat":34.34211,"lon":134.04988,"url":"https://shop.pokemon.co.jp/ja/shop/pokemoncenter-kagawa/","aka":"ポケモンセンター ポケセン ポケモン Pokemon Center"},
 {"id":"n5679663555","name":"Festhalle","grp":"観る・聴く","cat":"劇場・ホール","pref":"37","area":"高松市","lat":34.33815,"lon":134.0524},
 {"id":"w468242612","name":"Kabuki Stage","grp":"観る・聴く","cat":"劇場・ホール","pref":"37","area":"高松市","lat":34.34477,"lon":134.10885},
 {"id":"n10724784803","name":"Toonice","grp":"観る・聴く","cat":"劇場・ホール","pref":"37","area":"高松市","lat":34.33992,"lon":134.04804,"url":"http://impulse-records.main.jp/toonice/"},
