@@ -251,19 +251,75 @@ def src_disney():
         out.append({"key": u.rstrip("/").split("/")[-1], "name": n, "addr": ad, "url": u, "aka": "ディズニーストア ディズニー Disney Store", "grp": CHARA[0], "cat": CHARA[1]})
     return out
 
+# キデイランド（https://www.kiddyland.co.jp/shoplist/ の各店ページ。リラックマストア・すみっコぐらしショップなどキデイランドの専門店も。閉店のお知らせがある店は入れない）
+KL_ADDR = re.compile(r"^(?:〒\s*\d{3}\s*[-‐−ー]\s*\d{4}\s*)?((?:北海道|東京都|京都府|大阪府|[^\s\d]{2,3}県)\S*?[市区町村郡]\s?\S*?\d[^\s]*)\s*(.*)$")
+def src_kiddy():
+    base = "https://www.kiddyland.co.jp"
+    out, seen = [], set()
+    for path in sorted(set(re.findall(r'href="(/shoplist/[a-z0-9_]+/+)"', get(base + "/shoplist/")))):
+        u = base + re.sub(r"/+$", "/", path)
+        try:
+            h = get(u)
+        except Exception as e:
+            print("店のページが取れなかった:", u, e); continue
+        ti = re.search(r"<title>(.*?)</title>", h, re.S)
+        title = re.split(r"\s*[｜|]\s*", html.unescape(ti.group(1)).strip())[0] if ti else ""
+        L = lines_of(h)
+        for i, l in enumerate(L):
+            m = KL_ADDR.match(l)
+            if not m or len(l) > 90:
+                continue
+            prev = L[i - 1] if i else ""
+            if prev == "住所":
+                nm_ = title
+                bld = L[i + 1] if i + 1 < len(L) and len(L[i + 1]) <= 40 and not re.match(r"TEL|電話|FAX", L[i + 1]) else ""
+            elif re.search(r"店|ストア|ショップ|SHOP", prev) and len(prev) <= 40:
+                nm_ = prev; bld = m.group(2)
+            else:
+                continue
+            if not nm_ or "ショップリスト" in nm_ or any("閉店" in x for x in L[max(0, i - 3):i]):
+                continue
+            nm_ = re.sub(r"^【[^】]*】\s*", "", html.unescape(nm_))
+            if nm_ in seen:
+                continue
+            seen.add(nm_)
+            n = nm_ + (f"（{bld[:30]}）" if bld else "")
+            out.append({"key": keyof(nm_), "name": n, "addr": re.sub(r"\s+", "", m.group(1)).replace("－", "-").replace("‐", "-"), "url": u,
+                        "aka": "キデイランド キディランド KIDDY LAND", "grp": CHARA[0], "cat": CHARA[1]})
+    return out
+
+# サンリオの直営店（サンリオ公式の店舗検索 https://stores.sanrio.co.jp/ 。各店ページの店名と住所）
+def src_sanrio():
+    out = []
+    sm = get("https://stores.sanrio.co.jp/sitemap1.xml")
+    for u in sorted(set(re.findall(r"<loc>(https://stores\.sanrio\.co\.jp/[0-9a-z]{7})</loc>", sm))):
+        try:
+            h = get(u)
+        except Exception as e:
+            print("店のページが取れなかった:", u, e); continue
+        m = re.search(r'"name":"([^"]+)","address":\{"@type":"PostalAddress","streetAddress":"([^"]*)","addressLocality":"([^"]*)","addressRegion":"([^"]*)"', h)
+        if not m:
+            continue
+        n, st_, city, pref = (html.unescape(x) for x in m.groups())
+        out.append({"key": u.rsplit("/", 1)[1], "name": n, "addr": pref + city + st_, "url": u,
+                    "aka": "サンリオショップ サンリオ Sanrio ハローキティ キティちゃん", "grp": CHARA[0], "cat": CHARA[1]})
+    return out
+
 SOURCES = [("moff", src_moff, "生きもの", "動物カフェ"), ("mocha", src_mocha, "生きもの", "動物カフェ"),
            ("mipig", src_mipig, "生きもの", "動物カフェ"), ("harry", src_harry, "生きもの", "動物カフェ"),
            ("teamlab", src_teamlab, "見る・学ぶ", "美術館・ギャラリー"),
            ("boatrace", src_boatrace, "スポーツ・体を動かす", "競馬・競輪・競艇"),
            ("major", src_major, "", ""),
            ("pokemon", src_pokemon, "", ""), ("nintendo", src_nintendo, "", ""), ("gundam", src_gundam, "", ""), ("godzilla", src_godzilla, "", ""),
-           ("jump", src_jump, "", ""), ("mugiwara", src_mugiwara, "", ""), ("donguri", src_donguri, "", ""), ("disney", src_disney, "", "")]
+           ("jump", src_jump, "", ""), ("mugiwara", src_mugiwara, "", ""), ("donguri", src_donguri, "", ""), ("disney", src_disney, "", ""),
+           ("kiddy", src_kiddy, "", ""), ("sanrio", src_sanrio, "", "")]
 # 近くの地図側（OSM）の同じ所を外すときの名前（ジャンルが違っていても外す）
 DEDUPE = {"teamlab": (r"team ?lab|チームラボ", 600), "boatrace": (r"ボートレース|競艇|BOAT ?RACE|Boat ?Race|ボート ?レース", 900),
           "major": (r"ハワイアンズ$|^スパリゾートハワイアンズ$|Spa Resort Hawaiians", 500),
           "pokemon": (r"ポケモン|Pok[eé]mon", 200), "nintendo": (r"Nintendo|任天堂", 200), "gundam": (r"GUNDAM BASE|ガンダムベース", 200),
           "godzilla": (r"ゴジラ|Godzilla", 200), "jump": (r"ジャンプ ?ショップ|JUMP ?SHOP", 200), "mugiwara": (r"麦わら|ONE PIECE", 200),
-          "donguri": (r"どんぐり", 200), "disney": (r"ディズニー|Disney", 200)}
+          "donguri": (r"どんぐり", 200), "disney": (r"ディズニー|Disney", 200),
+          "kiddy": (r"キデイランド|キディランド|KIDDY ?LAND|リラックマストア|すみっコ", 200), "sanrio": (r"サンリオ|Sanrio|SANRIO|キティ", 200)}
 
 # 別名（呼び名・カタカナ・略称）。地図側の名前がぴったり同じスポットに aka として付ける → 検索で当たる
 # 2026-12-06 ナギサ「宮下パークも英語で検索しないと出ない」「アメ横もない」
