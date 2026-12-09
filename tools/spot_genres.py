@@ -38,6 +38,9 @@ QUERIES = [
       'nwr[aerialway~"^(cable_car|gondola)$"][name](area.jp);nwr[railway=funicular][name](area.jp);nwr[amenity=internet_cafe][name~"ダーツ|カラオケ|ビリヤード|快活|自遊空間"](area.jp);'),
     Q('nwr[name~"猫カフェ|ねこカフェ|ネコカフェ|猫喫茶|ねこ喫茶|保護猫|保護ねこ|保護ネコ|キャットカフェ|[Cc]at ?[Cc]af|CAT ?CAF|ふくろうカフェ|フクロウカフェ|[Oo]wl ?[Cc]af|うさぎカフェ|ウサギカフェ|ドッグカフェ|犬カフェ|[Dd]og ?[Cc]af|ハリネズミカフェ|豆柴カフェ|柴犬カフェ|カワウソカフェ|小動物カフェ"](area.jp);'
       'nwr[name~"商店街|横丁|道の駅|中華街|屋形船|水上バス|遊覧船|足湯|いちご狩り|ぶどう狩り|果物狩り|観光農園|着物レンタル|レンタル着物|浴衣レンタル|きものレンタル|人力車|忍者|NINJA|Ninja|侍|サムライ|SAMURAI|Samurai|茶道体験|書道体験|和菓子作り|和菓子づくり|寿司体験|寿司教室|料理体験|相撲|SUMO|Sumo|ちゃんこ|公道カート|ストリートカート|ストリート カート|STREET KART|Street Kart|カート体験|寄席|演芸場|能楽堂|コスプレ|バッティングセンター|ラウンドワン|脱出ゲーム|謎解き|牧場|工場見学|大仏|観音"](area.jp);'),
+    # 2026-12-10 防災体験館・個室サウナ・酵素風呂・マジックバー・お笑い劇場・イケメン/執事カフェ・ガチャガチャ専門店・ゲイバー/ショーパブ（ナギサ決定）
+    Q('nwr[name~"防災館|防災センター|防災体験|防災学習|防災教育|そなエリア|個室サウナ|プライベートサウナ|貸切サウナ|PRIVATE ?SAUNA|Private ?Sauna|酵素風呂|酵素浴|マジックバー|マジック ?バー|MAGIC ?BAR|Magic ?Bar|漫才劇場|よしもと|吉本|花月|お笑い|執事喫茶|執事カフェ|イケメンカフェ|男装カフェ|男装喫茶|スワロウテイル|ガチャガチャ|ガシャポン|カプセルトイ|C-pla|C-PLA|ショーパブ|ニューハーフ|ゲイバー|ゲイ ?バー|GAY ?BAR|Gay ?Bar|ドラァグ"](area.jp);'
+      'nwr[lgbtq~"^(primary|only)$"][name](area.jp);'),
 ]
 
 def nm(t):
@@ -95,6 +98,15 @@ R = [
     # 家電量販店（大型）：ターミナル駅の大型店だけ（ヨドバシ全店・ビックカメラ・ヤマダの LABI）。コジマ×ビックカメラ（郊外）・空港やアウトレットの小さい店は入れない
     ("買う・街歩き", "家電量販店（大型）", lambda t: bool(t.get("shop")) and has(r"ヨドバシ|ビックカメラ|LABI|Yodobashi|YODOBASHI|Bic ?Camera|BIC ?CAMERA", nm(t)) and not has(r"コジマ|空港|アウトレット|ビックカメラ.*(店内|内)$|ソフマップ", nm(t))),
     ("神社・お寺", "大仏・観音像", lambda t: has(r"大仏$|観音$|観音像", nm(t)) and not t.get("amenity")),
+    # ---- 2026-12-10 ナギサ決定で追加（アイデア掛け合わせマシンの話から）
+    ("見る・学ぶ", "防災体験館", lambda t: has(r"防災(館|体験|学習|教育|センター|ミュージアム)|そなエリア", nm(t)) and (t.get("tourism") in ("museum", "attraction") or has(r"体験|学習|館|そなエリア|ミュージアム", nm(t))) and not has(r"消防署|役所|役場|倉庫|備蓄", nm(t))),
+    ("温泉・リラックス", "個室サウナ", lambda t: has(r"個室サウナ|プライベートサウナ|貸切サウナ|PRIVATE ?SAUNA|Private ?Sauna", nm(t))),
+    ("温泉・リラックス", "酵素風呂", lambda t: has(r"酵素風呂|酵素浴|米ぬか酵素|ぬか酵素", nm(t))),
+    ("夜・大人の遊び", "マジックバー", lambda t: has(r"マジック ?バー|MAGIC ?BAR|Magic ?Bar", nm(t)) and not t.get("shop")),
+    ("観る・聴く", "お笑い劇場", lambda t: has(r"漫才劇場|よしもと.*(劇場|ホール)|吉本.*(劇場|ホール)|なんばグランド花月|ルミネtheよしもと|お笑い(劇場|ライブ)", nm(t)) and not t.get("shop") and t.get("amenity") not in ("restaurant", "cafe", "fast_food")),
+    ("カフェ・食べる", "イケメン・執事カフェ", lambda t: has(r"執事喫茶|執事カフェ|イケメンカフェ|男装カフェ|男装喫茶|スワロウテイル|Swallowtail", nm(t))),
+    ("ポップカルチャー", "ガチャガチャ専門店", lambda t: has(r"ガチャガチャの森|ガシャポンのデパート|ガシャポン ?バンダイ ?オフィシャル|ガシャポンバンダイ|ガチャ(ガチャ)?(専門店|ショップ|ランド|パーク|ストア|ステーション|ワールド)|カプセルトイ(専門店|ショップ|ストア)|C-pla|C-PLA", nm(t)) and not t.get("amenity")),
+    ("夜・大人の遊び", "ゲイバー・ショーパブ", lambda t: (t.get("lgbtq") in ("primary", "only") and t.get("amenity") in ("bar", "pub", "nightclub", "cafe")) or (has(r"ショーパブ|ニューハーフ|ゲイ ?バー|GAY ?BAR|Gay ?Bar|ドラァグ", nm(t)) and not t.get("shop"))),
     # ---- 遊園地・テーマパーク
     ("遊園地・テーマパーク", "テーマパーク・遊園地", lambda t: t.get("tourism") == "theme_park"),
     ("遊園地・テーマパーク", "ウォーターパーク", lambda t: t.get("leisure") == "water_park"),
