@@ -523,6 +523,7 @@
 {"id":"w701367077","name":"新風館","grp":"買う・街歩き","cat":"ショッピングモール","pref":"26","area":"京都市中京区","lat":35.00952,"lon":135.76039,"en":"ShinPuhKan","url":"https://shinpuhkan.jp/","hours":"Mo-Su 08:00-24:00","wd":"Q11504305"},
 {"id":"w256671994","name":"西春 (Nishiharu)","grp":"買う・街歩き","cat":"ショッピングモール","pref":"26","area":"京都市中京区","lat":35.00858,"lon":135.76708,"wd":"Q136487839","url":"https://nishiharu-kyoto.com/"},
 {"id":"n12894103764","name":"Sekiz","grp":"夜・大人の遊び","cat":"シーシャ","pref":"26","area":"京都市中京区","lat":35.0122,"lon":135.74315,"hours":"Mo-Su 11:00-20:00"},
+{"id":"of-cstand-kyoto-kawaramachi","name":"シーシャ×ダーツ×バー C.STAND（シースタンド）京都河原町","grp":"夜・大人の遊び","cat":"シーシャ","pref":"26","area":"京都市中京区","lat":35.01,"lon":135.75139,"url":"https://c-stand-shisha.com/kyoto-kawaramachi/","aka":"シースタンド シーシャ","also":["ダーツ"]},
 {"id":"n12404379004","name":"スパートリニテ","grp":"温泉・リラックス","cat":"スーパー銭湯・日帰り温泉","pref":"26","area":"京都市中京区","lat":35.00779,"lon":135.75919},
 {"id":"n5301549322","name":"トロン温泉稲荷湯","grp":"温泉・リラックス","cat":"スーパー銭湯・日帰り温泉","pref":"26","area":"京都市中京区","lat":35.0082,"lon":135.74667},
 {"id":"n12784983626","name":"APOTHECA","grp":"夜・大人の遊び","cat":"バー","pref":"26","area":"京都市中京区","lat":35.00629,"lon":135.76524,"url":"http://apotheca-kyoto.jp/","hours":"Mo-Su 15:00-24:00"},

@@ -366,6 +366,7 @@
 {"id":"w93556221","name":"広島PARCO新館 広島新館","grp":"買う・街歩き","cat":"ショッピングモール","pref":"34","area":"広島市中区","lat":34.39212,"lon":132.46263,"en":"Hiroshima PARCO New Wing","url":"https://hiroshima.parco.jp/"},
 {"id":"w93556244","name":"広島PARCO本館 広島本館","grp":"買う・街歩き","cat":"ショッピングモール","pref":"34","area":"広島市中区","lat":34.39214,"lon":132.46198,"en":"Hiroshima PARCO Main Wing","url":"https://hiroshima.parco.jp/"},
 {"id":"w1423626211","name":"広島アンデルセン","grp":"買う・街歩き","cat":"ショッピングモール","pref":"34","area":"広島市中区","lat":34.39298,"lon":132.45831,"en":"Anderson","wd":"Q17192637","url":"https://www.andersen.co.jp"},
+{"id":"of-cstand-hiroshima","name":"シーシャ カフェ&バー C.STAND(シースタンド)広島流川通","grp":"夜・大人の遊び","cat":"シーシャ","pref":"34","area":"広島市中区","lat":34.39261,"lon":132.46468,"url":"https://c-stand-shisha.com/hiroshima/","aka":"シースタンド シーシャ"},
 {"id":"r16285712","name":"エディオンピースウイング広島","grp":"スポーツ・体を動かす","cat":"スタジアム","pref":"34","area":"広島市中区","lat":34.40158,"lon":132.45392,"en":"EDION Peace Wing Hiroshima","wd":"Q119875243","url":"https://hiroshima-stadiumpark.jp/peacewing/"},
 {"id":"w106048303","name":"大アリーナ","grp":"スポーツ・体を動かす","cat":"スタジアム","pref":"34","area":"広島市中区","lat":34.39945,"lon":132.45507,"en":"Hiroshima Prefectural Sports Center"},
 {"id":"n5474337345","name":"音戸温泉","grp":"温泉・リラックス","cat":"スーパー銭湯・日帰り温泉","pref":"34","area":"広島市中区","lat":34.3884,"lon":132.46426},

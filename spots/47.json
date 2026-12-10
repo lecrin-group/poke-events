@@ -1252,6 +1252,7 @@
 {"id":"w104013341","name":"天久りうぼう楽市","grp":"買う・街歩き","cat":"ショッピングモール","pref":"47","area":"那覇市","lat":26.22967,"lon":127.69089,"en":"Ameku Ryubo Rakuichi","hours":"24/7"},
 {"id":"n5972005248","name":"那覇OPA","grp":"買う・街歩き","cat":"ショッピングモール","pref":"47","area":"那覇市","lat":26.21139,"lon":127.67669,"en":"Naha OPA","hours":"Mo-Su 10:00-20:00"},
 {"id":"w104013355","name":"那覇メインプレイス","grp":"買う・街歩き","cat":"ショッピングモール","pref":"47","area":"那覇市","lat":26.22561,"lon":127.69512,"en":"Naha Main Place","url":"https://www.san-a.co.jp/nahamainplace/","hours":"09:00-23:00","wd":"Q11305480"},
+{"id":"of-cstand-naha-matsuyama","name":"シーシャ カフェ&バー C.STAND（シースタンド）那覇松山店","grp":"夜・大人の遊び","cat":"シーシャ","pref":"47","area":"那覇市","lat":26.21878,"lon":127.68024,"url":"https://c-stand-shisha.com/naha-matsuyama/","aka":"シースタンド シーシャ"},
 {"id":"n13624728549","name":"Lavie","grp":"カフェ・食べる","cat":"スイーツ","pref":"47","area":"那覇市","lat":26.21727,"lon":127.69716,"url":"https://sakaemachi.okinawa/?p=4365","hours":"Mo-Sa 12:00-16:30"},
 {"id":"n2166828031","name":"カルビープラス","grp":"カフェ・食べる","cat":"スイーツ","pref":"47","area":"那覇市","lat":26.21629,"lon":127.68915,"en":"Calbee Plus","url":"https://www.calbee.co.jp/antennashop/","hours":"10:00-21:00"},
 {"id":"w977099768","name":"ジミー 首里店","grp":"カフェ・食べる","cat":"スイーツ","pref":"47","area":"那覇市","lat":26.22506,"lon":127.72799,"en":"Jimmy's","url":"https://jimmys.co.jp/","hours":"Mo-Su 10:00-20:00"},

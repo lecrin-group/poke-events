@@ -41,6 +41,9 @@ QUERIES = [
     # 2026-12-10 防災体験館・個室サウナ・酵素風呂・マジックバー・お笑い劇場・イケメン/執事カフェ・ガチャガチャ専門店・ゲイバー/ショーパブ（ナギサ決定）
     Q('nwr[name~"防災館|防災センター|防災体験|防災学習|防災教育|そなエリア|個室サウナ|プライベートサウナ|貸切サウナ|PRIVATE ?SAUNA|Private ?Sauna|酵素風呂|酵素浴|マジックバー|マジック ?バー|MAGIC ?BAR|Magic ?Bar|漫才劇場|よしもと|吉本|花月|お笑い|執事喫茶|執事カフェ|イケメンカフェ|男装カフェ|男装喫茶|スワロウテイル|ガチャガチャ|ガシャポン|カプセルトイ|C-pla|C-PLA|ショーパブ|ニューハーフ|ゲイバー|ゲイ ?バー|GAY ?BAR|Gay ?Bar|ドラァグ"](area.jp);'
       'nwr[lgbtq~"^(primary|only)$"][name](area.jp);'),
+    # 2026-12-10 名前にシーシャ・ダーツ・ビリヤードがあれば、カフェ・レストラン・パブ・お店など種類を問わず取る（地図の登録がばらばらなため）
+    Q('nwr[name~"シーシャ|SHISHA|[Ss]hisha|[Hh]ookah|水たばこ|水タバコ|ダーツ|DARTS|[Dd]arts|ビリヤード|プールバー|[Bb]illiard|BILLIARD"](area.jp);'
+      'nwr[sport~"^(darts|billiards|snooker|8pool|9pool)$"][name](area.jp);'),
 ]
 
 def nm(t):
@@ -87,6 +90,11 @@ R = [
     ("ポップカルチャー", "コスプレスタジオ", lambda t: has(r"コスプレ", nm(t))),
     ("ゲーム・アミューズメント", "バッティングセンター", lambda t: has(r"バッティングセンター", nm(t))),
     ("ゲーム・アミューズメント", "複合アミューズメント", lambda t: has(r"ラウンドワン|ROUND1|Round1", nm(t))),
+    # 2026-12-10 シーシャ・ダーツ・ビリヤードは前のほうへ（ナギサ「街のダーツバー・ビリヤード・シーシャも」）。
+    # 後ろにあると「カフェ・喫茶店」「バー」などに先に取られて、名前に「シーシャ」「ダーツ」があっても出なかった
+    ("夜・大人の遊び", "シーシャ", lambda t: t.get("amenity") == "hookah_lounge" or has(r"シーシャ|SHISHA|[Ss]hisha|[Hh]ookah|水たばこ|水タバコ", nm(t))),
+    ("夜・大人の遊び", "ダーツ", lambda t: t.get("sport") == "darts" or has(r"ダーツ|DARTS|[Dd]arts", nm(t))),
+    ("夜・大人の遊び", "ビリヤード", lambda t: t.get("sport") in ("billiards", "snooker", "8pool", "9pool") or has(r"ビリヤード|ビリヤ－ド|プールバー|[Bb]illiard|BILLIARD", nm(t))),
     ("遊園地・テーマパーク", "謎解き・脱出ゲーム", lambda t: t.get("leisure") == "escape_game" or has(r"脱出ゲーム|謎解き", nm(t))),
     ("生きもの", "観光牧場", lambda t: has(r"牧場$|ファーム$", nm(t)) and (t.get("tourism") or t.get("website") or t.get("wikidata"))),
     ("見る・学ぶ", "工場見学", lambda t: has(r"工場見学|見学センター|ファクトリー", nm(t)) and (t.get("tourism") or t.get("website"))),
@@ -173,9 +181,6 @@ R = [
     ("カフェ・食べる", "市場・朝市", lambda t: t.get("amenity") == "marketplace"),
     ("カフェ・食べる", "サービスエリア", lambda t: t.get("highway") == "services"),
     # ---- 夜・大人の遊び
-    ("夜・大人の遊び", "シーシャ", lambda t: t.get("amenity") == "hookah_lounge" or has(r"シーシャ|SHISHA|Shisha|hookah", nm(t))),
-    ("夜・大人の遊び", "ダーツ", lambda t: t.get("sport") == "darts" or has(r"ダーツ", nm(t))),
-    ("夜・大人の遊び", "ビリヤード", lambda t: t.get("sport") == "billiards" or has(r"ビリヤード|プールバー", nm(t))),
     ("夜・大人の遊び", "ポーカー・アミューズメントカジノ", lambda t: has(r"ポーカー|カジノ", nm(t)) and t.get("leisure") != "adult_gaming_centre"),
     ("夜・大人の遊び", "クラブ", lambda t: t.get("amenity") == "nightclub"),
     ("夜・大人の遊び", "ライブバー・ジャズバー", lambda t: t.get("amenity") == "bar" and (t.get("live_music") == "yes" or has(r"ジャズ|JAZZ|Jazz|ライブ", nm(t)))),

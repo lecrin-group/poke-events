@@ -879,6 +879,7 @@
 {"id":"n13619659687","name":"公社ビル名店街","grp":"買う・街歩き","cat":"ショッピングモール","pref":"46","area":"鹿児島市","lat":31.58325,"lon":130.55469},
 {"id":"w1132448796","name":"南日本銀行 荒田支店","grp":"買う・街歩き","cat":"ショッピングモール","pref":"46","area":"鹿児島市","lat":31.57227,"lon":130.55236,"en":"Minami Nippon Bank Arata Branch","url":"https://nangin.jp/","hours":"Mo-Fr 09:00-15:00","wd":"Q11407901"},
 {"id":"w754680864","name":"西原商会","grp":"買う・街歩き","cat":"ショッピングモール","pref":"46","area":"鹿児島市","lat":31.57013,"lon":130.56712,"wd":"Q38278712","url":"http://www.nishihara-shokai.co.jp/"},
+{"id":"of-cstand-kagoshima","name":"シーシャカフェ＆ピザC.STAND(シースタンド)鹿児島天文館店","grp":"夜・大人の遊び","cat":"シーシャ","pref":"46","area":"鹿児島市","lat":31.58958,"lon":130.55324,"url":"https://c-stand-shisha.com/kagoshima/","aka":"シースタンド シーシャ"},
 {"id":"n13652326701","name":"御菓子司 とら屋","grp":"カフェ・食べる","cat":"スイーツ","pref":"46","area":"鹿児島市","lat":31.56443,"lon":130.54947,"url":"https://www.kagobura.net/shop/shop.shtml?s=1918"},
 {"id":"n13866887437","name":"菓々子横丁","grp":"カフェ・食べる","cat":"スイーツ","pref":"46","area":"鹿児島市","lat":31.59107,"lon":130.55472},
 {"id":"w196627104","name":"鴨池市民球場","grp":"スポーツ・体を動かす","cat":"スタジアム","pref":"46","area":"鹿児島市","lat":31.56377,"lon":130.55238,"wd":"Q11675589"},

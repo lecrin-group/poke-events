@@ -305,6 +305,62 @@ def src_sanrio():
                     "aka": "サンリオショップ サンリオ Sanrio ハローキティ キティちゃん", "grp": CHARA[0], "cat": CHARA[1]})
     return out
 
+# ---------- 2026-12-10 街のダーツ・ビリヤード・シーシャ（ナギサ「街のダーツバー、ビリヤード、シーシャも」）----------
+# 地図（OSM）には全国で 200 件ほどしか無いので、チェーンの公式の店舗一覧から足す
+#   bagus   BAGUS（バグース）https://www.bagus-99.com/shops/ のうち b_（ビリヤード・ダーツの店。bb_ はレストラン）
+#   dartsup Darts UP（ダーツアップ）https://dartsup.co.jp/store
+#   cstand  シーシャ カフェ&バー C.STAND https://c-stand-shisha.com/（地方ごとの店舗ページ）
+def src_bagus():
+    out, keys = [], []
+    for pg in (1, 2, 3, 4, 5):
+        try:
+            h = get(f"https://www.bagus-99.com/shops/index.php?page={pg}")
+        except Exception:
+            break
+        for k in re.findall(r"shops/(b_[a-z0-9_]+)/", h):
+            if k not in keys:
+                keys.append(k)
+    for k in keys:
+        u = f"https://www.bagus-99.com/shops/{k}/"
+        _, t, ti = page(u)
+        if "閉店" in ti:   # 閉店のお知らせのページは入れない
+            continue
+        n = re.split(r"\s*BAGUS\s*[|｜]|[|｜]", ti)[0].strip()
+        out.append({"key": k, "name": n or "バグース", "addr": find_addr(html.unescape(t)), "url": u, "also": ["ダーツ"], "aka": "バグース BAGUS ビリヤード ダーツ"})
+    return out
+
+def src_dartsup():
+    out = []
+    for u in sorted(set(re.findall(r"https://dartsup\.co\.jp/store/[a-z0-9_-]+", get("https://dartsup.co.jp/store")))):
+        _, t, ti = page(u)
+        n = re.split(r"[｜|]", ti)[0].strip()
+        out.append({"key": u.rsplit("/", 1)[1], "name": "Darts UP " + n, "addr": find_addr(t), "url": u, "aka": "ダーツアップ ダーツ"})
+    return out
+
+CSTAND_SKIP = {"about", "about_shisha", "about_shisha2", "drinkfood", "faq", "flavor", "gallery", "shop-list", "system", "bar", "news", "recruit", "contact", "company", "privacy"}
+def src_cstand():
+    keys = []
+    for a in ("tokyo", "kanto", "kansai", "tokai", "kyushu", "koushinetsu", "chugoku-shikoku", "hokkaido", "tohoku"):
+        try:
+            h = get(f"https://c-stand-shisha.com/{a}-area/")
+        except Exception:
+            continue
+        for k in re.findall(r"https://c-stand-shisha\.com/([a-z0-9_-]+)/", h):
+            if k not in keys and k not in CSTAND_SKIP and not k.endswith("-area") and not k.startswith("wp-"):
+                keys.append(k)
+    out = []
+    for k in keys:
+        u = f"https://c-stand-shisha.com/{k}/"
+        _, t, ti = page(u)
+        n = re.sub(r"^【公式】\s*", "", re.split(r"\s[|｜]\s|[｜]", ti)[0]).strip()
+        if "C.STAND" not in n:
+            continue
+        r = {"key": k, "name": n, "addr": find_addr(t), "url": u, "aka": "シースタンド シーシャ"}
+        if "ダーツ" in n:
+            r["also"] = ["ダーツ"]
+        out.append(r)
+    return out
+
 SOURCES = [("moff", src_moff, "生きもの", "動物カフェ"), ("mocha", src_mocha, "生きもの", "動物カフェ"),
            ("mipig", src_mipig, "生きもの", "動物カフェ"), ("harry", src_harry, "生きもの", "動物カフェ"),
            ("teamlab", src_teamlab, "見る・学ぶ", "美術館・ギャラリー"),
@@ -312,14 +368,17 @@ SOURCES = [("moff", src_moff, "生きもの", "動物カフェ"), ("mocha", src_
            ("major", src_major, "", ""),
            ("pokemon", src_pokemon, "", ""), ("nintendo", src_nintendo, "", ""), ("gundam", src_gundam, "", ""), ("godzilla", src_godzilla, "", ""),
            ("jump", src_jump, "", ""), ("mugiwara", src_mugiwara, "", ""), ("donguri", src_donguri, "", ""), ("disney", src_disney, "", ""),
-           ("kiddy", src_kiddy, "", ""), ("sanrio", src_sanrio, "", "")]
+           ("kiddy", src_kiddy, "", ""), ("sanrio", src_sanrio, "", ""),
+           ("bagus", src_bagus, "夜・大人の遊び", "ビリヤード"), ("dartsup", src_dartsup, "夜・大人の遊び", "ダーツ"),
+           ("cstand", src_cstand, "夜・大人の遊び", "シーシャ")]
 # 近くの地図側（OSM）の同じ所を外すときの名前（ジャンルが違っていても外す）
 DEDUPE = {"teamlab": (r"team ?lab|チームラボ", 600), "boatrace": (r"ボートレース|競艇|BOAT ?RACE|Boat ?Race|ボート ?レース", 900),
           "major": (r"ハワイアンズ$|^スパリゾートハワイアンズ$|Spa Resort Hawaiians", 500),
           "pokemon": (r"ポケモン|Pok[eé]mon", 200), "nintendo": (r"Nintendo|任天堂", 200), "gundam": (r"GUNDAM BASE|ガンダムベース", 200),
           "godzilla": (r"ゴジラ|Godzilla", 200), "jump": (r"ジャンプ ?ショップ|JUMP ?SHOP", 200), "mugiwara": (r"麦わら|ONE PIECE", 200),
           "donguri": (r"どんぐり", 200), "disney": (r"ディズニー|Disney", 200),
-          "kiddy": (r"キデイランド|キディランド|KIDDY ?LAND|リラックマストア|すみっコ", 200), "sanrio": (r"サンリオ|Sanrio|SANRIO|キティ", 200)}
+          "kiddy": (r"キデイランド|キディランド|KIDDY ?LAND|リラックマストア|すみっコ", 200), "sanrio": (r"サンリオ|Sanrio|SANRIO|キティ", 200),
+          "bagus": (r"バグース|BAGUS|Bagus", 200), "dartsup": (r"Darts ?UP|ダーツ ?アップ|DARTS ?UP", 200), "cstand": (r"C\.? ?STAND|シースタンド", 200)}
 
 # 別名（呼び名・カタカナ・略称）。地図側の名前がぴったり同じスポットに aka として付ける → 検索で当たる
 # 2026-12-06 ナギサ「宮下パークも英語で検索しないと出ない」「アメ横もない」
@@ -386,6 +445,8 @@ def main():
                 spots[-1]["en"] = r["en"]
             if r.get("aka"):
                 spots[-1]["aka"] = r["aka"]
+            if r.get("also"):   # ほかのジャンルにも出す（2026-12-10。例：バグース → ビリヤード＋ダーツ）
+                spots[-1]["also"] = r["also"]
         if len(spots) < len(store.get(sid, [])) * 0.5:
             print(f"{sid}：{len(spots)} 件しか取れない（前回 {len(store[sid])} 件）→ 前回のまま"); continue
         store[sid] = spots

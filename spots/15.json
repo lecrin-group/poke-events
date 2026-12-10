@@ -566,6 +566,7 @@
 {"id":"w973177214","name":"古町ルフル","grp":"買う・街歩き","cat":"ショッピングモール","pref":"15","area":"新潟市中央区","lat":37.92254,"lon":139.04443,"wd":"Q131446357"},
 {"id":"r10042607","name":"新潟市役所","grp":"買う・街歩き","cat":"ショッピングモール","pref":"15","area":"新潟市中央区","lat":37.91544,"lon":139.03638,"wd":"Q11502889"},
 {"id":"w314690632","name":"朱鷺メッセ","grp":"買う・街歩き","cat":"ショッピングモール","pref":"15","area":"新潟市中央区","lat":37.9263,"lon":139.06013,"en":"Toki Messe","wd":"Q705614","url":"https://www.tokimesse.com/"},
+{"id":"of-cstand-niigata","name":"シーシャ カフェ&バー C.STAND(シースタンド)新潟店","grp":"夜・大人の遊び","cat":"シーシャ","pref":"15","area":"新潟市中央区","lat":37.91401,"lon":139.06258,"url":"https://c-stand-shisha.com/niigata/","aka":"シースタンド シーシャ"},
 {"id":"w352746135","name":"新潟アサヒアレックス・アイスアリーナ","grp":"スポーツ・体を動かす","cat":"スケートリンク","pref":"15","area":"新潟市中央区","lat":37.87476,"lon":139.04471,"url":"http://www.n-icearena.com/","wd":"Q17209753"},
 {"id":"r9231951","name":"HARD OFF ECOスタジアム新潟","grp":"スポーツ・体を動かす","cat":"スタジアム","pref":"15","area":"新潟市中央区","lat":37.87931,"lon":139.06422,"en":"HARD OFF ECO Stadium Niigata","wd":"Q7034385","url":"https://www.hardoff-eco-stadium.jp/"},
 {"id":"w42744784","name":"デンカビッグスワンスタジアム","grp":"スポーツ・体を動かす","cat":"スタジアム","pref":"15","area":"新潟市中央区","lat":37.88255,"lon":139.05916,"en":"Denka Big Swan Stadium","wd":"Q494749","url":"https://www.denka-bigswan.com"},
