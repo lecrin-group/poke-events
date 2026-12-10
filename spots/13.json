@@ -1338,6 +1338,7 @@
 {"id":"n6463426485","name":"RAKU SPA 1010 神田","grp":"温泉・リラックス","cat":"スーパー銭湯・日帰り温泉","pref":"13","area":"千代田区","lat":35.69814,"lon":139.76791,"url":"https://rakuspa.com/kanda/","hours":"Mo-Su 11:00-08:00"},
 {"id":"n6709554588","name":"SPA大手町","grp":"温泉・リラックス","cat":"スーパー銭湯・日帰り温泉","pref":"13","area":"千代田区","lat":35.68855,"lon":139.76455,"en":"Spa Otemachi"},
 {"id":"n5992475301","name":"Bar & Darts 豚蜂","grp":"夜・大人の遊び","cat":"ダーツ","pref":"13","area":"千代田区","lat":35.70421,"lon":139.77218},
+{"id":"of-dartsup-hibiya","name":"Darts UP 日比谷店","grp":"夜・大人の遊び","cat":"ダーツ","pref":"13","area":"千代田区","lat":35.67258,"lon":139.76016,"url":"https://dartsup.co.jp/store/hibiya","aka":"ダーツアップ ダーツ"},
 {"id":"of-dartsup-kanda","name":"Darts UP 神田店（FC）","grp":"夜・大人の遊び","cat":"ダーツ","pref":"13","area":"千代田区","lat":35.69181,"lon":139.77006,"url":"https://dartsup.co.jp/store/kanda","aka":"ダーツアップ ダーツ"},
 {"id":"of-dartsup-akihabara","name":"Darts UP 秋葉原店","grp":"夜・大人の遊び","cat":"ダーツ","pref":"13","area":"千代田区","lat":35.6978,"lon":139.7744,"url":"https://dartsup.co.jp/store/akihabara","aka":"ダーツアップ ダーツ"},
 {"id":"of-dartsup-idabashi","name":"Darts UP 飯田橋店","grp":"夜・大人の遊び","cat":"ダーツ","pref":"13","area":"千代田区","lat":35.70081,"lon":139.74497,"url":"https://dartsup.co.jp/store/idabashi","aka":"ダーツアップ ダーツ"},
