@@ -148,6 +148,8 @@ R = [
     ("展望・景色", "展望スポット・夜景", lambda t: t.get("tourism") == "viewpoint"),
     ("展望・景色", "滝", lambda t: t.get("waterway") == "waterfall"),
     ("展望・景色", "渓谷", lambda t: t.get("natural") == "valley" and (t.get("wikidata") or t.get("tourism"))),
+    # 2026-12-11 ナギサ「山梨の昇仙峡も」：地図で神社（place_of_worship）として登録されている渓谷（名前が〇〇峡・〇〇渓谷）は渓谷に
+    ("展望・景色", "渓谷", lambda t: t.get("amenity") == "place_of_worship" and has(r"(峡|渓谷|峡谷)$", nm(t))),
     ("展望・景色", "海水浴場", lambda t: t.get("leisure") == "beach_resort" or (t.get("natural") == "beach" and has(r"海水浴場", nm(t)))),
     ("展望・景色", "海岸・ビーチ", lambda t: t.get("natural") == "beach"),
     ("展望・景色", "灯台", lambda t: t.get("man_made") == "lighthouse" and (t.get("wikidata") or t.get("tourism") or t.get("website"))),
