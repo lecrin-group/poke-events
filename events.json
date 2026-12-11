@@ -1964,32 +1964,6 @@
    "en": "SEMICON Japan 2026"
   },
   {
-   "id": "tokyodome-20261209-number-i",
-   "title": "Number_i LIVE TOUR No.III",
-   "pref": "13",
-   "area": "文京区",
-   "venue": "東京ドーム",
-   "cat": "ライブ",
-   "start": "2026-12-09",
-   "end": "2026-12-10",
-   "url": "https://www.tokyo-dome.co.jp/dome/event/schedule.html",
-   "src": "https://www.tokyo-dome.co.jp/system/files?file=facilities/dome/event/pdf/2026/domeevent_202612.pdf",
-   "en": "Number_i LIVE TOUR No.III (Tokyo Dome)"
-  },
-  {
-   "id": "ariake-20261210-ldh-kouhaku",
-   "title": "陣 presents『CL6th LDH紅白頂上決戦』",
-   "pref": "13",
-   "area": "江東区",
-   "venue": "有明アリーナ",
-   "cat": "ライブ",
-   "start": "2026-12-10",
-   "end": "2026-12-10",
-   "url": "https://www.cl-live.com/?lang=ja",
-   "src": "https://ariake-arena.tokyo/event/next/",
-   "en": "JIN presents CL 6th LDH Red & White Summit Battle (Ariake Arena)"
-  },
-  {
    "id": "hakata-dentou-higo-teshigoto-2026",
    "title": "肥後の手しごと展2026",
    "pref": "40",
@@ -2014,32 +1988,6 @@
    "url": "https://hehn.fujiikaze.com/pwt/",
    "src": "https://www.kyoceradome-osaka.jp/events/",
    "en": "Fujii Kaze Prema World Tour (Kyocera Dome Osaka, Dec 10, 12, 13)"
-  },
-  {
-   "id": "omiya-hikawa-tokaichi-2026",
-   "title": "大湯祭 十日市（武蔵一宮氷川神社）",
-   "pref": "11",
-   "area": "さいたま市大宮区",
-   "venue": "武蔵一宮氷川神社",
-   "cat": "フェス・祭り",
-   "start": "2026-12-10",
-   "end": "2026-12-10",
-   "url": "https://www.city.saitama.lg.jp/omiya/001/002/20230401/20230408/p131157.html",
-   "src": "https://www.city.saitama.lg.jp/omiya/001/002/20230401/20230408/p131157.html",
-   "en": "Daitosai Tokaichi Fair (Musashi Ichinomiya Hikawa Shrine)"
-  },
-  {
-   "id": "tif-20261210-fkj",
-   "title": "FKJ: Tyber Tour",
-   "pref": "13",
-   "area": "千代田区",
-   "venue": "東京国際フォーラム ホールA",
-   "cat": "ライブ",
-   "start": "2026-12-10",
-   "end": "2026-12-10",
-   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261210_0825",
-   "src": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261210_0825",
-   "en": "FKJ: Tyber Tour (Tokyo International Forum)"
   },
   {
    "id": "aonodokutsu-shibuya-2026",
