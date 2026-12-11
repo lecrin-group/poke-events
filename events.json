@@ -1250,19 +1250,6 @@
    "en": "Yebisu Garden Place Illumination & Christmas Marche 2026"
   },
   {
-   "id": "ginzasix-hinoya-2026",
-   "title": "日乃谷啓 個展「波のかみ よろずの言葉 なれりける」",
-   "pref": "13",
-   "area": "中央区",
-   "venue": "GINZA SIX",
-   "cat": "展示会",
-   "start": "2026-11-14",
-   "end": "2026-12-11",
-   "url": "https://ginza6.tokyo/",
-   "src": "https://ginza6.tokyo/",
-   "en": "Kei Hinoya Solo Exhibition (GINZA SIX)"
-  },
-  {
    "id": "hoshigaoka-20261114-winterillumi",
    "title": "星が丘テラス ウィンターイルミネーション",
    "pref": "23",
@@ -1951,19 +1938,6 @@
    "en": "Winter Wonder Park Yokohama 2026-27 (Skating at Yamashita Park)"
   },
   {
-   "id": "bigsight-20261209-semicon-japan",
-   "title": "SEMICON Japan 2026",
-   "pref": "13",
-   "area": "江東区",
-   "venue": "東京ビッグサイト 東1-3・7・8ホール、西1-4ホール",
-   "cat": "展示会",
-   "start": "2026-12-09",
-   "end": "2026-12-11",
-   "url": "https://www.semiconjapan.org/jp",
-   "src": "https://www.bigsight.jp/visitor/event/",
-   "en": "SEMICON Japan 2026"
-  },
-  {
    "id": "bpcj-kishikeiko-2026",
    "title": "追悼 岸惠子 秀作番組上映会",
    "pref": "14",
@@ -2068,19 +2042,6 @@
    "en": "Wanko-jima Sea Paradinu - Dog-Friendly Days (Hakkeijima Sea Paradise)"
   },
   {
-   "id": "tif-20261211-char50th",
-   "title": "Char 50th Anniversary 伝説の響演 Char × ゴダイゴ × Tribute to スペクトラム",
-   "pref": "13",
-   "area": "千代田区",
-   "venue": "東京国際フォーラム ホールA",
-   "cat": "ライブ",
-   "start": "2026-12-11",
-   "end": "2026-12-11",
-   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261211_1110",
-   "src": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261211_1110",
-   "en": "Char 50th Anniversary Legendary Concert (Tokyo International Forum)"
-  },
-  {
    "id": "tokyocomiccon-2026",
    "title": "東京コミコン2026",
    "pref": "12",
@@ -2131,84 +2092,6 @@
    "url": "https://www.ivysquare.co.jp/page/christmasmarket.html",
    "src": "https://www.ivysquare.co.jp/page/christmasmarket.html",
    "en": "Kurashiki Christmas Market 2026 (Ivy Square)"
-  },
-  {
-   "id": "yokoarena-mm26-oda-final-20261211",
-   "title": "モーニング娘。'26 コンサートツアー秋「超 Heartful 11 コスモス」～小田さくら FINAL～",
-   "pref": "14",
-   "area": "横浜市港北区",
-   "venue": "横浜アリーナ",
-   "cat": "ライブ",
-   "start": "2026-12-11",
-   "end": "2026-12-11",
-   "url": "https://www.yokohama-arena.co.jp/event/",
-   "src": "https://www.yokohama-arena.co.jp/event/",
-   "en": "Morning Musume。'26 Concert Tour Autumn \"Cho Heartful 11 Cosmos\" - Sakura Oda FINAL"
-  },
-  {
-   "id": "zepp-159251",
-   "title": "¥ellow Bucks Zepp Tour 2026",
-   "pref": "23",
-   "area": "名古屋市中村区",
-   "venue": "Zepp Nagoya",
-   "cat": "ライブ",
-   "start": "2026-12-11",
-   "end": "2026-12-11",
-   "url": "https://www.zepp.co.jp/hall/nagoya/schedule/single/?rid=159251",
-   "src": "https://www.zepp.co.jp/hall/nagoya/schedule/single/?rid=159251",
-   "en": "Yellow Bucks Zepp Tour 2026 (Zepp Nagoya)"
-  },
-  {
-   "id": "zepp-160623",
-   "title": "lecca Live Tour 2026 \"Lovers&Dreamers\"",
-   "pref": "13",
-   "area": "江東区",
-   "venue": "Zepp DiverCity(TOKYO)",
-   "cat": "ライブ",
-   "start": "2026-12-11",
-   "end": "2026-12-11",
-   "url": "https://www.zepp.co.jp/hall/divercity/schedule/single/?rid=160623",
-   "src": "https://www.zepp.co.jp/hall/divercity/schedule/single/?rid=160623",
-   "en": "lecca Live Tour 2026 Lovers&Dreamers (Zepp DiverCity Tokyo)"
-  },
-  {
-   "id": "zepp-160724",
-   "title": "音田雅則 One Man Tour 2026 \"Hiraeth\"",
-   "pref": "13",
-   "area": "大田区",
-   "venue": "Zepp Haneda(TOKYO)",
-   "cat": "ライブ",
-   "start": "2026-12-11",
-   "end": "2026-12-11",
-   "url": "https://www.zepp.co.jp/hall/haneda/schedule/single/?rid=160724",
-   "src": "https://www.zepp.co.jp/hall/haneda/schedule/single/?rid=160724",
-   "en": "Masanori Onda One Man Tour 2026 Hiraeth (Zepp Haneda Tokyo)"
-  },
-  {
-   "id": "zepp-160880",
-   "title": "川上洋平 TOUR #room665",
-   "pref": "27",
-   "area": "大阪市此花区",
-   "venue": "Zepp Osaka Bayside",
-   "cat": "ライブ",
-   "start": "2026-12-11",
-   "end": "2026-12-11",
-   "url": "https://www.zepp.co.jp/hall/osakabayside/schedule/single/?rid=160880",
-   "src": "https://www.zepp.co.jp/hall/osakabayside/schedule/single/?rid=160880",
-   "en": "Yoohei Kawakami TOUR #room665 (Zepp Osaka Bayside)"
-  },
-  {
-   "id": "zepp-160910",
-   "title": "アオハル√me ワンマンライブ GIANT KILLING -青春の逆襲-",
-   "pref": "40",
-   "area": "福岡市中央区",
-   "venue": "Zepp Fukuoka",
-   "cat": "ライブ",
-   "start": "2026-12-11",
-   "end": "2026-12-11",
-   "url": "https://www.zepp.co.jp/hall/fukuoka/schedule/single/?rid=160910",
-   "src": "https://www.zepp.co.jp/hall/fukuoka/schedule/",
-   "en": "Aoharu Root me One-Man Live GIANT KILLING"
   },
   {
    "id": "akarenga-pandorobou-2026",
