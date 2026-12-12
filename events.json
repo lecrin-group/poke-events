@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-11T15:47:00+09:00",
+ "updated": "2026-12-12T15:46:00+09:00",
  "events": [
   {
    "id": "expo70-20260314-beforeafter",
@@ -1756,6 +1756,19 @@
    "en": "Christmas Around the World 2026 at Yamate Western Houses"
   },
   {
+   "id": "oizumi-20261202-xmasfantasy",
+   "title": "大泉緑地 クリスマスファンタジー展",
+   "pref": "27",
+   "area": "堺市北区",
+   "venue": "大泉緑地 花と緑の相談所",
+   "cat": "展示会",
+   "start": "2026-12-02",
+   "end": "2026-12-25",
+   "url": "https://oizumi.osaka-park.or.jp/event/3434/",
+   "src": "https://oizumi.osaka-park.or.jp/event/3434/",
+   "en": "Christmas Fantasy Exhibition at Oizumi Ryokuchi Park"
+  },
+  {
    "id": "tutankhamen-night-museum-202612",
    "title": "【ナイトミュージアム】MYSTERY OF TUTANKHAMEN～体感型古代エジプト展～",
    "pref": "14",
@@ -2734,6 +2747,19 @@
    "url": "https://www.yokohama-arena.co.jp/event/detail/%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%AB%E3%83%AB%E3%80%8E%E5%88%80%E5%89%A3%E4%B9%B1%E8%88%9E%E3%80%8F-%EF%BD%9E%E7%9C%9F%E5%89%A3%E4%B9%B1%E8%88%9E%E7%A5%AD2026%EF%BD%9E",
    "src": "横浜アリーナ",
    "en": "Musical \"Touken Ranbu\" Shinken Ranbusai 2026 (Yokohama Arena)"
+  },
+  {
+   "id": "sensoji-hagoitaichi-2026",
+   "title": "浅草寺 羽子板市（納めの観音ご縁日）",
+   "pref": "13",
+   "area": "台東区",
+   "venue": "浅草寺 境内",
+   "cat": "フェス・祭り",
+   "start": "2026-12-17",
+   "end": "2026-12-19",
+   "url": "https://www.senso-ji.jp/annual_event/21.html",
+   "src": "https://www.senso-ji.jp/annual_event/21.html",
+   "en": "Hagoita-ichi Battledore Fair at Senso-ji Temple"
   },
   {
    "id": "tif-20261217-0519",
@@ -3725,6 +3751,58 @@
    "en": "Tokyo City Flea Market (Oi Racecourse)"
   },
   {
+   "id": "zepp-158286",
+   "title": "天月-あまつき- 新規FC開設記念ツアー『#僕らの居場所』",
+   "pref": "27",
+   "area": "大阪市此花区",
+   "venue": "Zepp Osaka Bayside",
+   "cat": "ライブ",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "url": "https://www.zepp.co.jp/hall/osakabayside/schedule/single/?rid=158286",
+   "src": "https://www.zepp.co.jp/hall/osakabayside/schedule/single/?rid=158286",
+   "en": "Amatsuki New Fan Club Launch Tour \"#Bokura no Ibasho\" (Osaka)"
+  },
+  {
+   "id": "zepp-158696",
+   "title": "あらき LIVE ARK ODYSSEY",
+   "pref": "14",
+   "area": "横浜市西区",
+   "venue": "KT Zepp Yokohama",
+   "cat": "ライブ",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "url": "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=158696",
+   "src": "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=158696",
+   "en": "Araki LIVE ARK ODYSSEY (Yokohama)"
+  },
+  {
+   "id": "zepp-160193",
+   "title": "BUZZ FES 2026 - FUKUOKA -",
+   "pref": "40",
+   "area": "福岡市中央区",
+   "venue": "Zepp Fukuoka",
+   "cat": "ライブ",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "url": "https://www.zepp.co.jp/hall/fukuoka/schedule/single/?rid=160193",
+   "src": "https://www.zepp.co.jp/hall/fukuoka/schedule/single/?rid=160193",
+   "en": "BUZZ FES 2026 - FUKUOKA - (Dance Showcase)"
+  },
+  {
+   "id": "zepp-161203",
+   "title": "Girl'Bomb!! -年末大感謝祭-",
+   "pref": "13",
+   "area": "大田区",
+   "venue": "Zepp Haneda(TOKYO)",
+   "cat": "ライブ",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "url": "https://www.zepp.co.jp/hall/haneda/schedule/single/?rid=161203",
+   "src": "https://www.zepp.co.jp/hall/haneda/schedule/single/?rid=161203",
+   "en": "Girl'Bomb!! Year-End Thanksgiving Festival (Idol Live)"
+  },
+  {
    "id": "expo70-flea-market-20261227",
    "title": "万博フリマ「東の広場」",
    "pref": "27",
@@ -4007,6 +4085,32 @@
    "en": "New Year at Boso-no-Mura"
   },
   {
+   "id": "hakozaki-tamatorisai-2027",
+   "title": "筥崎宮 玉取祭（玉せせり）",
+   "pref": "40",
+   "area": "福岡市東区",
+   "venue": "筥崎宮",
+   "cat": "フェス・祭り",
+   "start": "2027-01-03",
+   "end": "2027-01-03",
+   "url": "https://hakozakigu.or.jp/omatsuri/tamatorisai/",
+   "src": "https://hakozakigu.or.jp/omatsuri/tamatorisai/",
+   "en": "Tamatori-sai (Tamaseseri) Festival at Hakozakigu Shrine"
+  },
+  {
+   "id": "kitain-darumaichi-2027",
+   "title": "川越大師 喜多院 初大師 だるま市",
+   "pref": "11",
+   "area": "川越市",
+   "venue": "川越大師 喜多院",
+   "cat": "フェス・祭り",
+   "start": "2027-01-03",
+   "end": "2027-01-03",
+   "url": "https://kitain.net/information/annual-events/03-jan/",
+   "src": "https://kitain.net/information/annual-events/03-jan/",
+   "en": "Hatsu-Daishi Daruma Market at Kitain Temple, Kawagoe"
+  },
+  {
    "id": "tif-20270103-1028",
    "title": "チャイコフスキー・バレエ劇場「白鳥の湖」",
    "pref": "13",
@@ -4119,6 +4223,19 @@
    "end": "2027-01-05",
    "url": "https://www.fmfm-king.com/turimi1-5/",
    "src": "https://www.fmfm-king.com/turimi1-5/"
+  },
+  {
+   "id": "oizumi-20270106-yacho",
+   "title": "大泉緑地 大泉の野鳥展",
+   "pref": "27",
+   "area": "堺市北区",
+   "venue": "大泉緑地 花と緑の相談所",
+   "cat": "展示会",
+   "start": "2027-01-06",
+   "end": "2027-02-07",
+   "url": "https://oizumi.osaka-park.or.jp/event/3440/",
+   "src": "https://oizumi.osaka-park.or.jp/event/3440/",
+   "en": "Wild Birds of Oizumi Exhibition at Oizumi Ryokuchi Park"
   },
   {
    "id": "dazaifu-usokae-onisube-2027",
