@@ -1,4 +1,4 @@
-{"schema":1,"updated":"2026-12-07T04:38+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
+{"schema":1,"updated":"2026-12-13T15:21+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
 {"id":"w365992465","name":"好間山長寿院","grp":"神社・お寺","cat":"お寺","pref":"07","area":"いわき市","lat":37.07146,"lon":140.83568,"url":"https://www.chisan-choujuin.jp/"},
 {"id":"w336828474","name":"専称寺","grp":"神社・お寺","cat":"お寺","pref":"07","area":"いわき市","lat":37.05718,"lon":140.92653,"wd":"Q11458459","url":"http://sensyouji.com/"},
 {"id":"w397351566","name":"普門寺","grp":"神社・お寺","cat":"お寺","pref":"07","area":"いわき市","lat":37.06634,"lon":140.88361,"wd":"Q44393669"},
@@ -442,6 +442,7 @@
 {"id":"n12799700173","name":"中間貯蔵事業情報センター","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"07","area":"大熊町","lat":37.41105,"lon":140.98344},
 {"id":"n12799700172","name":"CREVA VIEW TERRACE","grp":"展望・景色","cat":"展望スポット・夜景","pref":"07","area":"大熊町","lat":37.41074,"lon":140.98325},
 {"id":"n12430797832","name":"あまの川農園","grp":"公園・自然","cat":"日本庭園","pref":"07","area":"大熊町","lat":37.39895,"lon":140.95957,"url":"https://www.emilie-okuma.com/amanogawanouen/"},
+{"id":"n6918819214","name":"ガシャポンのデパート","grp":"ポップカルチャー","cat":"ガチャガチャ専門店","pref":"07","area":"大玉村","lat":37.54084,"lon":140.39592},
 {"id":"w1564253317","name":"フリーサイト","grp":"公園・自然","cat":"キャンプ・グランピング","pref":"07","area":"大玉村","lat":37.57741,"lon":140.32994},
 {"id":"n8353772801","name":"大玉カントリークラブ","grp":"スポーツ・体を動かす","cat":"ゴルフ場","pref":"07","area":"大玉村","lat":37.54059,"lon":140.32242},
 {"id":"w103806069","name":"PLANT-5 大玉店","grp":"買う・街歩き","cat":"ショッピングセンター（中規模）","pref":"07","area":"大玉村","lat":37.54163,"lon":140.39546,"url":"https://www.plant-co.jp/shop/detail/17.html","hours":"Mo-Su 08:00-22:00","ha":2.6},

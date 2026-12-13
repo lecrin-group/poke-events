@@ -1,4 +1,4 @@
-{"schema":1,"updated":"2026-12-07T04:38+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
+{"schema":1,"updated":"2026-12-13T15:21+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
 {"id":"n8419222622","name":"喫茶レモン・ハート","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"38","area":"上島町","lat":34.24526,"lon":133.14742,"url":"https://www.aoilemon.com/publics/index/42/"},
 {"id":"w906673806","name":"上島町岩城郷土館","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"38","area":"上島町","lat":34.24605,"lon":133.14917,"en":"Iwaki Local Museum","url":"https://www.town.kamijima.lg.jp/site/publicfacilities/52.html"},
 {"id":"n3771316589","name":"積善山","grp":"展望・景色","cat":"展望スポット・夜景","pref":"38","area":"上島町","lat":34.25673,"lon":133.14734,"en":"Mt. Sekizen","wd":"Q11597134"},
@@ -236,7 +236,7 @@
 {"id":"w532897899","name":"大村家住宅","grp":"展望・景色","cat":"観光名所","pref":"38","area":"内子町","lat":33.55572,"lon":132.65326,"en":"Omura Residence","url":"https://www.we-love-uchiko.jp/spot_center/spot_c4/"},
 {"id":"w532897885","name":"本芳我家住宅","grp":"展望・景色","cat":"観光名所","pref":"38","area":"内子町","lat":33.55595,"lon":132.65317,"en":"Honhaga Residence","url":"https://www.we-love-uchiko.jp/spot_center/spot_c4/","hours":"09:00-16:30"},
 {"id":"w1135883497","name":"道の駅内子","grp":"カフェ・食べる","cat":"道の駅","pref":"38","area":"内子町","lat":33.555,"lon":132.65844,"wd":"Q11641159","url":"https://www.karari.jp/"},
-{"id":"w1135081904","name":"道の駅小田の郷せせらぎ","grp":"カフェ・食べる","cat":"道の駅","pref":"38","area":"内子町","lat":33.5685,"lon":132.80072,"wd":"Q11641270","url":"https://www.odamachi.com/"},
+{"id":"w1135081904","name":"道の駅小田の郷せせらぎ","grp":"カフェ・食べる","cat":"道の駅","pref":"38","area":"内子町","lat":33.56849,"lon":132.80072,"wd":"Q11641270","url":"https://www.odamachi.com/"},
 {"id":"n6069894534","name":"別格12 延命寺 (Enmei-ji)","grp":"神社・お寺","cat":"お寺","pref":"38","area":"四国中央市","lat":33.95655,"lon":133.42039,"en":"Bekkaku12 Enmei-ji","url":"https://www.bekkaku.com/?page_id=37","wd":"Q11486492"},
 {"id":"w416625787","name":"別格13 仙龍寺","grp":"神社・お寺","cat":"お寺","pref":"38","area":"四国中央市","lat":33.95058,"lon":133.60605,"en":"Bekkaku13 Sen-ryu-ji","wd":"Q11378208"},
 {"id":"n6069903588","name":"別格14 常福寺椿堂 (Tsubaki-do)","grp":"神社・お寺","cat":"お寺","pref":"38","area":"四国中央市","lat":33.9897,"lon":133.63513,"en":"Bekkaku14 Tsubaki-do","url":"https://www.bekkaku.com/?page_id=39","wd":"Q11481606"},

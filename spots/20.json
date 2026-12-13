@@ -1,4 +1,4 @@
-{"schema":1,"updated":"2026-12-07T04:38+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
+{"schema":1,"updated":"2026-12-13T15:21+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
 {"id":"n1675292430","name":"滑川第砂防公園","grp":"遊園地・テーマパーク","cat":"テーマパーク・遊園地","pref":"20","area":"上松町","lat":35.78492,"lon":137.74859},
 {"id":"n1674241937","name":"森林資料館","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"20","area":"上松町","lat":35.73438,"lon":137.62523},
 {"id":"n1674241967","name":"赤沢森林鉄道記念館","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"20","area":"上松町","lat":35.73236,"lon":137.62548},
@@ -1571,6 +1571,8 @@
 {"id":"n9217306317","name":"戸隠イースタンキャンプ場","grp":"公園・自然","cat":"キャンプ・グランピング","pref":"20","area":"長野市","lat":36.76981,"lon":138.0907,"en":"Togakushi Eastern Camping Ground","url":"http://www.shinsyu-ringyou.com/"},
 {"id":"n9217286015","name":"戸隠キャンプ場ウェルカムハウス","grp":"公園・自然","cat":"キャンプ・グランピング","pref":"20","area":"長野市","lat":36.76983,"lon":138.09031,"en":"Togakushi Campground Welcome House"},
 {"id":"n10107392495","name":"NAGANO CLUB JUNK BOX","grp":"夜・大人の遊び","cat":"クラブ","pref":"20","area":"長野市","lat":36.64456,"lon":138.18978},
+{"id":"n14041358686","name":"Jazzy","grp":"夜・大人の遊び","cat":"ゲイバー・ショーパブ","pref":"20","area":"長野市","lat":36.65418,"lon":138.18843,"also":["ライブバー・ジャズバー"],"url":"https://bar-jazzy.jimdofree.com/","hours":"Fr-Su 21:00-01:00; Sa-Th off"},
+{"id":"n14041358687","name":"シークレット","grp":"夜・大人の遊び","cat":"ゲイバー・ショーパブ","pref":"20","area":"長野市","lat":36.65421,"lon":138.18843,"en":"Secret","url":"https://bar-secret.jimdosite.com/","hours":"Mo-Su, PH 20:00-01:00"},
 {"id":"w1108110757","name":"APINA","grp":"ゲーム・アミューズメント","cat":"ゲームセンター","pref":"20","area":"長野市","lat":36.62645,"lon":138.20026},
 {"id":"n7039846501","name":"アピナ","grp":"ゲーム・アミューズメント","cat":"ゲームセンター","pref":"20","area":"長野市","lat":36.64548,"lon":138.18684,"en":"Apina","hours":"PH,Mo-Su 10:00-24:00"},
 {"id":"w612799651","name":"アピナ","grp":"ゲーム・アミューズメント","cat":"ゲームセンター","pref":"20","area":"長野市","lat":36.66789,"lon":138.26337,"en":"Apina"},
@@ -1630,9 +1632,7 @@
 {"id":"n10960704690","name":"Dolphin's Dream","grp":"スポーツ・体を動かす","cat":"ダイビング","pref":"20","area":"長野市","lat":36.64795,"lon":138.22748},
 {"id":"n4330959544","name":"チビッ子忍者村","grp":"遊園地・テーマパーク","cat":"テーマパーク・遊園地","pref":"20","area":"長野市","lat":36.73876,"lon":138.096,"en":"Chibikko Ninja Village","url":"https://www.ninjamura.com/"},
 {"id":"w612149782","name":"APINA 長野スカイバッティングセンター","grp":"ゲーム・アミューズメント","cat":"バッティングセンター","pref":"20","area":"長野市","lat":36.62848,"lon":138.19802},
-{"id":"n14041358687","name":"シークレット","grp":"夜・大人の遊び","cat":"バー","pref":"20","area":"長野市","lat":36.65421,"lon":138.18843,"en":"Secret","url":"https://bar-secret.jimdosite.com/","hours":"Mo-Su, PH 20:00-01:00"},
 {"id":"n10139340028","name":"好日山荘","grp":"スポーツ・体を動かす","cat":"ボルダリング・クライミング","pref":"20","area":"長野市","lat":36.63841,"lon":138.21157},
-{"id":"n14041358686","name":"Jazzy","grp":"夜・大人の遊び","cat":"ライブバー・ジャズバー","pref":"20","area":"長野市","lat":36.65418,"lon":138.18843,"url":"https://bar-jazzy.jimdofree.com/","hours":"Fr-Su 21:00-01:00; Sa-Th off"},
 {"id":"n5914861900","name":"信州ラーメン 人力車","grp":"体験・インバウンド","cat":"人力車","pref":"20","area":"長野市","lat":36.67113,"lon":138.1984},
 {"id":"w612149785","name":"信州ラーメン 人力車","grp":"体験・インバウンド","cat":"人力車","pref":"20","area":"長野市","lat":36.629,"lon":138.19933},
 {"id":"w612445877","name":"信州ラーメン人力車","grp":"体験・インバウンド","cat":"人力車","pref":"20","area":"長野市","lat":36.64296,"lon":138.21516,"hours":"Mo-Su 11:00-03:00"},

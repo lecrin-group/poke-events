@@ -1,4 +1,4 @@
-{"schema":1,"updated":"2026-12-07T04:38+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
+{"schema":1,"updated":"2026-12-13T15:21+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
 {"id":"w725749823","name":"平隆寺","grp":"神社・お寺","cat":"お寺","pref":"29","area":"三郷町","lat":34.60542,"lon":135.69874,"wd":"Q106837015"},
 {"id":"w525664305","name":"ウォーター パーク","grp":"遊園地・テーマパーク","cat":"ウォーターパーク","pref":"29","area":"三郷町","lat":34.60189,"lon":135.69721,"url":"http://sports.geocities.jp/sango_town_sports/"},
 {"id":"w627552528","name":"デイキャンプ場","grp":"公園・自然","cat":"バーベキュー場","pref":"29","area":"三郷町","lat":34.60338,"lon":135.66254},
@@ -114,6 +114,7 @@
 {"id":"n2863675701","name":"桜本坊","grp":"神社・お寺","cat":"お寺","pref":"29","area":"吉野町","lat":34.36117,"lon":135.86328,"en":"Sakuramotobo","wd":"Q11538100","url":"https://sakuramotobou.or.jp/"},
 {"id":"w470662668","name":"竹林院","grp":"神社・お寺","cat":"お寺","pref":"29","area":"吉野町","lat":34.36027,"lon":135.86286,"en":"Chikurin-in","wd":"Q11599250","url":"https://chikurinin.com/"},
 {"id":"r3555030","name":"金峯山寺","grp":"神社・お寺","cat":"お寺","pref":"29","area":"吉野町","lat":34.36842,"lon":135.85858,"en":"Kinpusen-ji Temple","url":"http://www.kinpusen.or.jp/","wd":"Q1741668"},
+{"id":"n2863735802","name":"八十吉本店","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"29","area":"吉野町","lat":34.36375,"lon":135.86368,"en":"Yasokichi"},
 {"id":"w237391266","name":"グランデージ ゴルフ倶楽部","grp":"スポーツ・体を動かす","cat":"ゴルフ場","pref":"29","area":"吉野町","lat":34.40842,"lon":135.9185,"en":"Grandage Golf Club"},
 {"id":"w264423065","name":"器のやまもと","grp":"買う・街歩き","cat":"ショッピングセンター（中規模）","pref":"29","area":"吉野町","lat":34.37172,"lon":135.8566,"url":"http://www.mjnet.ne.jp/u-yamamoto/","ha":0.0},
 {"id":"w706871730","name":"町立老人福祉センター;中荘温泉","grp":"温泉・リラックス","cat":"スーパー銭湯・日帰り温泉","pref":"29","area":"吉野町","lat":34.38314,"lon":135.88662},
@@ -399,6 +400,7 @@
 {"id":"w209170961","name":"ブックオフ 奈良法華寺","grp":"買う・街歩き","cat":"ショッピングセンター（中規模）","pref":"29","area":"奈良市","lat":34.68742,"lon":135.80733,"en":"Book Off","url":"https://www.bookoff.co.jp/shop/shop20246.html","hours":"10:00-22:00","ha":0.1},
 {"id":"w290473192","name":"ボトルワールド OK 富雄店","grp":"買う・街歩き","cat":"ショッピングセンター（中規模）","pref":"29","area":"奈良市","lat":34.68847,"lon":135.73603,"url":"https://bw-ok.co.jp/store/","ha":0.1},
 {"id":"w204383158","name":"千壽庵吉宗 押熊店","grp":"買う・街歩き","cat":"ショッピングセンター（中規模）","pref":"29","area":"奈良市","lat":34.72002,"lon":135.77338,"url":"https://senjyuan.co.jp/","hours":"Mo-Su 10:00-18:00; Th off","ha":0.0},
+{"id":"w158010488","name":"吉本金物店","grp":"買う・街歩き","cat":"ショッピングセンター（中規模）","pref":"29","area":"奈良市","lat":34.68676,"lon":135.82877,"ha":0.0},
 {"id":"w253481468","name":"業務スーパー 富雄店","grp":"買う・街歩き","cat":"ショッピングセンター（中規模）","pref":"29","area":"奈良市","lat":34.6882,"lon":135.73613,"en":"Gyomu Super","url":"http://www.kobebussan.co.jp/shop/detail.php?sh_id=822","hours":"09:00-21:00","ha":0.1},
 {"id":"w1083080434","name":"毎日ハウジング奈良","grp":"買う・街歩き","cat":"ショッピングセンター（中規模）","pref":"29","area":"奈良市","lat":34.67538,"lon":135.79955,"url":"https://mainichihousing-nara.com/","ha":1.7},
 {"id":"w293511121","name":"無鉄砲しゃばとん","grp":"買う・街歩き","cat":"ショッピングセンター（中規模）","pref":"29","area":"奈良市","lat":34.67014,"lon":135.78891,"url":"http://www.muteppou.com/","ha":0.0},

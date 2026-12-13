@@ -1,4 +1,4 @@
-{"schema":1,"updated":"2026-12-07T04:38+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
+{"schema":1,"updated":"2026-12-13T15:21+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
 {"id":"w712601242","name":"佐賀カントリー倶楽部","grp":"スポーツ・体を動かす","cat":"ゴルフ場","pref":"41","area":"みやき町","lat":33.33845,"lon":130.46948},
 {"id":"w1204128117","name":"豆津ゴルフ場","grp":"スポーツ・体を動かす","cat":"ゴルフ場","pref":"41","area":"みやき町","lat":33.31134,"lon":130.48352},
 {"id":"w1204608356","name":"ハイパーモールメルクス","grp":"買う・街歩き","cat":"ショッピングセンター（中規模）","pref":"41","area":"みやき町","lat":33.32789,"lon":130.47614,"ha":6.0},
@@ -377,7 +377,7 @@
 {"id":"n7626187688","name":"黒岳","grp":"公園・自然","cat":"山","pref":"41","area":"武雄市","lat":33.22989,"lon":129.93122,"en":"Mt. Kuro-dake","wd":"Q31512793"},
 {"id":"w454431465","name":"旧武雄鍋島家庭園","grp":"公園・自然","cat":"日本庭園","pref":"41","area":"武雄市","lat":33.19031,"lon":130.02146},
 {"id":"w992250981","name":"武雄神社","grp":"神社・お寺","cat":"神社","pref":"41","area":"武雄市","lat":33.18837,"lon":130.02109,"en":"Takeo Shrine","wd":"Q24859553"},
-{"id":"w476235474","name":"佐賀県立宇宙科学館","grp":"見る・学ぶ","cat":"科学館","pref":"41","area":"武雄市","lat":33.1791,"lon":130.03537,"url":"https://www.yumeginga.jp/","hours":"09:15-17:15","wd":"Q11384745"},
+{"id":"w476235474","name":"佐賀県立宇宙科学館","grp":"見る・学ぶ","cat":"科学館","pref":"41","area":"武雄市","lat":33.17912,"lon":130.03548,"url":"https://www.yumeginga.jp/","hours":"09:15-17:15","wd":"Q11384745"},
 {"id":"w992250889","name":"武雄競輪場","grp":"スポーツ・体を動かす","cat":"競馬・競輪・競艇","pref":"41","area":"武雄市","lat":33.18334,"lon":130.0236,"en":"Takeo Bicycle Racetrack","wd":"Q11546636"},
 {"id":"of-teamlab-mifuneyama","name":"チームラボ 廃墟と遺跡：淋汗茶の湯（御船山楽園）","grp":"見る・学ぶ","cat":"美術館・ギャラリー","pref":"41","area":"武雄市","lat":33.1861,"lon":130.01775,"url":"https://www.teamlab.art/jp/e/mifuneyamarakuen-sauna/","en":"teamLab Mifuneyama Rakuen","aka":"チームラボ teamLab"},
 {"id":"w991959214","name":"陽光美術館","grp":"見る・学ぶ","cat":"美術館・ギャラリー","pref":"41","area":"武雄市","lat":33.18497,"lon":130.01431},
