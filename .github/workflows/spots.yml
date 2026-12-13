@@ -52,7 +52,7 @@ jobs:
         run: |
           git config user.name "poke-events-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add spots tools/spots_geocache.json tools/official_spots.json tools/official_geocache.json
+          git add spots tools/wd_sitelinks.json tools/spots_geocache.json tools/official_spots.json tools/official_geocache.json
           git diff --cached --quiet && exit 0
           git commit -m "monthly spots $(TZ=Asia/Tokyo date +%F)"
           for i in 1 2 3; do git pull --rebase && git push && break; sleep 10; done

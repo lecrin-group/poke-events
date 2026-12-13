@@ -121,6 +121,61 @@ def wikidata_urls(rows):
             s["url"] = official({"website": u}); n += 1
     print(f"公式サイト：Wikidata から {n} 件足した")
 
+# 2026-12-13 ナギサ「現在地から近い順で探すと、ちっちゃい神社や神社にも満たない施設が多い。あまりにもちっちゃい神社系は消していい」
+# 神社・お寺は「公式サイトがある」「Wikipedia などの記事が2つ以上（Wikidata の sitelinks ≧ 2）」「名前が〇〇神宮・〇〇大社・〇〇八幡宮など」だけ残す
+# 本殿・拝殿・祠・鳥居など、神社の中の建物だけのものは消す。大仏・観音像は「公式サイトか Wikidata がある」か名前が大仏・大観音だけ（道ばたの馬頭観音などを消す）
+# sitelinks は tools/wd_sitelinks.json にためておく（Wikidata が混んでいて聞けないときはそれを使う。そこにも無いものは残す）
+BIG_WORSHIP = r"神宮|大社|八幡宮|天満宮|天満神社|東照宮|稲荷大社|大神宮|一宮|一之宮|総本山|大本山|本山|護国神社|国分寺|大仏|大観音"
+PART_WORSHIP = r"(本殿|拝殿|社殿|神殿|幣殿|祠|随神門?|随身門|鳥居|神楽殿|手水舎|摂社|末社|境内社)[)）]?$"
+
+def worship_sitelinks(rows):
+    p = os.path.join(HERE, "wd_sitelinks.json")
+    try:
+        cache = json.load(open(p, encoding="utf-8"))
+    except Exception:
+        cache = {}
+    if os.environ.get("SKIP_WIKIDATA"):
+        return cache
+    ids = sorted({s["wd"] for s in rows if s["cat"] in ("神社", "お寺") and re.match(r"^Q\d+$", s.get("wd", ""))})
+    got = 0
+    for i in range(0, len(ids), 300):
+        q = "SELECT ?i ?n WHERE { VALUES ?i {%s} ?i wikibase:sitelinks ?n }" % " ".join("wd:" + x for x in ids[i:i + 300])
+        for t in range(3):
+            try:
+                r = json.loads(get("https://query.wikidata.org/sparql?" + urllib.parse.urlencode({"query": q}), 90))
+                for b in r["results"]["bindings"]:
+                    cache[b["i"]["value"].rsplit("/", 1)[1]] = int(b["n"]["value"]); got += 1
+                break
+            except Exception as e:
+                print("Wikidata（記事の数）失敗（待ってやり直す）:", e, flush=True)
+                time.sleep(65)
+    print(f"神社・お寺の記事の数：Wikidata から {got}/{len(ids)} 件", flush=True)
+    with open(p, "w", encoding="utf-8") as f:
+        json.dump(dict(sorted(cache.items())), f, separators=(",", ":"))
+    return cache
+
+def small_worship(s, links):
+    c = s["cat"]
+    if c not in ("神社", "お寺", "大仏・観音像"):
+        return False
+    nm = s["name"]
+    if c != "大仏・観音像" and re.search(PART_WORSHIP, nm):
+        return True
+    if "url" in s or re.search(BIG_WORSHIP, nm):
+        return False
+    if c == "大仏・観音像":
+        return not s.get("wd")
+    n = links.get(s.get("wd", ""))
+    if n is None:
+        return not s.get("wd")   # Wikidata も無い → 小さい。Wikidata はあるが数が分からない → 残す
+    return n < 2
+
+def drop_small_worship(rows):
+    links = worship_sitelinks(rows)
+    before = len(rows)
+    rows[:] = [s for s in rows if not small_worship(s, links)]
+    print(f"小さい神社・お寺・観音像を {before - len(rows)} 件外した", flush=True)
+
 def bad_sites():
     # ドメインが切れて別の業者（オンラインカジノなど）に取られた公式サイト。ここに載せたドメインは公式URLにしない
     p = os.path.join(HERE, "bad_sites.txt")
@@ -222,6 +277,7 @@ def main():
         print("Wikidata は飛ばした")
     else:
         wikidata_urls(rows)
+    drop_small_worship(rows)
     # 同じ名前で 400m 以内は1つにまとめる（点と建物の両方が登録されていることがある）
     rows.sort(key=lambda s: (0 if "url" in s else 1, s["id"]))
     seen, out = {}, []
