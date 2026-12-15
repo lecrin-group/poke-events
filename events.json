@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-14T15:46:00+09:00",
+ "updated": "2026-12-15T15:47:00+09:00",
  "events": [
   {
    "id": "expo70-20260314-beforeafter",
@@ -1429,6 +1429,19 @@
    "url": "https://christmas-advent.jp/",
    "src": "https://christmas-advent.jp/",
    "en": "Christmas Market ICE WORLD in Momochihama"
+  },
+  {
+   "id": "nihonodori-sdgs-illumination-2026",
+   "title": "日本大通りSDGsイルミネーション",
+   "pref": "14",
+   "area": "横浜市中区",
+   "venue": "日本大通り",
+   "cat": "商業施設",
+   "start": "2026-11-20",
+   "end": "2026-12-25",
+   "url": "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw12714",
+   "src": "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw12714",
+   "en": "Nihon-odori SDGs Illumination"
   },
   {
    "id": "sankeien-yaso-2026",
@@ -3497,6 +3510,19 @@
    "en": "Genin wa Jibun ni Aru. GNJB FC Limited Tour Laboratory (Zepp Haneda)"
   },
   {
+   "id": "hs-soccer-105-2026",
+   "title": "第105回 全国高校サッカー選手権大会",
+   "pref": "13",
+   "area": "新宿区",
+   "venue": "MUFGスタジアム（国立競技場）ほか首都圏各会場",
+   "cat": "スポーツ",
+   "start": "2026-12-28",
+   "end": "2027-01-11",
+   "url": "https://www.jfa.jp/match/alljapan_highschool_2026/",
+   "src": "https://www.jfa.jp/match/alljapan_highschool_2026/schedule_result/",
+   "en": "105th All Japan High School Soccer Tournament"
+  },
+  {
    "id": "sawara-machinami-oshogatsu-2027",
    "title": "佐原・町並み・お正月",
    "pref": "12",
@@ -3703,6 +3729,19 @@
    "en": "Yokohama Night Flowers Fireworks (New Year's Eve)"
   },
   {
+   "id": "emperorscup-106-final-2027",
+   "title": "天皇杯 JFA 第106回全日本サッカー選手権大会 決勝",
+   "pref": "13",
+   "area": "新宿区",
+   "venue": "MUFGスタジアム（国立競技場）",
+   "cat": "スポーツ",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "url": "https://www.jfa.jp/match/emperorscup_2026/news/00037037/",
+   "src": "https://www.jfa.jp/match/emperorscup_2026/",
+   "en": "Emperor's Cup JFA 106th Japan Football Championship Final"
+  },
+  {
    "id": "miraitower-hatsuhinode-2027",
    "title": "中部電力 MIRAI TOWER 2027年 展望台初日の出営業",
    "pref": "23",
@@ -3740,6 +3779,19 @@
    "url": "https://www.saitama-arena.co.jp/schedule/acosta%ef%bc%a0gmo%e3%82%a2%e3%83%aa%e3%83%bc%e3%83%8a%e3%81%95%e3%81%84%e3%81%9f%e3%81%be-2/",
    "src": "https://www.saitama-arena.co.jp/schedule/acosta%ef%bc%a0gmo%e3%82%a2%e3%83%aa%e3%83%bc%e3%83%8a%e3%81%95%e3%81%84%e3%81%9f%e3%81%be-2/",
    "en": "acosta! at GMO Arena Saitama (Cosplay Event)"
+  },
+  {
+   "id": "hakone-ekiden-103-2027",
+   "title": "第103回 東京箱根間往復大学駅伝競走（箱根駅伝）",
+   "pref": "13",
+   "area": "千代田区",
+   "venue": "東京・大手町 読売新聞社前〜箱根・芦ノ湖",
+   "cat": "スポーツ",
+   "start": "2027-01-02",
+   "end": "2027-01-03",
+   "url": "https://www.hakone-ekiden.jp/",
+   "src": "https://www.hakone-ekiden.jp/",
+   "en": "The 103rd Hakone Ekiden (Tokyo-Hakone Round-Trip College Ekiden Relay)"
   },
   {
    "id": "rekimin-20270102-oshogatsu",
@@ -3830,6 +3882,19 @@
    "end": "2027-01-03",
    "url": "https://trx.jp/schejule",
    "src": "https://trx.jp/schejule"
+  },
+  {
+   "id": "haruko-volley-79-2027",
+   "title": "春の高校バレー JVA第79回全日本バレーボール高等学校選手権大会",
+   "pref": "13",
+   "area": "渋谷区",
+   "venue": "東京体育館",
+   "cat": "スポーツ",
+   "start": "2027-01-04",
+   "end": "2027-01-10",
+   "url": "https://www.haruko-volley.com/outline.html",
+   "src": "https://www.haruko-volley.com/outline.html",
+   "en": "Spring High School Volleyball (79th All Japan High School Volleyball Championship)"
   },
   {
    "id": "kyoceradome-20270104-snowman",
