@@ -2159,45 +2159,6 @@
    "en": "Special Exhibition: New Year and Traditional Crafts (ACROS Fukuoka)"
   },
   {
-   "id": "ariake-20261215-saucydog",
-   "title": "Saucy Dog ARENA TOUR 2026-2027 NEW GAME＋",
-   "pref": "13",
-   "area": "江東区",
-   "venue": "有明アリーナ",
-   "cat": "ライブ",
-   "start": "2026-12-15",
-   "end": "2026-12-16",
-   "url": "https://saucydog.jp/feature/arenatour_2026_2027",
-   "src": "https://ariake-arena.tokyo/event/next/",
-   "en": "Saucy Dog ARENA TOUR 2026-2027 NEW GAME+ (Ariake Arena)"
-  },
-  {
-   "id": "setagaya-boroichi-202612",
-   "title": "世田谷のボロ市（12月）",
-   "pref": "13",
-   "area": "世田谷区",
-   "venue": "ボロ市通り（世田谷区世田谷1丁目）",
-   "cat": "フェス・祭り",
-   "start": "2026-12-15",
-   "end": "2026-12-16",
-   "url": "https://www.city.setagaya.lg.jp/02072/10108.html",
-   "src": "世田谷区",
-   "en": "Setagaya Boro-ichi Flea Market - December (Boro-ichi Street)"
-  },
-  {
-   "id": "akibasan-hiwatari-2026",
-   "title": "秋葉大祭 火渡り神事",
-   "pref": "23",
-   "area": "名古屋市熱田区",
-   "venue": "熱田秋葉山 圓通寺",
-   "cat": "フェス・祭り",
-   "start": "2026-12-16",
-   "end": "2026-12-16",
-   "url": "https://www.akibasan.or.jp/",
-   "src": "https://www.akibasan.or.jp/",
-   "en": "Akiba Grand Festival Fire-Walking Ritual (Entsuji Temple)"
-  },
-  {
    "id": "tif-20261216-0916",
    "title": "STOMP ストンプ",
    "pref": "13",
@@ -2209,19 +2170,6 @@
    "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261216_0916",
    "src": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261216_0916",
    "en": "STOMP (Tokyo International Forum)"
-  },
-  {
-   "id": "tif-20261216-keio-ktm",
-   "title": "第27回慶應科学技術展",
-   "pref": "13",
-   "area": "千代田区",
-   "venue": "東京国際フォーラム ホールE2・ロビーギャラリー",
-   "cat": "展示会",
-   "start": "2026-12-16",
-   "end": "2026-12-16",
-   "url": "https://www.kll.keio.ac.jp/ktm/",
-   "src": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261216Fr-H202612009",
-   "en": "27th Keio Science and Technology Exhibition (Tokyo International Forum)"
   },
   {
    "id": "yokoarena-20261216-toukenranbu",
