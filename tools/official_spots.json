@@ -441,6 +441,17 @@
 "url": "https://moff-moff.jp/cat-cafe/shop/tsukashin/"
 },
 {
+"id": "of-moff-kawanishi",
+"name": "Moff animal cafe ラソラ川西店",
+"grp": "生きもの",
+"cat": "動物カフェ",
+"pref": "28",
+"area": "川西市",
+"lat": 34.82887,
+"lon": 135.41319,
+"url": "https://moff-moff.jp/animal-cafe/shop/kawanishi/"
+},
+{
 "id": "of-moff-kurashiki",
 "name": "Cat Café MOFF アリオ倉敷店",
 "grp": "生きもの",

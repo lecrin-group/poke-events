@@ -94,19 +94,6 @@
    "en": "Fukuoka Contemporary Artist File 2026: Yamauchi Mitsue (Fukuoka Art Museum)"
   },
   {
-   "id": "expo70-torres-20260910",
-   "title": "国立民族学博物館 企画展「トレス海峡（ゼナドスケス）と日本——大島襄二写真コレクションから見た交流と歴史」",
-   "pref": "27",
-   "area": "吹田市",
-   "venue": "国立民族学博物館（万博記念公園）",
-   "cat": "展示会",
-   "start": "2026-09-10",
-   "end": "2026-12-15",
-   "url": "https://www.expo70-park.jp/event/77248/",
-   "src": "万博記念公園公式",
-   "en": "National Museum of Ethnology: Torres Strait and Japan Exhibition"
-  },
-  {
    "id": "aichinow-2387-toyota-museum",
    "title": "トヨタ博物館 企画展「日本のモータリゼーション －マイカー元年から60年－」",
    "pref": "23",
@@ -157,19 +144,6 @@
    "url": "https://yokanavi.com/events/274542",
    "src": "よかなび（福岡市）",
    "en": "Special Exhibition: South Asian Art (Fukuoka Asian Art Museum)"
-  },
-  {
-   "id": "minpaku-20260925-ainu",
-   "title": "国立民族学博物館 特別展 アイヌ工芸品展",
-   "pref": "27",
-   "area": "吹田市",
-   "venue": "国立民族学博物館（万博記念公園内）",
-   "cat": "展示会",
-   "start": "2026-09-25",
-   "end": "2026-12-15",
-   "url": "https://www.expo70-park.jp/event/77215/",
-   "src": "万博記念公園",
-   "en": "Special Exhibition: Ainu Crafts (National Museum of Ethnology)"
   },
   {
    "id": "jindai-20261001-nazotoki",
@@ -2170,32 +2144,6 @@
    "url": "https://www.tokugawaen.aichi.jp/event/index.html",
    "src": "https://www.tokugawaen.aichi.jp/event/index.html",
    "en": "New Year at Tokugawaen Garden"
-  },
-  {
-   "id": "tokyodome-20261213-bigbang",
-   "title": "BIGBANG 2026-2027 WORLD TOUR < XX : COSMOS > IN JAPAN",
-   "pref": "13",
-   "area": "文京区",
-   "venue": "東京ドーム",
-   "cat": "ライブ",
-   "start": "2026-12-13",
-   "end": "2026-12-15",
-   "url": "https://www.tokyo-dome.co.jp/dome/event/schedule.html",
-   "src": "https://www.tokyo-dome.co.jp/system/files?file=facilities/dome/event/pdf/2026/domeevent_202612.pdf",
-   "en": "BIGBANG 2026-2027 World Tour <XX : COSMOS> in Japan (Tokyo Dome)"
-  },
-  {
-   "id": "tif-20261214-yumi-matsutoya",
-   "title": "FORUM8 presents YUMI MATSUTOYA THE WORMHOLE TOUR 2025-26",
-   "pref": "13",
-   "area": "千代田区",
-   "venue": "東京国際フォーラム ホールA",
-   "cat": "ライブ",
-   "start": "2026-12-14",
-   "end": "2026-12-15",
-   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261214_0728",
-   "src": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261214_0728",
-   "en": "Yumi Matsutoya THE WORMHOLE TOUR 2025-26 (Tokyo International Forum)"
   },
   {
    "id": "acros-oshogatsu-dentoukougei-2026",
@@ -5051,10 +4999,34 @@
    "venue": "大井競馬場",
    "cat": "フェス・祭り",
    "start": "2027-02-13",
-   "end": "2027-02-13",
+   "end": "2027-02-14",
    "url": "https://trx.jp/schejule",
    "src": "https://trx.jp/schejule",
    "en": "Tokyo City Flea Market (Oi Racecourse)"
+  },
+  {
+   "id": "rec-1e4964-20270214",
+   "title": "福生ベースサイドストリート フリーマーケット",
+   "pref": "13",
+   "area": "福生市",
+   "venue": "福生ベースサイドストリート",
+   "cat": "フェス・祭り",
+   "start": "2027-02-14",
+   "end": "2027-02-14",
+   "url": "https://www2.recycler.jp/hall_detail.php?eventautonum=042270214",
+   "src": "https://www2.recycler.jp/hall_detail.php?eventautonum=042270214"
+  },
+  {
+   "id": "rec-c9006f-20270214",
+   "title": "世田谷公園 フリーマーケット",
+   "pref": "13",
+   "area": "世田谷区",
+   "venue": "世田谷公園",
+   "cat": "フェス・祭り",
+   "start": "2027-02-14",
+   "end": "2027-02-14",
+   "url": "https://www2.recycler.jp/hall_detail.php?eventautonum=011270214",
+   "src": "https://www2.recycler.jp/hall_detail.php?eventautonum=011270214"
   },
   {
    "id": "cosmeweek-20270217",
