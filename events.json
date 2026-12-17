@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-16T15:46:00+09:00",
+ "updated": "2026-12-17T15:45:00+09:00",
  "events": [
   {
    "id": "expo70-20260314-beforeafter",
@@ -2377,6 +2377,19 @@
    "src": "https://www.fmfm-king.com/yamada12-19-20/"
   },
   {
+   "id": "hibiya-parkterrace-202612",
+   "title": "HIBIYA PARK TERRACE（TOKYO PARK MARCHE 2026 Christmas Edition）",
+   "pref": "13",
+   "area": "千代田区",
+   "venue": "日比谷公園",
+   "cat": "公園・庭園",
+   "start": "2026-12-19",
+   "end": "2026-12-20",
+   "url": "https://www.tokyo-park.or.jp/park/hibiya/news/2026/12_19_20_hibiya_park_terrace.html",
+   "src": "https://www.tokyo-park.or.jp/park/hibiya/news/2026/12_19_20_hibiya_park_terrace.html",
+   "en": "HIBIYA PARK TERRACE (Tokyo Park Marche Christmas Edition)"
+  },
+  {
    "id": "jumpfesta-2027",
    "title": "ジャンプフェスタ2027",
    "pref": "12",
@@ -2746,6 +2759,19 @@
    "end": "2026-12-20",
    "url": "https://www2.recycler.jp/hall_detail.php?eventautonum=011261220",
    "src": "https://www2.recycler.jp/hall_detail.php?eventautonum=011261220"
+  },
+  {
+   "id": "samukawa-geishun-nebuta-2027",
+   "title": "寒川神社 迎春ねぶた",
+   "pref": "14",
+   "area": "寒川町",
+   "venue": "寒川神社",
+   "cat": "フェス・祭り",
+   "start": "2026-12-20",
+   "end": "2027-02-23",
+   "url": "https://samukawajinjya.jp/info/370.html",
+   "src": "https://samukawajinjya.jp/info/370.html",
+   "en": "Samukawa Shrine New Year Nebuta Lanterns"
   },
   {
    "id": "tako-daiku-2026",
@@ -3690,6 +3716,19 @@
    "en": "Osu Kannon New Year Visit (Hatsumode) 2027"
   },
   {
+   "id": "samukawa-hatsumode-2027",
+   "title": "寒川神社 初詣（令和9年）",
+   "pref": "14",
+   "area": "寒川町",
+   "venue": "寒川神社",
+   "cat": "フェス・祭り",
+   "start": "2027-01-01",
+   "end": "2027-01-03",
+   "url": "https://samukawajinjya.jp/info/222.html",
+   "src": "https://samukawajinjya.jp/info/222.html",
+   "en": "Samukawa Shrine Hatsumode (New Year Visit) 2027"
+  },
+  {
    "id": "yomiuriland-shogatsu-2027",
    "title": "よみうりランドのお正月2027",
    "pref": "13",
@@ -3906,6 +3945,19 @@
    "end": "2027-01-05",
    "url": "https://www.fmfm-king.com/turimi1-5/",
    "src": "https://www.fmfm-king.com/turimi1-5/"
+  },
+  {
+   "id": "ginza-suzuran-newyear-2027",
+   "title": "GINZA SUZURAN HappyNewYear！（獅子舞・おみくじ抽選）",
+   "pref": "13",
+   "area": "中央区",
+   "venue": "銀座6丁目すずらん通り",
+   "cat": "フェス・祭り",
+   "start": "2027-01-05",
+   "end": "2027-01-05",
+   "url": "https://www.chuo-kanko.or.jp/blogs/event/202612041627",
+   "src": "https://www.chuo-kanko.or.jp/blogs/event/202612041627",
+   "en": "GINZA SUZURAN Happy New Year (Lion Dance & Fortune Lottery)"
   },
   {
    "id": "oizumi-20270106-yacho",
