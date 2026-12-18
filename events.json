@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-17T15:45:00+09:00",
+ "updated": "2026-12-18T15:45:00+09:00",
  "events": [
   {
    "id": "expo70-20260314-beforeafter",
@@ -1366,6 +1366,19 @@
    "en": "Fukuoka Classical Music Festival 2026 (Tenjin & Yakuin)"
   },
   {
+   "id": "hara-mrm-thomas-winter-2026",
+   "title": "原鉄道模型博物館 冬のクリスマス装飾＆きかんしゃトーマス模型走行",
+   "pref": "14",
+   "area": "横浜市西区",
+   "venue": "原鉄道模型博物館",
+   "cat": "展示会",
+   "start": "2026-11-20",
+   "end": "2027-01-11",
+   "url": "https://www.hara-mrm.com/news/detail.php?id=88",
+   "src": "原鉄道模型博物館",
+   "en": "Hara Model Railway Museum Christmas & Thomas the Tank Engine Model Runs"
+  },
+  {
    "id": "higashiginza-winterfesta-2026",
    "title": "和と光のWinter Festa（東銀座イルミネーション）",
    "pref": "13",
@@ -1951,6 +1964,19 @@
    "en": "Winter Wonder Park Yokohama 2026-27 (Skating at Yamashita Park)"
   },
   {
+   "id": "bpcj-hakone-ekiden-exhibit-2026",
+   "title": "放送ライブラリー 特別展示「俺たちの箱根駅伝」",
+   "pref": "14",
+   "area": "横浜市中区",
+   "venue": "放送ライブラリー",
+   "cat": "展示会",
+   "start": "2026-12-10",
+   "end": "2027-01-17",
+   "url": "https://www.bpcj.or.jp/event/detail/156715/",
+   "src": "放送ライブラリー",
+   "en": "Broadcast Library Special Exhibit: Oretachi no Hakone Ekiden"
+  },
+  {
    "id": "bpcj-kishikeiko-2026",
    "title": "追悼 岸惠子 秀作番組上映会",
    "pref": "14",
@@ -2079,6 +2105,19 @@
    "url": "https://www.yokohama-akarenga.jp/event/",
    "src": "横浜赤レンガ倉庫",
    "en": "Pan Dorobo Exhibition"
+  },
+  {
+   "id": "kanabun-tsujikunio-2026",
+   "title": "生誕100年 辻邦生展",
+   "pref": "14",
+   "area": "横浜市中区",
+   "venue": "神奈川近代文学館",
+   "cat": "展示会",
+   "start": "2026-12-12",
+   "end": "2027-03-22",
+   "url": "https://www.kanabun.or.jp/exhibition/28843/",
+   "src": "神奈川近代文学館",
+   "en": "Kunio Tsuji Centennial Exhibition"
   },
   {
    "id": "kanayama-20261212-conanten",
@@ -2427,6 +2466,19 @@
    "url": "https://www.nagai-park.jp/events/000402",
    "src": "https://www.nagai-park.jp/events/",
    "en": "White Christmas Vol.4 at Nagai Park"
+  },
+  {
+   "id": "nishiku-candleart-2026",
+   "title": "西区キャンドルアート2026",
+   "pref": "14",
+   "area": "横浜市西区",
+   "venue": "グランモール公園 美術の広場",
+   "cat": "公園・庭園",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "url": "https://www.city.yokohama.lg.jp/nishi/event-bosyu/kanko/candle.html",
+   "src": "横浜市西区",
+   "en": "Nishi Ward Candle Art 2026"
   },
   {
    "id": "qsy-20261219-mm-kingdom-winter",
@@ -3059,6 +3111,19 @@
    "en": "Christmas Night Sky Lantern in Kyoto"
   },
   {
+   "id": "yokoarena-20261224-idolxmasfes",
+   "title": "Idol Xmas Fes 2026",
+   "pref": "14",
+   "area": "横浜市港北区",
+   "venue": "横浜アリーナ",
+   "cat": "ライブ",
+   "start": "2026-12-24",
+   "end": "2026-12-24",
+   "url": "https://www.yokohama-arena.co.jp/event/detail/idol-xmas-fes-2026",
+   "src": "横浜アリーナ",
+   "en": "Idol Xmas Fes 2026 (Yokohama Arena)"
+  },
+  {
    "id": "yokohama-nightflowers-20261224",
    "title": "横浜ナイトフラワーズ（12月24日）",
    "pref": "14",
@@ -3497,6 +3562,19 @@
    "en": "DIGIMON CONCERT 2026 Anniversary & BEATBREAK (Tokyo International Forum)"
   },
   {
+   "id": "yokoarena-20261228-kuwata",
+   "title": "桑田佳祐 夏祭りツアー 2026 supported by カンロ（横浜）",
+   "pref": "14",
+   "area": "横浜市港北区",
+   "venue": "横浜アリーナ",
+   "cat": "ライブ",
+   "start": "2026-12-28",
+   "end": "2026-12-31",
+   "url": "https://www.yokohama-arena.co.jp/event/detail/%E6%A1%91%E7%94%B0%E4%BD%B3%E7%A5%90-%E5%A4%8F%E7%A5%AD%E3%82%8A%E3%83%84%E3%82%A2%E3%83%BC-2026-supported-%E3%82%AB%E3%83%B3%E3%83%AD",
+   "src": "横浜アリーナ",
+   "en": "Keisuke Kuwata Natsumatsuri Tour 2026 (Yokohama Arena)"
+  },
+  {
    "id": "ariake-20261229-starz",
    "title": "STARZ 2026",
    "pref": "13",
@@ -3727,6 +3805,19 @@
    "url": "https://www.yomiuriland.com/event/syougatsu2027/",
    "src": "https://www.yomiuriland.com/event/",
    "en": "Yomiuriland New Year 2027"
+  },
+  {
+   "id": "zepp-162107",
+   "title": "鈴木愛理 LIVE PARTY No Live, No Life 元旦SP",
+   "pref": "13",
+   "area": "江東区",
+   "venue": "Zepp DiverCity(TOKYO)",
+   "cat": "ライブ",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "url": "https://www.zepp.co.jp/hall/divercity/schedule/single/?rid=162107",
+   "src": "https://www.zepp.co.jp/hall/divercity/schedule/single/?rid=162107",
+   "en": "Airi Suzuki LIVE PARTY No Live, No Life New Year's Day Special (Zepp DiverCity)"
   },
   {
    "id": "gmoarena-20270102-acosta",
@@ -4578,6 +4669,19 @@
    "en": "Tokyo eSports Festa 2027 (Tokyo International Forum)"
   },
   {
+   "id": "azamino-photo-collection-2027",
+   "title": "あざみ野フォト・アニュアル2027 横浜市所蔵カメラ・写真コレクション展「写真とあそぶ、写真であそぶ」",
+   "pref": "14",
+   "area": "横浜市青葉区",
+   "venue": "横浜市民ギャラリーあざみ野",
+   "cat": "展示会",
+   "start": "2027-01-23",
+   "end": "2027-02-21",
+   "url": "https://artazamino.jp/event/azamino-photo-2027-collection",
+   "src": "横浜市民ギャラリーあざみ野",
+   "en": "Azamino Photo Annual 2027: Yokohama City Camera and Photo Collection"
+  },
+  {
    "id": "fj-56cbc9-20270123",
    "title": "大阪 安満遺跡公園 にぎわい祭り（マーケット＆マルシェ＆キッチンカ―イベント）",
    "pref": "27",
@@ -4845,6 +4949,19 @@
    "en": "Tokyo City Flea Market (Oi Racecourse)"
   },
   {
+   "id": "kanagawa-kodomofestival-2027",
+   "title": "子どもフェスティバル・子ども会大会",
+   "pref": "14",
+   "area": "横浜市西区",
+   "venue": "神奈川県立青少年センター",
+   "cat": "フェス・祭り",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "url": "https://www.pref.kanagawa.jp/docs/ch3/kodomofestival.html",
+   "src": "神奈川県",
+   "en": "Kanagawa Children's Festival"
+  },
+  {
    "id": "keyaki-20270131-marche",
    "title": "けやきの下のマルシェ",
    "pref": "11",
@@ -5092,6 +5209,19 @@
    "url": "https://www.cosme-week.jp/tokyo/ja-jp.html",
    "src": "https://www.cosme-week.jp/tokyo/ja-jp.html",
    "en": "COSME Week Tokyo 2027 (Tokyo Big Sight)"
+  },
+  {
+   "id": "nostalgic-2days-2027",
+   "title": "Nostalgic 2days 2027",
+   "pref": "14",
+   "area": "横浜市西区",
+   "venue": "パシフィコ横浜 展示ホール",
+   "cat": "展示会",
+   "start": "2027-02-20",
+   "end": "2027-02-21",
+   "url": "https://nos2days.com/",
+   "src": "Nostalgic 2days",
+   "en": "Nostalgic 2days 2027 (Classic Car Show)"
   },
   {
    "id": "akarenga-pannofes-2027",
