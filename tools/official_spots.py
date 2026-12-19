@@ -14,7 +14,7 @@
 # - 取り先が取れなかったときは、その取り先の前回の分をそのまま残す（tools/official_spots.json に前回の結果をためている）
 # - sync.yml（毎日）と spots.yml（地図の作り直しのあと）で動く
 # 取り先を足すときは SOURCES に足す
-import json, os, re, sys, math, time, urllib.request, urllib.parse, html
+import json, os, re, sys, math, time, hashlib, unicodedata, urllib.request, urllib.parse, html
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -22,6 +22,7 @@ sys.path.insert(0, HERE)
 from flea import addr, get, text   # 住所 → (県コード, 市区町村) は flea.py と同じもの
 
 UA = {"User-Agent": "Mozilla/5.0 poke-events-official-spots"}
+PREFS47 = "北海道 青森県 岩手県 宮城県 秋田県 山形県 福島県 茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県 新潟県 富山県 石川県 福井県 山梨県 長野県 岐阜県 静岡県 愛知県 三重県 滋賀県 京都府 大阪府 兵庫県 奈良県 和歌山県 鳥取県 島根県 岡山県 広島県 山口県 徳島県 香川県 愛媛県 高知県 福岡県 佐賀県 長崎県 熊本県 大分県 宮崎県 鹿児島県 沖縄県".split()
 PREF_RE = r"(北海道|東京都|京都府|大阪府|[^\s]{2,3}県)"
 
 def page(url):
@@ -361,7 +362,129 @@ def src_cstand():
         out.append(r)
     return out
 
-SOURCES = [("moff", src_moff, "生きもの", "動物カフェ"), ("mocha", src_mocha, "生きもの", "動物カフェ"),
+# ---------- ゲームセンター・カプセルトイ専門店（2026-12-20 ナギサ「全国のゲームセンターやカプセルトイとか映画館もまだ入ってなくない？」）
+# 地図（OSM）は全国でカプセルトイ30・35県が0件だったので、公式の店舗データから（どれも緯度経度か住所つき）
+NFK = lambda s: re.sub(r"\s+", " ", unicodedata.normalize("NFKC", s or "")).strip()
+
+def src_capsule():
+    """ガシャポン公式「全国のお店」（バンダイ）。ガシャポンのデパート・ガシャポンバンダイオフィシャルショップ・ガシャココ・#C-pla・ガチャガチャの森など専門店だけ（スーパーやコンビニの設置場所は入れない）"""
+    rx = re.compile(r"ガシャココ|ガシャポンのデパート|ガシャポン ?バンダイ ?オフィシャル|C-?pla|シープラ|ガチャガチャの森", re.I)
+    out, seen = [], set()
+    for p in PREFS47:
+        body = urllib.parse.urlencode({"pref": p, "free": "", "product_code": "", "gplus_type": "gplus", "center_lat": "35.68", "center_lng": "139.76", "map_distance_flg": "true"}).encode()
+        r = urllib.request.Request("https://gashapon.jp/shop/leaflet/getShops.php", data=body, headers=UA)
+        d = json.loads(urllib.request.urlopen(r, timeout=60).read().decode("utf-8", "replace")).get("gplus_data") or []
+        time.sleep(0.5)
+        for x in d:
+            n, code = NFK(x.get("shop_title")), x.get("shop_code") or x.get("id")
+            if not rx.search(n.replace("－", "-").replace("‐", "-").replace("ー", "-") + n) or code in seen:
+                continue
+            seen.add(code)
+            n = re.sub(r"^(本屋さんのガシャポンのデパート|ガシャポンのデパート|ガシャポンバンダイオフィシャルショップ|ガシャココ|[#＃]?C[-ー]pla|ガチャガチャの森)(?=\S)", r"\1 ", n)
+            out.append({"key": code, "name": n, "addr": (lambda ad: ad if ad.startswith(p) else p + ad)(NFK(x.get("shop_address"))), "lat": x.get("latitude"), "lon": x.get("longitude"),
+                        "url": "https://gashapon.jp/shop/shop.php?shop_code=" + code, "aka": "カプセルトイ ガチャガチャ ガシャポン"})
+    return out
+
+def src_namco():
+    """バンダイナムコアミューズメント公式の施設検索（ゲームセンター・あそびパークなど）。ガシャポンの店は src_capsule で入るのでここでは入れない"""
+    r = get("https://bandainamco-am.co.jp/shop_list.html?areaType=&areaNo=0&newsUrl=&prefNo=0&shop_group_code=all&callback=storeList")
+    out, seen = [], set()
+    for x in json.loads(r[r.index("{"):r.rindex("}") + 1])["shop"]:
+        u, n = x.get("url") or "", NFK(x.get("shop_name"))
+        kids = re.search(r"/kids/|thomastown", u) or re.search(r"あそびパーク|キッズ|トーマス", n)
+        if not (kids or "/game_center/" in u or "ゲーム" in n) or u in seen or not u.startswith("https://"):
+            continue
+        seen.add(u)
+        out.append({"key": x["id"], "name": n, "addr": NFK(x.get("address1")), "lat": x.get("latitude"), "lon": x.get("longitude"), "url": u,
+                    **({"grp": "遊園地・テーマパーク", "cat": "キッズパーク・屋内遊び場"} if kids else {})})
+    return out
+
+def src_taito():
+    out = []
+    for x in json.loads(get("https://www.taito.co.jp/api/LanguageStoreSearch/")):
+        d = x["StoreData"]
+        u = urllib.parse.urljoin("https://www.taito.co.jp/", x.get("LinkUrl") or "")
+        if d.get("CountryCode") != "JP" or not x.get("LinkUrl") or not u.startswith("https://"):
+            continue
+        n = NFK(x["StoreName"])
+        out.append({"key": d["StoreID"], "name": n, "addr": NFK(x.get("FullAddress")), "lat": d.get("Latitude"), "lon": d.get("Longitude"), "url": u,
+                    **({"grp": "遊園地・テーマパーク", "cat": "キッズパーク・屋内遊び場"} if re.search(r"キッズ", n) else {})})
+    return out
+
+def src_gigo():
+    out, seen = [], set()
+    for a in range(1, 48):
+        for pg in range(1, 12):
+            h = get("https://www.gigo.co.jp/shops?area=%d%s" % (a, "&page=%d" % pg if pg > 1 else ""))
+            time.sleep(0.4)
+            new = 0
+            for u, n, ad in re.findall(r'(?s)<li><a class="group[^"]*" href="(/shops/[^"?]+)">.*?<h3[^>]*>(.*?)</h3><p[^>]*>(.*?)</p>', h):
+                if u in seen:
+                    continue
+                seen.add(u); new += 1
+                n = NFK(text(n))
+                out.append({"key": u.split("/")[-1], "name": n, "addr": NFK(text(ad)), "url": "https://www.gigo.co.jp" + u,
+                            **({"grp": "遊園地・テーマパーク", "cat": "キッズパーク・屋内遊び場"} if re.search(r"キッズ", n) else {})})
+            if not new or "page=%d" % (pg + 1) not in h:
+                break
+    return out
+
+def src_cpla():
+    """#C-pla（トーシン公式の店舗紹介）。ガシャポン公式に載っている C-pla は近くの同じ店として main で外す。一度読んだ店のページは読み直さない"""
+    p = os.path.join(HERE, "official_spots.json")
+    old = {x["id"]: x for x in (json.load(open(p, encoding="utf-8")).get("cpla_pages", []) if os.path.exists(p) else [])}
+    urls, out = [], []
+    for pg in range(1, 60):
+        try:
+            h = get("https://toshin.jpn.com/shop/" + (f"page/{pg}/" if pg > 1 else ""))
+        except Exception:
+            break
+        new = [u for u in dict.fromkeys(re.findall(r'href="(https://toshin\.jpn\.com/shop/[^"/]+/)"', h)) if u not in urls and "/shop/feed/" not in u]
+        if not new:
+            break
+        urls += new
+        time.sleep(0.4)
+    for u in urls:
+        k = hashlib.md5(u.encode()).hexdigest()[:10]
+        if k not in old:
+            h, t, _ = page(u)
+            time.sleep(0.4)
+            n = re.search(r'(?s)article-head__title">(.*?)</h1>', h)
+            a = re.search(r"〒\s*\d{3}-?\d{4}\s*(.+?)\s*(?:営業時間|TEL|設置|$)", re.sub(r"\s+", " ", text(h)))
+            if not n or not a:
+                continue
+            old[k] = {"id": k, "name": NFK(text(n.group(1))), "addr": NFK(a.group(1))[:90]}
+        n = old[k]["name"]
+        out.append({"key": k, "name": n if re.search("C-?pla", n, re.I) else "#C-pla " + n, "addr": old[k]["addr"], "url": u, "aka": "シープラ カプセルトイ ガチャガチャ"})
+    CPLA_PAGES[:] = [old[k] for k in sorted(old) if k in {o["key"] for o in out}]
+    return out
+CPLA_PAGES = []
+
+def src_toho():
+    """TOHOシネマズ公式の劇場一覧 → 各劇場のアクセス"""
+    def g(u):
+        return urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=40).read().decode("cp932", "replace")
+    out, seen = [], set()
+    for k, n in re.findall(r'(?s)href="/net/schedule/(\d{3})/[^"]*"[^>]*>(.*?)</a>', g("https://www.tohotheater.jp/theater/find.html")):
+        n = re.sub(r"\s*TOHO CINEMAS.*$", "", NFK(text(n)))
+        if k in seen or not n.startswith("TOHO") or "閉館" in n:
+            continue
+        seen.add(k)
+        u = f"https://www.tohotheater.jp/theater/{k}/access.html"
+        try:
+            a = re.search(r"(?<=住所 )\s*[^\s<>]{2,12}[市区町村郡][^\s<>]{2,50}", re.sub(r"[\s¶]+", " ", text(g(u))))
+        except Exception as ex:
+            print("toho", u, ex); continue
+        time.sleep(0.4)
+        out.append({"key": k, "name": n, "addr": NFK(a.group(0)) if a else "", "url": u})
+    return out
+
+# 同じジャンルでも「近いだけ」では地図側の店を外さない取り先（となりに別のゲームセンターがあるため。名前＝DEDUPE だけで見る）
+BY_NAME = {"capsule", "cpla", "namco", "taito", "gigo", "toho"}
+
+SOURCES = [("capsule", src_capsule, "ポップカルチャー", "ガチャガチャ専門店"), ("cpla", src_cpla, "ポップカルチャー", "ガチャガチャ専門店"), ("toho", src_toho, "観る・聴く", "映画館"), ("namco", src_namco, "ゲーム・アミューズメント", "ゲームセンター"),
+           ("taito", src_taito, "ゲーム・アミューズメント", "ゲームセンター"), ("gigo", src_gigo, "ゲーム・アミューズメント", "ゲームセンター"),
+           ("moff", src_moff, "生きもの", "動物カフェ"), ("mocha", src_mocha, "生きもの", "動物カフェ"),
            ("mipig", src_mipig, "生きもの", "動物カフェ"), ("harry", src_harry, "生きもの", "動物カフェ"),
            ("teamlab", src_teamlab, "見る・学ぶ", "美術館・ギャラリー"),
            ("boatrace", src_boatrace, "スポーツ・体を動かす", "競馬・競輪・競艇"),
@@ -372,7 +495,9 @@ SOURCES = [("moff", src_moff, "生きもの", "動物カフェ"), ("mocha", src_
            ("bagus", src_bagus, "夜・大人の遊び", "ビリヤード"), ("dartsup", src_dartsup, "夜・大人の遊び", "ダーツ"),
            ("cstand", src_cstand, "夜・大人の遊び", "シーシャ")]
 # 近くの地図側（OSM）の同じ所を外すときの名前（ジャンルが違っていても外す）
-DEDUPE = {"teamlab": (r"team ?lab|チームラボ", 600), "boatrace": (r"ボートレース|競艇|BOAT ?RACE|Boat ?Race|ボート ?レース", 900),
+DEDUPE = {"capsule": (r"ガシャポン|ガシャココ|gasha|C-?pla|シープラ|ガチャガチャの森", 600), "cpla": (r"C-?pla|シープラ", 600), "toho": (r"TOHO ?シネマ|東宝シネマ", 1500), "namco": (r"namco|ナムコ|あそびパーク|トーマス(タウン|ステーション)", 1000),
+          "taito": (r"タイトー|TAITO", 1500), "gigo": (r"GiGO|ギーゴ|セガ|SEGA", 1500),
+          "teamlab": (r"team ?lab|チームラボ", 600), "boatrace": (r"ボートレース|競艇|BOAT ?RACE|Boat ?Race|ボート ?レース", 900),
           "major": (r"ハワイアンズ$|^スパリゾートハワイアンズ$|Spa Resort Hawaiians", 500),
           "pokemon": (r"ポケモン|Pok[eé]mon", 200), "nintendo": (r"Nintendo|任天堂", 200), "gundam": (r"GUNDAM BASE|ガンダムベース", 200),
           "godzilla": (r"ゴジラ|Godzilla", 200), "jump": (r"ジャンプ ?ショップ|JUMP ?SHOP", 200), "mugiwara": (r"麦わら|ONE PIECE", 200),
@@ -431,7 +556,11 @@ def main():
         for r in raw:
             if not r["addr"]:
                 print(f"{sid}：住所が読めなかった", r["url"]); continue
-            g = geocode(r["addr"])
+            try:      # 公式のデータに緯度経度があれば、それを使う
+                la, lo = float(r.get("lat") or 0), float(r.get("lon") or 0)
+            except ValueError:
+                la = lo = 0
+            g = {"lat": round(la, 5), "lon": round(lo, 5), "title": r["addr"]} if 24 < la < 46 and 122 < lo < 146 else geocode(r["addr"])
             if not g:
                 print(f"{sid}：日本の住所で見つからない（海外の店かも）", r["addr"], r["url"]); continue
             pref, area = addr(g["title"])
@@ -447,6 +576,10 @@ def main():
                 spots[-1]["aka"] = r["aka"]
             if r.get("also"):   # ほかのジャンルにも出す（2026-12-10。例：バグース → ビリヤード＋ダーツ）
                 spots[-1]["also"] = r["also"]
+        if sid == "cpla":
+            cp = [s for s in store.get("capsule", []) if re.search(r"C-?pla", s["name"], re.I)]
+            spots = [s for s in spots if not any(dist(s, o) < 400 for o in cp)]
+            store["cpla_pages"] = list(CPLA_PAGES)
         if len(spots) < len(store.get(sid, [])) * 0.5:
             print(f"{sid}：{len(spots)} 件しか取れない（前回 {len(store[sid])} 件）→ 前回のまま"); continue
         store[sid] = spots
@@ -455,7 +588,7 @@ def main():
     json.dump(store, open(store_p, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
 
     # spots/<県>.json に入れる
-    allo = [s for v in store.values() for s in v]
+    allo = [s for k, v in store.items() if k != "cpla_pages" for s in v]
     global ALIAS
     ALIAS = {k: v for k, v in json.load(open(ALIAS_P, encoding="utf-8")).items() if not k.startswith("_")} if os.path.exists(ALIAS_P) else {}
     by = {}
@@ -470,6 +603,11 @@ def main():
         if s["cat"] not in idx["genres"]:
             idx["genres"].append(s["cat"])
     removed = 0
+    fp = os.path.join(HERE, "famous_spots.json")
+    famous = {}
+    for w in (json.load(open(fp, encoding="utf-8")) if os.path.exists(fp) else []):
+        famous.setdefault(w["pref"], []).append(w)
+    norm = lambda t: re.sub(r"[\W_]+", "", unicodedata.normalize("NFKC", t).lower()).replace("ヶ", "が").replace("ケ", "が")
     for f in sorted(os.listdir(os.path.join(ROOT, "spots"))):
         if not re.fullmatch(r"\d\d\.json", f):
             continue
@@ -479,10 +617,10 @@ def main():
         mine = by.get(pref, [])
         keep = []
         for s in d["spots"]:
-            if s["id"].startswith("of-"):
+            if s["id"].startswith(("of-", "wd-")):
                 continue
             # 同じ店（150m 以内の同じジャンル）。チームラボは地図側のジャンルがばらばらなので、名前に teamLab があれば 600m 以内で外す
-            if any((o["cat"] == s["cat"] and dist(o, s) < 150) or dup_named(o, s) for o in mine):
+            if any((o["cat"] == s["cat"] and o["id"].split("-")[1] not in BY_NAME and dist(o, s) < 150) or dup_named(o, s) for o in mine):
                 removed += 1; continue
             keep.append(s)
         for s in keep:
@@ -491,6 +629,12 @@ def main():
                 s["aka"] = a
             elif "aka" in s:
                 del s["aka"]
+        # 有名なのに地図側に無い所（温泉地・滝・城跡・博物館など。tools/famous_spots.json）。近くに同じ名前があれば足さない
+        have = [(s["lat"], s["lon"], norm(s["name"])) for s in keep + mine]
+        for w in famous.get(pref, []):
+            k = norm(w["name"])
+            if not any(dist(w, {"lat": a, "lon": b}) < 3000 and (k in n or (len(n) > 3 and n in k)) for a, b, n in have):
+                mine = mine + [w]
         lst = sorted(keep + mine, key=lambda s: (s.get("area", ""), s["cat"], s["name"]))
         if lst == d["spots"]:
             continue

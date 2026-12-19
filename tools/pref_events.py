@@ -1,0 +1,534 @@
+# pref_events.py — 関東以外の各県の「公式観光サイト」のイベント一覧から、イベントを自動で取り込む
+# （2026-12-20 ナギサ「福井も三重も0件。東京以外全然入ってない。関東以外を一気に増やして」）
+# sync.yml が flea.py のあとに毎日動かして、events.json に直接入れる（AI・トークン不要）
+# 決まり
+# - 取り先は県の観光連盟などの公式サイトだけ（まとめサイトは使わない）。文章や写真は写さず、名前・日付・会場・リンクだけ
+# - robots.txt で断られている所は読まない（福島 tif.ne.jp＝全面禁止、島根 kankou-shimane.com＝Claude 禁止。足さないこと）
+# - 日付は「年」まで書いてあるものだけ。年が無い・「中旬」などあいまいなものは入れない（去年の日付のまま残っている行事を出さないため）
+# - リンクは主催者の公式ページ（https で、トップページでないもの）があればそれ、無ければ観光サイトのページ。src は観光サイト
+# - 前に入れたものが公式から消えたら外す（その県の一覧が取れたときだけ）。取れなかった県はそのまま
+# - ほかのやり方で入れたもの（毎日のタスクなど）と同じイベントは入れない（same()）
+# 使い方: python3 tools/pref_events.py [県コード ...]   県コードを付けるとその県だけ
+#   DRY=1 を付けると events.json に書かない
+import json, re, os, sys, time, html, datetime, unicodedata, urllib.request, urllib.parse
+import concurrent.futures as cf
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+EVENTS = os.path.join(ROOT, "events.json")
+CACHE = os.path.join(ROOT, "tools", "pref_events_cache.json")   # 詳細ページ → [読んだ日, 中身]
+GEO = os.path.join(ROOT, "tools", "jp_geo.json")
+JST = datetime.timezone(datetime.timedelta(hours=9))
+TODAY = datetime.datetime.now(JST).date()
+DAYS = 120        # 何日先に始まるものまで入れるか
+MAXSPAN = 300     # これより長いものは期間限定のイベントとみなさない
+REFRESH = 5       # 詳細ページを読み直す間隔（日）
+UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140 Safari/537.36"
+PREFS = ["北海道", "青森県", "岩手県", "宮城県", "秋田県", "山形県", "福島県", "茨城県", "栃木県", "群馬県", "埼玉県", "千葉県", "東京都", "神奈川県",
+         "新潟県", "富山県", "石川県", "福井県", "山梨県", "長野県", "岐阜県", "静岡県", "愛知県", "三重県", "滋賀県", "京都府", "大阪府", "兵庫県",
+         "奈良県", "和歌山県", "鳥取県", "島根県", "岡山県", "広島県", "山口県", "徳島県", "香川県", "愛媛県", "高知県", "福岡県", "佐賀県", "長崎県",
+         "熊本県", "大分県", "宮崎県", "鹿児島県", "沖縄県"]
+
+# 県コード: (サイト名, [一覧の1ページ目, 2ページ目からの形（{n}＝ページ番号。"auto" は index_1_2….html の形をページから探す）], 詳細ページの形, 最大ページ数)
+LSC = r"/detail_\d+\.html$"
+SITES = {
+ "01": ("北海道観光機構 HOKKAIDO LOVE!", ["https://www.visit-hokkaido.jp/event/", "auto"], r"/event" + LSC, 12),
+ "02": ("青森県観光情報サイト Amazing AOMORI", ["https://aomori-tourism.com/event/", "auto"], r"/event" + LSC, 12),
+ "03": ("岩手県公式観光サイト いわての旅", ["https://iwatetabi.jp/events/", "https://iwatetabi.jp/events/page/{n}/"], r"iwatetabi\.jp/events/\d+/$", 12),
+ "04": ("宮城まるごと探訪（宮城県観光連盟）", ["https://www.miyagi-kankou.or.jp/calendar/"], r"/kakikomi/detail\.php\?id=\d+", 1),
+ "05": ("秋田県公式観光サイト アキタファン", ["https://akita-fun.jp/events", "https://akita-fun.jp/events?page={n}"], r"akita-fun\.jp/events/\d+$", 12),
+ "06": ("山形県公式観光サイト やまがたへの旅", ["https://yamagatakanko.com/festivals/", "auto"], r"/festivals" + LSC, 12),
+ "15": ("にいがた観光ナビ", ["https://niigata-kankou.or.jp/event/"], r"niigata-kankou\.or\.jp/(?:event|spot)" + LSC, 1),
+ "16": ("とやま観光ナビ", ["https://www.info-toyama.com/events", "https://www.info-toyama.com/events?page={n}"], r"info-toyama\.com/events/\d+$", 14),
+ "17": ("ほっと石川旅ねっと", ["https://www.hot-ishikawa.jp/event/", "auto"], r"/event" + LSC, 12),
+ "18": ("ふくいドットコム（福井県観光連盟）", ["https://www.fuku-e.com/event/", "auto"], r"/event" + LSC, 12),
+ "19": ("富士の国やまなし観光ネット", ["https://www.yamanashi-kankou.jp/search/event.php", "https://www.yamanashi-kankou.jp/search/event.php?mode=event&y={Y}&m={M}"], r"yamanashi-kankou\.jp/.*event/.+\.html$", 1),
+ "20": ("長野県公式観光サイト Go NAGANO", ["https://db.go-nagano.net/event/", "https://db.go-nagano.net/event/tab_month={Y}-{M}&topics_ext_options_search=1&scope_search_ext_04_from={Y}-{MM}-01&scope_search_ext_02_to={Y}-{MM}-{L}"], r"db\.go-nagano\.net/topics_detail\d+/id=\d+", 1),
+ "21": ("岐阜の旅ガイド", ["https://www.kankou-gifu.jp/event/", "auto"], r"/event" + LSC, 12),
+ "23": ("Aichi Now（愛知県公式観光サイト）", ["https://aichinow.pref.aichi.jp/events/", "https://aichinow.pref.aichi.jp/events?page={n}"], r"/events/detail/\d+/?$", 12),
+ "24": ("観光三重", ["https://www.kankomie.or.jp/event", "https://www.kankomie.or.jp/event?page={n}"], r"kankomie\.or\.jp/event/\d+$", 16),
+ "25": ("滋賀・びわ湖観光情報", ["https://www.biwako-visitors.jp/event/", "https://www.biwako-visitors.jp/event/?page={n}"], r"/event/detail/\d+/?$", 14),
+ "26": ("京都観光Navi（京都市観光協会）", ["https://ja.kyoto.travel/event/"], r"ja\.kyoto\.travel/event/single\.php\?event_id=\d+$", 1),
+ "27": ("OSAKA-INFO（大阪観光局）", ["https://osaka-info.jp/event/article.json"], "", 1),   # 一覧が JSON（src_osaka）
+ # 県の公式サイトが使えない・読めない県は、市や地域の観光協会の公式サイトから（コードのうしろに a・b…）
+ "07a": ("会津若松観光ナビ", ["https://www.aizukanko.com/event", "https://www.aizukanko.com/event?page={n}"], r"aizukanko\.com/event/\d+$", 6),
+ "07b": ("福島市観光ノート", ["https://www.f-kankou.jp/event", "https://www.f-kankou.jp/event/page/{n}"], r"f-kankou\.jp/event/\d+$", 6),
+ "07c": ("いわき市観光サイト", ["https://kankou-iwaki.or.jp/event", "https://kankou-iwaki.or.jp/event?page={n}"], r"kankou-iwaki\.or\.jp/event/\d+$", 8),
+ "22a": ("浜松・浜名湖だいすきネット", ["https://hamamatsu-daisuki.net/information/event/", "https://hamamatsu-daisuki.net/information/event/page/{n}/"], r"hamamatsu-daisuki\.net/information/\d+/$", 5),
+ "22b": ("沼津観光ポータル", ["https://numazukanko.jp/event", "https://numazukanko.jp/event?page={n}"], r"numazukanko\.jp/event/\d+$", 6),
+ "22c": ("あたみニュース（熱海市公式観光サイト）", ["https://www.ataminews.gr.jp/event"], r"ataminews\.gr\.jp/event/\d+$", 1),
+ "22d": ("伊東観光協会", ["https://itospa.com/event/", "auto"], r"/event/detail_\d+\.html$", 5),
+ "03a": ("花巻観光協会", ["https://www.kanko-hanamaki.ne.jp/event/"], r"event_detail\.php\?id=\d+&m=$", 1),
+ "05a": ("アキタッチ＋（秋田市観光・イベント情報）", ["https://www.akita-yulala.jp/event", "https://www.akita-yulala.jp/event/page/{n}"], r"akita-yulala\.jp/event/\d+$", 8),
+ "19a": ("甲府観光ナビ（甲府市観光協会）", ["https://www.kofu-tourism.com/event/"], r"kofu-tourism\.com/event/index\.php\?p=\d+$", 1),
+ "19b": ("富士吉田市観光ガイド", ["https://fujiyoshida.net/event/"], r"fujiyoshida\.net/event/index\.php\?p=\d+$", 1),
+ "20a": ("新まつもと物語（松本観光コンベンション協会）", ["https://visitmatsumoto.com/event/", "auto"], r"visitmatsumoto\.com/event" + LSC, 6),
+ "20b": ("ながの観光net（ながの観光コンベンションビューロー）", ["https://www.nagano-cvb.or.jp/modules/event/"], r"nagano-cvb\.or\.jp/modules/event/page/\d+$", 1),
+ "20c": ("信州上田観光協会", ["https://ueda-kanko.or.jp/event/", "https://ueda-kanko.or.jp/event/page/{n}/"], r"ueda-kanko\.or\.jp/event/(?!page/|feed)[^/&]+/$", 5),
+ "29a": ("奈良市観光協会", ["https://narashikanko.or.jp/event/", "auto"], r"narashikanko\.or\.jp/event" + LSC, 8),
+ "32b": ("益田市観光協会", ["https://masudashi.com/event/"], r"masudashi\.com/event/event-\d+$", 1),
+ "32c": ("安来市観光協会", ["https://yasugi-kankou.com/event/"], r"yasugi-kankou\.com/event/(?!feed)[^/]+/$", 1),
+ "31a": ("とっとり旅（鳥取県観光連盟）", ["https://www.tottori-guide.jp/"], r"tottori-guide\.jp/\d+/\d+\.html$", 1),
+ "32a": ("出雲観光ガイド（出雲観光協会）", ["https://izumo-kankou.gr.jp/event"], r"izumo-kankou\.gr\.jp/(?:event/)?\d+$", 1),
+ "28": ("兵庫県公式観光サイト 兵庫観光ナビ", ["https://www.hyogo-tourism.jp/event/", "auto"], r"/event" + LSC, 14),
+ "29": ("あをによし なら旅ネット（奈良県ビジターズビューロー）", ["https://yamatoji.nara-kankou.or.jp/003events/"], r"nara-kankou\.or\.jp/.+/event/[0-9a-z]+/$", 1),
+ "30": ("和歌山県公式観光サイト", ["https://www.wakayama-kanko.or.jp/events/", "auto"], r"/events" + LSC, 12),
+ "33": ("岡山観光WEB", ["https://www.okayama-kanko.jp/event/", "auto"], r"/event" + LSC, 12),
+ "34": ("Dive! Hiroshima（広島県公式観光サイト）", ["https://dive-hiroshima.com/events/"], r"dive-hiroshima\.com/events/events-\d+/$", 1),
+ "35": ("おいでませ山口へ（山口県観光連盟）", ["https://yamaguchi-tourism.jp/event/", "auto"], r"/event" + LSC, 12),
+ "36": ("阿波ナビ（徳島県観光情報サイト）", ["https://www.awanavi.jp/event", "https://www.awanavi.jp/event/page/{n}"], r"awanavi\.jp/archives/event/\d+/?$", 20),
+ "37": ("うどん県旅ネット（香川県観光協会）", ["https://www.my-kagawa.jp/event/list", "https://www.my-kagawa.jp/event/list/page:{n}"], r"my-kagawa\.jp/event/\d+$", 10),
+ "38": ("いよ観ネット（愛媛県観光物産協会）", ["https://www.iyokannet.jp/event", "https://www.iyokannet.jp/event?page={n}"], r"iyokannet\.jp/event/\d+$", 12),
+ "39": ("こうち旅ネット（高知県観光コンベンション協会）", ["https://kochi-tabi.jp/search_event.html", "https://kochi-tabi.jp/search_event.html?page={n}"], r"/search_event\.html\?id=\d+$", 12),
+ "40": ("クロスロードふくおか（福岡県観光連盟）", ["https://www.crossroadfukuoka.jp/event", "https://www.crossroadfukuoka.jp/event?page={n}"], r"crossroadfukuoka\.jp/event/\d+$", 14),
+ "41": ("あそぼーさが（佐賀県観光連盟）", ["https://www.asobo-saga.jp/events/list", "https://www.asobo-saga.jp/events/list?page={n}"], r"/events/detail/[-0-9a-f]{36}$", 12),
+ "42": ("ながさき旅ネット（長崎県観光連盟）", ["https://www.nagasaki-tabinet.com/event", "https://www.nagasaki-tabinet.com/event?page={n}"], r"nagasaki-tabinet\.com/event/\d+$", 14),
+ "43": ("もっと、もーっと！くまもっと。（熊本県観光連盟）", ["https://kumamoto.guide/events/", "https://kumamoto.guide/events?page={n}"], r"kumamoto\.guide/events/detail/\d+$", 10),
+ "44": ("日本一のおんせん県 大分県の観光情報", ["https://www.visit-oita.jp/events/", "https://www.visit-oita.jp/events/index/page:{n}"], r"visit-oita\.jp/events/detail/\d+$", 12),
+ "45": ("みやざき観光ナビ", ["https://www.kanko-miyazaki.jp/event", "https://www.kanko-miyazaki.jp/event?page={n}"], r"kanko-miyazaki\.jp/event/\d+$", 18),
+ "46": ("かごしまの旅（鹿児島県観光連盟）", ["https://www.kagoshima-kankou.com/event", "https://www.kagoshima-kankou.com/event?page={n}"], r"kagoshima-kankou\.com/event/\d+$", 16),
+ "47": ("おきなわ物語（沖縄観光コンベンションビューロー）", ["https://www.okinawastory.jp/event", "https://www.okinawastory.jp/event?page={n}"], r"okinawastory\.jp/event/\d+$", 12),
+}
+
+# 市の観光協会など、その市町村の中のイベントだけを載せているサイト
+HOME = {"03a": "花巻市", "05a": "秋田市", "07a": "会津若松市", "07b": "福島市", "07c": "いわき市", "19a": "甲府市", "19b": "富士吉田市", "20a": "松本市", "20b": "長野市", "20c": "上田市",
+        "22b": "沼津市", "22c": "熱海市", "22d": "伊東市", "26": "京都市", "29a": "奈良市", "32a": "出雲市", "32b": "益田市", "32c": "安来市"}
+
+def get(url, t=40):
+    last = None
+    for i in range(2):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "ja"})
+            with urllib.request.urlopen(req, timeout=t) as r:
+                return r.geturl(), r.read().decode("utf-8", "replace")
+        except Exception as ex:
+            last = ex
+            if getattr(ex, "code", 0) in (403, 404, 410):
+                break
+            time.sleep(2)
+    raise last
+
+def nf(s):
+    return unicodedata.normalize("NFKC", s or "")
+
+def text(h):
+    h = re.sub(r"(?i)<br\s*/?>|</p>|</li>|</div>", " ¶ ", h)
+    s = html.unescape(re.sub(r"<[^>]+>", " ", h))
+    s = re.sub(r"[\s\u3000]+", " ", s)
+    return re.sub(r"(\s*¶\s*)+", " ¶ ", s).strip(" ¶")
+
+# ---------- 日付 ----------
+D = r"(?:(20\d\d)\s*[年./-]\s*)?(\d{1,2})\s*[月./-]\s*(\d{1,2})\s*日?"
+PAREN = r"(?:\s*\([^()]*\))?"
+def dates(s, hint=None):
+    """文字 → [(始まり, 終わり), …]。年がどこにも無いものは空"""
+    s = nf(s)
+    s = re.sub(r"令和\s*(\d+|元)\s*年", lambda m: str(2018 + (1 if m.group(1) == "元" else int(m.group(1)))) + "年", s)
+    s = s.replace("〜", "~").replace("～", "~").replace("から", "~").replace("−", "~").replace("–", "~").replace("—", "~").replace("→", "~").replace("曜日", "")
+    s = re.sub(r"(\d{1,2})\s*[-]\s*(?=(?:20\d\d/)?\d{1,2}/\d{1,2})", r"\1~", s)   # 2026/12/1-12/25
+    s = re.sub(r"\s-\s", "~", s)
+    T = r"(?:翌|午前|午後)?\s*\d{1,2}\s*(?::\s*\d\d|時(?:\s*\d{1,2}\s*分|半)?)"
+    s = re.sub(T + r"(?:\s*~\s*" + T + r")?", " ", s)     # 時刻は消す
+    s = re.split(r"※|応募締|締め?切|申込期間|申込期限|前売|点灯式|昨年|前回", s)[0] or ""
+    out, y, mo = [], None, None
+    tok = re.compile(r"(?:(20\d\d)\s*[年./-]\s*)?(?:(\d{1,2})\s*[月./-]\s*)?(\d{1,2})\s*(日)?" + PAREN)
+    pos, prev_end = 0, None
+    for m in tok.finditer(s):
+        yy, mm, dd, nichi = m.group(1), m.group(2), int(m.group(3)), m.group(4)
+        gap = s[pos:m.start()] if out else ""
+        if not mm and (not nichi or mo is None or not out):
+            continue
+        if yy:
+            y = int(yy)
+        if y is None:
+            m2 = re.match(r"\s*(?:\([^()]*\))?\s*~\s*(20\d\d)\s*[年./-]\s*(\d{1,2})", s[m.end():])
+            if m2 and mm:      # 「11月1日～2027年2月15日」
+                y = int(m2.group(1)) - (1 if int(mm) > int(m2.group(2)) else 0)
+            elif hint:
+                y = hint
+            else:
+                return []      # 最初の日付に年が無い
+        if mm:
+            nm = int(mm)
+            if not yy and mo is not None and nm < mo:
+                y += 1
+            mo = nm
+        try:
+            d = datetime.date(y, mo, dd)
+        except (ValueError, TypeError):
+            continue
+        g = re.sub(r"\([^()]*\)", "", gap)
+        if out and "~" in g and len(g.strip()) <= 12 and out[-1][0] == out[-1][1]:
+            if d >= out[-1][0]:
+                out[-1] = (out[-1][0], d)
+        elif out and re.sub(r"[\s・、,/&¶と及び並びに]", "", g) == "" and d == out[-1][1] + datetime.timedelta(days=1):
+            out[-1] = (out[-1][0], d)
+        elif not out or re.sub(r"[\s・、,/&¶と及び並びに]", "", g) == "":
+            out.append((d, d))
+        else:
+            if re.search(r"日程|会場|[①-⑳]|第\d+", g) and len(g) < 40:
+                out.append((d, d))
+            else:
+                break
+        pos = m.end()
+    # 「2026年12月1日～」だけで終わりが無いもの・「中旬」「下旬」は使わない
+    if out and re.match(r"\s*~\s*(?!\d)", s[pos:pos + 4]) and out[-1][0] == out[-1][1]:
+        out.pop()
+    if re.search(r"[上中下]旬|未定|調整中|頃", s[:60]):
+        return []
+    out.sort()
+    uni = []
+    for x, z in out:           # 会場ごとに重なっている期間は1つに
+        if uni and x <= uni[-1][1]:
+            uni[-1] = (uni[-1][0], max(z, uni[-1][1]))
+        else:
+            uni.append((x, z))
+    out = uni
+    return out
+
+# ---------- 詳細ページ ----------
+K_DATE = r"^(開催期間|開催日時|開催日程|開催日|実施期間|期間|日程|日時|会期|イベント期間|イベント開催日|開催時期|営業時間/期間)"
+K_VENUE = r"^(開催場所|会場名|会場|場所|開催地|実施場所|施設名)"
+K_ADDR = r"^(住所|所在地|開催地住所|開催地|会場住所)"
+K_URL = r"(公式|ウェブサイト|web|ホームページ|^hp$|関連リンク|関連サイト|関連url|^url|リンク|サイト)"
+NO = re.compile(r"中止|延期|キャンペーン|クーポン|宿泊支援|補助|助成|割引|募集|通信販売|オンラインショップ|ふるさと納税|抽選販売|求人|休館|ビュッフェ|バイキング|ブッフェ|アフタヌーンティー|プラン(?!ト|ク)|日帰り.*昼食|コース料理|カニコース|イベントのご案内|イベント情報|イベントカレンダー|大売り?出し|福袋|スタンプラリー参加店|営業時間|年末年始の|開催決定|参加者|出店者|アンケート|特典|リニューアルオープン|ニューオープン|フォトコン|投稿|コンテスト.*(?:はじまり|始まり|作品)|シンポジウム|検定|卸売市場|即売会|終了しました|終了致|終了いたし|休業|お知らせ|開催終了|受付終了|プレミアム付|電子商品券|セミナー|説明会|相談会|講習会|入札")
+
+def pairs(h):
+    b = re.sub(r"(?s)<(script|style|svg|noscript|nav)\b.*?</\1>|<!--.*?-->", " ", h)
+    kv = []
+    for k, v in re.findall(r"(?s)<(?:dt|th)\b[^>]*>(.*?)</(?:dt|th)>\s*(?:<td\b[^>]*>\s*</td>\s*)?<(?:dd|td)\b[^>]*>(.*?)</(?:dd|td)>", b):
+        kv.append((nf(text(k)).replace(" ", ""), v))
+    # 表でなく「見出し＋文」で書いてあるページ（三重＝div が2つならぶ、沖縄＝h3 のあとに p など）
+    for m in re.finditer(r"(?s)<(h\d|div|span|p|strong|b)\b[^>]*>\s*【?([^<>]{2,12}?)】?\s*[:：]?\s*</\1>", b):
+        k = nf(html.unescape(m.group(2))).replace(" ", "").strip()
+        if re.search(K_DATE + "|" + K_VENUE + "|" + K_ADDR + "|^エリア$", k):
+            seg = [x for x in text(re.split(r"<h\d", b[m.end():m.end() + 1500])[0]).rsplit("<", 1)[0].split("¶") if x.strip(" :：")]
+            if seg:
+                kv.append((k, html.escape((" ¶ ".join(seg[:2]) if re.search(K_DATE, k) else seg[0]).strip(" :："))))
+    return b, kv
+
+def ld_event(h):
+    for x in re.findall(r"(?s)<script[^>]*ld\+json[^>]*>(.*?)</script>", h):
+        try:
+            j = json.loads(x.strip(), strict=False)
+        except Exception:
+            continue
+        for o in (j if isinstance(j, list) else j.get("@graph", [j]) if isinstance(j, dict) else []):
+            if isinstance(o, dict) and "Event" in str(o.get("@type")):
+                return o
+    return {}
+
+def detail(url):
+    """詳細ページ → {title, date, venue, addr, link}（文字のまま。日付の読み取りは後で）"""
+    _, h = get(url)
+    b, kv = pairs(h)
+    o = ld_event(h)
+    def pick(rx):
+        for k, v in kv:
+            if re.search(rx, k, re.I) and text(v):
+                return text(v)
+        return ""
+    title = str(o.get("name") or "")
+    if not title:
+        m = re.search(r'<meta[^>]+property=["\']og:title["\'][^>]+content=["\'](.*?)["\']', h) or re.search(r'<meta[^>]+content=["\']([^"\']*)["\'][^>]+property=["\']og:title["\']', h) or re.search(r"(?s)<title>(.*?)</title>", h)
+        title = m.group(1) if m else ""
+    loc = o.get("location") or {}
+    if isinstance(loc, list):
+        loc = loc[0] if loc else {}
+    ad = loc.get("address") if isinstance(loc, dict) else ""
+    if isinstance(ad, dict):
+        ad = "".join(str(ad.get(k) or "") for k in ("addressRegion", "addressLocality", "streetAddress"))
+    link = ""
+    for k, v in kv:
+        if re.search(K_URL, k, re.I):
+            for a in re.findall(r'href=["\'](https://[^"\']+)["\']', v):
+                a = html.unescape(a).strip()
+                p = urllib.parse.urlparse(a)
+                if re.search(r"instagram|facebook|twitter|//x\.com|youtube|youtu\.be|line\.me|tiktok|google\.|goo\.gl|forms\.gle|\.pdf$|\.jpe?g$|\.png$|jalan|rakuten|walkerplus|iko-yo", a) or re.sub(r"^(www|en|ja)\.", "", p.netloc) == re.sub(r"^(www|en|ja|db)\.", "", urllib.parse.urlparse(url).netloc) \
+                        or p.path.strip("/") in ("", "index.html", "index.php") or re.search(r"/en(/|$)|/(19|20[01]\d|202[0-5])/", p.path):
+                    continue
+                link = a
+                break
+        if link:
+            break
+    ds = pick(K_DATE)
+    if not re.search(r"\d\s*[月/.]\s*\d", nf(ds)):      # 表になっていないページは、文の中の「開催日：…」から
+        t = text(b)
+        m = re.search(r"(?:開催期間|開催日時|開催日程|開催日|会期|期間|日時|日程)】?\s*[:：¶]*\s*(?=(?:令和|20\d\d|２０))(.{5,160})", t)
+        ds = m.group(1) if m else ds
+    m = re.search(r"[’'‘](\d\d)\.(\d.*)$", nf(html.unescape(title)).split("|")[0])
+    if not ds and m:                                     # 宮城：名前のうしろに「'26.12.1(火)~'27.1.15(金)」
+        ds = "20" + m.group(1) + "." + re.sub(r"[’'‘](?=\d\d\.)", "20", m.group(2))
+    return {"title": html.unescape(title), "date": ds[:400], "ld": [str(o.get("startDate") or "")[:10], str(o.get("endDate") or "")[:10]],
+            "venue": (pick(K_VENUE) or (str(loc.get("name") or "") if isinstance(loc, dict) else ""))[:200], "addr": (pick(K_ADDR) or str(ad or ""))[:200], "link": link, "area": pick(r"^エリア|^市町村|^地域")[:60]}
+
+# ---------- まとめる ----------
+CITY = {}
+def city(pref, *texts):
+    if not CITY:
+        for p, s in json.load(open(GEO, encoding="utf-8")).items():
+            CITY[p] = sorted({x.split(",")[0] for x in s.split(";") if x}, key=len, reverse=True)
+    for t in texts:
+        t = nf(t)
+        hits = [(t.find(c), -len(c), c) for c in CITY.get(pref, []) if c in t]
+        if hits:
+            return min(hits)[2]
+    for t in texts:          # 「市」「町」を省いた書き方
+        t = nf(t)
+        for c in CITY.get(pref, []):
+            if len(c) >= 3 and c[-1] in "市町村" and t.strip() == c[:-1]:
+                return c
+    return ""
+
+SPOT = {}
+def by_venue(pref, venue):
+    """会場の名前だけで住所が無いとき、常設スポット（spots/県.json）の同じ名前の場所から市区町村を"""
+    v = key(venue)
+    if len(v) < 4:
+        return ""
+    if pref not in SPOT:
+        try:
+            SPOT[pref] = [(key(x["name"]), x.get("area") or "") for x in json.load(open(os.path.join(ROOT, "spots", pref + ".json"), encoding="utf-8"))["spots"]]
+        except Exception:
+            SPOT[pref] = []
+    hit = {a for n, a in SPOT[pref] if a and len(n) >= 4 and (n == v or (len(n) >= 5 and v.startswith(n)))}
+    return hit.pop() if len(hit) == 1 else ""
+
+def tidy(t, site):
+    t = nf(html.unescape(re.sub(r"<[^>]+>", "", t)))
+    t = re.split(r"\s*(?:\||｜| - | – |/ )\s*(?=[^|｜]*(?:公式|観光|スポット・体験|旅|ナビ|イベント|ネット|Dive|Visit|ドットコム|アキタファン|おきなわ物語|Go NAGANO|HOKKAIDO))", t)[0]
+    t = re.sub(r"【(?:公式|終了|開催中|イベント|\d{4}年?|[^】]{1,8}[市町村])】", "", t)
+    t = re.sub(r"\s*['’‘′`]\s*\d\d\.\d{1,2}\.\d{1,2}.*$", "", t)      # 宮城：名前のうしろの日付
+    t = re.sub(r"^【(?:\d{1,2}/\d{1,2}[^】]*|初詣|公式[^】]*)】|【20\d\d年[^】]*】$|\|[^|]{2,14}【20\d\d年[^】]*】$", "", t)
+    t = re.sub(r"\s+", " ", t).strip(" 　|｜-")
+    return t[:80]
+
+def cat(title, venue):
+    s = title + " " + venue
+    if re.search(r"マラソン|駅伝|サッカー|野球|バスケ|バレーボール|ラグビー|競輪|競馬|トライアスロン|ウォーク大会|ウルトラ|ラン大会|選手権|スキー大会|カップ\b|トレイルラン|サイクリング|ロードレース|競走|\bRUN\b|ラン&|春季キャンプ|オープンゴルフ|ゴルフ|テニス|駆け足|元旦走|走ろう", title):
+        return "スポーツ"
+    if re.search(r"コンサート|ライブ|LIVE|リサイタル|公演|音楽会|演奏会|オーケストラ|交響楽団|ミュージカル|歌舞伎|落語|寄席|ツアー2|TOUR|ジャズ|第九|オペラ|バレエ", title, re.I):
+        return "ライブ"
+    if re.search(r"展$|展[「『\s(〜~\-]|展覧会|企画展|特別展|作品展|美術展|写真展|原画展|展示|巡回展|ミュージアム|コレクション展", title) or (re.search(r"美術館|博物館|資料館|記念館|文学館|ギャラリー|科学館", venue) and not re.search(r"祭|まつり|イルミ|ワークショップ|マルシェ", title)):
+        return "展示会"
+    if re.search(r"庭園|植物園|フラワーパーク|動物園|水族館|紅葉|梅|桜|さくら|つばき|椿|水仙|菜の花|ライトアップ|イルミ", title) or (re.search(r"公園|庭園|植物園|動物園|水族館|牧場", venue) and not re.search(r"祭|まつり|フェス|マルシェ|市$", title)):
+        return "公園・庭園"
+    if re.search(r"イオン|モール|アウトレット|百貨店|ショッピング|ららぽーと|商業施設", venue):
+        return "商業施設"
+    return "フェス・祭り"
+
+def key(s):
+    s = nf(s).lower()
+    s = re.sub(r"20\d\d(?:\s*[-~/]\s*(?:20)?\d\d)?年?(?:度)?|令和\d+年度?|第\s*\d+\s*回|【[^】]*】|\([^)]*\)", "", s)
+    return re.sub(r"[\W_]+", "", s)
+
+def odd(t, a, z):
+    """登録側の日付が機械的に入っているもの（三重の神社の「12/1〜12/25 祈年祭」、1月の「花まつり」「桜」など）"""
+    if re.search(r"神社|大社|八幡宮|天神|寺|院", t) and re.search(r"祭|神事|祓|修祓|法会", t) and not re.search(r"まつり|イルミ|展", t) and a.day == 1 and 15 <= (z - a).days <= 60:
+        return True
+    if a.month in (12, 1) and z.month in (12, 1) and re.search(r"花まつり|佛生会|夏越|茅の輪|盆踊|花火大会.*夏|【花】|(?<!冬)(?<!寒)(?<!断)(?<!月)(?<!季)桜(?!木|井|島|川|田|山|台|坂)", t) and not re.search(r"イルミ|ライトアップ|展|イベント|冬", t):
+        return True
+    return False
+
+def same(a, b):
+    if a["pref"] != b["pref"] or a["start"] > b["end"] or b["start"] > a["end"]:
+        return False
+    if a.get("url") and a["url"].rstrip("/") == b.get("url", "").rstrip("/") and a["start"] == b["start"]:
+        return True
+    x, y = key(a["title"]), key(b["title"])
+    if not x or not y:
+        return False
+    if x == y or (min(len(x), len(y)) >= 5 and (x in y or y in x)):
+        return True
+    X, Y = {x[i:i + 2] for i in range(len(x) - 1)}, {y[i:i + 2] for i in range(len(y) - 1)}
+    sim = 2 * len(X & Y) / max(1, len(X) + len(Y))
+    va, vb = key(a["venue"]), key(b["venue"])
+    return sim >= 0.75 or (sim >= 0.45 and len(va) >= 3 and len(vb) >= 3 and (va in vb or vb in va) and a["end"] == b["end"])
+
+def listing(code):
+    name, pages, rx, maxp = SITES[code]
+    links, tmpl = [], None
+    base, h = get(pages[0])
+    def add(base, h):
+        n = 0
+        for a in re.findall(r'href=["\']([^"\'#]+)', h):
+            u = urllib.parse.urljoin(base, html.unescape(a).strip()).split("#")[0]
+            if re.search(rx, u) and u.startswith("http"):
+                if u not in links:
+                    links.append(u); n += 1
+        return n
+    add(base, h)
+    if len(pages) > 1:
+        tmpl = pages[1]
+        if tmpl == "auto":
+            m = re.search(r'["\'/](index_)1(_\d_[0-9_]*\.html)', h)
+            if not m:
+                print(code, "ページ送りが見つからない"); return links
+            tmpl = urllib.parse.urljoin(base, m.group(1) + "{n}" + m.group(2))
+        if "{Y}" in tmpl:            # 月ごとの一覧（今月から5か月）
+            for i in range(5):
+                y, m = divmod(TODAY.year * 12 + TODAY.month - 1 + i, 12)
+                last = (datetime.date(y + (m == 11), (m + 1) % 12 + 1, 1) - datetime.timedelta(days=1)).day
+                v = {"{Y}": str(y), "{M}": str(m + 1), "{MM}": f"{m + 1:02}", "{L}": str(last)}
+                time.sleep(0.4)
+                try:
+                    add(*get(re.sub(r"\{\w+\}", lambda k: v[k.group(0)], tmpl)))
+                except Exception as ex:
+                    print(code, "一覧", y, m + 1, ex)
+            return links
+        for n in range(2, maxp + 1):
+            time.sleep(0.4)
+            try:
+                b2, h2 = get(tmpl.replace("{n}", str(n)))
+            except Exception as ex:
+                if getattr(ex, "code", 0) != 404:
+                    print(code, "一覧", n, ex)
+                break
+            if not add(b2, h2):
+                break
+    return links
+
+def osaka():
+    d = json.loads(get(SITES["27"][1][0])[1])
+    d = d if isinstance(d, list) else max((v for v in d.values() if isinstance(v, list)), key=len)
+    evs, st = [], {"link": len(d), "nodate": 0, "old": 0, "err": 0, "long": 0, "ng": 0}
+    for x in d:
+        a, z = str(x.get("eventStartDate") or ""), str(x.get("eventEndDate") or "")
+        if not re.fullmatch(r"20\d\d-\d\d-\d\d", a) or not re.fullmatch(r"20\d\d-\d\d-\d\d", z) or z < a:
+            st["nodate"] += 1; continue
+        title = tidy(re.sub(r"<br\s*/?>", " ", str(x.get("title") or "")), "")
+        if x.get("cancel") or not x.get("ja_published") or not str(x.get("url", "")).startswith("https://") or not title or NO.search(title):
+            st["ng"] += 1; continue
+        if z < TODAY.isoformat() or a > (TODAY + datetime.timedelta(days=DAYS)).isoformat():
+            st["old"] += 1; continue
+        if (datetime.date.fromisoformat(z) - datetime.date.fromisoformat(a)).days > MAXSPAN:
+            st["long"] += 1; continue
+        ar = city("27", str(x.get("address") or ""), title)
+        evs.append({"id": "pk27-%s" % x["id"], "title": title, "pref": "27", "area": ar, "venue": ar or str(x.get("area") or "大阪府"), "cat": cat(title, ""),
+                    "start": a, "end": z, "url": x["url"], "src": SITES["27"][0]})
+    return evs, st, len(d)
+
+def site(code, cache):
+    name = SITES[code][0]
+    if code == "27":
+        return osaka()
+    links = listing(code)
+    seen_link = {}       # 同じリンクが何ページにも出てくるもの（サイトの飾りのリンク・一覧ページ）は公式ページとみなさない
+    evs, st = [], {"link": len(links), "nodate": 0, "old": 0, "err": 0, "long": 0, "ng": 0}
+    for u in links:
+        c = cache.get(u)
+        # 終わったもの・日付が読めなかったものは読み直しを遅らせる
+        wait = REFRESH * 3 if c and c[1].get("skip") else REFRESH
+        if not c or (TODAY - datetime.date.fromisoformat(c[0])).days >= wait:
+            try:
+                c = [TODAY.isoformat(), detail(u)]
+                time.sleep(0.3)
+            except Exception as ex:
+                st["err"] += 1
+                if not c:
+                    continue
+        d = c[1]
+        if d["link"]:
+            seen_link.setdefault(d["link"], set()).add(u)
+        d.pop("skip", None)
+        cache[u] = c
+        y = re.search(r"(?<!\d)(20[23]\d)(?!\d)", nf(d["title"]))     # 日付に年が無いとき、名前に「2026」とあればその年
+        ds = dates(d["date"], int(y.group(1)) if y else None)
+        if not ds and re.match(r"20\d\d-\d\d-\d\d$", d["ld"][0]):
+            try:
+                a = datetime.date.fromisoformat(d["ld"][0]); z = datetime.date.fromisoformat(d["ld"][1] or d["ld"][0])
+                ds = [(a, z)] if z >= a else []
+            except ValueError:
+                pass
+        if not ds:
+            st["nodate"] += 1; d["skip"] = 1; continue
+        live = [(a, z) for a, z in ds if z >= TODAY and a <= TODAY + datetime.timedelta(days=DAYS)]
+        if not live:
+            st["old"] += 1
+            if max(z for _, z in ds) < TODAY:
+                d["skip"] = 1
+            continue
+        title = tidy(d["title"], name)
+        if not title or NO.search(title):
+            st["ng"] += 1; continue
+        live = [(a, z) for a, z in live if not odd(title, a, z)]
+        if not live:
+            st["ng"] += 1; continue
+        live = [(a, z) for a, z in live if (z - a).days <= MAXSPAN]
+        if not live:
+            st["long"] += 1; continue
+        venue = re.split(r"\s¶\s|※|〒|住所\s*:", nf(d["venue"]))[0].strip()
+        venue = re.sub(r"^(?:会場|場所|開催場所)\s*[:：]?\s*", "", venue)[:60]
+        area = city(code[:2], d["addr"], d["venue"], d["area"], title, d["title"]) or HOME.get(code) or by_venue(code[:2], venue)
+        num = re.findall(r"[0-9a-z]+", urllib.parse.urlparse(u).path + "?" + urllib.parse.urlparse(u).query)
+        num = (re.sub(r"[^0-9a-z]", "", u.rstrip("/").split("/")[-1].replace("detail", "").replace("events", "").replace("html", "").replace("searchevent", "").replace("php", "")) or num[-1])[-24:]
+        for a, z in live[:6]:
+            evs.append({"id": f"pk{code}-{num}" + (f"-{a:%m%d}" if len(live) > 1 else ""), "title": title, "pref": code[:2], "area": area, "venue": venue or area or PREFS[int(code[:2]) - 1],
+                        "cat": cat(title, venue), "start": a.isoformat(), "end": z.isoformat(), "url": d["link"] or u, "src": name, "_u": u})
+    evs = list({e["id"]: e for e in sorted(evs, key=lambda e: "/event" in e["_u"])}.values())     # 新潟：同じ番号の spot と event があれば event
+    for e in evs:
+        u = e.pop("_u")
+        if len(seen_link.get(e["url"], ())) > 1:
+            e["url"] = u
+    return evs, st, len(links)
+
+def main():
+    want = [a for a in sys.argv[1:] if a in SITES] or list(SITES)
+    try:
+        cache = json.load(open(CACHE, encoding="utf-8"))
+    except Exception:
+        cache = {}
+    cur = json.load(open(EVENTS, encoding="utf-8"))
+    events = cur["events"]
+    subs = {c: {} for c in want}
+    res = {}
+    def run(c):
+        local = dict(cache)
+        try:
+            r = site(c, local)
+        except Exception as ex:
+            r = ex
+        return c, r, {u: v for u, v in local.items() if cache.get(u) is not v or True}
+    with cf.ThreadPoolExecutor(12) as ex:
+        for c, r, local in ex.map(run, want):
+            res[c] = r
+            rx = SITES[c][2]
+            for u, v in local.items():
+                if re.search(rx, u):
+                    cache[u] = v
+    total = 0
+    for c in want:
+        r = res[c]
+        name = PREFS[int(c[:2]) - 1] + " " + SITES[c][0][:12]
+        old = [e for e in events if e["id"].startswith(f"pk{c}-")]
+        if isinstance(r, Exception):
+            print(f"{c} {name}：取れなかった（そのまま {len(old)} 件）: {r}"); continue
+        evs, st, n = r
+        if n == 0 or (st["err"] and st["err"] > n * 0.5):
+            print(f"{c} {name}：読めなかった（そのまま {len(old)} 件）", st); continue
+        rest = [e for e in events if not e["id"].startswith(f"pk{c}-")]
+        others = [e for e in rest if e["pref"] == c[:2]]
+        keep = []
+        en = {e["id"]: e["en"] for e in old if e.get("en")}
+        for e in evs:
+            if any(same(e, x) for x in others) or any(same(e, x) and e["start"] == x["start"] for x in keep):
+                continue
+            if e["id"] in en:
+                e["en"] = en[e["id"]]
+            keep.append(e)
+        events = rest + keep
+        total += len(keep)
+        print(f"{c} {name}：{len(keep)} 件（前 {len(old)}） 一覧{st['link']} 日付なし{st['nodate']} 期間外{st['old']} 長い{st['long']} 除外{st['ng']} 失敗{st['err']} 重なり{len(evs) - len(keep)}")
+    print("合計", total)
+    # 60日さわっていない控えは捨てる
+    lim = (TODAY - datetime.timedelta(days=60)).isoformat()
+    cache = {u: v for u, v in cache.items() if v[0] >= lim}
+    json.dump(dict(sorted(cache.items())), open(CACHE, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    if os.environ.get("DRY"):
+        json.dump(events, open("/tmp/pref_dry.json", "w"), ensure_ascii=False); return
+    events.sort(key=lambda e: (e["start"], e["id"]))
+    with open(EVENTS, "w", encoding="utf-8") as f:   # sync.py と同じ書き方
+        json.dump({"schema": 1, "updated": cur.get("updated", ""), "events": events}, f, ensure_ascii=False, indent=1)
+        f.write("\n")
+
+if __name__ == "__main__":
+    main()
