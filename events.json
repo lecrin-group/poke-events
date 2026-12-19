@@ -2453,19 +2453,6 @@
    "en": "Fujii Kaze Prema World Tour (Tokyo Dome)"
   },
   {
-   "id": "trx-c3f3c4-20261219",
-   "title": "大井競馬場 東京シティフリーマーケット",
-   "pref": "13",
-   "area": "品川区",
-   "venue": "大井競馬場",
-   "cat": "フェス・祭り",
-   "start": "2026-12-19",
-   "end": "2026-12-20",
-   "url": "https://trx.jp/schejule",
-   "src": "https://trx.jp/schejule",
-   "en": "Tokyo City Flea Market (Oi Racecourse)"
-  },
-  {
    "id": "xmas26-hachinohe",
    "title": "HACHINOHE CHRISTMAS MARKET 2026",
    "pref": "02",
@@ -2746,6 +2733,19 @@
    "url": "https://www.t-i-forum.co.jp/visitors/antique/",
    "src": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261220_1002",
    "en": "Oedo Antique Market - December 20 (Tokyo International Forum)"
+  },
+  {
+   "id": "trx-beac02-20261220",
+   "title": "大井競馬場 東京シティフリーマーケット(グラン•スポット飲食キャンセル可)",
+   "pref": "13",
+   "area": "品川区",
+   "venue": "大井競馬場(グラン•スポット飲食キャンセル可)",
+   "cat": "フェス・祭り",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "url": "https://trx.jp/schejule",
+   "src": "https://trx.jp/schejule",
+   "en": "Tokyo City Flea Market (Oi Racecourse)"
   },
   {
    "id": "tsurumi-daidogei-20261220",
