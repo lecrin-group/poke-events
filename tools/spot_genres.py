@@ -20,21 +20,21 @@ QUERIES = [
       'nwr[historic~"^(castle|archaeological_site|manor|monument|district)$"][name](area.jp);'
       'nwr[waterway=waterfall][name](area.jp);nwr[natural~"^(beach|hot_spring|valley)$"][name](area.jp);'),
     Q('nwr[amenity=place_of_worship][religion~"^(shinto|buddhist|christian)$"][name]' + NOTE + '(area.jp);'
-      'nwr[leisure=park][name]' + NOTE + '(area.jp);nwr[natural=peak][name][wikidata](area.jp);'),
-    Q('nwr[amenity=cafe][name][!brand]' + NOTE + '(area.jp);nwr[amenity=cafe][name~"猫|ねこ|ネコ|フクロウ|ふくろう|うさぎ|ハリネズミ|アニマル|メイド|コンセプト|ボードゲーム|蔦屋|ドッグ|犬|わんこ|豆柴|柴犬|ペンギン|カワウソ|小鳥|インコ|爬虫類|マイクロブタ|ミニブタ|チンチラ|[Cc]at [Cc]af|[Dd]og [Cc]af|[Oo]wl"](area.jp);'
+      'nwr[leisure=park][name](area.jp);nwr[leisure=park][name]' + NOTE + '(area.jp);nwr[natural=peak][name][wikidata](area.jp);nwr[natural=peak][name][ele](area.jp);'),
+    Q('nwr[amenity=cafe][name][!brand](area.jp);nwr[amenity=cafe][name~"猫|ねこ|ネコ|フクロウ|ふくろう|うさぎ|ハリネズミ|アニマル|メイド|コンセプト|ボードゲーム|蔦屋|ドッグ|犬|わんこ|豆柴|柴犬|ペンギン|カワウソ|小鳥|インコ|爬虫類|マイクロブタ|ミニブタ|チンチラ|[Cc]at [Cc]af|[Dd]og [Cc]af|[Oo]wl"](area.jp);'
       'nwr[amenity=public_bath][name](area.jp);'
       'nwr[landuse=retail][name~"ショッピングセンター|ショッピングプラザ|ショッピングモール|ショッピングタウン|SC$|モール|プラザ|タウン|ガーデン|テラス|パーク|PARK|ウォーク|WALK|スクエア|ヒルズ|モリタウン|ららぽーと|LaLaport|イオン"](area.jp);'
       'nwr[~"^(landuse|building)$"~"^(retail|commercial)$"][name]' + NOTE + '(area.jp);'
       'nwr[building=retail][name~"ショッピングセンター|ショッピングプラザ|ショッピングモール|ショッピングタウン|SC$"](area.jp);'
-      'nwr[amenity=bar][name][!brand]' + NOTE + '(area.jp);nwr[amenity=bar][name~"ダーツ|ビリヤード|シーシャ|ポーカー|ジャズ|スポーツバー"](area.jp);'),
-    Q('nwr[shop~"^(mall|department_store)$"][name](area.jp);nwr[shop~"^(confectionery|pastry)$"][name][!brand]' + NOTE + '(area.jp);'
+      'nwr[amenity=bar][name][!brand](area.jp);nwr[amenity=bar][name~"ダーツ|ビリヤード|シーシャ|ポーカー|ジャズ|スポーツバー"](area.jp);'),
+    Q('nwr[shop~"^(mall|department_store)$"][name](area.jp);nwr[shop~"^(confectionery|pastry)$"][name][!brand](area.jp);nwr[craft=confectionery][name][!brand](area.jp);'
       'nwr[shop~"^(anime|games|model)$"][name](area.jp);nwr[shop][name~"ヨドバシ|ビックカメラ|LABI|Yodobashi|YODOBASHI|Bic ?Camera|BIC ?CAMERA"](area.jp);nwr[shop=gift][name~"物産|土産|みやげ"](area.jp);'
       'nwr[name~"アウトレット|OUTLET|Outlet"][~"^(shop|landuse|building)$"~"^(mall|department_store|retail|commercial|outlet)$"](area.jp);'
       'nwr[shop][name~"IKEA|イケア|ロフト|LOFT|Loft|ハンズ|HANDS|Hands"](area.jp);'
       'nwr[craft~"^(winery|brewery|distillery|sake_brewery|pottery|glassblower)$"][name](area.jp);'),
     Q('nwr[sport~"^(darts|billiards|climbing|surfing|scuba_diving|canoe|karting|motor|free_flying|airsoft|paintball|table_tennis)$"][name](area.jp);'
-      'nwr[leisure=sports_centre][name]' + NOTE + '(area.jp);nwr[leisure=golf_course][name](area.jp);nwr[landuse=winter_sports][name](area.jp);'
-      'nwr[leisure=pitch][sport~"^(baseball|soccer)$"][name][wikidata](area.jp);nwr[amenity=bbq][name](area.jp);nwr[highway=services][name](area.jp);'
+      'nwr[leisure=sports_centre][name](area.jp);nwr[leisure=golf_course][name](area.jp);nwr[landuse=winter_sports][name](area.jp);'
+      'nwr[leisure=pitch][sport~"^(baseball|soccer)$"][name](area.jp);nwr[amenity=bbq][name](area.jp);nwr[highway=services][name](area.jp);'
       'nwr[aerialway~"^(cable_car|gondola)$"][name](area.jp);nwr[railway=funicular][name](area.jp);nwr[amenity=internet_cafe][name~"ダーツ|カラオケ|ビリヤード|快活|自遊空間"](area.jp);'),
     Q('nwr[name~"猫カフェ|ねこカフェ|ネコカフェ|猫喫茶|ねこ喫茶|保護猫|保護ねこ|保護ネコ|キャットカフェ|[Cc]at ?[Cc]af|CAT ?CAF|ふくろうカフェ|フクロウカフェ|[Oo]wl ?[Cc]af|うさぎカフェ|ウサギカフェ|ドッグカフェ|犬カフェ|[Dd]og ?[Cc]af|ハリネズミカフェ|豆柴カフェ|柴犬カフェ|カワウソカフェ|小動物カフェ"](area.jp);'
       'nwr[name~"商店街|横丁|道の駅|中華街|屋形船|水上バス|遊覧船|足湯|いちご狩り|ぶどう狩り|果物狩り|観光農園|着物レンタル|レンタル着物|浴衣レンタル|きものレンタル|人力車|忍者|NINJA|Ninja|侍|サムライ|SAMURAI|Samurai|茶道体験|書道体験|和菓子作り|和菓子づくり|寿司体験|寿司教室|料理体験|相撲|SUMO|Sumo|ちゃんこ|公道カート|ストリートカート|ストリート カート|STREET KART|Street Kart|カート体験|寄席|演芸場|能楽堂|コスプレ|バッティングセンター|ラウンドワン|脱出ゲーム|謎解き|牧場|工場見学|大仏|観音"](area.jp);'),
@@ -44,6 +44,12 @@ QUERIES = [
     # 2026-12-10 名前にシーシャ・ダーツ・ビリヤードがあれば、カフェ・レストラン・パブ・お店など種類を問わず取る（地図の登録がばらばらなため）
     Q('nwr[name~"シーシャ|SHISHA|[Ss]hisha|[Hh]ookah|水たばこ|水タバコ|ダーツ|DARTS|[Dd]arts|ビリヤード|プールバー|[Bb]illiard|BILLIARD"](area.jp);'
       'nwr[sport~"^(darts|billiards|snooker|8pool|9pool)$"][name](area.jp);'),
+    # 2026-12-20 ナギサ「他のジャンルも都道府県増やしてほしい。あと5万件くらい」：今あるジャンルの条件をゆるめて増やした分
+    Q('nwr[historic=tomb][name~"古墳"](area.jp);nwr[historic~"^(building|ruins)$"][name](area.jp);'
+      'nwr[shop~"^(gift|toys|video_games|collector)$"][name][!brand](area.jp);'
+      'nwr[name~"酒造|酒蔵|ワイナリー|ブルワリー|ブリュワリー|ブルーイング|醸造所|蒸溜所|蒸留所|[Ww]inery|WINERY|[Bb]rewery|BREWERY|[Dd]istillery"][~"^(shop|craft|man_made|industrial|tourism|building|landuse)$"~"."](area.jp);'
+      'nwr[amenity=arts_centre][name](area.jp);nwr[amenity~"^(community_centre|events_venue|conference_centre)$"][name~"文化会館|市民会館|町民会館|県民会館|文化ホール|市民ホール|文化センター|芸術劇場|コンサートホール|音楽ホール|市民文化|芸術文化"](area.jp);'
+      'nwr[name~"りんご園|リンゴ園|ぶどう園|ブドウ園|いちご園|イチゴ園|いちご農園|苺園|みかん園|梨園|なし園|さくらんぼ園|ブルーベリー|果樹園|観光農園"][~"^(shop|tourism|landuse|leisure)$"~"."](area.jp);'),
 ]
 
 def nm(t):
@@ -63,6 +69,13 @@ ZAKKA = r"^(IKEA|イケア)|^(ロフト|LOFT|Loft)(\b|\s|$|[^a-zA-Z])|(ロフト
 # ドン・キホーテ・無印良品は百貨店（shop=department_store）で登録されていることがあるが、ジャンル表で×・対象外なので百貨店から外す
 NOT_DEPT = r"ドン・?キホーテ|ドンキ|無印良品|MUJI|ロフト|LOFT|ディスクユニオン|ダイソー|DAISO|しまむら|ユニクロ|UNIQLO|ニトリ"
 
+# 2026-12-20 条件をゆるめて増やしたときに外すもの
+NG_BAR = r"スナック|[Ss]nack|SNACK|ガールズ|[Gg]irls|GIRLS|キャバ|ホスト|ラウンジ|[Ll]ounge|LOUNGE|セクシー|風俗|熟女|人妻|コンカフェ|パブクラブ"
+NG_CAFE = r"ネットカフェ|インターネット|マンガ喫茶|コインランドリー|社員|学食|オレンジカフェ|認知症|子ども食堂|こども食堂|マクドナルド|マックカフェ|[Mm]c ?[Cc]af"
+NG_SWEETS = r"不二家|シャトレーゼ|コージーコーナー|おかしのまちおか|まちおか|よしや$|サーティワン|ミスタードーナツ|ゴディバ|GODIVA|工場$|駄菓子のデパート"
+SCHOOL = r"学校|小学|中学|高校|高等|大学|学園|学院|校庭|幼稚園|保育|こども園|教習"
+NG_SPORTS = SCHOOL + r"|練習場|打ちっぱなし|ゴルフ|フィットネス|スイミング|スクール|ジム|[Gg]ym|GYM|テニス|プール|ヨガ|ダンス|バレエ|道場|ライザップ|カーブス|エニタイム|ゲートボール|寮|社宅"
+
 def has(rx, s):
     return re.search(rx, s) is not None
 
@@ -76,7 +89,7 @@ R = [
     ("夜・大人の遊び", "屋形船", lambda t: has(r"屋形船", nm(t))),
     ("乗る・移動を楽しむ", "遊覧船・水上バス", lambda t: has(r"水上バス|遊覧船", nm(t))),
     ("温泉・リラックス", "足湯", lambda t: has(r"足湯", nm(t)) or t.get("bath:type") == "foot"),
-    ("体験・つくる", "果物狩り・観光農園", lambda t: has(r"いちご狩り|ぶどう狩り|果物狩り|観光農園", nm(t))),
+    ("体験・つくる", "果物狩り・観光農園", lambda t: has(r"いちご狩り|ぶどう狩り|果物狩り|観光農園", nm(t)) or (has(r"(りんご|リンゴ|ぶどう|ブドウ|いちご|イチゴ|みかん|さくらんぼ|なし|果樹)園|梨園|苺園|いちご農園|ブルーベリー", nm(t)) and (t.get("shop") in ("farm", "greengrocer") or t.get("tourism") or t.get("landuse") == "orchard"))),
     # ---- 体験・インバウンド（2026-11-27 ナギサ決定で新設。OSM には少ないので、あとで公式サイトを確かめたリストでも足す）
     ("体験・インバウンド", "着物・浴衣レンタル", lambda t: has(r"着物レンタル|レンタル着物|浴衣レンタル|きものレンタル", nm(t))),
     ("体験・インバウンド", "人力車", lambda t: has(r"人力車", nm(t)) and not t.get("tourism") == "museum"),
@@ -139,8 +152,9 @@ R = [
     ("見る・学ぶ", "博物館・記念館", lambda t: t.get("tourism") == "museum"),
     ("見る・学ぶ", "天文台", lambda t: t.get("man_made") == "observatory" and (t.get("website") or t.get("wikidata") or t.get("tourism"))),
     ("見る・学ぶ", "城・城跡", lambda t: t.get("historic") == "castle"),
-    ("見る・学ぶ", "史跡・遺跡", lambda t: t.get("historic") == "archaeological_site" and (t.get("wikidata") or t.get("website") or t.get("tourism"))),
-    ("見る・学ぶ", "歴史的建造物", lambda t: t.get("historic") in ("manor", "monument") and (t.get("wikidata") or t.get("tourism"))),
+    ("見る・学ぶ", "史跡・遺跡", lambda t: t.get("historic") == "archaeological_site" and True),
+    ("見る・学ぶ", "史跡・遺跡", lambda t: (t.get("historic") == "tomb" and has(r"古墳", nm(t))) or (t.get("historic") == "ruins" and has(r"跡|址|遺構|遺跡|古墳|窯|台場|砲台|関所|陣屋|城|館", nm(t)))),
+    ("見る・学ぶ", "歴史的建造物", lambda t: (t.get("historic") in ("manor", "monument") and (t.get("wikidata") or t.get("tourism"))) or (t.get("historic") in ("manor", "monument", "building") and not has(r"碑|塔婆|供養|慰霊|忠魂|墓|地蔵|庚申|道標|祠", nm(t)))),
     ("買う・街歩き", "古い町並み", lambda t: t.get("historic") == "district"),
     ("体験・つくる", "体験工房", lambda t: t.get("craft") in ("pottery", "glassblower")),
     # ---- 展望・景色
@@ -152,7 +166,7 @@ R = [
     ("展望・景色", "渓谷", lambda t: t.get("amenity") == "place_of_worship" and has(r"(峡|渓谷|峡谷)$", nm(t))),
     ("展望・景色", "海水浴場", lambda t: t.get("leisure") == "beach_resort" or (t.get("natural") == "beach" and has(r"海水浴場", nm(t)))),
     ("展望・景色", "海岸・ビーチ", lambda t: t.get("natural") == "beach"),
-    ("展望・景色", "灯台", lambda t: t.get("man_made") == "lighthouse" and (t.get("wikidata") or t.get("tourism") or t.get("website"))),
+    ("展望・景色", "灯台", lambda t: t.get("man_made") == "lighthouse" and (t.get("wikidata") or t.get("tourism") or t.get("website") or (has(r"灯台$|燈台$", nm(t)) and not has(r"堤|突堤|桟橋|港口|導灯|照射", nm(t))))),
     ("展望・景色", "ロープウェイ・ケーブルカー", lambda t: t.get("aerialway") in ("cable_car", "gondola") or t.get("railway") == "funicular"),
     # ---- 公園・自然
     ("公園・自然", "植物園・フラワーパーク", lambda t: t.get("leisure") == "garden" and (t.get("garden:type") == "botanical" or has(r"植物園|フラワー|花の", nm(t)))),
@@ -175,11 +189,11 @@ R = [
     ("カフェ・食べる", "コンセプトカフェ・メイドカフェ", lambda t: t.get("amenity") == "cafe" and has(r"メイド|コンセプト", nm(t))),
     ("ゲーム・アミューズメント", "ボードゲームカフェ", lambda t: has(r"ボードゲーム", nm(t))),
     ("カフェ・食べる", "ブックカフェ（大型書店）", lambda t: t.get("amenity") == "cafe" and has(r"蔦屋|ブックカフェ|BOOK", nm(t))),
-    ("カフェ・食べる", "カフェ・喫茶店", lambda t: t.get("amenity") == "cafe" and not t.get("brand") and not has(CHAIN_CAFE, nm(t))),
-    ("カフェ・食べる", "スイーツ", lambda t: t.get("shop") in ("confectionery", "pastry")),
+    ("カフェ・食べる", "カフェ・喫茶店", lambda t: t.get("amenity") == "cafe" and not t.get("brand") and not has(CHAIN_CAFE, nm(t)) and not has(NG_CAFE, nm(t))),
+    ("カフェ・食べる", "スイーツ", lambda t: (t.get("shop") in ("confectionery", "pastry") or t.get("craft") == "confectionery") and not has(NG_SWEETS, nm(t))),
     ("カフェ・食べる", "フードコート・屋台村", lambda t: t.get("amenity") == "food_court"),
     ("カフェ・食べる", "ビアガーデン", lambda t: t.get("amenity") == "biergarten"),
-    ("カフェ・食べる", "酒蔵・ワイナリー・ブルワリー", lambda t: t.get("craft") in ("winery", "brewery", "distillery", "sake_brewery")),
+    ("カフェ・食べる", "酒蔵・ワイナリー・ブルワリー", lambda t: t.get("craft") in ("winery", "brewery", "distillery", "sake_brewery") or (has(r"酒造|酒蔵|ワイナリー|ブルワリー|ブリュワリー|ブルーイング|醸造所|蒸溜所|蒸留所|[Ww]inery|WINERY|[Bb]rewery|BREWERY|[Dd]istillery", nm(t)) and not has(r"駐車場|跡$|倉庫|社宅|寮$", nm(t)) and not t.get("amenity") and not t.get("highway") and t.get("shop") not in ("clothes", "supermarket"))),
     ("カフェ・食べる", "市場・朝市", lambda t: t.get("amenity") == "marketplace"),
     ("カフェ・食べる", "サービスエリア", lambda t: t.get("highway") == "services"),
     # ---- 夜・大人の遊び
@@ -187,7 +201,7 @@ R = [
     ("夜・大人の遊び", "クラブ", lambda t: t.get("amenity") == "nightclub"),
     ("夜・大人の遊び", "ライブバー・ジャズバー", lambda t: t.get("amenity") == "bar" and (t.get("live_music") == "yes" or has(r"ジャズ|JAZZ|Jazz|ライブ", nm(t)))),
     ("夜・大人の遊び", "スポーツバー", lambda t: t.get("amenity") == "bar" and has(r"スポーツバー|SPORTS", nm(t))),
-    ("夜・大人の遊び", "バー", lambda t: t.get("amenity") == "bar"),
+    ("夜・大人の遊び", "バー", lambda t: t.get("amenity") == "bar" and not has(NG_BAR, nm(t))),
     # ---- ゲーム・アミューズメント
     ("ゲーム・アミューズメント", "複合アミューズメント", lambda t: t.get("amenity") == "internet_cafe"),
     ("ゲーム・アミューズメント", "ゲームセンター", lambda t: t.get("leisure") == "amusement_arcade"),
@@ -199,7 +213,7 @@ R = [
     # ---- スポーツ
     ("スポーツ・体を動かす", "競馬・競輪・競艇", lambda t: has(r"競馬場|競輪場|競艇|ボートレース|オートレース", nm(t))),
     ("スポーツ・体を動かす", "スタジアム", lambda t: t.get("leisure") == "stadium"),
-    ("スポーツ・体を動かす", "野球場・サッカー場", lambda t: t.get("leisure") == "pitch"),
+    ("スポーツ・体を動かす", "野球場・サッカー場", lambda t: t.get("leisure") == "pitch" and t.get("sport") in ("baseball", "soccer") and (t.get("wikidata") or (has(r"球場|サッカー場|スタジアム|フィールド|グラウンド|グランド|運動場|パーク|競技場", nm(t)) and not has(SCHOOL + r"|[A-Za-zＡ-Ｚ0-9０-９一二三四]面|練習|少年", nm(t))))),
     ("スポーツ・体を動かす", "ボルダリング・クライミング", lambda t: t.get("sport") == "climbing"),
     ("スポーツ・体を動かす", "スケートリンク", lambda t: t.get("leisure") == "ice_rink"),
     ("スポーツ・体を動かす", "スキー場", lambda t: t.get("landuse") == "winter_sports"),
@@ -209,11 +223,11 @@ R = [
     ("スポーツ・体を動かす", "乗馬", lambda t: t.get("leisure") == "horse_riding"),
     ("スポーツ・体を動かす", "カート・サーキット", lambda t: t.get("sport") in ("karting", "motor")),
     ("スポーツ・体を動かす", "パラグライダー", lambda t: t.get("sport") == "free_flying"),
-    ("スポーツ・体を動かす", "アリーナ・体育館", lambda t: t.get("leisure") == "sports_centre"),
+    ("スポーツ・体を動かす", "アリーナ・体育館", lambda t: t.get("leisure") == "sports_centre" and (t.get("wikidata") or t.get("website") or t.get("contact:website") or (t.get("sport") not in ("tennis", "golf", "fitness", "swimming", "yoga", "martial_arts", "karate", "judo", "kendo", "dance", "gateball") and not has(NG_SPORTS, nm(t))))),
     # ---- 観る・聴く
     ("観る・聴く", "映画館", lambda t: t.get("amenity") == "cinema"),
     ("観る・聴く", "ライブハウス", lambda t: t.get("amenity") == "music_venue"),
-    ("観る・聴く", "劇場・ホール", lambda t: t.get("amenity") == "theatre"),
+    ("観る・聴く", "劇場・ホール", lambda t: t.get("amenity") in ("theatre", "arts_centre", "community_centre", "events_venue", "conference_centre")),
     ("観る・聴く", "イベントホール・展示場", lambda t: t.get("amenity") == "exhibition_centre"),
     # ---- 買う・街歩き
     ("買う・街歩き", "アウトレット", lambda t: t.get("shop") == "mall" and has(r"アウトレット|OUTLET|Outlet", nm(t))),
@@ -222,11 +236,13 @@ R = [
     ("買う・街歩き", "ショッピングモール", lambda t: (t.get("landuse") in ("retail", "commercial") or t.get("building") in ("retail", "commercial")) and t.get("wikidata") and not has(r"ドン・?キホーテ|ドンキ|商店街", nm(t))),
     ("買う・街歩き", "ショッピングセンター（中規模）", lambda t: (t.get("landuse") == "retail" or t.get("building") == "retail" or ((t.get("landuse") == "commercial" or t.get("building") == "commercial") and (t.get("website") or t.get("contact:website")))) and not has(r"ドン・?キホーテ|ドンキ", nm(t))),
     ("買う・街歩き", "百貨店", lambda t: t.get("shop") == "department_store" and not has(NOT_DEPT, nm(t))),
-    ("ポップカルチャー", "アニメ・ホビーショップ", lambda t: t.get("shop") in ("anime", "games", "model")),
+    ("ポップカルチャー", "アニメ・ホビーショップ", lambda t: t.get("shop") in ("anime", "games", "model", "toys", "video_games", "collector") and not has(r"ゲオ|GEO|TSUTAYA|ツタヤ|西松屋|トイザ|ブックオフ", nm(t))),
     ("買う・街歩き", "お土産・物産館", lambda t: t.get("shop") == "gift"),
     # ---- 観光名所（どれにも当たらない tourism=attraction）
-    ("展望・景色", "観光名所", lambda t: t.get("tourism") == "attraction" and (t.get("wikidata") or t.get("website"))),
+    ("展望・景色", "観光名所", lambda t: t.get("tourism") == "attraction" and (t.get("wikidata") or t.get("website") or (not t.get("attraction") and not t.get("roller_coaster") and not t.get("historic") in ("memorial", "wayside_shrine", "boundary_stone", "milestone") and not has(r"碑$|記念碑|地蔵|道祖神|案内|入口|出口|駐車場|トイレ|受付|売場|乗り場|のりば", nm(t))))),
 ]
+# 2026-12-20 上の条件をゆるめて増えたもの（公式サイトも Wikidata も無い）には m:1 を付ける。サイトは「近い順」で、ジャンルを選んでいないときに少し後ろへ回す
+MINOR = {"カフェ・喫茶店", "バー", "スイーツ", "山", "アリーナ・体育館", "野球場・サッカー場", "観光名所", "史跡・遺跡", "歴史的建造物", "お土産・物産館", "アニメ・ホビーショップ", "灯台", "酒蔵・ワイナリー・ブルワリー"}
 # 画面に並べる順（大分類）
 GROUPS = ["遊園地・テーマパーク", "生きもの", "見る・学ぶ", "展望・景色", "公園・自然", "神社・お寺",
           "温泉・リラックス", "カフェ・食べる", "夜・大人の遊び", "ゲーム・アミューズメント", "スポーツ・体を動かす",

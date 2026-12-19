@@ -18,7 +18,7 @@ concurrency:
 jobs:
   spots:
     runs-on: ubuntu-latest
-    timeout-minutes: 180   # 2026-12-03 Geofabrik のダウンロードが65分かかった（全体で約75分）
+    timeout-minutes: 300   # 2026-12-03 Geofabrik のダウンロードが65分かかった（全体で約75分）
     steps:
       - name: 日本時間で1日のときだけ動かす（UTC では前の月の最後の日）
         id: last
