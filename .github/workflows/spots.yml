@@ -47,7 +47,7 @@ jobs:
         run: python3 tools/build_spots.py --pbf /tmp/japan.osm.pbf
       # 2026-12-06 作り直しのあとに公式の店（動物カフェ・チームラボ・ボートレース場など）と別名を入れ直し、検索の索引も作り直す（前は入れ直しておらず、作り直しで消えていた）
       - if: steps.last.outputs.go == '1'
-        run: python3 tools/official_spots.py && python3 tools/build_search.py
+        run: python3 tools/official_spots.py && python3 tools/pref_spots.py && python3 tools/build_search.py
       - if: steps.last.outputs.go == '1'
         run: |
           git config user.name "poke-events-bot"

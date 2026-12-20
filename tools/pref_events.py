@@ -127,10 +127,20 @@ SITES = {
  "45": ("みやざき観光ナビ", ["https://www.kanko-miyazaki.jp/event", "https://www.kanko-miyazaki.jp/event?page={n}"], r"kanko-miyazaki\.jp/event/\d+$", 18),
  "46": ("かごしまの旅（鹿児島県観光連盟）", ["https://www.kagoshima-kankou.com/event", "https://www.kagoshima-kankou.com/event?page={n}"], r"kagoshima-kankou\.com/event/\d+$", 16),
  "47": ("おきなわ物語（沖縄観光コンベンションビューロー）", ["https://www.okinawastory.jp/event", "https://www.okinawastory.jp/event?page={n}"], r"okinawastory\.jp/event/\d+$", 12),
+ # 2026-12-21 人口のわりにイベントが少ない県・大きな市（ナギサ「大都市以外のイベントとかもちょい弱めだよね」）
+ # 札幌 sapporo.travel・神戸 feel-kobe.jp は robots.txt で Claude を断っているので足さないこと
+ "14": ("神奈川県観光協会 観光かながわNOW", ["https://www.kanagawa-kankou.or.jp/event", "https://www.kanagawa-kankou.or.jp/event?page={n}"], r"kanagawa-kankou\.or\.jp/event/\d+$", 14),
+ "14a": ("横浜市観光情報 Yokohama Official Visitors' Guide", ["https://www.welcome.city.yokohama.jp/eventinfo/", "https://www.welcome.city.yokohama.jp/eventinfo/?page={n}"], r"eventinfo/ev_detail\.php\?bid=yw\d+$", 10),
+ "14b": ("鎌倉市観光協会", ["https://www.trip-kamakura.com/event/"], r"trip-kamakura\.com/event/detail\.php\?id=\d+$", 1),
+ "14c": ("川崎市観光協会", ["https://www.k-kankou.jp/event/"], r"k-kankou\.jp/event/detail\.html\?CN=\d+$", 1),
+ "01b": ("はこぶら（函館市公式観光情報）", ["https://www.hakobura.jp/events", "https://www.hakobura.jp/events?page={n}"], r"hakobura\.jp/events/\d+$", 6),
+ "28b": ("姫路観光なび（姫路観光コンベンションビューロー）", ["https://www.himeji-kanko.jp/event/", "https://www.himeji-kanko.jp/event/page/{n}"], r"himeji-kanko\.jp/event/\d+/$", 5),
+ "22": ("静岡県観光情報 ハローナビしずおか（静岡県観光協会）", ["https://www.visit-shizuoka.com/event/", "auto"], r"/event" + LSC, 12),
+ "04a": ("せんだい旅日和（仙台観光国際協会）", ["https://www.sentabi.jp/events", "https://www.sentabi.jp/events?page={n}"], r"sentabi\.jp/events/\d+$", 8),
 }
 
 # 市の観光協会など、その市町村の中のイベントだけを載せているサイト
-HOME = {"09a": "宇都宮市", "09b": "日光市", "10a": "前橋市", "03a": "花巻市", "05a": "秋田市", "07a": "会津若松市", "07b": "福島市", "07c": "いわき市", "19a": "甲府市", "19b": "富士吉田市", "20a": "松本市", "20b": "長野市", "20c": "上田市",
+HOME = {"14a": "横浜市", "14b": "鎌倉市", "14c": "川崎市", "01b": "函館市", "28b": "姫路市", "04a": "仙台市", "09a": "宇都宮市", "09b": "日光市", "10a": "前橋市", "03a": "花巻市", "05a": "秋田市", "07a": "会津若松市", "07b": "福島市", "07c": "いわき市", "19a": "甲府市", "19b": "富士吉田市", "20a": "松本市", "20b": "長野市", "20c": "上田市",
         "22b": "沼津市", "22c": "熱海市", "22d": "伊東市", "26": "京都市", "29a": "奈良市", "32a": "出雲市", "32b": "益田市", "32c": "安来市",
         "11a": "川越市", "12a": "銚子市", "34a": "尾道市", "34b": "三次市", "34c": "呉市", "34d": "庄原市", "34e": "竹原市", "05c": "由利本荘市", "32e": "津和野町", "32f": "益田市", "19f": "都留市", "31b": "鳥取市", "03b": "遠野市", "03c": "北上市", "03d": "宮古市", "05b": "仙北市",
         "19c": "北杜市", "19d": "山中湖村", "19e": "笛吹市", "32d": "大田市", "37a": "丸亀市", "39a": "四万十市", "43a": "熊本市", "43b": "阿蘇市", "43c": "天草市", "44a": "別府市", "44b": "大分市", "44c": "日田市"}

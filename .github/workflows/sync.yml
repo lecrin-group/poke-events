@@ -7,7 +7,7 @@ on:
   push:
     # 毎日のタスクが deltas/ に差分を置いたら、すぐ取り込む
     branches: [main]
-    paths: ["deltas/**", "tools/flea.py", "tools/pref_events.py", "tools/business_events.py", "tools/business_hand.json", "tools/official_spots.py", "tools/famous_spots.json", "tools/aliases.json", "tools/build_search.py"]
+    paths: ["deltas/**", "tools/flea.py", "tools/pref_events.py", "tools/business_events.py", "tools/business_hand.json", "tools/official_spots.py", "tools/pref_spots.json", "tools/pref_spots.py", "tools/famous_spots.json", "tools/aliases.json", "tools/build_search.py"]
 permissions:
   contents: write
 jobs:
@@ -28,6 +28,8 @@ jobs:
         timeout-minutes: 15
       - name: 公式の店舗一覧から動物カフェなどを足す（tools/official_spots.py。地図の作り直しのあとも毎日入れ直す）
         run: python3 tools/official_spots.py
+      - name: 県の公式観光サイトのスポットを足す（tools/pref_spots.py。埼玉・千葉・神奈川・愛知・福岡）
+        run: python3 tools/pref_spots.py
       - name: スポットの全国検索の索引（spots/search.json）を作り直す
         run: python3 tools/build_search.py
       - name: どこまで調べたかの表（COVERAGE.md）を作り直す
