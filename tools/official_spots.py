@@ -480,9 +480,63 @@ def src_toho():
     return out
 
 # 同じジャンルでも「近いだけ」では地図側の店を外さない取り先（となりに別のゲームセンターがあるため。名前＝DEDUPE だけで見る）
-BY_NAME = {"capsule", "cpla", "namco", "taito", "gigo", "toho"}
+BY_NAME = {"hand", "zepp", "vasara", "wargo", "jelly", "maidreamin", "capsule", "cpla", "namco", "taito", "gigo", "toho"}
 
-SOURCES = [("capsule", src_capsule, "ポップカルチャー", "ガチャガチャ専門店"), ("cpla", src_cpla, "ポップカルチャー", "ガチャガチャ専門店"), ("toho", src_toho, "観る・聴く", "映画館"), ("namco", src_namco, "ゲーム・アミューズメント", "ゲームセンター"),
+# ---------- 少ないジャンル（2026-12-20 ナギサ「その順で進めて」：ライブハウス・工場見学・着物レンタル・脱出ゲーム・ボードゲームカフェ・メイドカフェ）
+def src_hand():
+    """1店ずつ公式ページで名前と住所を確かめた一覧（tools/hand_spots.json）。工場見学は農林水産省の地方農政局の「工場見学一覧」から（見学休止中は入れない）"""
+    G = {"ライブハウス": "観る・聴く", "工場見学": "見る・学ぶ", "謎解き・脱出ゲーム": "遊園地・テーマパーク", "トランポリンパーク": "遊園地・テーマパーク", "コンセプトカフェ・メイドカフェ": "カフェ・食べる"}
+    return [dict(r, grp=G[r["cat"]]) for r in json.load(open(os.path.join(HERE, "hand_spots.json"), encoding="utf-8"))]
+
+def src_zepp():
+    out = []
+    for k, n in (("sapporo", "Zepp Sapporo"), ("divercity", "Zepp DiverCity (TOKYO)"), ("haneda", "Zepp Haneda (TOKYO)"), ("shinjuku", "Zepp Shinjuku (TOKYO)"), ("yokohama", "KT Zepp Yokohama"),
+                 ("nagoya", "Zepp Nagoya"), ("namba", "Zepp Namba (OSAKA)"), ("osakabayside", "Zepp Osaka Bayside"), ("fukuoka", "Zepp Fukuoka")):
+        u = f"https://www.zepp.co.jp/hall/{k}/"
+        t = text(get(u))
+        m = re.search(r"アクセス\s*〒\s*\d{3}-?\d{4}\s*(\S+)", t)
+        out.append({"key": k, "name": n, "addr": NFK(m.group(1)) if m else "", "url": u, "aka": "ゼップ"})
+        time.sleep(0.3)
+    return out
+
+def src_vasara():
+    u = "https://vasara-h.co.jp/shop"
+    t = re.sub(r"[ \t]+", " ", " ".join(lines_of(get(u))))
+    return [{"key": keyof(n), "name": "着物レンタルVASARA " + NFK(n), "addr": NFK(a), "url": u, "aka": "バサラ 浴衣"}
+            for n, a in re.findall(r"(\S{2,20}店) ((?:東京都|京都府|大阪府|[一-龥]{2,3}県)\S*?\d+(?:[-－‐]\d+)*)", t)]
+
+def src_wargo():
+    h = get("https://kyotokimonorental.com/")
+    t = " ".join(lines_of(h)); out = []
+    for n, a in re.findall(r"エリア (\S{2,25}店) 営業時間.{0,160}? ((?:東京都|京都府|大阪府|[一-龥]{2,3}県)\S*?\d+(?:[-−－‐]\d+)*)", t):
+        out.append({"key": keyof(n), "name": "きものレンタルwargo " + n, "addr": NFK(a).replace("−", "-"), "url": "https://kyotokimonorental.com/shop", "aka": "ワーゴ 着物 浴衣"})
+    return out
+
+def src_jelly():
+    u = "https://jellyjellycafe.com/shoplist"
+    t = " ".join(lines_of(get(u))); out = []
+    for b in re.split(r"(?=JELLY JELLY CAFE \S{2,15}店 )", t)[1:]:
+        n = re.match(r"JELLY JELLY CAFE \S{2,15}店", b).group(0)
+        m = re.search(r"((?:東京都|京都府|大阪府|北海道|[一-龥]{2,3}県)\S*?\d+(?:丁目)?(?:[-－‐]?\d+)*)", b)
+        if m and not any(o["name"] == n for o in out):
+            out.append({"key": keyof(n), "name": n, "addr": NFK(m.group(1)), "url": u, "aka": "ジェリージェリーカフェ ボードゲーム"})
+    return out
+
+def src_maidreamin():
+    base = "https://maidreamin.com/shop/"
+    out = []
+    for i, n in dict(re.findall(r'href="[^"]*index\.html\?id=(\d+)"[^>]*>\s*(?:<[^>]+>\s*)*([^<]*店|[^<]*(?:AKIBA|SHIBUYA|Gate)[^<]*)<', get(base))).items():
+        u = f"{base}index.html?id={i}"
+        m = re.search(r"住所\s*〒\s*\d{3}-?\d{4}\s*((?:東京都|北海道|大阪府|[一-龥]{2,3}県)\S*\d)", text(get(u)))
+        time.sleep(0.3)
+        if m:
+            out.append({"key": i, "name": "めいどりーみん " + NFK(n), "addr": NFK(m.group(1)), "url": u, "aka": "maidreamin メイドカフェ メイド喫茶"})
+    return out
+
+SOURCES = [("hand", src_hand, "", ""), ("zepp", src_zepp, "観る・聴く", "ライブハウス"),
+           ("vasara", src_vasara, "体験・インバウンド", "着物・浴衣レンタル"), ("wargo", src_wargo, "体験・インバウンド", "着物・浴衣レンタル"),
+           ("jelly", src_jelly, "ゲーム・アミューズメント", "ボードゲームカフェ"), ("maidreamin", src_maidreamin, "カフェ・食べる", "コンセプトカフェ・メイドカフェ"),
+           ("capsule", src_capsule, "ポップカルチャー", "ガチャガチャ専門店"), ("cpla", src_cpla, "ポップカルチャー", "ガチャガチャ専門店"), ("toho", src_toho, "観る・聴く", "映画館"), ("namco", src_namco, "ゲーム・アミューズメント", "ゲームセンター"),
            ("taito", src_taito, "ゲーム・アミューズメント", "ゲームセンター"), ("gigo", src_gigo, "ゲーム・アミューズメント", "ゲームセンター"),
            ("moff", src_moff, "生きもの", "動物カフェ"), ("mocha", src_mocha, "生きもの", "動物カフェ"),
            ("mipig", src_mipig, "生きもの", "動物カフェ"), ("harry", src_harry, "生きもの", "動物カフェ"),
@@ -495,7 +549,8 @@ SOURCES = [("capsule", src_capsule, "ポップカルチャー", "ガチャガチ
            ("bagus", src_bagus, "夜・大人の遊び", "ビリヤード"), ("dartsup", src_dartsup, "夜・大人の遊び", "ダーツ"),
            ("cstand", src_cstand, "夜・大人の遊び", "シーシャ")]
 # 近くの地図側（OSM）の同じ所を外すときの名前（ジャンルが違っていても外す）
-DEDUPE = {"capsule": (r"ガシャポン|ガシャココ|gasha|C-?pla|シープラ|ガチャガチャの森", 600), "cpla": (r"C-?pla|シープラ", 600), "toho": (r"TOHO ?シネマ|東宝シネマ", 1500), "namco": (r"namco|ナムコ|あそびパーク|トーマス(タウン|ステーション)", 1000),
+DEDUPE = {"zepp": (r"Zepp", 600), "vasara": (r"VASARA", 800), "wargo": (r"wargo", 400), "jelly": (r"JELLY ?JELLY", 400), "maidreamin": (r"maidreamin|めいどりーみん", 250),
+          "capsule": (r"ガシャポン|ガシャココ|gasha|C-?pla|シープラ|ガチャガチャの森", 600), "cpla": (r"C-?pla|シープラ", 600), "toho": (r"TOHO ?シネマ|東宝シネマ", 1500), "namco": (r"namco|ナムコ|あそびパーク|トーマス(タウン|ステーション)", 1000),
           "taito": (r"タイトー|TAITO", 1500), "gigo": (r"GiGO|ギーゴ|セガ|SEGA", 1500),
           "teamlab": (r"team ?lab|チームラボ", 600), "boatrace": (r"ボートレース|競艇|BOAT ?RACE|Boat ?Race|ボート ?レース", 900),
           "major": (r"ハワイアンズ$|^スパリゾートハワイアンズ$|Spa Resort Hawaiians", 500),
@@ -539,6 +594,10 @@ def dist(a, b):
 
 def dup_named(o, s):
     sid = o["id"].split("-")[1]
+    if sid == "hand":   # 名前がほとんど同じで近い地図側の店は外す
+        k = lambda t: re.sub(r"[\W_]+", "", unicodedata.normalize("NFKC", t).lower())
+        a, b = k(o["name"]), k(s["name"])
+        return min(len(a), len(b)) >= 3 and (a in b or b in a) and dist(o, s) < 400
     if sid not in DEDUPE:
         return False
     rx, m = DEDUPE[sid]

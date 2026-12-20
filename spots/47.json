@@ -1281,7 +1281,7 @@
 {"id":"n12108384950","name":"め〜BAR","grp":"夜・大人の遊び","cat":"バー","pref":"47","area":"沖縄市","lat":26.33857,"lon":127.81465,"hours":"Mo-Fr 20:00-03:00","m":1},
 {"id":"n4378305514","name":"Cobra Cabana","grp":"公園・自然","cat":"バーベキュー場","pref":"47","area":"沖縄市","lat":26.34024,"lon":127.78639,"hours":"24/7"},
 {"id":"w909354516","name":"ドラゴンボウル","grp":"ゲーム・アミューズメント","cat":"ボウリング","pref":"47","area":"沖縄市","lat":26.36962,"lon":127.81802,"en":"Dragon bowl","url":"https://dragon-bowl.jp/"},
-{"id":"n4415947874","name":"ミュージックタウン音市場","grp":"観る・聴く","cat":"劇場・ホール","pref":"47","area":"沖縄市","lat":26.33502,"lon":127.79949,"en":"Koza Music Town - Otoichiba","wd":"Q22118212","url":"https://www.otoichiba.jp/"},
+{"id":"of-hand-ff1fba4d","name":"ミュージックタウン音市場","grp":"観る・聴く","cat":"ライブハウス","pref":"47","area":"沖縄市","lat":26.33558,"lon":127.79942,"url":"https://www.otoichiba.jp/"},
 {"id":"n5325219239","name":"市民小劇場あしびなー","grp":"観る・聴く","cat":"劇場・ホール","pref":"47","area":"沖縄市","lat":26.34103,"lon":127.7985},
 {"id":"w189769359","name":"沖縄市民会館","grp":"観る・聴く","cat":"劇場・ホール","pref":"47","area":"沖縄市","lat":26.34357,"lon":127.8008,"en":"Okinawa Civic Center"},
 {"id":"n2484725838","name":"沖縄こどもの国","grp":"生きもの","cat":"動物園","pref":"47","area":"沖縄市","lat":26.3277,"lon":127.8035,"en":"Okinawa Children's Zoo & Museum","url":"https://www.okzm.jp","wd":"Q11552583"},
