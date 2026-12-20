@@ -5249,18 +5249,6 @@
    "src": "Aichi Now（愛知県公式観光サイト）"
   },
   {
-   "id": "pk31b-3113",
-   "title": "とっとりのお宝おひろめ~鳥取県新規指定文化財展~",
-   "pref": "31",
-   "area": "鳥取市",
-   "venue": "鳥取市歴史博物館 1階特別展示室",
-   "cat": "展示会",
-   "start": "2026-11-07",
-   "end": "2026-12-20",
-   "url": "https://www.torican.jp/festival/detail_3113.html",
-   "src": "とっとり市観光コンベンション協会"
-  },
-  {
    "id": "pk44-14529",
    "title": "天ヶ瀬温泉ライトアップ2026",
    "pref": "44",
@@ -12169,18 +12157,6 @@
    "src": "京都観光Navi（京都市観光協会）"
   },
   {
-   "id": "pk39-searcheventid18888",
-   "title": "暮らしのねっこのクリスマス2026",
-   "pref": "39",
-   "area": "須崎市",
-   "venue": "暮らしのねっこ",
-   "cat": "フェス・祭り",
-   "start": "2026-12-17",
-   "end": "2026-12-20",
-   "url": "https://kochi-tabi.jp/search_event.html?id=18888",
-   "src": "こうち旅ネット（高知県観光コンベンション協会）"
-  },
-  {
    "id": "pk47-600023673",
    "title": "第27回浦添市小中学校美術作品展",
    "pref": "47",
@@ -12836,18 +12812,6 @@
    "src": "ほっと石川旅ねっと"
   },
   {
-   "id": "pk18-6988",
-   "title": "ゆりの里公園「クリスマスマルシェ&お正月準備祭」",
-   "pref": "18",
-   "area": "坂井市",
-   "venue": "坂井市「花の駅」ゆりの里公園",
-   "cat": "フェス・祭り",
-   "start": "2026-12-19",
-   "end": "2026-12-20",
-   "url": "https://yurinosato.com/events/xmasmarche2026/",
-   "src": "ふくいドットコム（福井県観光連盟）"
-  },
-  {
    "id": "pk18-7299",
    "title": "道の駅越前「越前朝市」(12月開催)",
    "pref": "18",
@@ -13316,30 +13280,6 @@
    "src": "いよ観ネット（愛媛県観光物産協会）"
   },
   {
-   "id": "pk39-searcheventid18883",
-   "title": "【のいち動物公園】Xmasデイ2026",
-   "pref": "39",
-   "area": "香南市",
-   "venue": "高知県立のいち動物公園",
-   "cat": "公園・庭園",
-   "start": "2026-12-19",
-   "end": "2026-12-20",
-   "url": "https://kochi-tabi.jp/search_event.html?id=18883",
-   "src": "こうち旅ネット（高知県観光コンベンション協会）"
-  },
-  {
-   "id": "pk39-searcheventid18890",
-   "title": "日本の素材甲子園 - ichi - 四国地区予選大会",
-   "pref": "39",
-   "area": "高知市",
-   "venue": "大旺新洋おまち多目的広場",
-   "cat": "フェス・祭り",
-   "start": "2026-12-19",
-   "end": "2026-12-20",
-   "url": "https://ichi.or.jp/kochi/",
-   "src": "こうち旅ネット（高知県観光コンベンション協会）"
-  },
-  {
    "id": "pk41-3d5d4257b4e39bd9690ea9d4-1219",
    "title": "佐賀バルーンミュージアム開館10周年記念バルーンで旅する映像コンテンツ「さがソラ」",
    "pref": "41",
@@ -13633,42 +13573,6 @@
    "en": "DOZEN ROSE FES 2026 (Doujinshi Fair, Tokyo Big Sight)"
   },
   {
-   "id": "fj-06e747-20261220",
-   "title": "大和西大寺駅前広場 フリーマーケット・ハンドメイドマルシェ",
-   "pref": "29",
-   "area": "奈良市",
-   "venue": "大和西大寺駅前北側芝生広場",
-   "cat": "フェス・祭り",
-   "start": "2026-12-20",
-   "end": "2026-12-20",
-   "url": "https://www.fmfm-king.com/saidaiji12-20/",
-   "src": "https://www.fmfm-king.com/saidaiji12-20/"
-  },
-  {
-   "id": "fj-2f79d8-20261220",
-   "title": "大阪 深北緑地公園 にぎわいまつり・フリーマーケット＆マルシェ",
-   "pref": "27",
-   "area": "大東市",
-   "venue": "大東市・深北緑地公園",
-   "cat": "フェス・祭り",
-   "start": "2026-12-20",
-   "end": "2026-12-20",
-   "url": "https://www.fmfm-king.com/fukakitamaturi12-19-20/",
-   "src": "https://www.fmfm-king.com/fukakitamaturi12-19-20/"
-  },
-  {
-   "id": "fj-809789-20261220",
-   "title": "野洲川親水公園 秋まつり（フリマ・マルシェ・キッチンカ―イベント（フリーマーケット・マルシェ）",
-   "pref": "25",
-   "area": "湖南市",
-   "venue": "野洲川親水公園",
-   "cat": "フェス・祭り",
-   "start": "2026-12-20",
-   "end": "2026-12-20",
-   "url": "https://www.fmfm-king.com/shinsui12-19-20/",
-   "src": "https://www.fmfm-king.com/shinsui12-19-20/"
-  },
-  {
    "id": "fj-b97dce-20261220",
    "title": "大阪 山田池公園 にぎわい祭りフリーマーケット＆マルシェ",
    "pref": "27",
@@ -13921,18 +13825,6 @@
    "start": "2026-12-20",
    "end": "2026-12-20",
    "url": "https://www.hot-ishikawa.jp/event/detail_31207.html",
-   "src": "ほっと石川旅ねっと"
-  },
-  {
-   "id": "pk17-31236",
-   "title": "ガレリアdeクリスマスパーティ",
-   "pref": "17",
-   "area": "加賀市",
-   "venue": "加賀市",
-   "cat": "フェス・祭り",
-   "start": "2026-12-20",
-   "end": "2026-12-20",
-   "url": "https://www.hot-ishikawa.jp/event/detail_31236.html",
    "src": "ほっと石川旅ねっと"
   },
   {
@@ -14198,18 +14090,6 @@
    "end": "2026-12-20",
    "url": "https://www.wakayama-kanko.or.jp/events/detail_4564.html",
    "src": "和歌山県公式観光サイト"
-  },
-  {
-   "id": "pk31b-2642",
-   "title": "来年の干支を作ろう",
-   "pref": "31",
-   "area": "鳥取市",
-   "venue": "アイエム電子鳥取砂丘こどもの国",
-   "cat": "フェス・祭り",
-   "start": "2026-12-20",
-   "end": "2026-12-20",
-   "url": "https://www.torican.jp/festival/detail_2642.html",
-   "src": "とっとり市観光コンベンション協会"
   },
   {
    "id": "pk32b-event216306",
@@ -15040,6 +14920,18 @@
    "end": "2026-12-27",
    "url": "https://fujiyoshida.net/event/index.php?p=454",
    "src": "富士吉田市観光ガイド"
+  },
+  {
+   "id": "pk24-40272",
+   "title": "いいたかの湯 冬至恒例『天然ゆず湯』",
+   "pref": "24",
+   "area": "松阪市",
+   "venue": "道の駅「飯高駅」",
+   "cat": "フェス・祭り",
+   "start": "2026-12-21",
+   "end": "2026-12-22",
+   "url": "https://www.kankomie.or.jp/event/40272",
+   "src": "観光三重"
   },
   {
    "id": "pk26-singleeventid5128",
@@ -33137,6 +33029,18 @@
    "end": "2027-04-18",
    "url": "https://www.f-kankou.jp/event/44610",
    "src": "福島市観光ノート"
+  },
+  {
+   "id": "pk21-3444",
+   "title": "関まつり",
+   "pref": "21",
+   "area": "関市",
+   "venue": "関市本町通り",
+   "cat": "フェス・祭り",
+   "start": "2027-04-17",
+   "end": "2027-04-17",
+   "url": "https://www.kankou-gifu.jp/event/detail_3444.html",
+   "src": "岐阜の旅ガイド"
   },
   {
    "id": "pk29a-10246",
