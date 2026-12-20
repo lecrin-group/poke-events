@@ -21508,6 +21508,22 @@
 "skip": 1
 }
 ],
+"https://maruchiba.jp/event/detail_13154.html": [
+"2026-12-20",
+{
+"title": "吉保八幡神社の流鏑馬／吉保八幡神社",
+"date": "2026年9月27日（日）",
+"ld": [
+"2026-09-27",
+"2026-09-27"
+],
+"venue": "吉保八幡神社",
+"addr": "千葉県鴨川市仲253-1",
+"link": "https://www.city.kamogawa.lg.jp/site/shiryoukan/994.html",
+"area": "南房総",
+"skip": 1
+}
+],
 "https://maruchiba.jp/event/detail_13167.html": [
 "2026-12-20",
 {
@@ -28329,6 +28345,21 @@
 "addr": "新潟県新潟市中央区新光町4番地1／新潟県庁",
 "link": "https://www.pref.niigata.lg.jp/sec/kanzai/1356854527496.html",
 "area": "新潟・阿賀エリア ¶ 新潟市"
+}
+],
+"https://niigata-kankou.or.jp/event/detail_15581.html": [
+"2026-12-20",
+{
+"title": "冬の美人林スノーシューと囲炉裏端体験プラン",
+"date": "2027年1月～2027年4月 開催時間 9時30分から11時30分 開催場所 新潟県十日町市松之山松口1712-2（「森の学校」キョロロ） 受付期間 Web予約、またはご予約の松之山温泉各旅館フロントでお申込みください。 ¶ ※体験前々日 12時00分まで 所要時間 約2時間 事前予約 要 最少催行人員 大人2名 住",
+"ld": [
+"2027-01-04",
+"2027-04-11"
+],
+"venue": "新潟県十日町市松之山松口1712-2（「森の学校」キョロロ）",
+"addr": "新潟県十日町市松之山松口1712-2／「森の学校」キョロロ",
+"link": "https://manma.be/experience-plan/",
+"area": "湯沢・魚沼エリア ¶ 十日町市"
 }
 ],
 "https://niigata-kankou.or.jp/event/detail_15678.html": [
@@ -66968,6 +66999,22 @@
 "skip": 1
 }
 ],
+"https://www.hot-ishikawa.jp/event/detail_22917.html": [
+"2026-12-20",
+{
+"title": "第43回　辰口まつり｜イベント｜【公式】石川県の観光/旅行サイト「ほっと石川旅ねっと」",
+"date": "2025年8月23日（土)",
+"ld": [
+"",
+""
+],
+"venue": "能美市役所本庁舎周辺",
+"addr": "〒923-1297 石川県能美市来丸町1110番地（能美市役所本庁舎周辺）",
+"link": "https://www.city.nomi.ishikawa.jp/www/contents/1715732166268/index.html",
+"area": "加賀",
+"skip": 1
+}
+],
 "https://www.hot-ishikawa.jp/event/detail_22942.html": [
 "2026-12-20",
 {
@@ -99023,6 +99070,21 @@
 "area": ""
 }
 ],
+"https://www.kankomie.or.jp/event/44099": [
+"2026-12-20",
+{
+"title": "ふしぎ遊戯原画展　渡瀬悠宇の世界POP-UP SHOP | イベント | 観光三重(かんこうみえ)",
+"date": "2026年12月22日(火)〜2027年1月17日(日) ¶ 会場",
+"ld": [
+"",
+""
+],
+"venue": "ART and CULTURE 山徳",
+"addr": "〒516-8558 伊勢市宇治中之切町52",
+"link": "",
+"area": ""
+}
+],
 "https://www.kankomie.or.jp/event/4975": [
 "2026-12-20",
 {
@@ -100598,6 +100660,22 @@
 "addr": "岐阜県飛騨市古川町",
 "link": "",
 "area": "飛騨",
+"skip": 1
+}
+],
+"https://www.kankou-gifu.jp/event/detail_1322.html": [
+"2026-12-20",
+{
+"title": "大垣まつり｜イベント｜岐阜県観光公式サイト 「岐阜の旅ガイド」",
+"date": "2026年5月9日(土)、10日(日)",
+"ld": [
+"",
+""
+],
+"venue": "大垣八幡神社を中心に旧市内一円",
+"addr": "岐阜県大垣市西外側町",
+"link": "https://www.ogakikanko.jp/ogaki-fes/index.html",
+"area": "西濃",
 "skip": 1
 }
 ],
