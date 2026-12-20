@@ -110,7 +110,7 @@ R = [
     ("夜・大人の遊び", "ビリヤード", lambda t: t.get("sport") in ("billiards", "snooker", "8pool", "9pool") or has(r"ビリヤード|ビリヤ－ド|プールバー|[Bb]illiard|BILLIARD", nm(t))),
     ("遊園地・テーマパーク", "謎解き・脱出ゲーム", lambda t: t.get("leisure") == "escape_game" or has(r"脱出ゲーム|謎解き", nm(t))),
     ("生きもの", "観光牧場", lambda t: has(r"牧場$|ファーム$", nm(t)) and (t.get("tourism") or t.get("website") or t.get("wikidata"))),
-    ("見る・学ぶ", "工場見学", lambda t: has(r"工場見学|見学センター|ファクトリー", nm(t)) and (t.get("tourism") or t.get("website"))),
+    ("見る・学ぶ", "工場見学", lambda t: has(r"工場見学|見学センター|なるほどファクトリー|うなぎパイファクトリー|ヌードルファクトリー|霧島ファクトリーガーデン", nm(t)) and (t.get("tourism") or t.get("website"))),
     # 2026-12-07 ナギサ「三井アウトレットパークが1か所しかない。IKEA・ロフトもない」
     # アウトレットは shop=mall 以外（百貨店・landuse=retail など）で登録されていることが多いので、名前で先に拾う（中のお店「○○ アウトレット」は入れない）
     ("買う・街歩き", "アウトレット", lambda t: has(OUTLET_MALL, nm(t)) and (t.get("shop") in ("mall", "department_store", "outlet") or t.get("landuse") in ("retail", "commercial") or t.get("building") in ("retail", "commercial"))),
