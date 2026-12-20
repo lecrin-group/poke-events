@@ -18,7 +18,7 @@ MIRRORS = ["https://maps.mail.ru/osm/tools/overpass/api/interpreter",
            "https://overpass.private.coffee/api/interpreter"]
 # ジャンルと取り方は spot_genres.py（2026-11-26 ナギサの ○△× に合わせて約100ジャンル・16大分類）
 sys.path.insert(0, HERE)
-from spot_genres import QUERIES, GROUPS, R as GENRE_RULES, classify, also
+from spot_genres import QUERIES, GROUPS, R as GENRE_RULES, classify, also, MINOR, minor_ng
 
 def fetch():
     els = []
@@ -267,6 +267,10 @@ def main():
             s["hours"] = t["opening_hours"]
         if t.get("wikidata"):
             s["wd"] = t["wikidata"]
+        elif not u and g[1] in MINOR:
+            if minor_ng(g[1], name):
+                continue
+            s["m"] = 1   # 小さめ・情報が少ないもの（2026-12-20）
         if ha is not None and g[1] in ("大きな公園", "ショッピングセンター（中規模）"):
             s["ha"] = ha   # 広さの目安（並び順に使う）
         if s["id"] in FIX_URL:
