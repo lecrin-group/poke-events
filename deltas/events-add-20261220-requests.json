@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "updated": "2026-12-20T15:30:00+09:00",
+ "add": [
+  {
+   "id": "req-20261219181451-7ff23c",
+   "title": "新春茶会「茶の饗宴」台湾茶 × 中国茶",
+   "pref": "13",
+   "area": "港区",
+   "venue": "西安刀削麺酒楼 本店",
+   "cat": "フェス・祭り",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "url": "https://5kanjo.com/blogs/%E6%B4%BB%E5%8B%95%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88/1%E6%9C%8823%E6%97%A5-%E6%9D%B1%E4%BA%AC-%E8%99%8E%E3%83%8E%E9%96%80%E3%81%A7%E6%96%B0%E6%98%A5%E8%8C%B6%E4%BC%9A-%E8%8C%B6%E3%81%AE%E9%A5%97%E5%AE%B4",
+   "src": "五感寄合所公式"
+  },
+  {
+   "id": "req-20261212094802-a2d48d",
+   "title": "稲葉怜（REI INABA）個展「優しい時間 VITALISM」",
+   "pref": "13",
+   "area": "品川区",
+   "venue": "MU gallery（TERRADA ART COMPLEX II 2F）",
+   "cat": "展示会",
+   "start": "2027-01-16",
+   "end": "2027-01-24",
+   "url": "https://jade-hamster-0a5852.netlify.app/",
+   "src": "稲葉怜 個展公式"
+  }
+ ]
+}
