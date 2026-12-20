@@ -141369,6 +141369,22 @@
 "skip": 1
 }
 ],
+"https://yamagatakanko.com/festivals/detail_13548.html": [
+"2026-12-21",
+{
+"title": "第40回庄内ひらた目ん玉夏まつり｜イベント（酒田市・庄内地方）｜やまがたへの旅 - 山形県の公式観光・旅行情報サイト",
+"date": "2026年8月23日(日曜日)／毎年8月中旬開催",
+"ld": [
+"",
+""
+],
+"venue": "",
+"addr": "山形県酒田市飛鳥字契約場35",
+"link": "https://sakata-kankou.com/box/file/163/375/c50cf55b08eb5a584fb6ab77a13f107da6d44931",
+"area": "庄内地方",
+"skip": 1
+}
+],
 "https://yamagatakanko.com/festivals/detail_13561.html": [
 "2026-12-20",
 {
@@ -142977,6 +142993,22 @@
 "addr": "山形県寒河江市寒河江八幡宮、寒河江駅前 ほか",
 "link": "https://www.city.sagae.yamagata.jp/eventinfo/event/sagaematuri.html",
 "area": "寒河江市",
+"skip": 1
+}
+],
+"https://yamagatakanko.com/festivals/detail_3185.html": [
+"2026-12-21",
+{
+"title": "ひがしね祭｜イベント（東根市・村山地方）｜やまがたへの旅 - 山形県の公式観光・旅行情報サイト",
+"date": "2026年8月10日・11日",
+"ld": [
+"",
+""
+],
+"venue": "",
+"addr": "山形県東根市中央1-1-1",
+"link": "https://higashine-shikisai.com/h-fes/",
+"area": "東根市",
 "skip": 1
 }
 ],
