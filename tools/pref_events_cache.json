@@ -2731,7 +2731,8 @@
 "venue": "美濃路×木曽川ミュージアム 一宮市尾西歴史民俗資料館",
 "addr": "〒494-0006 一宮市起字下町211番地",
 "link": "",
-"area": ""
+"area": "",
+"skip": 1
 }
 ],
 "https://aichinow.pref.aichi.jp/events/detail/2975/": [
@@ -3104,7 +3105,8 @@
 "venue": "立川美術館",
 "addr": "〒475-0023 半田市亀崎町6-81",
 "link": "",
-"area": ""
+"area": "",
+"skip": 1
 }
 ],
 "https://aichinow.pref.aichi.jp/events/detail/3379/": [
@@ -3135,7 +3137,8 @@
 "venue": "愛知県陶磁美術館 本館 展示室1－A、地下展示室",
 "addr": "〒489-0965 瀬戸市南山口町234番",
 "link": "",
-"area": ""
+"area": "",
+"skip": 1
 }
 ],
 "https://aichinow.pref.aichi.jp/events/detail/3396/": [
@@ -3591,7 +3594,8 @@
 "venue": "◎飛島村役場南側通路(竹あかり) ¶ ◎飛島村役場正面玄関付近(美濃和紙あかり) ¶ ◎飛島村中央公民館ホールロビー(希莉光あかり) ¶ ※ 「希莉光あかり」は、中央公民館の開館時のみ、会場内からご覧いただけます。 ¶ ※ 飛島村中央公民館開館時間 火曜日～土曜日9:00～9:30、日曜日・祝日9:00～17:00",
 "addr": "〒490-1436 海部郡飛島村竹之郷3丁目1番地",
 "link": "",
-"area": ""
+"area": "",
+"skip": 1
 }
 ],
 "https://aichinow.pref.aichi.jp/events/detail/3552/": [
@@ -4160,7 +4164,8 @@
 "venue": "メナード美術館",
 "addr": "〒485-0041 小牧市小牧五丁目250番地",
 "link": "",
-"area": ""
+"area": "",
+"skip": 1
 }
 ],
 "https://aichinow.pref.aichi.jp/events/detail/3793/": [
@@ -4191,7 +4196,8 @@
 "venue": "東浦町郷土資料館(うのはな館)",
 "addr": "〒470-2103 知多郡東浦町石浜桜見台18-4",
 "link": "",
-"area": ""
+"area": "",
+"skip": 1
 }
 ],
 "https://aichinow.pref.aichi.jp/events/detail/3809/": [
@@ -4440,7 +4446,8 @@
 "venue": "一宮市博物館 1階 特別展示室など",
 "addr": "〒491-0922 一宮市大和町妙興寺2390",
 "link": "",
-"area": ""
+"area": "",
+"skip": 1
 }
 ],
 "https://aichinow.pref.aichi.jp/events/detail/3905/": [
@@ -5244,7 +5251,8 @@
 "venue": "竹島水族館",
 "addr": "〒443-0031 蒲郡市竹島町1-6",
 "link": "",
-"area": ""
+"area": "",
+"skip": 1
 }
 ],
 "https://aichinow.pref.aichi.jp/events/detail/4183/": [
@@ -5368,7 +5376,8 @@
 "venue": "【スタート】名鉄「河和口」駅 ¶ 【ゴール】名鉄「知多奥田」駅",
 "addr": "〒470-2401 知多郡美浜町布土中平井 ¶ ※ アクセスマップは、名鉄「河和口」駅を指しています。",
 "link": "",
-"area": ""
+"area": "",
+"skip": 1
 }
 ],
 "https://aichinow.pref.aichi.jp/events/detail/4198/": [
@@ -11866,7 +11875,8 @@
 "venue": "別府ソルパセオ銀座3丁目",
 "addr": "〒874-0944 大分県別府市元町5-20",
 "link": "",
-"area": ""
+"area": "",
+"skip": 1
 }
 ],
 "https://beppu-tourism.com/event/16414/": [
@@ -11881,7 +11891,8 @@
 "venue": "的ヶ浜公園・スパビーチ",
 "addr": "〒874-0928 大分県別府市北的ケ浜町5",
 "link": "",
-"area": ""
+"area": "",
+"skip": 1
 }
 ],
 "https://beppu-tourism.com/event/16416/": [
@@ -12673,7 +12684,8 @@
 "venue": "そらの花畑 世羅高原花の森",
 "addr": "広島県世羅郡世羅町戸張空口1405",
 "link": "",
-"area": ""
+"area": "",
+"skip": 1
 }
 ],
 "https://fujiyoshida.net/event/index.php?p=138": [
@@ -12877,7 +12889,8 @@
 "venue": "富士山レーダードーム館公園（富士吉田市新屋3-7-2）",
 "addr": "403-0006",
 "link": "",
-"area": ""
+"area": "",
+"skip": 1
 }
 ],
 "https://fujiyoshida.net/event/index.php?p=725": [
@@ -12939,7 +12952,8 @@
 "venue": "道の駅富士吉田",
 "addr": "403-0006",
 "link": "",
-"area": ""
+"area": "",
+"skip": 1
 }
 ],
 "https://fujiyoshida.net/event/index.php?p=819": [
@@ -15989,6 +16003,36 @@
 "area": ""
 }
 ],
+"https://ja.kyoto.travel/event/single.php?event_id=12775": [
+"2026-12-21",
+{
+"title": "西陣織手織工房と京町家見学【帯屋捨松】　",
+"date": "2026年12月までの限定日 ¶ ※2027年1月以降の開催日は確定次第予約フォームに追加いたします。 主催者 有限会社帯屋捨松 時間 ①見学プラン 10：00～11： 30（所要約90分） ¶ ②見学＆手織り体験プラン 10：00～15：00（所要5時間・休憩1時間含） 場所 帯屋捨松（おびやすてまつ）工房（製造部）",
+"ld": [
+"2026-10-05",
+"2026-12-24"
+],
+"venue": "帯屋捨松（おびやすてまつ）工房（製造部）・本社 ¶ 集合場所：帯屋捨松工房（製造部） ¶ 〒602-8453 京都市上京区笹町通智恵光院西入笹屋町一丁目540 ¶ ※本社所在地と異なりますので、お間違えのないようにお越しください。",
+"addr": "",
+"link": "",
+"area": ""
+}
+],
+"https://ja.kyoto.travel/event/single.php?event_id=13419": [
+"2026-12-21",
+{
+"title": "京都芸術大学イルミネーション2026",
+"date": "2026年12月15日（火）〜24日（木）",
+"ld": [
+"2026-12-15",
+"2026-12-24"
+],
+"venue": "京都芸術大学 大階段前",
+"addr": "",
+"link": "",
+"area": ""
+}
+],
 "https://ja.kyoto.travel/event/single.php?event_id=14121": [
 "2026-12-20",
 {
@@ -16017,6 +16061,21 @@
 "venue": "京都市京セラ美術館 本館 南回廊1階",
 "addr": "",
 "link": "https://kyotocity-kyocera.museum/exhibition/20260919-20261220",
+"area": ""
+}
+],
+"https://ja.kyoto.travel/event/single.php?event_id=14750": [
+"2026-12-21",
+{
+"title": "樂歴代　特別展  菊花繚乱【樂美術館】",
+"date": "2026年9月1日（火）〜12月24日（木）",
+"ld": [
+"2026-09-01",
+"2026-12-24"
+],
+"venue": "公益財団法人 樂美術館",
+"addr": "",
+"link": "",
 "area": ""
 }
 ],
@@ -16080,6 +16139,21 @@
 "area": ""
 }
 ],
+"https://ja.kyoto.travel/event/single.php?event_id=15171": [
+"2026-12-21",
+{
+"title": "秋の朝食プラン2026　～3階望楼見学付き～【旧三井家下鴨別邸】",
+"date": "10～12月 複数日設定中",
+"ld": [
+"2026-10-01",
+"2026-12-23"
+],
+"venue": "旧三井家下鴨別邸 主屋2階",
+"addr": "",
+"link": "",
+"area": ""
+}
+],
 "https://ja.kyoto.travel/event/single.php?event_id=15368": [
 "2026-12-20",
 {
@@ -16140,6 +16214,21 @@
 "area": ""
 }
 ],
+"https://ja.kyoto.travel/event/single.php?event_id=15672": [
+"2026-12-21",
+{
+"title": "年末恒例・磔磔2デイズ！【磔磔】",
+"date": "2026年12月23日（水）・24日（木）",
+"ld": [
+"2026-12-23",
+"2026-12-24"
+],
+"venue": "磔磔",
+"addr": "",
+"link": "https://takutaku.jp/schedule/?date=2026-12-01",
+"area": ""
+}
+],
 "https://ja.kyoto.travel/event/single.php?event_id=15713": [
 "2026-12-20",
 {
@@ -16152,6 +16241,21 @@
 "venue": "大丸ミュージアム＜京都＞（大丸京都店6階）",
 "addr": "",
 "link": "",
+"area": ""
+}
+],
+"https://ja.kyoto.travel/event/single.php?event_id=15808": [
+"2026-12-21",
+{
+"title": "U-zhaan×環ROY×鎮座DOPENESS Oneman Live in Kyoto【CLUB METRO】",
+"date": "2026年12月22日(火)",
+"ld": [
+"2026-12-22",
+"2026-12-22"
+],
+"venue": "CLUB METRO",
+"addr": "",
+"link": "https://www.metro.ne.jp/schedule/261222/",
 "area": ""
 }
 ],
@@ -16170,6 +16274,21 @@
 "area": ""
 }
 ],
+"https://ja.kyoto.travel/event/single.php?event_id=15883": [
+"2026-12-21",
+{
+"title": "京の職人が伝える工芸体験・水引細工【職人制作のお土産付】",
+"date": "2026年12月までの限定日 ¶ ※開催日は予約フォームをご確認ください ¶ ※2027年1月以降も開催予定。開催日決定次第、予約フォームに追加いたします。 主催者 水引工房 結丸 時間 ■1日3回・各回90分 ¶ ①10：00～11：30 ¶ ②13：00～14：30 ¶ ③19：00～20：30 ¶ ■集合時間 ¶",
+"ld": [
+"2026-11-14",
+"2026-12-22"
+],
+"venue": "水引工房 結丸",
+"addr": "",
+"link": "",
+"area": ""
+}
+],
 "https://ja.kyoto.travel/event/single.php?event_id=15884": [
 "2026-12-20",
 {
@@ -16182,6 +16301,51 @@
 "venue": "京都芸術センター ¶ 〒604-8156 京都府京都市中京区山伏山町546-2",
 "addr": "",
 "link": "https://seijironagai.com/mujo",
+"area": ""
+}
+],
+"https://ja.kyoto.travel/event/single.php?event_id=15896": [
+"2026-12-21",
+{
+"title": "秋の京都にぴったりの栗を味わうアフターヌーンティー&パフェ【シックスセンシズ 京都　シーズナルダイニング「Sekki（節気）】",
+"date": "2026年10月23日（金）～2026年12月21日（月）",
+"ld": [
+"2026-10-23",
+"2026-12-21"
+],
+"venue": "シックスセンシズ 京都 シーズナルダイニング「Sekki（節気）」",
+"addr": "",
+"link": "https://www.sixsenses.com/jp/kyoto",
+"area": ""
+}
+],
+"https://ja.kyoto.travel/event/single.php?event_id=15952": [
+"2026-12-21",
+{
+"title": "鎌谷徹太郎「虚実の閾」【両足院】",
+"date": "2026年12月6日（日）～12月23日（水）",
+"ld": [
+"2026-12-06",
+"2026-12-23"
+],
+"venue": "両足院",
+"addr": "",
+"link": "",
+"area": ""
+}
+],
+"https://ja.kyoto.travel/event/single.php?event_id=15986": [
+"2026-12-21",
+{
+"title": "HYPER GAL × SPEEDER-X【CLUB METRO】",
+"date": "2026年12月21日(月)",
+"ld": [
+"2026-12-21",
+"2026-12-21"
+],
+"venue": "CLUB METRO",
+"addr": "",
+"link": "https://www.metro.ne.jp/schedule/261221/",
 "area": ""
 }
 ],
@@ -16215,6 +16379,21 @@
 "area": ""
 }
 ],
+"https://ja.kyoto.travel/event/single.php?event_id=16057": [
+"2026-12-21",
+{
+"title": "京都駅ビルにサンタがやってきた！【京都駅ビル】",
+"date": "2026年12月12日（土）・13日（日）・19日（土）・20日（日）・24日（木）",
+"ld": [
+"2026-12-12",
+"2026-12-24"
+],
+"venue": "京都駅ビル各所 ¶ ※詳しくはホームページをご覧ください。",
+"addr": "",
+"link": "https://www.kyoto-station-building.co.jp/events/santa-greetings-2026/",
+"area": ""
+}
+],
 "https://ja.kyoto.travel/event/single.php?event_id=16082": [
 "2026-12-20",
 {
@@ -16230,6 +16409,21 @@
 "area": ""
 }
 ],
+"https://ja.kyoto.travel/event/single.php?event_id=16083": [
+"2026-12-21",
+{
+"title": "藤木大地クリスマスコンサート in 京都【宮川町歌舞練場 三ツ輪座】",
+"date": "2026年12月23日(水)",
+"ld": [
+"2026-12-23",
+"2026-12-23"
+],
+"venue": "宮川町歌舞練場三ツ輪座 ¶ 京都府京都市東山区宮川筋4丁目306",
+"addr": "",
+"link": "https://daichifujiki.com/concert/2026%e5%b9%b41223/",
+"area": ""
+}
+],
 "https://ja.kyoto.travel/event/single.php?event_id=16101": [
 "2026-12-20",
 {
@@ -16242,6 +16436,21 @@
 "venue": "太秦映画村",
 "addr": "",
 "link": "https://eigamura.com/feature/nebuta2026/",
+"area": ""
+}
+],
+"https://ja.kyoto.travel/event/single.php?event_id=16139": [
+"2026-12-21",
+{
+"title": "岡本辰春　新浮世絵展【岡文織物・榎邸ギャラリー】",
+"date": "2026年12月17日（木）〜12月22日（火）",
+"ld": [
+"2026-12-17",
+"2026-12-22"
+],
+"venue": "岡文織物・榎邸ギャラリー ¶ 京都市上京区姥ケ榎木町843",
+"addr": "",
+"link": "https://www.eonet.ne.jp/~tatuharu/",
 "area": ""
 }
 ],
@@ -16270,6 +16479,36 @@
 "2026-12-20"
 ],
 "venue": "京都府京都市下京区四条烏丸長刀鉾町22 WAKASA&CO. KYOTO 京都四条店",
+"addr": "",
+"link": "",
+"area": ""
+}
+],
+"https://ja.kyoto.travel/event/single.php?event_id=16197": [
+"2026-12-21",
+{
+"title": "松栄堂×無鄰菴　いいセンス！インセンスの時間。 -京都の日本庭園で香の世界に親しむ-(12月)【無鄰菴】",
+"date": "2026年12月24日(木)",
+"ld": [
+"2026-12-24",
+"2026-12-24"
+],
+"venue": "無鄰菴",
+"addr": "",
+"link": "https://murin-an.jp/events/event-20261224/",
+"area": ""
+}
+],
+"https://ja.kyoto.travel/event/single.php?event_id=3801": [
+"2026-12-21",
+{
+"title": "かぼちゃ供養【矢田寺】",
+"date": "2026年12月23日(水)",
+"ld": [
+"2026-12-23",
+"2026-12-23"
+],
+"venue": "矢田寺",
 "addr": "",
 "link": "",
 "area": ""
@@ -16305,6 +16544,21 @@
 "area": ""
 }
 ],
+"https://ja.kyoto.travel/event/single.php?event_id=5116": [
+"2026-12-21",
+{
+"title": "納めの地蔵【鈴虫寺】",
+"date": "2026年12月24日（木）",
+"ld": [
+"2026-12-24",
+"2026-12-24"
+],
+"venue": "華厳寺（鈴虫寺）",
+"addr": "",
+"link": "",
+"area": ""
+}
+],
 "https://ja.kyoto.travel/event/single.php?event_id=5128": [
 "2026-12-20",
 {
@@ -16332,6 +16586,21 @@
 "venue": "東本願寺",
 "addr": "",
 "link": "",
+"area": ""
+}
+],
+"https://ja.kyoto.travel/event/single.php?event_id=5748": [
+"2026-12-21",
+{
+"title": "京の年中行事 當る未歳 吉例顔見世興行 東西合同大歌舞伎",
+"date": "2026年12月1日（火）～24日（木） ¶ ※9日（水）、17日（木）は休演 ¶ 【貸切】 昼の部 ：12日（土）、 19日 （土）、20日（日）/ 夜の部 ：18日（金）",
+"ld": [
+"2026-12-01",
+"2026-12-24"
+],
+"venue": "南座",
+"addr": "",
+"link": "https://www.kabuki-bito.jp/theaters/kyoto/play/994",
 "area": ""
 }
 ],
@@ -16364,6 +16633,22 @@
 "addr": "〒970-8043 福島県いわき市中央台 県立いわき公園内 （いわき市鹿島町下矢田字散野14-16）",
 "link": "",
 "area": "海エリア（小名浜/勿来/四倉/久之浜・大久エリア）"
+}
+],
+"https://kankou-iwaki.or.jp/event/51003": [
+"2026-12-21",
+{
+"title": "ヘレナストロベリーランド　いちご狩り",
+"date": "2026年12月19日(土)～2026年5月末予定 イベント開催場所 ヘレナストロベリーランド 開催時間 10:00～16:00 ¶ (最終入園時間15:20) 住所 〒974-8202 福島県いわき市添野町頭巾平66-3 電話番号 0246-88-9181 営業時間 10:00～15:50 4部制 各80分間 ¶ ▶",
+"ld": [
+"",
+""
+],
+"venue": "",
+"addr": "〒974-8202 福島県いわき市添野町頭巾平66-3",
+"link": "",
+"area": "海エリア（小名浜/勿来/四倉/久之浜・大久エリア）",
+"skip": 1
 }
 ],
 "https://kankou-iwaki.or.jp/event/51447": [
@@ -16411,6 +16696,22 @@
 "area": "市内全域"
 }
 ],
+"https://kankou-iwaki.or.jp/event/51789": [
+"2026-12-21",
+{
+"title": "イオンモールいわき小名浜12月",
+"date": "2026年12月 イベント開催場所 イオンモールいわき小名浜 住所 〒971-8101 福島県いわき市小名浜字辰巳町79番地 電話番号 0246-54-4000 ドキュメント イベントチラシはこちら 公式WEBサイト イベントのWEBサイト ¶ 周辺情報 ¶ じゃぶじゃぶ・めぐりの海 ¶ 夏の風物詩「アクアマリンの七夕",
+"ld": [
+"",
+""
+],
+"venue": "",
+"addr": "〒971-8101 福島県いわき市小名浜字辰巳町79番地",
+"link": "",
+"area": "海エリア（小名浜/勿来/四倉/久之浜・大久エリア）",
+"skip": 1
+}
+],
 "https://kankou-iwaki.or.jp/event/51861": [
 "2026-12-20",
 {
@@ -16425,6 +16726,21 @@
 "link": "",
 "area": "海エリア（小名浜/勿来/四倉/久之浜・大久エリア）",
 "skip": 1
+}
+],
+"https://kankou-iwaki.or.jp/event/52059": [
+"2026-12-21",
+{
+"title": "令和8年度第3回企画展「いわきの弥生遺跡」",
+"date": "2027年2月7日(日)13:30～15:00 ¶ 講師：髙島好一氏（いわき市考古資料館前館長） ¶ 定員：50人 ※先着順 ¶ 会場：いわき市生涯学習プラザ4階大会議室 ¶ 申込方法：窓口、電話、FAX、公式サイト、メールにてお申し込みください。 ¶ 申込期間：2027年1月2日(土)9:00～受付開始 ¶ ▶ 展示",
+"ld": [
+"",
+""
+],
+"venue": "",
+"addr": "〒972-8326 福島県いわき市常磐藤原町手這50-1",
+"link": "",
+"area": "街なかエリア（平/常磐/内郷/好間エリア）"
 }
 ],
 "https://kankou-iwaki.or.jp/event/52117": [
@@ -16610,6 +16926,36 @@
 "area": "山エリア（遠野/小川/三和/川前/田人エリア）"
 }
 ],
+"https://kankou-iwaki.or.jp/event/52473": [
+"2026-12-21",
+{
+"title": "むかしのなこそ写真展　",
+"date": "2027年2月20日(土) 14:00～15:00 ¶ 会 場：勿来の関公園 体験学習施設 吹風殿 ¶ 講 師：小宅幸一氏(地域歴史研究者) ¶ 定 員：50名(先着順・要事前申込) ¶ 申込みフォーム ¶ ■「なこそ町歩き」《要事前申込》 ¶ 日 時：2027年3月6日(土) 10:00～12:00 ¶ 内 容：小宅",
+"ld": [
+"",
+""
+],
+"venue": "",
+"addr": "〒979-0146 福島県いわき市勿来町関田長沢6-1",
+"link": "",
+"area": "海エリア（小名浜/勿来/四倉/久之浜・大久エリア）"
+}
+],
+"https://kankou-iwaki.or.jp/event/52476": [
+"2026-12-21",
+{
+"title": "粟津則雄コレクション　レコードコンサート",
+"date": "2026年12月23日(水)～12月25日(金) イベント開催場所 いわき市立草野心平記念文学館 開催時間 14:00～ 住所 〒979-3122 福島県いわき市小川町高萩下夕道1-39 電話番号 0246-83-0005 営業時間 9:00～17:00(入館は16:30まで) 定休日/休業日 毎週月曜日(祝日の場合は",
+"ld": [
+"",
+""
+],
+"venue": "",
+"addr": "〒979-3122 福島県いわき市小川町高萩下夕道1-39",
+"link": "",
+"area": "山エリア（遠野/小川/三和/川前/田人エリア）"
+}
+],
 "https://kankou-iwaki.or.jp/event/52477": [
 "2026-12-20",
 {
@@ -16638,6 +16984,21 @@
 "addr": "〒971-8101 福島県いわき市小名浜字辰巳町50",
 "link": "",
 "area": "海エリア（小名浜/勿来/四倉/久之浜・大久エリア）"
+}
+],
+"https://kankou-iwaki.or.jp/event/52489": [
+"2026-12-21",
+{
+"title": "NHK×震災伝承施設　番組展示",
+"date": "2026年12月1日(火)～2027年3月31日(水) イベント開催場所 いわき震災伝承みらい館 第２展示室 ¶ 住所 〒970-0229 福島県いわき市薄磯三丁目3-11 電話番号 0246-38-4895 営業時間 9:00～17:00 ¶ 最終入場・入館 16:30 定休日/休業日 月曜日、年末年始 ¶ (月曜日",
+"ld": [
+"",
+""
+],
+"venue": "",
+"addr": "〒970-0229 福島県いわき市薄磯三丁目3-11",
+"link": "",
+"area": "街なかエリア（平/常磐/内郷/好間エリア）"
 }
 ],
 "https://kankou385.jp/news/2023/07/15/8704/": [
@@ -17463,7 +17824,8 @@
 "venue": "展勝地レストハウス 屋内および駐車場",
 "addr": "",
 "link": "",
-"area": ""
+"area": "",
+"skip": 1
 }
 ],
 "https://kochi-tabi.jp/search_event.html?id=15813": [
@@ -22229,7 +22591,8 @@
 "venue": "ふなばしアンデルセン公園（メルヘンの丘ゾーン イベント広場等）",
 "addr": "千葉県船橋市金堀町525",
 "link": "https://www.park-funabashi.or.jp/and/",
-"area": "ベイエリア"
+"area": "ベイエリア",
+"skip": 1
 }
 ],
 "https://maruchiba.jp/event/detail_13441.html": [
@@ -22380,7 +22743,8 @@
 "venue": "県立八千代広域公園",
 "addr": "千葉県八千代市村上2413",
 "link": "",
-"area": "ベイエリア"
+"area": "ベイエリア",
+"skip": 1
 }
 ],
 "https://maruchiba.jp/event/detail_13502.html": [
@@ -22486,6 +22850,22 @@
 "addr": "千葉県市川市国府台3-9",
 "link": "https://www.city.ichikawa.lg.jp/gre04/1111000001.html",
 "area": "ベイエリア",
+"skip": 1
+}
+],
+"https://maruchiba.jp/event/detail_13917.html": [
+"2026-12-21",
+{
+"title": "おおあみしらさとの花火2026／ 白里海岸",
+"date": "2026年9月26日（土）",
+"ld": [
+"2026-09-26",
+"2026-09-26"
+],
+"venue": "白里海岸",
+"addr": "千葉県大網白里市南今泉4881-1",
+"link": "https://www.city.oamishirasato.lg.jp/0000015266.html",
+"area": "九十九里",
 "skip": 1
 }
 ],
@@ -22707,7 +23087,8 @@
 "venue": "かじか橋",
 "addr": "千葉県南房総市上滝田",
 "link": "https://www.mboso-etoko.jp/mboso_map/detail.php?poi=950",
-"area": "南房総"
+"area": "南房総",
+"skip": 1
 }
 ],
 "https://maruchiba.jp/event/detail_14114.html": [
@@ -22818,7 +23199,8 @@
 "venue": "さんばしひろば（ケーズハーバー前）",
 "addr": "千葉県千葉市中央区中央港1-30",
 "link": "",
-"area": "ベイエリア"
+"area": "ベイエリア",
+"skip": 1
 }
 ],
 "https://maruchiba.jp/event/detail_15090.html": [
@@ -23769,7 +24151,8 @@
 "venue": "ふなばしメグスパ",
 "addr": "〒274-0082 千葉県船橋市大神保町1356-3",
 "link": "",
-"area": "ベイエリア"
+"area": "ベイエリア",
+"skip": 1
 }
 ],
 "https://maruchiba.jp/event/detail_16077.html": [
@@ -23921,7 +24304,8 @@
 "venue": "内浦山県民の森",
 "addr": "千葉県鴨川市内浦3228",
 "link": "",
-"area": "南房総"
+"area": "南房総",
+"skip": 1
 }
 ],
 "https://maruchiba.jp/event/detail_16111.html": [
@@ -24107,7 +24491,8 @@
 "venue": "水の館・手賀沼親水広場",
 "addr": "千葉県我孫子市高野山新田193",
 "link": "https://www.city.abiko.chiba.jp/event/event_moyooshi/tegalantern.html",
-"area": "東葛飾"
+"area": "東葛飾",
+"skip": 1
 }
 ],
 "https://maruchiba.jp/event/detail_16141.html": [
@@ -24167,7 +24552,8 @@
 "venue": "多古町コミュニティプラザ",
 "addr": "千葉県香取郡多古町多古2855 多古町コミュニティプラザ 文化ホール",
 "link": "https://www.town.tako.chiba.jp/docs/2026092600025/",
-"area": "北総"
+"area": "北総",
+"skip": 1
 }
 ],
 "https://maruchiba.jp/event/detail_16155.html": [
@@ -24242,7 +24628,8 @@
 "venue": "松戸市民劇場ホール",
 "addr": "千葉県松戸市本町11-6",
 "link": "https://www.city.matsudo.chiba.jp/miryoku/kankoumiryokubunka/odekakemap/odekakemap/bunkazai-map/kensitei/odori.html",
-"area": "東葛飾"
+"area": "東葛飾",
+"skip": 1
 }
 ],
 "https://maruchiba.jp/event/detail_16167.html": [
@@ -28836,6 +29223,21 @@
 "area": "長岡・柏崎エリア ¶ 長岡市"
 }
 ],
+"https://niigata-kankou.or.jp/event/detail_42334.html": [
+"2026-12-21",
+{
+"title": "国営越後丘陵公園「早春フラワーフェスティバル」",
+"date": "2027年1月16日（土曜日）～4月11日（日曜日） ¶ ※月曜日休園（月曜日が祝日の場合は翌日）",
+"ld": [
+"2027-01-16",
+"2027-04-11"
+],
+"venue": "",
+"addr": "新潟県長岡市宮本東方町字三ツ又1950-1",
+"link": "",
+"area": "長岡・柏崎エリア ¶ 長岡市"
+}
+],
 "https://niigata-kankou.or.jp/event/detail_42359.html": [
 "2026-12-20",
 {
@@ -30712,7 +31114,8 @@
 "venue": "会場：洋野町民文化会館セシリアホール（〒028-7914 岩手県九戸郡洋野町種市24-124-3）",
 "addr": "会場：洋野町民文化会館セシリアホール（〒028-7914 岩手県九戸郡洋野町種市24-124-3）",
 "link": "",
-"area": ""
+"area": "",
+"skip": 1
 }
 ],
 "https://sanriku-travel.jp/archive/p20261211095119": [
@@ -37875,7 +38278,8 @@
 "venue": "徴古館",
 "addr": "徴古館",
 "link": "https://www.nabeshima.or.jp/main/1510.html",
-"area": ""
+"area": "",
+"skip": 1
 }
 ],
 "https://www.asobo-saga.jp/events/detail/effc72f5-5a8b-4add-bea1-e37eee1d587d": [
@@ -40313,7 +40717,8 @@
 "venue": "徳島市 とくしま動物園",
 "addr": "徳島市渋野町入道22-1 とくしま動物園",
 "link": "",
-"area": ""
+"area": "",
+"skip": 1
 }
 ],
 "https://www.awanavi.jp/archives/event/1847": [
@@ -47002,7 +47407,8 @@
 "venue": "銚子電鉄 犬吠駅 （銚子市犬吠埼9595-1）",
 "addr": "",
 "link": "",
-"area": ""
+"area": "",
+"skip": 1
 }
 ],
 "https://www.choshikanko.com/event/0419/": [
@@ -47065,6 +47471,21 @@
 "link": "https://www.city.yukuhashi.fukuoka.jp/site/kanko/42483.html",
 "area": "北九州エリア",
 "skip": 1
+}
+],
+"https://www.crossroadfukuoka.jp/event/10176": [
+"2026-12-21",
+{
+"title": "合川さわやか市",
+"date": "2026年12月26日（土） ¶ 2027年1月23日（土）、2月27日（土）、3月27日（土） ¶ ※毎月第4土曜",
+"ld": [
+"2026-12-26",
+"2027-03-27"
+],
+"venue": "",
+"addr": "〒839-0807 福岡県久留米市東合川町5-8-5（「地場産くるめ」館内）",
+"link": "https://www.city.kurume.fukuoka.jp/1090sangyou/2070nourin/3050ryuutsuu/03-05.html",
+"area": "筑後エリア"
 }
 ],
 "https://www.crossroadfukuoka.jp/event/10210": [
@@ -48125,6 +48546,22 @@
 "skip": 1
 }
 ],
+"https://www.crossroadfukuoka.jp/event/11320": [
+"2026-12-21",
+{
+"title": "吉井祇園祭",
+"date": "2026年7月21日（火）・22日（水） ¶ ※毎年7月21日・22日",
+"ld": [
+"",
+""
+],
+"venue": "",
+"addr": "〒839-1321 福岡県うきは市吉井町1430-3 高橋神社",
+"link": "",
+"area": "筑後エリア",
+"skip": 1
+}
+],
 "https://www.crossroadfukuoka.jp/event/11326": [
 "2026-12-20",
 {
@@ -48216,6 +48653,22 @@
 "venue": "",
 "addr": "福岡県糸島市志摩初 スタート・ゴール：志摩中央公園",
 "link": "",
+"area": "福岡エリア",
+"skip": 1
+}
+],
+"https://www.crossroadfukuoka.jp/event/11368": [
+"2026-12-21",
+{
+"title": "【鎮国寺】火渡り柴灯大護摩供",
+"date": "2026年4月28日（火） ¶ ※毎年4月28日開催",
+"ld": [
+"2027-04-28",
+"2027-04-28"
+],
+"venue": "",
+"addr": "〒811-3506 福岡県宗像市吉田966",
+"link": "https://chinkokuji.or.jp/wp/prayer/#shiba",
 "area": "福岡エリア",
 "skip": 1
 }
@@ -49118,6 +49571,22 @@
 "addr": "〒836-0061 福岡県大牟田市新港町「三池港展望所」及び「第一岸壁」",
 "link": "https://www.sekoia.org/miikeport.html",
 "area": "筑後エリア"
+}
+],
+"https://www.crossroadfukuoka.jp/event/11926": [
+"2026-12-21",
+{
+"title": "SBI証券 presents TGC 北九州 2026",
+"date": "2026年10月10日（土）",
+"ld": [
+"",
+""
+],
+"venue": "",
+"addr": "〒802-0001 福岡県北九州市小倉北区浅野3-8-1 西日本総合展示場新館",
+"link": "https://tgc.girlswalker.com/kitakyushu/2026/",
+"area": "北九州エリア",
+"skip": 1
 }
 ],
 "https://www.crossroadfukuoka.jp/event/11929": [
@@ -51163,6 +51632,22 @@
 "skip": 1
 }
 ],
+"https://www.crossroadfukuoka.jp/event/13540": [
+"2026-12-21",
+{
+"title": "【福岡縣護国神社】お盆みたままつり",
+"date": "2026年8月13日（木）～16日（日）",
+"ld": [
+"",
+""
+],
+"venue": "",
+"addr": "〒810-0044 福岡県福岡市中央区六本松1-1-1‎ 福岡縣護国神社",
+"link": "",
+"area": "福岡エリア",
+"skip": 1
+}
+],
 "https://www.crossroadfukuoka.jp/event/13542": [
 "2026-12-20",
 {
@@ -51681,6 +52166,22 @@
 "skip": 1
 }
 ],
+"https://www.crossroadfukuoka.jp/event/13657": [
+"2026-12-21",
+{
+"title": "百鬼夜行",
+"date": "2022年10月9日（日）",
+"ld": [
+"",
+""
+],
+"venue": "",
+"addr": "〒803-0813 福岡県北九州市小倉北区城内2-1 小倉中心地から小倉城",
+"link": "",
+"area": "北九州エリア",
+"skip": 1
+}
+],
 "https://www.crossroadfukuoka.jp/event/13659": [
 "2026-12-20",
 {
@@ -52133,6 +52634,22 @@
 "addr": "〒811-2405 福岡県篠栗町篠栗七曲り周辺",
 "link": "https://www.town.sasaguri.fukuoka.jp/soshiki/sangyo/1/1/1435.html#h_idx_iw_flex_1_10",
 "area": "",
+"skip": 1
+}
+],
+"https://www.crossroadfukuoka.jp/event/14001": [
+"2026-12-21",
+{
+"title": "CHIKUHOU酒まつり",
+"date": "2026年4月4日（土）・5日（日） ¶ ※小雨決行。荒天の際は、2日前に各社公式SNS（下記）でお知らせします。",
+"ld": [
+"",
+""
+],
+"venue": "",
+"addr": "福岡県飯塚市鶴三緒1151-1 カホテラス",
+"link": "",
+"area": "筑豊エリア",
 "skip": 1
 }
 ],
@@ -53227,7 +53744,8 @@
 "venue": "",
 "addr": "福岡県筑後市水田242 山梔窩（さんしか）",
 "link": "https://chikugo.net/sanshika_winter",
-"area": "筑後エリア"
+"area": "筑後エリア",
+"skip": 1
 }
 ],
 "https://www.crossroadfukuoka.jp/event/15863": [
@@ -54430,6 +54948,21 @@
 "area": "福岡エリア"
 }
 ],
+"https://www.crossroadfukuoka.jp/event/16783": [
+"2026-12-21",
+{
+"title": "江浦八幡神社粥占い（粥占御試祭）（みやま市）",
+"date": "毎年2月15日",
+"ld": [
+"2027-02-15",
+"2028-02-15"
+],
+"venue": "",
+"addr": "福岡県みやま市高田町江浦742 江浦八幡神社",
+"link": "https://miyama-kk.com/detail.php?c=3",
+"area": "筑後エリア"
+}
+],
 "https://www.crossroadfukuoka.jp/event/16785": [
 "2026-12-20",
 {
@@ -54489,7 +55022,8 @@
 "venue": "",
 "addr": "福岡県福岡市早良区百道浜2-3-26 シーサイドももち アイススケーティングパーク（福岡タワー前）ほか",
 "link": "",
-"area": "福岡エリア"
+"area": "福岡エリア",
+"skip": 1
 }
 ],
 "https://www.crossroadfukuoka.jp/event/16845": [
@@ -54520,7 +55054,8 @@
 "venue": "",
 "addr": "福岡県小郡市大保弓場110 イオン小郡ショッピングセンターあまのがわ広場",
 "link": "https://www.city.ogori.fukuoka.jp/205/211/heikichi",
-"area": "筑後エリア"
+"area": "筑後エリア",
+"skip": 1
 }
 ],
 "https://www.crossroadfukuoka.jp/event/16869": [
@@ -54914,6 +55449,22 @@
 "skip": 1
 }
 ],
+"https://www.crossroadfukuoka.jp/event/17174": [
+"2026-12-21",
+{
+"title": "星野村・やまめの里　エノハ荘",
+"date": "釣り堀 3月～10月の土・日曜、祝日 ¶ 夏休み期間（7月下旬～8月末）は平日も利用可能※要予約",
+"ld": [
+"",
+""
+],
+"venue": "",
+"addr": "福岡県八女市星野村20080-2",
+"link": "",
+"area": "筑後エリア",
+"skip": 1
+}
+],
 "https://www.crossroadfukuoka.jp/event/17176": [
 "2026-12-20",
 {
@@ -55133,7 +55684,8 @@
 "venue": "",
 "addr": "〒838-0112 福岡県小郡市三沢5208-3 九州歴史資料館 文化情報広場",
 "link": "https://kyureki.jp/exhibition/salon",
-"area": "筑後エリア"
+"area": "筑後エリア",
+"skip": 1
 }
 ],
 "https://www.crossroadfukuoka.jp/event/17291": [
@@ -55829,7 +56381,8 @@
 "venue": "",
 "addr": "福岡県柳川市橋本町389 柳川むつごろうランド",
 "link": "",
-"area": "筑後エリア"
+"area": "筑後エリア",
+"skip": 1
 }
 ],
 "https://www.crossroadfukuoka.jp/event/17475": [
@@ -55874,6 +56427,21 @@
 "venue": "",
 "addr": "〒808-0121 福岡県北九州市若松区竹並1006",
 "link": "https://hibikinadagp.org/events/event/kaiun_nazotoki2027/",
+"area": "北九州エリア"
+}
+],
+"https://www.crossroadfukuoka.jp/event/17481": [
+"2026-12-21",
+{
+"title": "【北九州市立響灘緑地グリーンパーク】未年のもふもふまつり",
+"date": "2027年1月23日（土）・24日（日）",
+"ld": [
+"2027-01-23",
+"2027-01-24"
+],
+"venue": "",
+"addr": "〒808-0121 福岡県北九州市若松区竹並1006",
+"link": "https://hibikinadagp.org/events/event/hitsuzi_mohu/",
 "area": "北九州エリア"
 }
 ],
@@ -56910,7 +57478,8 @@
 "venue": "じょーもぴあ宮畑",
 "addr": "",
 "link": "",
-"area": ""
+"area": "",
+"skip": 1
 }
 ],
 "https://www.f-kankou.jp/event/44283": [
@@ -59684,7 +60253,8 @@
 "venue": "道の駅越前",
 "addr": "福井県越前町厨71-335-1",
 "link": "",
-"area": "丹南"
+"area": "丹南",
+"skip": 1
 }
 ],
 "https://www.fuku-e.com/event/detail_7300.html": [
@@ -60503,7 +61073,8 @@
 "venue": "三瓶木工館",
 "addr": "",
 "link": "",
-"area": ""
+"area": "",
+"skip": 1
 }
 ],
 "https://www.ginzan-wm.jp/events_post/oshiroexpo2026-inyokohama/": [
@@ -60518,7 +61089,8 @@
 "venue": "パシフィコ横浜ノース ほか（神奈川県横浜市西区みなとみらい1-1-2）",
 "addr": "",
 "link": "",
-"area": ""
+"area": "",
+"skip": 1
 }
 ],
 "https://www.ginzan-wm.jp/events_post/sandmyujiam-caravan35/": [
@@ -60533,7 +61105,8 @@
 "venue": "仁摩サンドミュージアム（島根県大田市仁摩町天河内975）",
 "addr": "",
 "link": "",
-"area": ""
+"area": "",
+"skip": 1
 }
 ],
 "https://www.grandtoit.jp/muthea/event/museumtheater-vol-27-meigademeishi-n/": [
@@ -61682,7 +62255,8 @@
 "venue": "多目的ギャラリー",
 "addr": "",
 "link": "",
-"area": ""
+"area": "",
+"skip": 1
 }
 ],
 "https://www.grandtoit.jp/theater/event/%e3%80%90%e8%b2%b8%e9%a4%a8%e3%80%91%e7%ac%ac4%e5%9b%9e%e5%b2%a9%e6%9c%ac%e8%96%ab%e8%a8%98%e5%bf%b5%e7%9b%8a%e7%94%b0%e6%9d%af%e6%b1%ba%e5%8b%9d%e6%88%a6%e5%8f%8a%e3%81%b3%e9%96%a2%e9%80%a3%e3%82%a4/": [
@@ -62143,7 +62717,8 @@
 "venue": "大ホール",
 "addr": "",
 "link": "",
-"area": ""
+"area": "",
+"skip": 1
 }
 ],
 "https://www.grandtoit.jp/theater/event/dai46kaimasudashiminngassyousai/": [
@@ -67852,7 +68427,8 @@
 "venue": "前田土佐守家資料館",
 "addr": "〒920-0981 石川県金沢市片町2‐10‐17",
 "link": "https://www.kanazawa-museum.jp/maedatosa/",
-"area": "金沢市"
+"area": "金沢市",
+"skip": 1
 }
 ],
 "https://www.hot-ishikawa.jp/event/detail_30767.html": [
@@ -73876,7 +74452,8 @@
 "venue": "黒部市美術館",
 "addr": "〒938-0041 富山県黒部市堀切1035",
 "link": "https://kurobe-city-art-museum.jp/2026/07/02/haruka_matsumoto/",
-"area": "黒部・宇奈月"
+"area": "黒部・宇奈月",
+"skip": 1
 }
 ],
 "https://www.info-toyama.com/events/103653": [
@@ -77964,6 +78541,21 @@
 "area": "宇和島市周辺（宇和島城、キャニオニングなど）"
 }
 ],
+"https://www.iyokannet.jp/event/6478": [
+"2026-12-21",
+{
+"title": "【2026】愛媛県歴史文化博物館　第18回『えひめのまつり』子ども絵画展",
+"date": "2026年12月5日～2027年1月24日",
+"ld": [
+"",
+""
+],
+"venue": "愛媛県歴史文化博物館 エントランスホール",
+"addr": "愛媛県西予市宇和町卯之町4丁目11-2",
+"link": "",
+"area": "八幡浜市周辺（内子・大洲・西予のレトロな町並みなど）"
+}
+],
 "https://www.iyokannet.jp/event/6485": [
 "2026-12-20",
 {
@@ -78054,6 +78646,22 @@
 "addr": "愛媛県宇和島市和霊町496-2",
 "link": "",
 "area": "宇和島市周辺（宇和島城、キャニオニングなど）"
+}
+],
+"https://www.iyokannet.jp/event/6906": [
+"2026-12-21",
+{
+"title": "野村の｢軽トラ市｣",
+"date": "奇数月の第3土曜日",
+"ld": [
+"",
+""
+],
+"venue": "乙亥の里 乙亥会館",
+"addr": "愛媛県西予市野村町野村12-617-1",
+"link": "",
+"area": "八幡浜市周辺（内子・大洲・西予のレトロな町並みなど）",
+"skip": 1
 }
 ],
 "https://www.iyokannet.jp/event/6922": [
@@ -78222,6 +78830,21 @@
 "area": "西条市周辺（石鎚山、別子銅山など）"
 }
 ],
+"https://www.iyokannet.jp/event/7295": [
+"2026-12-21",
+{
+"title": "四国鉄道文化館 フリーゲージトレイン車内特別公開",
+"date": "2027年1月24日",
+"ld": [
+"",
+""
+],
+"venue": "四国鉄道文化館南館前広場",
+"addr": "〒793-0003 愛媛県西条市大町798番地1",
+"link": "",
+"area": "西条市周辺（石鎚山、別子銅山など）"
+}
+],
 "https://www.iyokannet.jp/event/7450": [
 "2026-12-20",
 {
@@ -78360,6 +78983,22 @@
 "addr": "",
 "link": "",
 "area": "松山市(道後温泉、松山城など)"
+}
+],
+"https://www.iyokannet.jp/event/7642": [
+"2026-12-21",
+{
+"title": "JALふるさと応援割　疲れたら、愛媛。【航空券+宿泊クーポン】",
+"date": "2026年7月8日（水）～11月30日（月）出発まで ¶ ・2026年8月13日（木）～8月16日（日）出発を除く ¶ ・2026年12月1日（火）帰着分まで ¶ 【対象条件】 ¶ ・往復ともに松山空港を利用される方 ¶ ・松山空港到着後に「愛媛県内」指定宿泊施設に1泊以上される方 ¶ さらに、併用可能な割引クーポンも",
+"ld": [
+"",
+""
+],
+"venue": "",
+"addr": "",
+"link": "",
+"area": "松山市(道後温泉、松山城など)",
+"skip": 1
 }
 ],
 "https://www.iyokannet.jp/event/7652": [
@@ -80641,7 +81280,8 @@
 "venue": "龍門司焼企業組合",
 "addr": "鹿児島県姶良市加治木町小山田5940",
 "link": "",
-"area": ""
+"area": "",
+"skip": 1
 }
 ],
 "https://www.kagoshima-kankou.com/event/20594": [
@@ -80672,7 +81312,8 @@
 "venue": "あいハウジング陸上競技場（日置市伊集院総合運動公園陸上競技場）",
 "addr": "鹿児島県日置市伊集院町野田1792番地",
 "link": "https://class-match.net/yume/",
-"area": ""
+"area": "",
+"skip": 1
 }
 ],
 "https://www.kagoshima-kankou.com/event/20613": [
@@ -85760,7 +86401,8 @@
 "venue": "マルヤガーデンズ7F 屋上庭園ソラニワ・特設会場",
 "addr": "鹿児島県鹿児島市呉服町6-5",
 "link": "https://www.maruya-gardens.com/event/wonder-christmas-garden/",
-"area": ""
+"area": "",
+"skip": 1
 }
 ],
 "https://www.kagoshima-kankou.com/event/71153": [
@@ -85775,7 +86417,8 @@
 "venue": "いきいきセンターくりの郷",
 "addr": "鹿児島県姶良郡湧水町米永411-1",
 "link": "https://prtimes.jp/main/html/rd/p/000000743.000026069.html",
-"area": ""
+"area": "",
+"skip": 1
 }
 ],
 "https://www.kagoshima-kankou.com/event/71154": [
@@ -85790,7 +86433,8 @@
 "venue": "イオンモール KAGOSHIMA BAY",
 "addr": "鹿児島県鹿児島市東開町７",
 "link": "",
-"area": ""
+"area": "",
+"skip": 1
 }
 ],
 "https://www.kanko-hanamaki.ne.jp/event/event_detail.php?id=1201&m=": [
@@ -85882,7 +86526,8 @@
 "venue": "花巻地区",
 "addr": "花巻地区",
 "link": "",
-"area": ""
+"area": "",
+"skip": 1
 }
 ],
 "https://www.kanko-hanamaki.ne.jp/event/event_detail.php?id=1295&m=": [
@@ -85912,7 +86557,8 @@
 "venue": "大迫",
 "addr": "大迫",
 "link": "",
-"area": ""
+"area": "",
+"skip": 1
 }
 ],
 "https://www.kanko-hanamaki.ne.jp/event/event_detail.php?id=66&m=": [
@@ -86961,7 +87607,8 @@
 "venue": "新富町るぴーモール虹ヶ丘商店街",
 "addr": "〒889-1411 宮崎県新富町富田2丁目22-1",
 "link": "",
-"area": "#新富町"
+"area": "#新富町",
+"skip": 1
 }
 ],
 "https://www.kanko-miyazaki.jp/event/1545": [
@@ -87136,7 +87783,8 @@
 "venue": "宮崎県庁前楠並木通り",
 "addr": "宮崎県宮崎市橘通東2丁目",
 "link": "",
-"area": "#宮崎市"
+"area": "#宮崎市",
+"skip": 1
 }
 ],
 "https://www.kanko-miyazaki.jp/event/1561": [
@@ -87790,7 +88438,8 @@
 "venue": "道の駅青雲橋",
 "addr": "〒882-0401 宮崎県西臼杵郡日之影町大字七折8705-12",
 "link": "https://hinokage-kanko.jp/contents/%e9%9d%92%e9%9b%b2%e6%9c%9d%e5%b8%82/",
-"area": "#日之影町"
+"area": "#日之影町",
+"skip": 1
 }
 ],
 "https://www.kanko-miyazaki.jp/event/1644": [
@@ -87900,7 +88549,8 @@
 "venue": "道の駅くしま イベント広場",
 "addr": "〒888-0001 宮崎県串間市大字西方5503-1",
 "link": "https://kushima-city.jp/sight/asaichi/",
-"area": "#串間市"
+"area": "#串間市",
+"skip": 1
 }
 ],
 "https://www.kanko-miyazaki.jp/event/1657": [
@@ -93686,7 +94336,8 @@
 "venue": "西都市妻町周辺（平助通り商店街付近 ／生きがい交流広場）",
 "addr": "宮崎県西都市妻町1丁目73番地付近",
 "link": "",
-"area": "#西都市"
+"area": "#西都市",
+"skip": 1
 }
 ],
 "https://www.kanko-miyazaki.jp/event/2636": [
@@ -94736,7 +95387,8 @@
 "venue": "7：00～12：30",
 "addr": "〒883-0044 宮崎県日向市上町1丁目70番地",
 "link": "https://hyugacci.or.jp/contents/archives/12490",
-"area": "#日向市"
+"area": "#日向市",
+"skip": 1
 }
 ],
 "https://www.kanko-miyazaki.jp/event/2718": [
@@ -101493,7 +102145,8 @@
 "venue": "道の駅「茶の里東白川」",
 "addr": "〒509-1301 岐阜県加茂郡東白川村越原1061",
 "link": "https://www.vill.higashishirakawa.gifu.jp/syoukai/event/top4/",
-"area": "岐阜・中濃"
+"area": "岐阜・中濃",
+"skip": 1
 }
 ],
 "https://www.kankou-gifu.jp/event/detail_4047.html": [
@@ -104697,7 +105350,8 @@
 "venue": "前橋国際芸術祭",
 "addr": "群馬県前橋市",
 "link": "",
-"area": "前橋駅徒歩圏内"
+"area": "前橋駅徒歩圏内",
+"skip": 1
 }
 ],
 "https://www.maebashi-cvb.com/event/8970": [
@@ -104822,7 +105476,8 @@
 "venue": "石巻市北上町十三浜字小田93-4",
 "addr": "",
 "link": "https://www.city.ishinomaki.lg.jp/cont/10250000/010/niccori_toshinoichi.html",
-"area": "三陸エリア-石巻市"
+"area": "三陸エリア-石巻市",
+"skip": 1
 }
 ],
 "https://www.miyagi-kankou.or.jp/kakikomi/detail.php?id=1288": [
@@ -104991,7 +105646,8 @@
 "venue": "宮城県本吉郡南三陸町歌津伊里前100-4",
 "addr": "",
 "link": "",
-"area": "三陸エリア-南三陸町"
+"area": "三陸エリア-南三陸町",
+"skip": 1
 }
 ],
 "https://www.miyagi-kankou.or.jp/kakikomi/detail.php?id=14578": [
@@ -105176,7 +105832,8 @@
 "venue": "",
 "addr": "",
 "link": "",
-"area": "県南エリア-川崎町"
+"area": "県南エリア-川崎町",
+"skip": 1
 }
 ],
 "https://www.miyagi-kankou.or.jp/kakikomi/detail.php?id=19380": [
@@ -105255,7 +105912,8 @@
 "venue": "",
 "addr": "",
 "link": "",
-"area": "県南エリア-川崎町"
+"area": "県南エリア-川崎町",
+"skip": 1
 }
 ],
 "https://www.miyagi-kankou.or.jp/kakikomi/detail.php?id=19467": [
@@ -105318,7 +105976,8 @@
 "venue": "",
 "addr": "",
 "link": "",
-"area": "県南エリア-丸森町"
+"area": "県南エリア-丸森町",
+"skip": 1
 }
 ],
 "https://www.miyagi-kankou.or.jp/kakikomi/detail.php?id=19784": [
@@ -105349,7 +106008,8 @@
 "venue": "〒987-0513 宮城県登米市迫町北方天形161番地84",
 "addr": "",
 "link": "",
-"area": "県北エリア-登米市"
+"area": "県北エリア-登米市",
+"skip": 1
 }
 ],
 "https://www.miyagi-kankou.or.jp/kakikomi/detail.php?id=19899": [
@@ -105677,7 +106337,8 @@
 "venue": "宮城県石巻市穀町13",
 "addr": "",
 "link": "https://www.i-kanko.com/news/43601/",
-"area": "三陸エリア-石巻市"
+"area": "三陸エリア-石巻市",
+"skip": 1
 }
 ],
 "https://www.miyagi-kankou.or.jp/kakikomi/detail.php?id=21755": [
@@ -105692,7 +106353,8 @@
 "venue": "仙台市青葉区大倉上下",
 "addr": "",
 "link": "",
-"area": "仙台・松島エリア-仙台市"
+"area": "仙台・松島エリア-仙台市",
+"skip": 1
 }
 ],
 "https://www.miyagi-kankou.or.jp/kakikomi/detail.php?id=21792": [
@@ -106207,7 +106869,8 @@
 "venue": "白石市西益岡町6-52",
 "addr": "",
 "link": "",
-"area": "県南エリア-白石市"
+"area": "県南エリア-白石市",
+"skip": 1
 }
 ],
 "https://www.miyoshi-dmo.jp/event/ambassador/": [
@@ -106539,7 +107202,8 @@
 "venue": "〒７６１－１４０２ 高松市香南町由佐２５３番地１ ¶ 高松市香南歴史民俗郷土館 ¶ 第２研修室（茶室のしつらえがある和室）",
 "addr": "",
 "link": "https://www.city.takamatsu.kagawa.jp/23509.html",
-"area": ""
+"area": "",
+"skip": 1
 }
 ],
 "https://www.my-kagawa.jp/event/2771": [
@@ -106915,7 +107579,8 @@
 "venue": "集合場所：さぬき市津田公民館 ¶ 集合/出発時間：8:25/8:30",
 "addr": "",
 "link": "https://www.sanuki.ne.jp/rekimin/",
-"area": ""
+"area": "",
+"skip": 1
 }
 ],
 "https://www.my-kagawa.jp/event/4583": [
@@ -107101,7 +107766,8 @@
 "venue": "集合場所：善通寺市 五岳の里「市民集いの丘公園」",
 "addr": "",
 "link": "",
-"area": ""
+"area": "",
+"skip": 1
 }
 ],
 "https://www.my-kagawa.jp/event/4679": [
@@ -114440,7 +115106,8 @@
 "venue": "",
 "addr": "栃木県日光市鬼怒川温泉",
 "link": "",
-"area": "#鬼怒川・川治"
+"area": "#鬼怒川・川治",
+"skip": 1
 }
 ],
 "https://www.nikko-kankou.org/event/557": [
@@ -115089,6 +115756,22 @@
 "addr": "〒703-8257 岡山県岡山市北区後楽園1-5",
 "link": "https://o-bunka.or.jp/event/",
 "area": "備前エリア"
+}
+],
+"https://www.okayama-kanko.jp/event/detail_100083.html": [
+"2026-12-21",
+{
+"title": "【2026年】アーティスト・イン・レジデンス・ナギvol.7（彫刻家・北川太郎）",
+"date": "開催終了 滞在期間：2026年10月10日（土）～12月10日（木）",
+"ld": [
+"2026-10-10",
+"2026-12-10"
+],
+"venue": "B＆G奈義海洋センター艇庫及び周辺",
+"addr": "〒708-1323 岡山県勝田郡奈義町荒内西2-1",
+"link": "https://www.town.nagi.okayama.jp/moca/news/20251018.html",
+"area": "美作エリア",
+"skip": 1
 }
 ],
 "https://www.okayama-kanko.jp/event/detail_100090.html": [
@@ -116103,7 +116786,8 @@
 "venue": "岡山市サウスヴィレッジ",
 "addr": "〒709-1215 岡山県岡山市南区片岡2468",
 "link": "",
-"area": "備前エリア"
+"area": "備前エリア",
+"skip": 1
 }
 ],
 "https://www.okayama-kanko.jp/event/detail_100278.html": [
@@ -116326,6 +117010,22 @@
 "venue": "建部町建部上七社八幡宮",
 "addr": "〒709-3142 岡山県岡山市北区建部町建部上8",
 "link": "https://okayama-kanko.net/sightseeing/event/12778/",
+"area": "備前エリア",
+"skip": 1
+}
+],
+"https://www.okayama-kanko.jp/event/detail_1002898.html": [
+"2026-12-21",
+{
+"title": "【要予約】ホテルグランヴィア岡山　「岡山ガストロノミー」～美作国・津山の郷土と歴史を紡ぐ～",
+"date": "開催終了 2026年10月9日（金）",
+"ld": [
+"2026-10-09",
+"2026-10-09"
+],
+"venue": "ホテルグランヴィア岡山 3階 宴会場 クリスタル",
+"addr": "〒700-0024 岡山県岡山市北区駅元町1-5",
+"link": "https://jrwest-hotels.jp/granvia-okayama/event/15/",
 "area": "備前エリア",
 "skip": 1
 }
@@ -116578,7 +117278,8 @@
 "venue": "【東エリア】津山市・鏡野町・勝央町・奈義町 ¶ ■東1 ¶ 〇 津山観光センター （〒708-0022 津山市山下97-1） ¶ ■東2 ¶ 〇 城東観光案内所 和蘭堂 （〒708-0833 津山市西新町5） ¶ ■東3 ¶ 〇 作州民芸館 （〒708-0046 津山市西今町18） ¶ 〇 城西浪漫館 （〒708-0052 津山市田町122） ¶ ■東4 ¶ 〇 津山城［鶴山公園］ （〒708-0",
 "addr": "岡山県津山市・鏡野町・勝央町・奈義町・新見市・高梁市・真庭市",
 "link": "",
-"area": "備中エリア"
+"area": "備中エリア",
+"skip": 1
 }
 ],
 "https://www.okayama-kanko.jp/event/detail_1002947.html": [
@@ -117103,7 +117804,8 @@
 "venue": "武家屋敷・旧埴原家",
 "addr": "〒716-0015 岡山県高梁市石火矢町27",
 "link": "https://takahasikanko.or.jp/modules/event/index.php?content_id=500",
-"area": "備中エリア"
+"area": "備中エリア",
+"skip": 1
 }
 ],
 "https://www.okayama-kanko.jp/event/detail_1002988.html": [
@@ -117196,7 +117898,8 @@
 "venue": "イオンモール倉敷 1階 F駐車場",
 "addr": "〒710-8560 岡山県倉敷市水江1",
 "link": "https://kurashiki.aeonmall.jp/event/0a93a3dd-c25a-46f0-9008-751a60544eac",
-"area": "備中エリア"
+"area": "備中エリア",
+"skip": 1
 }
 ],
 "https://www.okayama-kanko.jp/event/detail_1002995.html": [
@@ -117699,7 +118402,8 @@
 "venue": "早島町小学校体育館（早島町1297-1）",
 "addr": "岡山県都窪郡早島町早島1297-1",
 "link": "",
-"area": "備中エリア"
+"area": "備中エリア",
+"skip": 1
 }
 ],
 "https://www.okayama-kanko.jp/event/detail_1003074.html": [
@@ -117915,7 +118619,8 @@
 "venue": "津山まなびの鉄道館",
 "addr": "〒708-0882 岡山県津山市大谷",
 "link": "https://www.tsuyamakan.jp/manabi/OYt_zeJy",
-"area": "美作エリア"
+"area": "美作エリア",
+"skip": 1
 }
 ],
 "https://www.okayama-kanko.jp/event/detail_1003097.html": [
@@ -117945,7 +118650,8 @@
 "venue": "倉敷みらい公園",
 "addr": "〒710-0813 岡山県倉敷市寿町12-1",
 "link": "https://mitsui-shopping-park.com/mop/kurashiki/event/3684367.html",
-"area": "備中エリア"
+"area": "備中エリア",
+"skip": 1
 }
 ],
 "https://www.okayama-kanko.jp/event/detail_1003118.html": [
@@ -117991,7 +118697,8 @@
 "venue": "表町商店街 上之町エリア",
 "addr": "〒700-0822 岡山県岡山市北区表町1-4-52周辺",
 "link": "",
-"area": "備前エリア"
+"area": "備前エリア",
+"skip": 1
 }
 ],
 "https://www.okayama-kanko.jp/event/detail_100421.html": [
@@ -119049,6 +119756,22 @@
 "area": "備中エリア"
 }
 ],
+"https://www.okayama-kanko.jp/event/detail_100905.html": [
+"2026-12-21",
+{
+"title": "森々燦々2026",
+"date": "開催終了 2026年10月10日（土）～11月8日（日） ¶ ※開幕祭は、10月10日（土）、11日（日）に開催。",
+"ld": [
+"2026-10-10",
+"2026-11-08"
+],
+"venue": "岡山県西粟倉村大茅 森林内",
+"addr": "〒707-0501 岡山県英田郡西粟倉村大茅 森林内",
+"link": "",
+"area": "美作エリア",
+"skip": 1
+}
+],
 "https://www.okayama-kanko.jp/event/detail_100907.html": [
 "2026-12-20",
 {
@@ -119246,7 +119969,8 @@
 "venue": "岡山県立美術館ホール",
 "addr": "〒700-0814 岡山県岡山市北区天神町8-48",
 "link": "https://t.pia.jp/pia/event/event.do?eventCd=2627135",
-"area": "備前エリア"
+"area": "備前エリア",
+"skip": 1
 }
 ],
 "https://www.okayama-kanko.jp/event/detail_101055.html": [
@@ -119261,6 +119985,22 @@
 "venue": "岡山県牛窓ヨットハーバー",
 "addr": "〒701-4302 岡山県瀬戸内市牛窓5414-7",
 "link": "",
+"area": "備前エリア",
+"skip": 1
+}
+],
+"https://www.okayama-kanko.jp/event/detail_101056.html": [
+"2026-12-21",
+{
+"title": "池田動物園　秋のマシマシフェスティバル2026",
+"date": "開催終了 2026年10月10日（土）～、12日（月・祝） ¶ ※エサやり体験マシマシサンデーは、10/1～10/31の毎週日曜・祝日に開催。",
+"ld": [
+"2026-10-10",
+"2026-10-12"
+],
+"venue": "池田動物園",
+"addr": "〒700-0015 岡山県岡山市北区京山2-5-1",
+"link": "https://ikedazoo.jp/event/festival/",
 "area": "備前エリア",
 "skip": 1
 }
@@ -119451,7 +120191,8 @@
 "venue": "勝央文化ホール",
 "addr": "〒709-4316 岡山県勝田郡勝央町勝間田211-1",
 "link": "",
-"area": "美作エリア"
+"area": "美作エリア",
+"skip": 1
 }
 ],
 "https://www.okayama-kanko.jp/event/detail_101127.html": [
@@ -119605,6 +120346,22 @@
 "venue": "旧内山下小学校 校庭",
 "addr": "〒700-0823 岡山県岡山市北区丸の内1-2-12",
 "link": "",
+"area": "備前エリア",
+"skip": 1
+}
+],
+"https://www.okayama-kanko.jp/event/detail_101460.html": [
+"2026-12-21",
+{
+"title": "ひなせ秋カキフェス2026",
+"date": "開催終了 2026年10月4日（日）",
+"ld": [
+"2026-10-04",
+"2026-10-04"
+],
+"venue": "五味の市",
+"addr": "〒701-3204 岡山県備前市日生町日生801-4",
+"link": "https://bizen-kanko.com/2026/09/11/blog260913-3/",
 "area": "備前エリア",
 "skip": 1
 }
@@ -120438,6 +121195,22 @@
 "addr": "〒716-1241 岡山県加賀郡吉備中央町吉川3932",
 "link": "https://www.town.kibichuo.lg.jp/site/kanko/34.html",
 "area": "備前エリア",
+"skip": 1
+}
+],
+"https://www.okayama-kanko.jp/event/detail_12677.html": [
+"2026-12-21",
+{
+"title": "【2026年】大原秋祭り",
+"date": "開催終了 2026年10月10日（土）、11日（日）",
+"ld": [
+"2026-10-10",
+"2026-10-11"
+],
+"venue": "美作市古町地区周辺（美作市）",
+"addr": "〒707-0412 岡山県美作市古町",
+"link": "https://www.city.mimasaka.lg.jp/kanko/event/10/3912.html",
+"area": "美作エリア",
 "skip": 1
 }
 ],
@@ -121726,6 +122499,22 @@
 "skip": 1
 }
 ],
+"https://www.okayama-kanko.jp/event/detail_14433.html": [
+"2026-12-21",
+{
+"title": "【2026年】大浦神社　秋季例大祭（競馬神事）",
+"date": "開催終了 2026年10月4日（日） ¶ ※毎年10月第1土曜日に式典があり、翌日曜日に競馬神事を開催。",
+"ld": [
+"2026-10-04",
+"2026-10-04"
+],
+"venue": "大浦神社",
+"addr": "〒714-0101 岡山県浅口市寄島町7756",
+"link": "https://www.city.asakuchi.lg.jp/page/1893.html",
+"area": "備中エリア",
+"skip": 1
+}
+],
 "https://www.okayama-kanko.jp/event/detail_14537.html": [
 "2026-12-20",
 {
@@ -121925,6 +122714,22 @@
 "skip": 1
 }
 ],
+"https://www.okayama-kanko.jp/event/detail_14996.html": [
+"2026-12-21",
+{
+"title": "【2026年】第22回 わっしょい和んさか 吉備高原フェスタ",
+"date": "開催終了 2026年10月4日（日） ※雨天決行",
+"ld": [
+"2026-10-04",
+"2026-10-04"
+],
+"venue": "さんさん広場周辺特設会場（吉備高原都市センター区）",
+"addr": "〒716-1241 岡山県加賀郡吉備中央町吉川4860-6",
+"link": "https://www.town.kibichuo.lg.jp/soshiki/6/18334.html",
+"area": "備前エリア",
+"skip": 1
+}
+],
 "https://www.okayama-kanko.jp/event/detail_15002.html": [
 "2026-12-20",
 {
@@ -122033,7 +122838,8 @@
 "venue": "嘉美心酒造 駐車場（屋外）",
 "addr": "〒714-0101 岡山県浅口市寄島町7500-2",
 "link": "https://kamikokoroshuzo.livedoor.blog/archives/kuramaturi2026fuyu.html",
-"area": "備中エリア"
+"area": "備中エリア",
+"skip": 1
 }
 ],
 "https://www.okayama-kanko.jp/event/detail_15261.html": [
@@ -122063,7 +122869,8 @@
 "venue": "真庭市立中央図書館 3階映像シアター",
 "addr": "〒717-0013 岡山県真庭市勝山53-1",
 "link": "https://lib.city.maniwa.lg.jp/event/event_8668/",
-"area": "美作エリア"
+"area": "美作エリア",
+"skip": 1
 }
 ],
 "https://www.okayama-kanko.jp/event/detail_15429.html": [
@@ -122234,6 +123041,22 @@
 "area": "備前エリア"
 }
 ],
+"https://www.okayama-kanko.jp/event/detail_15909.html": [
+"2026-12-21",
+{
+"title": "【2026年】吹屋ふるさと村　ボンネットバス体験乗車",
+"date": "開催終了 2026年10月4日（日）～11月1日（日）の毎週日曜日運行（予定）",
+"ld": [
+"2026-10-04",
+"2026-11-01"
+],
+"venue": "吹屋ふるさと村 ¶ ※発着場所：千枚駐車場",
+"addr": "〒719-2341 岡山県高梁市成羽町吹屋",
+"link": "",
+"area": "備中エリア",
+"skip": 1
+}
+],
 "https://www.okayama-kanko.jp/event/detail_15917.html": [
 "2026-12-20",
 {
@@ -122385,6 +123208,22 @@
 "addr": "〒711-0913 岡山県倉敷市児島味野2-2-38、1-8-34",
 "link": "https://www.nozakike.or.jp/post/%E7%AC%AC7%E5%9B%9E%E3%81%93%E3%81%98%E3%81%BE%E8%83%BD-%E5%85%90%E5%B3%B6%E5%B8%82%E6%B0%91%E4%BA%A4%E6%B5%81%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E3%82%B8%E3%83%BC%E3%83%B3%E3%82%BA%E3%83%9B%E3%83%BC%E3%83%AB",
 "area": "備中エリア",
+"skip": 1
+}
+],
+"https://www.okayama-kanko.jp/event/detail_16492.html": [
+"2026-12-21",
+{
+"title": "おかやま「雄町と地酒の祭典」2026（岡山コンベンションセンター）",
+"date": "開催終了 2026年10月9日（金）・10日（土）",
+"ld": [
+"2026-10-09",
+"2026-10-10"
+],
+"venue": "岡山コンベンションセンター ¶ 1Fイベントホール＆1Fロビー・屋外広場",
+"addr": "〒700-0024 岡山県岡山市北区駅元町14-1",
+"link": "",
+"area": "備前エリア",
 "skip": 1
 }
 ],
@@ -127925,7 +128764,8 @@
 "venue": "天草市民センター",
 "addr": "",
 "link": "",
-"area": "本渡 カテゴリー : 海鮮料理 肉料理 体験 その他の遊ぶ"
+"area": "本渡 カテゴリー : 海鮮料理 肉料理 体験 その他の遊ぶ",
+"skip": 1
 }
 ],
 "https://www.takeharakankou.jp/event/16165/": [
@@ -128148,7 +128988,8 @@
 "venue": "旧森川家住宅・旧松阪家住宅・旧光本家住宅（今井政之陶芸の館） ¶ 〒725-0026 広島県竹原市中央3丁目16-33（旧森川家住宅） GoogleMapで見る",
 "addr": "",
 "link": "",
-"area": "中心部（町並み保存地区ほか）"
+"area": "中心部（町並み保存地区ほか）",
+"skip": 1
 }
 ],
 "https://www.takeharakankou.jp/event/26771/": [
@@ -131405,7 +132246,8 @@
 "venue": "オリオンスクエア、オリオン通り",
 "addr": "〒320-0802 ¶ 栃木県宇都宮市江野町8-3",
 "link": "",
-"area": ""
+"area": "",
+"skip": 1
 }
 ],
 "https://www.utsunomiya-cvb.org/event/detail_30219.html": [
@@ -133218,7 +134060,8 @@
 "venue": "モエレ沼公園ガラスのピラミッド2Fアトリウム2",
 "addr": "北海道札幌市東区モエレ沼公園1-1",
 "link": "",
-"area": "道央エリア"
+"area": "道央エリア",
+"skip": 1
 }
 ],
 "https://www.visit-hokkaido.jp/event/detail_11103.html": [
@@ -134950,7 +135793,8 @@
 "venue": "小祝漁港（大分県中津市小祝）※冬季カキ小屋「美人小屋」横",
 "addr": "小祝漁港（大分県中津市小祝）※冬季カキ小屋「美人小屋」横",
 "link": "",
-"area": ""
+"area": "",
+"skip": 1
 }
 ],
 "https://www.visit-oita.jp/events/detail/14563": [
@@ -135077,7 +135921,8 @@
 "venue": "総合文化ホール グランツたけた廉太郎ホール（大分県竹田市大字玉来1番地1）",
 "addr": "総合文化ホール グランツたけた廉太郎ホール（大分県竹田市大字玉来1番地1）",
 "link": "",
-"area": ""
+"area": "",
+"skip": 1
 }
 ],
 "https://www.visit-oita.jp/events/detail/14571": [
@@ -135169,7 +136014,8 @@
 "venue": "的ケ浜公園・スパビーチ・北浜緑地帯（大分県別府市北的ヶ浜町）",
 "addr": "的ケ浜公園・スパビーチ・北浜緑地帯（大分県別府市北的ヶ浜町）",
 "link": "",
-"area": ""
+"area": "",
+"skip": 1
 }
 ],
 "https://www.visit-oita.jp/events/detail/14577": [
@@ -136126,6 +136972,22 @@
 "addr": "和歌山県和歌山市坂田243-1",
 "link": "",
 "area": "和歌山市近郊"
+}
+],
+"https://www.wakayama-kanko.or.jp/events/detail_3185.html": [
+"2026-12-21",
+{
+"title": "生石高原山開き",
+"date": "2026年4月29日（水・祝）",
+"ld": [
+"2026-04-29",
+"2026-04-29"
+],
+"venue": "和歌山県海草郡紀美野町中田899-29",
+"addr": "和歌山県海草郡紀美野町中田899-29",
+"link": "https://www.town.kimino.wakayama.jp/sagasu/sangyoka/kankosangyo/oishikogen/3813.html",
+"area": "和歌山市近郊",
+"skip": 1
 }
 ],
 "https://www.wakayama-kanko.or.jp/events/detail_3188.html": [
@@ -138867,7 +139729,8 @@
 "venue": "ぼたん荘いろり館",
 "addr": "和歌山県東牟婁郡古座川町月野瀬８８１−１",
 "link": "",
-"area": "白浜・串本"
+"area": "白浜・串本",
+"skip": 1
 }
 ],
 "https://www.wakayama-kanko.or.jp/events/detail_4565.html": [
@@ -139127,7 +139990,8 @@
 "venue": "",
 "addr": "南巨摩郡 身延町下山1597 山梨県富士川クラフトパーク",
 "link": "",
-"area": "富士川流域・南アルプス"
+"area": "富士川流域・南アルプス",
+"skip": 1
 }
 ],
 "https://www.yamanashi-kankou.jp/minobu/event/nishijima-illumination.html": [
@@ -139143,6 +140007,22 @@
 "addr": "南巨摩郡 身延町西嶋",
 "link": "https://www.minolove.jp/soshiki/1/102984.html",
 "area": "富士川流域・南アルプス"
+}
+],
+"https://www.yamanashi-kankou.jp/narusawa/event/fujiten-op.html": [
+"2026-12-21",
+{
+"title": "「ふじてんスノーリゾート」オープン！40周年記念イベント開催【12月13日～2026年4月1日】",
+"date": "2026年12月下旬〜2027年4月上旬 ¶ ナイター営業は、2026年12月26日(土)〜2027年3月7日(日) ¶ 詳しくは、下記の公式サイトよりご覧ください。 ¶ ふじてんスノーリゾート（外部リンク） ¶ 所在地 郵便番号 ¶ 401-0320 ¶ 住所 ¶ 南都留郡 鳴沢村富士山8545-1 ¶ 交通アクセス",
+"ld": [
+"",
+""
+],
+"venue": "",
+"addr": "南都留郡 鳴沢村富士山8545-1",
+"link": "",
+"area": "富士山・富士五湖",
+"skip": 1
 }
 ],
 "https://www.yamanashi-kankou.jp/otsuki/event/saruhashi-momiji.html": [
@@ -139301,6 +140181,22 @@
 "addr": "山形県西川町大字月山沢293-3",
 "link": "",
 "area": "西川町",
+"skip": 1
+}
+],
+"https://yamagatakanko.com/festivals/detail_11128.html": [
+"2026-12-21",
+{
+"title": "春待ち市　2026（川西町）｜イベント（川西町・置賜地方）｜やまがたへの旅 - 山形県の公式観光・旅行情報サイト",
+"date": "2026年3月7日（土）・8日（日）",
+"ld": [
+"",
+""
+],
+"venue": "川西町フレンドリープラザ",
+"addr": "9990121 山形県川西町大字上小松1037-1 川西町フレンドリープラザ",
+"link": "",
+"area": "置賜地方",
 "skip": 1
 }
 ],
@@ -141341,6 +142237,22 @@
 "skip": 1
 }
 ],
+"https://yamagatakanko.com/festivals/detail_2953.html": [
+"2026-12-21",
+{
+"title": "真室川梅まつり｜イベント（真室川町・最上地方）｜やまがたへの旅 - 山形県の公式観光・旅行情報サイト",
+"date": "４月下旬～５月上旬",
+"ld": [
+"",
+""
+],
+"venue": "",
+"addr": "山形県真室川町真室川公園",
+"link": "",
+"area": "最上地方",
+"skip": 1
+}
+],
 "https://yamagatakanko.com/festivals/detail_2954.html": [
 "2026-12-20",
 {
@@ -141907,6 +142819,22 @@
 "addr": "山形県鶴岡市大山字中道74−1 出羽商工会本所周辺",
 "link": "",
 "area": "庄内地方",
+"skip": 1
+}
+],
+"https://yamagatakanko.com/festivals/detail_3122.html": [
+"2026-12-21",
+{
+"title": "たかはた夏まつり「青竹ちょうちんまつり」｜イベント（高畠町・置賜地方）｜やまがたへの旅 - 山形県の公式観光・旅行情報サイト",
+"date": "8月15日～8月16日",
+"ld": [
+"",
+""
+],
+"venue": "",
+"addr": "山形県高畠町",
+"link": "",
+"area": "置賜地方",
 "skip": 1
 }
 ],
@@ -142873,6 +143801,22 @@
 ],
 "venue": "",
 "addr": "山形県南陽市/長井市/白鷹町",
+"link": "",
+"area": "置賜地方",
+"skip": 1
+}
+],
+"https://yamagatakanko.com/festivals/detail_9387.html": [
+"2026-12-21",
+{
+"title": "長井おどり大パレード｜イベント（長井市・置賜地方）｜やまがたへの旅 - 山形県の公式観光・旅行情報サイト",
+"date": "2026年7月4日（土）[例年７月初旬に開催]",
+"ld": [
+"",
+""
+],
+"venue": "",
+"addr": "9930001 山形県長井市市役所ほか",
 "link": "",
 "area": "置賜地方",
 "skip": 1
@@ -146618,7 +147562,8 @@
 "venue": "湯田温泉こんこんパーク",
 "addr": "山口県山口市湯田温泉5-2-15",
 "link": "https://xmas-city.jp/event/%e3%83%a9%e3%83%83%e3%82%ad%e3%83%bc%e3%82%82%e3%81%a1%e3%81%be%e3%81%8d/",
-"area": "山口・防府エリア"
+"area": "山口・防府エリア",
+"skip": 1
 }
 ],
 "https://yamaguchi-tourism.jp/event/detail_20080.html": [
@@ -146679,7 +147624,8 @@
 "venue": "道の駅おふく",
 "addr": "山口県美祢市於福町於福上4383-1",
 "link": "",
-"area": "下関・秋吉台・宇部エリア"
+"area": "下関・秋吉台・宇部エリア",
+"skip": 1
 }
 ],
 "https://yamaguchi-tourism.jp/event/detail_20086.html": [
@@ -146724,7 +147670,8 @@
 "venue": "華厳宗元興寺 門前参道",
 "addr": "〒630-8384 奈良市芝新屋町12",
 "link": "",
-"area": ""
+"area": "",
+"skip": 1
 }
 ],
 "https://yamatoji.nara-kankou.or.jp/01shaji/02tera/01north_area/todaiji/event/gii6tj1t8e/": [
@@ -146925,7 +147872,8 @@
 "venue": "奈良県コンベンションセンター 天平ホール",
 "addr": "〒630-8013 奈良県奈良市三条大路一丁目691-1",
 "link": "",
-"area": ""
+"area": "",
+"skip": 1
 }
 ],
 "https://yamatoji.nara-kankou.or.jp/04public/03hall/02west_area/tefox82awc/event/gtjj9eu2bx/": [
@@ -146954,6 +147902,21 @@
 ],
 "venue": "春岳院（大和郡山市）、長谷寺（桜井市）、壷阪寺（高取町）",
 "addr": "Nara",
+"link": "",
+"area": ""
+}
+],
+"https://yamatoji.nara-kankou.or.jp/04public/03hall/03east_area/6eeb81z0y9/event/fmnww23ui3/": [
+"2026-12-21",
+{
+"title": "【ウォーキングイベント】開山1300年を迎えた長谷寺と門前町をめぐる【桜井市（さくらいし）】",
+"date": "2027年1月30日(土) ¶ 受付場所：近鉄大阪線 長谷寺駅 ¶ 受付時間：9:40～10:50",
+"ld": [
+"2027-01-30",
+"2027-01-30"
+],
+"venue": "長谷寺、與喜天満神社、長谷寺門前町",
+"addr": "奈良県桜井市",
 "link": "",
 "area": ""
 }
@@ -147000,7 +147963,8 @@
 "venue": "安来節演芸館",
 "addr": "〒692-0064",
 "link": "",
-"area": ""
+"area": "",
+"skip": 1
 }
 ],
 "https://yasugi-kankou.com/event/ryuichi-sakamoto%ef%bc%9adiaries/": [
