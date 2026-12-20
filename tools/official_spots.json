@@ -19925,13 +19925,14 @@
 {
 "id": "of-namco-NAM00276",
 "name": "トンデミ幕張",
-"grp": "ゲーム・アミューズメント",
-"cat": "ゲームセンター",
+"grp": "遊園地・テーマパーク",
+"cat": "トランポリンパーク",
 "pref": "12",
 "area": "千葉市美浜区",
 "lat": 35.65629,
 "lon": 140.0266,
-"url": "https://bandainamco-am.co.jp/game_center/loc/tondemi-makuhari/"
+"url": "https://bandainamco-am.co.jp/game_center/loc/tondemi-makuhari/",
+"aka": "スペースアスレチック トランポリン"
 },
 {
 "id": "of-namco-NAM00287",
@@ -20046,13 +20047,14 @@
 {
 "id": "of-namco-NAM00277",
 "name": "トンデミ平和島",
-"grp": "ゲーム・アミューズメント",
-"cat": "ゲームセンター",
+"grp": "遊園地・テーマパーク",
+"cat": "トランポリンパーク",
 "pref": "13",
 "area": "大田区",
 "lat": 35.58532,
 "lon": 139.73995,
-"url": "https://bandainamco-am.co.jp/game_center/loc/tondemi-heiwajima/"
+"url": "https://bandainamco-am.co.jp/game_center/loc/tondemi-heiwajima/",
+"aka": "スペースアスレチック トランポリン"
 },
 {
 "id": "of-namco-NAM00290",
@@ -20310,13 +20312,14 @@
 {
 "id": "of-namco-NAM00295",
 "name": "トンデミ横須賀",
-"grp": "ゲーム・アミューズメント",
-"cat": "ゲームセンター",
+"grp": "遊園地・テーマパーク",
+"cat": "トランポリンパーク",
 "pref": "14",
 "area": "横須賀市",
 "lat": 35.2832,
 "lon": 139.66237,
-"url": "https://bandainamco-am.co.jp/game_center/loc/tondemi-yokosuka/"
+"url": "https://bandainamco-am.co.jp/game_center/loc/tondemi-yokosuka/",
+"aka": "スペースアスレチック トランポリン"
 },
 {
 "id": "of-namco-NAM00374",
@@ -21344,13 +21347,14 @@
 {
 "id": "of-namco-NAM00678",
 "name": "トンデミ枚方",
-"grp": "ゲーム・アミューズメント",
-"cat": "ゲームセンター",
+"grp": "遊園地・テーマパーク",
+"cat": "トランポリンパーク",
 "pref": "27",
 "area": "枚方市",
 "lat": 34.81727,
 "lon": 135.64993,
-"url": "https://bandainamco-am.co.jp/game_center/loc/tondemi-hirakata/"
+"url": "https://bandainamco-am.co.jp/game_center/loc/tondemi-hirakata/",
+"aka": "スペースアスレチック トランポリン"
 },
 {
 "id": "of-namco-NAM00754",
@@ -21938,13 +21942,14 @@
 {
 "id": "of-namco-NAM00321",
 "name": "トンデミ愛媛 エミフル MASAKI",
-"grp": "ゲーム・アミューズメント",
-"cat": "ゲームセンター",
+"grp": "遊園地・テーマパーク",
+"cat": "トランポリンパーク",
 "pref": "38",
 "area": "伊予郡松前町",
 "lat": 33.78683,
 "lon": 132.71508,
-"url": "https://bandainamco-am.co.jp/game_center/loc/tondemi-ehimemasaki/"
+"url": "https://bandainamco-am.co.jp/game_center/loc/tondemi-ehimemasaki/",
+"aka": "スペースアスレチック トランポリン"
 },
 {
 "id": "of-namco-NAM00334",
@@ -37656,30 +37661,6 @@
 "lon": 139.71213,
 "url": "https://realdgame.jp/shop/ikebukuro/",
 "aka": "SCRAP スクラップ 謎解き"
-},
-{
-"id": "of-hand-7af9e85b",
-"name": "トンデミ平和島",
-"grp": "遊園地・テーマパーク",
-"cat": "トランポリンパーク",
-"pref": "13",
-"area": "大田区",
-"lat": 35.5844,
-"lon": 139.74075,
-"url": "https://bandainamco-am.co.jp/others/tondemi/heiwajima/",
-"aka": "スペースアスレチック"
-},
-{
-"id": "of-hand-3ed0d87f",
-"name": "トンデミ愛媛 エミフルMASAKI",
-"grp": "遊園地・テーマパーク",
-"cat": "トランポリンパーク",
-"pref": "38",
-"area": "松前町",
-"lat": 33.78964,
-"lon": 132.71559,
-"url": "https://bandainamco-am.co.jp/others/tondemi/ehimemasaki/",
-"aka": "スペースアスレチック"
 },
 {
 "id": "of-hand-49529c53",

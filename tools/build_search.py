@@ -17,3 +17,20 @@ old = open(p, encoding="utf-8").read() if os.path.exists(p) else ""
 if s != old:
     open(p, "w", encoding="utf-8").write(s)
 print("search.json", len(s.encode()) // 1024, "KB", sum(v.count("\n") + 1 for v in out["prefs"].values()), "件")
+
+# spots/rare.json：全国で RARE 件までの少ないジャンルのスポットを全部まとめたもの（2026-12-20）
+# 「全国」で少ないジャンル（ライブハウス・工場見学など）を選んだとき、サイトはこれを読む（前は大きい3府県の分しか出なかった）
+RARE = 300
+import collections
+cnt, allsp = collections.Counter(), []
+for f in sorted(glob.glob(os.path.join(ROOT, "spots", "[0-9][0-9].json"))):
+    for x in json.load(open(f, encoding="utf-8"))["spots"]:
+        x.setdefault("pref", os.path.basename(f)[:2]); allsp.append(x)
+        cnt.update({x["cat"], *x.get("also", [])})
+cats = sorted(c for c, n in cnt.items() if n <= RARE)
+cs = set(cats)
+rs = json.dumps({"cats": cats, "spots": [x for x in allsp if cs & {x["cat"], *x.get("also", [])}]}, ensure_ascii=False, separators=(",", ":"))
+rp = os.path.join(ROOT, "spots", "rare.json")
+if rs != (open(rp, encoding="utf-8").read() if os.path.exists(rp) else ""):
+    open(rp, "w", encoding="utf-8").write(rs)
+print("rare.json", len(rs.encode()) // 1024, "KB", len(cats), "ジャンル")

@@ -211,8 +211,6 @@
 {"cat": "謎解き・脱出ゲーム", "name": "リアル脱出ゲーム 名古屋店", "addr": "愛知県名古屋市中区大須4-1-71", "url": "https://realdgame.jp/shop/nagoya/", "aka": "SCRAP スクラップ 謎解き", "key": "c6eebad6"},
 {"cat": "謎解き・脱出ゲーム", "name": "リアル脱出ゲーム 吉祥寺店", "addr": "東京都武蔵野市吉祥寺本町1-9-7", "url": "https://realdgame.jp/shop/kichijoji/", "aka": "SCRAP スクラップ 謎解き", "key": "abb615f1"},
 {"cat": "謎解き・脱出ゲーム", "name": "リアル脱出ゲーム 池袋店", "addr": "東京都豊島区南池袋1-19-5", "url": "https://realdgame.jp/shop/ikebukuro/", "aka": "SCRAP スクラップ 謎解き", "key": "54e701ec"},
-{"cat": "トランポリンパーク", "name": "トンデミ平和島", "addr": "東京都大田区平和島1-1-1", "url": "https://bandainamco-am.co.jp/others/tondemi/heiwajima/", "aka": "スペースアスレチック", "key": "7af9e85b"},
-{"cat": "トランポリンパーク", "name": "トンデミ愛媛 エミフルMASAKI", "addr": "愛媛県伊予郡松前町筒井850", "url": "https://bandainamco-am.co.jp/others/tondemi/ehimemasaki/", "aka": "スペースアスレチック", "key": "3ed0d87f"},
 {"cat": "コンセプトカフェ・メイドカフェ", "name": "Cafe Mai:lish（カフェ メイリッシュ）", "addr": "東京都千代田区外神田3-6-2", "url": "https://mailish.jp/", "aka": "メイド喫茶", "key": "49529c53"},
 {"cat": "コンセプトカフェ・メイドカフェ", "name": "メイドカフェCCOちゃ", "addr": "大阪府大阪市浪速区難波中2-4-8", "url": "https://ccocha.com/", "aka": "メイド喫茶", "key": "d6838178"}
 ]

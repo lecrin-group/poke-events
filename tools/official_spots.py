@@ -396,7 +396,7 @@ def src_namco():
             continue
         seen.add(u)
         out.append({"key": x["id"], "name": n, "addr": NFK(x.get("address1")), "lat": x.get("latitude"), "lon": x.get("longitude"), "url": u,
-                    **({"grp": "遊園地・テーマパーク", "cat": "キッズパーク・屋内遊び場"} if kids else {})})
+                    **({"grp": "遊園地・テーマパーク", "cat": "キッズパーク・屋内遊び場"} if kids else {"grp": "遊園地・テーマパーク", "cat": "トランポリンパーク", "aka": "スペースアスレチック トランポリン"} if "トンデミ" in n else {})})
     return out
 
 def src_taito():
@@ -597,7 +597,7 @@ def dup_named(o, s):
     if sid == "hand":   # 名前がほとんど同じで近い地図側の店は外す
         k = lambda t: re.sub(r"[\W_]+", "", unicodedata.normalize("NFKC", t).lower())
         a, b = k(o["name"]), k(s["name"])
-        return min(len(a), len(b)) >= 3 and (a in b or b in a) and dist(o, s) < 400
+        return min(len(a), len(b)) >= (3 if (a + b).isascii() else 2) and (a in b or b in a) and dist(o, s) < 400
     if sid not in DEDUPE:
         return False
     rx, m = DEDUPE[sid]
