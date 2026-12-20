@@ -15,6 +15,7 @@
 # - sync.yml（毎日）と spots.yml（地図の作り直しのあと）で動く
 # 取り先を足すときは SOURCES に足す
 import json, os, re, sys, math, time, hashlib, unicodedata, urllib.request, urllib.parse, html
+import spot_fix
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -480,13 +481,20 @@ def src_toho():
     return out
 
 # 同じジャンルでも「近いだけ」では地図側の店を外さない取り先（となりに別のゲームセンターがあるため。名前＝DEDUPE だけで見る）
-BY_NAME = {"hand", "zepp", "vasara", "wargo", "jelly", "maidreamin", "capsule", "cpla", "namco", "taito", "gigo", "toho"}
+CHAINS = {"manekineko": "まねきねこ", "joysound": "JOYSOUND|ジョイサウンド", "karaokekan": "カラオケ館", "bigecho": "ビッグ ?エコー|BIG ?ECHO", "karatetsu": "カラオケの鉄人|カラ鉄", "utahiroba": "歌広場", "adores": "アドアーズ|ADORES", "kidokid": "キドキド|KID-?O-?KID|あそびのせかい|プレイヴィル|PLAYLOT", "banban": "カラオケ ?(BanBan|バンバン)|BanBan|カラオケALL", "fantasy": "モーリーファンタジー|Molly ?Fantasy|PALO|スキッズガーデン|のびっこ|キッズーナ"}
+BY_NAME = set(CHAINS) | {"hand", "zepp", "vasara", "wargo", "jelly", "maidreamin", "capsule", "cpla", "namco", "taito", "gigo", "toho"}
 
 # ---------- 少ないジャンル（2026-12-20 ナギサ「その順で進めて」：ライブハウス・工場見学・着物レンタル・脱出ゲーム・ボードゲームカフェ・メイドカフェ）
 def src_hand():
     """1店ずつ公式ページで名前と住所を確かめた一覧（tools/hand_spots.json）。工場見学は農林水産省の地方農政局の「工場見学一覧」から（見学休止中は入れない）"""
-    G = {"ライブハウス": "観る・聴く", "工場見学": "見る・学ぶ", "謎解き・脱出ゲーム": "遊園地・テーマパーク", "トランポリンパーク": "遊園地・テーマパーク", "コンセプトカフェ・メイドカフェ": "カフェ・食べる"}
+    G = {"ライブハウス": "観る・聴く", "工場見学": "見る・学ぶ", "謎解き・脱出ゲーム": "遊園地・テーマパーク", "トランポリンパーク": "遊園地・テーマパーク", "コンセプトカフェ・メイドカフェ": "カフェ・食べる",
+         "テーマパーク・遊園地": "遊園地・テーマパーク", "動物園": "生きもの", "水族館": "生きもの", "大きな公園": "公園・自然"}
     return [dict(r, grp=G[r["cat"]]) for r in json.load(open(os.path.join(HERE, "hand_spots.json"), encoding="utf-8"))]
+
+def src_chain(k):
+    """店の多い全国チェーン（2026-12-21）。tools/chain_spots.py が公式の店舗一覧から作った tools/chain_spots.json を読むだけ"""
+    G = {"カラオケ": "ゲーム・アミューズメント", "ゲームセンター": "ゲーム・アミューズメント", "キッズパーク・屋内遊び場": "遊園地・テーマパーク"}
+    return [dict(r, grp=G[r["cat"]], key=keyof(r["url"])) for r in json.load(open(os.path.join(HERE, "chain_spots.json"), encoding="utf-8")).get(k, [])]
 
 def src_zepp():
     out = []
@@ -523,17 +531,18 @@ def src_jelly():
     return out
 
 def src_maidreamin():
+    # 1ページに全店の住所が並んでいる（2026-12-21 に、どの店も先頭の本店の住所にしていたのを直した）。海外の店は県名が無いので入らない
     base = "https://maidreamin.com/shop/"
+    h = get(base)
+    ids = {re.sub(r"\s", "", NFK(n)): i for i, n in re.findall(r'href="[^"]*index\.html\?id=(\d+)"[^>]*>\s*(?:<[^>]+>\s*)*([^<]+?)\s*<', h)}
     out = []
-    for i, n in dict(re.findall(r'href="[^"]*index\.html\?id=(\d+)"[^>]*>\s*(?:<[^>]+>\s*)*([^<]*店|[^<]*(?:AKIBA|SHIBUYA|Gate)[^<]*)<', get(base))).items():
-        u = f"{base}index.html?id={i}"
-        m = re.search(r"住所\s*〒\s*\d{3}-?\d{4}\s*((?:東京都|北海道|大阪府|[一-龥]{2,3}県)\S*\d)", text(get(u)))
-        time.sleep(0.3)
-        if m:
-            out.append({"key": i, "name": "めいどりーみん " + NFK(n), "addr": NFK(m.group(1)), "url": u, "aka": "maidreamin メイドカフェ メイド喫茶"})
+    for n, a in re.findall(r"(?:予約する|福岡) ([^〒]{2,45}?) 店舗 Instagram 住所 〒?\s*\d{3}-?\d{4}\s*(.+?) 地図を見る", re.sub(r"\s+", " ", text(h))):
+        i, m = ids.get(re.sub(r"\s", "", NFK(n))), re.match(r"(?:東京都|北海道|大阪府|[一-龥]{2,3}県)\S*\d", NFK(a))
+        if i and m:
+            out.append({"key": i, "name": "めいどりーみん " + NFK(n), "addr": m.group(0), "url": f"{base}index.html?id={i}", "aka": "maidreamin メイドカフェ メイド喫茶"})
     return out
 
-SOURCES = [("hand", src_hand, "", ""), ("zepp", src_zepp, "観る・聴く", "ライブハウス"),
+SOURCES = [("hand", src_hand, "", "")] + [(k, (lambda k=k: src_chain(k)), "", "") for k in CHAINS] + [ ("zepp", src_zepp, "観る・聴く", "ライブハウス"),
            ("vasara", src_vasara, "体験・インバウンド", "着物・浴衣レンタル"), ("wargo", src_wargo, "体験・インバウンド", "着物・浴衣レンタル"),
            ("jelly", src_jelly, "ゲーム・アミューズメント", "ボードゲームカフェ"), ("maidreamin", src_maidreamin, "カフェ・食べる", "コンセプトカフェ・メイドカフェ"),
            ("capsule", src_capsule, "ポップカルチャー", "ガチャガチャ専門店"), ("cpla", src_cpla, "ポップカルチャー", "ガチャガチャ専門店"), ("toho", src_toho, "観る・聴く", "映画館"), ("namco", src_namco, "ゲーム・アミューズメント", "ゲームセンター"),
@@ -549,7 +558,7 @@ SOURCES = [("hand", src_hand, "", ""), ("zepp", src_zepp, "観る・聴く", "�
            ("bagus", src_bagus, "夜・大人の遊び", "ビリヤード"), ("dartsup", src_dartsup, "夜・大人の遊び", "ダーツ"),
            ("cstand", src_cstand, "夜・大人の遊び", "シーシャ")]
 # 近くの地図側（OSM）の同じ所を外すときの名前（ジャンルが違っていても外す）
-DEDUPE = {"zepp": (r"Zepp", 600), "vasara": (r"VASARA", 800), "wargo": (r"wargo", 400), "jelly": (r"JELLY ?JELLY", 400), "maidreamin": (r"maidreamin|めいどりーみん", 250),
+DEDUPE = {**{k: (v, 700) for k, v in CHAINS.items()}, "zepp": (r"Zepp", 600), "vasara": (r"VASARA", 800), "wargo": (r"wargo", 400), "jelly": (r"JELLY ?JELLY", 400), "maidreamin": (r"maidreamin|めいどりーみん", 250),
           "capsule": (r"ガシャポン|ガシャココ|gasha|C-?pla|シープラ|ガチャガチャの森", 600), "cpla": (r"C-?pla|シープラ", 600), "toho": (r"TOHO ?シネマ|東宝シネマ", 1500), "namco": (r"namco|ナムコ|あそびパーク|トーマス(タウン|ステーション)", 1000),
           "taito": (r"タイトー|TAITO", 1500), "gigo": (r"GiGO|ギーゴ|セガ|SEGA", 1500),
           "teamlab": (r"team ?lab|チームラボ", 600), "boatrace": (r"ボートレース|競艇|BOAT ?RACE|Boat ?Race|ボート ?レース", 900),
@@ -678,6 +687,9 @@ def main():
         for s in d["spots"]:
             if s["id"].startswith(("of-", "wd-")):
                 continue
+            s = spot_fix.fix(s)   # 分類まちがいと、檻・跡地など施設でないものを直す（tools/spot_fix.py）
+            if not s:
+                continue
             # 同じ店（150m 以内の同じジャンル）。チームラボは地図側のジャンルがばらばらなので、名前に teamLab があれば 600m 以内で外す
             if any((o["cat"] == s["cat"] and o["id"].split("-")[1] not in BY_NAME and dist(o, s) < 150) or dup_named(o, s) for o in mine):
                 removed += 1; continue
@@ -691,6 +703,9 @@ def main():
         # 有名なのに地図側に無い所（温泉地・滝・城跡・博物館など。tools/famous_spots.json）。近くに同じ名前があれば足さない
         have = [(s["lat"], s["lon"], norm(s["name"])) for s in keep + mine]
         for w in famous.get(pref, []):
+            w = spot_fix.fix(w)
+            if not w:
+                continue
             k = norm(w["name"])
             if not any(dist(w, {"lat": a, "lon": b}) < 3000 and (k in n or (len(n) > 3 and n in k)) for a, b, n in have):
                 mine = mine + [w]

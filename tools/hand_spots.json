@@ -211,6 +211,20 @@
 {"cat": "謎解き・脱出ゲーム", "name": "リアル脱出ゲーム 名古屋店", "addr": "愛知県名古屋市中区大須4-1-71", "url": "https://realdgame.jp/shop/nagoya/", "aka": "SCRAP スクラップ 謎解き", "key": "c6eebad6"},
 {"cat": "謎解き・脱出ゲーム", "name": "リアル脱出ゲーム 吉祥寺店", "addr": "東京都武蔵野市吉祥寺本町1-9-7", "url": "https://realdgame.jp/shop/kichijoji/", "aka": "SCRAP スクラップ 謎解き", "key": "abb615f1"},
 {"cat": "謎解き・脱出ゲーム", "name": "リアル脱出ゲーム 池袋店", "addr": "東京都豊島区南池袋1-19-5", "url": "https://realdgame.jp/shop/ikebukuro/", "aka": "SCRAP スクラップ 謎解き", "key": "54e701ec"},
+{"cat": "コンセプトカフェ・メイドカフェ", "name": "MAID MADE（メイドメイド） 名古屋大須本店", "addr": "愛知県名古屋市中区大須3-35-23", "url": "https://made-maid.com/shop/1", "aka": "メイドカフェ メイド喫茶 メイドメイド", "key": "f5f1973f"},
+{"cat": "コンセプトカフェ・メイドカフェ", "name": "MAID MADE（メイドメイド） 秋葉原駅前店", "addr": "東京都千代田区外神田1-15-13", "url": "https://made-maid.com/shop/3", "aka": "メイドカフェ メイド喫茶 メイドメイド", "key": "46fdb94d"},
+{"cat": "コンセプトカフェ・メイドカフェ", "name": "あっとほぉーむカフェ AKIBAカルチャーズZONE店", "addr": "東京都千代田区外神田1-7-6", "url": "https://www.cafe-athome.com/", "aka": "メイドカフェ メイド喫茶 アットホームカフェ", "key": "058a1066"},
+{"cat": "コンセプトカフェ・メイドカフェ", "name": "あっとほぉーむカフェ 秋葉原本店", "addr": "東京都千代田区外神田1-11-4", "url": "https://www.cafe-athome.com/", "aka": "メイドカフェ メイド喫茶 アットホームカフェ", "key": "4f600198"},
+{"cat": "コンセプトカフェ・メイドカフェ", "name": "あっとほぉーむカフェ 秋葉原ドンキ店", "addr": "東京都千代田区外神田4-3-3", "url": "https://www.cafe-athome.com/", "aka": "メイドカフェ メイド喫茶 アットホームカフェ", "key": "3935b05d"},
+{"cat": "コンセプトカフェ・メイドカフェ", "name": "あっとほぉーむカフェ 大阪本店", "addr": "大阪府大阪市浪速区日本橋4-9-13", "url": "https://www.cafe-athome.com/", "aka": "メイドカフェ メイド喫茶 アットホームカフェ", "key": "8f7d30c1"},
+{"cat": "コンセプトカフェ・メイドカフェ", "name": "あっとほぉーむカフェ 名古屋大須本店", "addr": "愛知県名古屋市中区大須3-10-19", "url": "https://www.cafe-athome.com/", "aka": "メイドカフェ メイド喫茶 アットホームカフェ", "key": "07bf4441"},
 {"cat": "コンセプトカフェ・メイドカフェ", "name": "Cafe Mai:lish（カフェ メイリッシュ）", "addr": "東京都千代田区外神田3-6-2", "url": "https://mailish.jp/", "aka": "メイド喫茶", "key": "49529c53"},
-{"cat": "コンセプトカフェ・メイドカフェ", "name": "メイドカフェCCOちゃ", "addr": "大阪府大阪市浪速区難波中2-4-8", "url": "https://ccocha.com/", "aka": "メイド喫茶", "key": "d6838178"}
+{"cat": "コンセプトカフェ・メイドカフェ", "name": "メイドカフェCCOちゃ", "addr": "大阪府大阪市浪速区難波中2-4-8", "url": "https://ccocha.com/", "aka": "メイド喫茶", "key": "d6838178"},
+{"cat": "テーマパーク・遊園地", "name": "小田原城址公園 こども遊園地", "addr": "神奈川県小田原市城内6-1", "url": "https://odawaracastle.com/", "key": "e1854b53"},
+{"cat": "動物園", "name": "岡崎市東公園動物園", "addr": "愛知県岡崎市欠町字大山田1", "url": "https://aichinow.pref.aichi.jp/spots/detail/1796/", "key": "c1ea9682", "aka": "東公園"},
+{"cat": "大きな公園", "name": "国営明石海峡公園", "addr": "兵庫県淡路市夢舞台8-10", "url": "https://awaji-kaikyopark.jp/", "key": "825f6c86", "aka": "淡路島 花"},
+{"cat": "大きな公園", "name": "道後公園（湯築城跡）", "addr": "愛媛県松山市道後公園1", "url": "https://dogokouen.jp/", "key": "26874494"},
+{"cat": "大きな公園", "name": "高知公園（高知城）", "addr": "高知県高知市丸ノ内1-2-1", "url": "https://kochipark.jp/kochijyo/", "key": "0b2aa998"},
+{"cat": "大きな公園", "name": "平和台公園", "addr": "宮崎県宮崎市下北方町越ケ迫6146", "url": "https://h.park-miyazaki.jp/", "key": "40cf21ab", "aka": "平和の塔 はにわ園"},
+{"cat": "テーマパーク・遊園地", "name": "函館公園 こどものくに", "addr": "北海道函館市青柳町17-4", "url": "https://www.visit-hokkaido.jp/spot/detail_12220.html", "key": "1a97fa75", "aka": "観覧車 日本最古"}
 ]

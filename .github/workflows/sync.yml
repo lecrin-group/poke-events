@@ -7,7 +7,7 @@ on:
   push:
     # 毎日のタスクが deltas/ に差分を置いたら、すぐ取り込む
     branches: [main]
-    paths: ["deltas/**", "tools/flea.py", "tools/pref_events.py", "tools/business_events.py", "tools/official_spots.py", "tools/famous_spots.json", "tools/aliases.json", "tools/build_search.py"]
+    paths: ["deltas/**", "tools/flea.py", "tools/pref_events.py", "tools/business_events.py", "tools/business_hand.json", "tools/official_spots.py", "tools/famous_spots.json", "tools/aliases.json", "tools/build_search.py"]
 permissions:
   contents: write
 jobs:
@@ -30,8 +30,11 @@ jobs:
         run: python3 tools/official_spots.py
       - name: スポットの全国検索の索引（spots/search.json）を作り直す
         run: python3 tools/build_search.py
+      - name: どこまで調べたかの表（COVERAGE.md）を作り直す
+        run: python3 tools/coverage.py
+        continue-on-error: true
       - run: |
           git config user.name "poke-events-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add events.json business.json spots tools/official_spots.json tools/official_geocache.json tools/pref_events_cache.json
+          git add events.json business.json COVERAGE.md spots tools/official_spots.json tools/official_geocache.json tools/pref_events_cache.json
           git diff --cached --quiet || (git commit -m "daily sync $(date -u +%F)" && (git push || (git pull --rebase && git push)))

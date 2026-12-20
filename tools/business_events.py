@@ -203,6 +203,7 @@ def main():
         except Exception as ex:
             print(fn.__name__, "：取れなかった（前回のまま）", repr(ex)); got = mine
         print(fn.__name__, len(got)); out += got
+    out += json.load(open(os.path.join(ROOT, "tools", "business_hand.json"), encoding="utf-8"))    # 掲載依頼など、手で足したもの（終わったら自動で消える）
     seen, res = set(), []
     for e in sorted(out, key=lambda e: (e["start"], e["id"])):
         k = (re.sub(r"\W", "", e["title"]).lower(), e["start"])
