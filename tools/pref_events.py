@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 # pref_events.py — 1都3県以外の各県の「公式観光サイト」のイベント一覧から、イベントを自動で取り込む
 # （2026-12-20 ナギサ「福井も三重も0件。東京以外全然入ってない。関東以外を一気に増やして」）
 # sync.yml が flea.py のあとに毎日動かして、events.json に直接入れる（AI・トークン不要）
@@ -74,6 +75,38 @@ SITES = {
  "09b": ("日光旅ナビ（日光市観光協会）", ["https://www.nikko-kankou.org/public/event", "https://www.nikko-kankou.org/public/event?page={n}"], r"nikko-kankou\.org/event/\d+$", 6),
  "10": ("心にググっと観光ぐんま（群馬県公式観光サイト）", ["https://gunma-kanko.jp/events", "https://gunma-kanko.jp/events?page={n}"], r"gunma-kanko\.jp/events/\d+$", 6),
  "10a": ("前橋まるごとガイド（前橋観光コンベンション協会）", ["https://www.maebashi-cvb.com/event"], r"maebashi-cvb\.com/event/\d+$", 1),
+ # 2026-12-20 イベントが少ない県（ナギサ「その順で進めて」）。県公式に加えて、市や地域の観光協会
+ "11": ("ちょこたび埼玉（埼玉県公式観光サイト）", ["https://chocotabi-saitama.jp/event/", "https://chocotabi-saitama.jp/event/page/{n}/"], r"chocotabi-saitama\.jp/event/\d+/$", 10),
+ "11a": ("小江戸川越ウェブ（小江戸川越観光協会）", ["https://koedo.or.jp/event/"], r"koedo\.or\.jp/event/(?!page/|feed)[^/?]+/$", 1),
+ "12": ("まるごとe! ちば（千葉県公式観光サイト）", ["https://maruchiba.jp/event/", "auto"], r"/event" + LSC, 14),
+ "12a": ("銚子市観光協会", ["https://www.choshikanko.com/event/"], r"choshikanko\.com/event/\d+/$", 1),
+ "34a": ("おのなび（尾道観光協会）", ["https://www.ononavi.jp/sightseeing/calendar/", "https://www.ononavi.jp/sightseeing/calendar/index.html?ym={Y}{MM}", "https://www.ononavi.jp/sightseeing/calendar/index2.html?ym={Y}{MM}"], r"ononavi\.jp/sightseeing/calendar/detail\.html\?detail_id=\d+", 1),
+ "34b": ("みよし観光まちづくり機構（三次市）", ["https://www.miyoshi-dmo.jp/event", "https://www.miyoshi-dmo.jp/event/page/{n}/"], r"miyoshi-dmo\.jp/event/(?!page/|feed)[^/?]+/$", 4),
+ "31b": ("とっとり市観光コンベンション協会", ["https://www.torican.jp/festival/index.html", "auto"], r"torican\.jp/festival" + LSC, 6),
+ "03b": ("遠野時間（遠野市観光協会）", ["https://tonojikan.jp/event/"], r"tonojikan\.jp/event/(?!page/|feed)[^/?]+/$", 1),
+ "03c": ("きたかみ観光コンベンション協会", ["https://kitakami-kanko.jp/event/"], r"kitakami-kanko\.jp/event/(?!page/|feed)[^/?]+/$", 1),
+ "03d": ("宮古観光文化交流協会", ["https://kankou385.jp/news/category/news/", "https://kankou385.jp/news/category/news/page/{n}/"], r"kankou385\.jp/news/20\d\d/\d+/\d+/\d+/$", 3),
+ "05b": ("田沢湖・角館観光協会", ["https://tazawako-kakunodate.com/events/"], r"tazawako-kakunodate\.com/events/\d+/$", 1),
+ "19c": ("ほくとナビ（北杜市観光協会）", ["https://www.hokuto-kanko.jp/event/", "https://www.hokuto-kanko.jp/event/page/{n}/"], r"hokuto-kanko\.jp/event/event-\d+/$", 4),
+ "19d": ("山中湖観光協会", ["https://lake-yamanakako.com/event"], r"lake-yamanakako\.com/event/\d+$", 1),
+ "19e": ("笛吹市観光物産連盟", ["https://www.fuefuki-kanko.jp/event/"], r"fuefuki-kanko\.jp/event/\d+/$", 1),
+ "32d": ("おおだ観光ナビ（大田市観光協会）", ["https://www.ginzan-wm.jp/events_ooda/"], r"ginzan-wm\.jp/events_post/[^/?]+/$", 1),
+ "37a": ("丸亀市観光協会", ["https://www.love-marugame.jp/event"], r"love-marugame\.jp/event/\d+$", 1),
+ "39a": ("四万十市観光協会", ["https://www.shimanto-kankou.com/news/latest-event/", "https://www.shimanto-kankou.com/news/latest-event/page/{n}"], r"shimanto-kankou\.com/news/[^/?]+\.html$", 3),
+ "43a": ("熊本市観光ガイド", ["https://kumamoto-guide.jp/events/"], r"kumamoto-guide\.jp/events/detail/\d+$", 1),
+ "43b": ("阿蘇市観光協会", ["https://www.asocity-kanko.jp/category/event/"], r"asocity-kanko\.jp/20\d\d/\d+/\d+/\d+/$", 1),
+ "43c": ("天草宝島観光協会", ["https://www.t-island.jp/event", "https://www.t-island.jp/event?y={Y}&m={M}"], r"t-island\.jp/event/\d+$", 1),
+ "44a": ("別府たび（別府市観光協会）", ["https://beppu-tourism.com/event", "https://beppu-tourism.com/event/?ym={Y}{MM}"], r"beppu-tourism\.com/event/\d+/$", 1),
+ "44b": ("大分市観光協会", ["https://www.oishiimati-oita.jp/event"], r"oishiimati-oita\.jp/event/\d+$", 1),
+ "44c": ("おいでひた（日田市観光協会）", ["https://oidehita.com/archives/category/events"], r"oidehita\.com/archives/\d+$", 1),
+ "34c": ("くれトリップ（呉観光協会）", ["https://kure-trip.jp/events"], r"kure-trip\.jp/events/\d+$", 1),
+ "34d": ("庄原観光ナビ（庄原観光推進機構）", ["https://www.shobara-info.com/event/133", "https://www.shobara-info.com/"], r"shobara-info\.com/event/\d+$", 2),
+ "34e": ("竹原市観光協会", ["https://www.takeharakankou.jp/event/", "https://www.takeharakankou.jp/event/page/{n}/"], r"takeharakankou\.jp/event/\d+/$", 4),
+ "05c": ("由利本荘市観光協会", ["https://yurihonjo-kanko.jp/event/"], r"yurihonjo-kanko\.jp/event/(?!page/|feed)[^/?]+/$", 1),
+ "32e": ("津和野町観光協会", ["https://tsuwano-kanko.net/", "https://tsuwano-kanko.net/category/%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88/"], r"tsuwano-kanko\.net/xo_event/[^/?]+/$", 2),
+ "32f": ("島根県芸術文化センター グラントワ", ["https://www.grandtoit.jp/theater/events/", "https://www.grandtoit.jp/muthea/events/"], r"grandtoit\.jp/(?:theater|muthea)/event/[^/?]+/$", 2),
+ "19f": ("都留市観光協会", ["https://tsurukankou.jp/info/", "https://tsurukankou.jp/info/page/{n}/"], r"tsurukankou\.jp/news/\d+/$", 2),
+ "03f": ("さんりく旅しるべ（三陸ＤＭＯセンター）", ["https://sanriku-travel.jp/know/event_info", "https://sanriku-travel.jp/know/event_info?p_year={Y}&p_month={MM}"], r"sanriku-travel\.jp/archive/p\d+$", 1),
  "31a": ("とっとり旅（鳥取県観光連盟）", ["https://www.tottori-guide.jp/"], r"tottori-guide\.jp/\d+/\d+\.html$", 1),
  "32a": ("出雲観光ガイド（出雲観光協会）", ["https://izumo-kankou.gr.jp/event"], r"izumo-kankou\.gr\.jp/(?:event/)?\d+$", 1),
  "28": ("兵庫県公式観光サイト 兵庫観光ナビ", ["https://www.hyogo-tourism.jp/event/", "auto"], r"/event" + LSC, 14),
@@ -98,7 +131,9 @@ SITES = {
 
 # 市の観光協会など、その市町村の中のイベントだけを載せているサイト
 HOME = {"09a": "宇都宮市", "09b": "日光市", "10a": "前橋市", "03a": "花巻市", "05a": "秋田市", "07a": "会津若松市", "07b": "福島市", "07c": "いわき市", "19a": "甲府市", "19b": "富士吉田市", "20a": "松本市", "20b": "長野市", "20c": "上田市",
-        "22b": "沼津市", "22c": "熱海市", "22d": "伊東市", "26": "京都市", "29a": "奈良市", "32a": "出雲市", "32b": "益田市", "32c": "安来市"}
+        "22b": "沼津市", "22c": "熱海市", "22d": "伊東市", "26": "京都市", "29a": "奈良市", "32a": "出雲市", "32b": "益田市", "32c": "安来市",
+        "11a": "川越市", "12a": "銚子市", "34a": "尾道市", "34b": "三次市", "34c": "呉市", "34d": "庄原市", "34e": "竹原市", "05c": "由利本荘市", "32e": "津和野町", "32f": "益田市", "19f": "都留市", "31b": "鳥取市", "03b": "遠野市", "03c": "北上市", "03d": "宮古市", "05b": "仙北市",
+        "19c": "北杜市", "19d": "山中湖村", "19e": "笛吹市", "32d": "大田市", "37a": "丸亀市", "39a": "四万十市", "43a": "熊本市", "43b": "阿蘇市", "43c": "天草市", "44a": "別府市", "44b": "大分市", "44c": "日田市"}
 
 def get(url, t=40):
     last = None
@@ -193,11 +228,13 @@ def dates(s, hint=None):
     return out
 
 # ---------- 詳細ページ ----------
-K_DATE = r"^(開催期間|開催日時|開催日程|開催日|実施期間|期間|日程|日時|会期|イベント期間|イベント開催日|開催時期|営業時間/期間)"
+K_DATE = r"^(開催期間|日付$|開催日時|開催日程|開催日|実施期間|期間|日程|日時|会期|イベント期間|イベント開催日|開催時期|営業時間/期間)"
 K_VENUE = r"^(開催場所|会場名|会場|場所|開催地|実施場所|施設名)"
 K_ADDR = r"^(住所|所在地|開催地住所|開催地|会場住所)"
 K_URL = r"(公式|ウェブサイト|web|ホームページ|^hp$|関連リンク|関連サイト|関連url|^url|リンク|サイト)"
-NO = re.compile(r"中止|延期|キャンペーン|クーポン|宿泊支援|補助|助成|割引|募集|通信販売|オンラインショップ|ふるさと納税|抽選販売|求人|休館|ビュッフェ|バイキング|ブッフェ|アフタヌーンティー|プラン(?!ト|ク)|日帰り.*昼食|コース料理|カニコース|イベントのご案内|イベント情報|イベントカレンダー|大売り?出し|福袋|スタンプラリー参加店|営業時間|年末年始の|開催決定|参加者|出店者|アンケート|特典|リニューアルオープン|ニューオープン|フォトコン|投稿|コンテスト.*(?:はじまり|始まり|作品)|シンポジウム|検定|卸売市場|即売会|実証運行|レンタル|終了しました|終了致|終了いたし|休業|お知らせ|開催終了|受付終了|プレミアム付|電子商品券|セミナー|説明会|相談会|講習会|入札")
+NO = re.compile(r"中止|延期|キャンペーン|クーポン|宿泊支援|補助|助成|割引|募集|通信販売|オンラインショップ|ふるさと納税|抽選販売|求人|休館|ビュッフェ|バイキング|ブッフェ|アフタヌーンティー|プラン(?!ト|ク)|日帰り.*昼食|コース料理|カニコース|イベントのご案内|イベント情報|イベントカレンダー|大売り?出し"
+                r"|福袋|スタンプラリー参加店|営業時間|年末年始の|開催決定|参加者|出店者|アンケート|特典|リニューアルオープン|ニューオープン|フォトコン|投稿|コンテスト.*(?:はじまり|始まり|作品)|シンポジウム|検定|卸売市場|即売会|実証運行|二十歳の集い|出初式|活動報告|経済講演会|いつでもどこでも|余芸大会|\d+月の(?:おすすめ)?イベント|月に1度のイベント|解体|バス無料|こす割|防災体験|お城EXPO"
+                r"|スマホ教室|婚活|避難訓練|レンタル|終了しました|終了致|終了いたし|休業|お知らせ|開催終了|受付終了|プレミアム付|電子商品券|セミナー|説明会|相談会|講習会|入札")
 
 def pairs(h):
     b = re.sub(r"(?s)<(script|style|svg|noscript|nav)\b.*?</\1>|<!--.*?-->", " ", h)
@@ -263,8 +300,11 @@ def detail(url):
     ds = pick(K_DATE)
     if not re.search(r"\d\s*[月/.]\s*\d", nf(ds)):      # 表になっていないページは、文の中の「開催日：…」から
         t = text(b)
-        m = re.search(r"(?:開催期間|開催日時|開催日程|開催日|会期|期間|日時|日程)】?\s*[:：¶]*\s*(?=(?:令和|20\d\d|２０))(.{5,160})", t)
+        m = re.search(r"(?:開催期間|開催日時|開催日程|開催日|会期|期間|日\s*時|日程)】?\s*[:：¶]*\s*(?=(?:令和|20\d\d|２０))(.{5,160})", t)
         ds = m.group(1) if m else ds
+    if not ds:                                           # 阿蘇など：名前の中に「（2026年12月1日〜2027年3月31日）」
+        m = re.search(r"20\d\d年\s*\d+月\s*\d+日.*", nf(html.unescape(title)))
+        ds = m.group(0)[:60] if m else ds
     m = re.search(r"[’'‘](\d\d)\.(\d.*)$", nf(html.unescape(title)).split("|")[0])
     if not ds and m:                                     # 宮城：名前のうしろに「'26.12.1(火)~'27.1.15(金)」
         ds = "20" + m.group(1) + "." + re.sub(r"[’'‘](?=\d\d\.)", "20", m.group(2))
@@ -309,6 +349,11 @@ def tidy(t, site):
     t = re.sub(r"【(?:公式|終了|開催中|イベント|\d{4}年?|[^】]{1,8}[市町村])】", "", t)
     t = re.sub(r"\s*['’‘′`]\s*\d\d\.\d{1,2}\.\d{1,2}.*$", "", t)      # 宮城：名前のうしろの日付
     t = re.sub(r"^【(?:\d{1,2}/\d{1,2}[^】]*|初詣|公式[^】]*)】|【(?:20\d\d年|\d{1,2}月\d{1,2}日)[^】]*】$|\|[^|]{2,14}【20\d\d年[^】]*】$", "", t)
+    t = re.sub(r"\s*-\s*島根県芸術文化センター.*$|:\s*(?=$)", "", t)
+    if "ちば" in site:                                   # 千葉：「名前/会場」
+        t = re.sub(r"\s*/\s*[^/]+$", "", t)
+    t = re.sub(r"\s*\|\s*(?:遠野時間|おしらせ).*$|\s*\(20\d\d年\s*\d+月[^)]*\)$|^\[?【\d+月(?:\d+日)?(?:開催)?】\]?", "", t)
+    t = re.sub(r"(?:の開催について|が開催されます[!！]*|を実施(?:中[!！]*|します[!！]*)|を開催(?:します)?[!！]*|\s*開催[!！]+)$", "", t)
     t = re.sub(r"\s+", " ", t).strip(" 　|｜-")
     return t[:80]
 
@@ -316,7 +361,7 @@ def cat(title, venue):
     s = title + " " + venue
     if re.search(r"マラソン|駅伝|サッカー|野球|バスケ|バレーボール|ラグビー|競輪|競馬|トライアスロン|ウォーク大会|ウルトラ|ラン大会|選手権|スキー大会|カップ\b|トレイルラン|サイクリング|ロードレース|競走|\bRUN\b|ラン&|春季キャンプ|オープンゴルフ|ゴルフ|テニス|駆け足|元旦走|走ろう", title):
         return "スポーツ"
-    if re.search(r"コンサート|(?<!ド)ライブ(?!ラリ|コマース)|LIVE|リサイタル|公演|音楽会|演奏会|オーケストラ|交響楽団|ミュージカル|歌舞伎|落語|寄席|ツアー2|TOUR|ジャズ|第九|オペラ|バレエ", title, re.I):
+    if re.search(r"コンサート|(?<!ド)ライブ(?!ラリ|コマース)|LIVE|リサイタル|公演|音楽会|演奏会|オーケストラ|交響楽団|ミュージカル|歌舞伎|落語|寄席|ツアー2|(?<!GUIDED )TOUR(?!S)|ジャズ|第九|オペラ|バレエ", title, re.I):
         return "ライブ"
     if re.search(r"展$|展[「『\s(〜~\-]|展覧会|企画展|特別展|作品展|美術展|写真展|原画展|展示|巡回展|ミュージアム|コレクション展", title) or (re.search(r"美術館|博物館|資料館|記念館|文学館|ギャラリー|科学館", venue) and not re.search(r"祭|まつり|イルミ|ワークショップ|マルシェ", title)):
         return "展示会"
@@ -468,6 +513,9 @@ def site(code, cache):
             st["long"] += 1; continue
         venue = re.split(r"\s¶\s|※|〒|住所\s*:", nf(d["venue"]))[0].strip()
         venue = re.sub(r"^名称\s+|^未定.*|^各会場.*|^(?:%s).*[:：]\s*(?=未定)" % "会場", "", venue)
+        venue = re.sub(r"^定員.*|^集合.*|^【主催】.*|\s*グーグルマ.*$", "", venue)
+        if code == "32f" and not venue.startswith("島根県"):
+            venue = "グラントワ " + venue
         venue = re.sub(r"^(?:会場|場所|開催場所)\s*[:：]?\s*", "", venue)[:60]
         area = city(code[:2], d["addr"], d["venue"], d["area"], title, d["title"]) or HOME.get(code) or by_venue(code[:2], venue)
         num = re.findall(r"[0-9a-z]+", urllib.parse.urlparse(u).path + "?" + urllib.parse.urlparse(u).query)
