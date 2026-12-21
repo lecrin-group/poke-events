@@ -19,6 +19,12 @@ def same(o, s):
         return d < 500
     return d < 60 and o["cat"] == s["cat"]
 
+try:
+    _sd = json.load(open(os.path.join(HERE, "spot_drop.json"), encoding="utf-8"))
+except Exception:
+    _sd = {}
+DROP, NOURL = _sd.get("drop") or {}, _sd.get("nourl") or {}
+
 def main():
     ip = os.path.join(ROOT, "spots", "index.json"); idx = json.load(open(ip, encoding="utf-8"))
     G = {c: g for g, cs in idx["groups"].items() for c in cs}
@@ -27,7 +33,10 @@ def main():
         by.setdefault(r["pref"], []).append(r)
     for pref, rows in sorted(by.items()):
         p = os.path.join(ROOT, "spots", pref + ".json"); d = json.load(open(p, encoding="utf-8"))
-        lst = [s for s in d["spots"] if not s["id"].startswith("pk-")]
+        lst = [s for s in d["spots"] if not s["id"].startswith("pk-") and (s["pref"] + "|" + s["name"]) not in DROP]   # DROP＝tools/spot_drop.json（公式の店も県のサイトの所も、ここで外す）
+        for s in lst:
+            if s.get("url") and s["id"] in NOURL:
+                s.pop("url")
         areas, grid = sorted({s["area"] for s in lst if s.get("area")}, key=len, reverse=True), {}
         put = lambda s: grid.setdefault((int(s["lat"] * 50), int(s["lon"] * 50)), []).append(s)
         near = lambda r: [s for i in (-1, 0, 1) for j in (-1, 0, 1) for s in grid.get((int(r["lat"] * 50) + i, int(r["lon"] * 50) + j), [])]
@@ -35,10 +44,12 @@ def main():
             put(s)
         add = link = 0
         for r in rows:
+            if (pref + "|" + r["name"]) in DROP:
+                continue
             cand = near(r)
             hit = next((s for s in cand if same(r, s)), None)
             if hit:
-                if not hit.get("url"):
+                if not hit.get("url") and hit["id"] not in NOURL:
                     hit["url"] = r["url"]; link += 1
                 continue
             if not cand:   # まわりに何も無い＝位置がおかしいかもしれない（県の外など）

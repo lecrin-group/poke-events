@@ -302,7 +302,7 @@ K_ADDR = r"^(住所|所在地|開催地住所|開催地|会場住所)"
 K_URL = r"(公式|ウェブサイト|web|ホームページ|^hp$|関連リンク|関連サイト|関連url|^url|リンク|サイト)"
 NO = re.compile(r"中止|延期|キャンペーン|クーポン|宿泊支援|補助|助成|割引|募集|通信販売|オンラインショップ|ふるさと納税|抽選販売|求人|休館|ビュッフェ|バイキング|ブッフェ|アフタヌーンティー|プラン(?!ト|ク)|日帰り.*昼食|コース料理|カニコース|イベントのご案内|イベント情報|イベントカレンダー|大売り?出し"
                 r"|福袋|スタンプラリー参加店|営業時間|年末年始の|開催決定|参加者|出店者|アンケート|特典|リニューアルオープン|ニューオープン|フォトコン|投稿|コンテスト.*(?:はじまり|始まり|作品)|シンポジウム|検定|卸売市場|即売会|実証運行|二十歳の集い|出初式|活動報告|経済講演会|いつでもどこでも|余芸大会|\d+月の(?:おすすめ)?イベント|月に1度のイベント|解体|バス無料|こす割|防災体験|お城EXPO"
-                r"|スマホ教室|婚活|避難訓練|レンタル|終了しました|終了致|終了いたし|休業|お知らせ|開催終了|受付終了|プレミアム付|電子商品券|セミナー|説明会|相談会|講習会|入札")
+                r"|スマホ教室|婚活|避難訓練|レンタル|おせち|限定メニュー|特別メニュー|クリスマスメニュー|ランチコース|コースランチ|クリスマスケーキ|の販売について|宿泊者限定|店頭販売|優先乗車券|年賀状.*発売|終了しました|終了致|終了いたし|休業|お知らせ|開催終了|受付終了|プレミアム付|電子商品券|セミナー|説明会|相談会|講習会|入札")
 
 def pairs(h):
     b = re.sub(r"(?s)<(script|style|svg|noscript|nav)\b.*?</\1>|<!--.*?-->", " ", h)
@@ -656,6 +656,11 @@ def main():
     json.dump(dict(sorted(cache.items())), open(CACHE, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
     if os.environ.get("DRY"):
         json.dump(events, open("/tmp/pref_dry.json", "w"), ensure_ascii=False); return
+    try:   # 手で外すと決めたイベント（リンク切れ・イベントでないもの。tools/event_drop.json）。毎日の差分で戻ってきても外す
+        drop = json.load(open(os.path.join(ROOT, "tools", "event_drop.json"), encoding="utf-8"))["drop"]
+        events = [e for e in events if e["id"] not in drop]
+    except Exception as ex:
+        print("event_drop.json が読めない:", ex)
     events.sort(key=lambda e: (e["start"], e["id"]))
     with open(EVENTS, "w", encoding="utf-8") as f:   # sync.py と同じ書き方
         json.dump({"schema": 1, "updated": cur.get("updated", ""), "events": events}, f, ensure_ascii=False, indent=1)

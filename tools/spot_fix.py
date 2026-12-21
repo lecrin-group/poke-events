@@ -61,7 +61,27 @@ def small_worship(s):
         return False
     return (_links.get(s.get("wd", "")) or 0) < 3
 
+# 2026-12-22 ナギサ「リンク切れ・閉店・ただの料理屋をどんどん削って」：外すスポットとリンクだけ外すスポットは tools/spot_drop.json
+# drop＝「県|名前」→ わけ（閉店・ドメインが消えた・料理屋など）。nourl＝id → 名前とわけ（場所はあるがリンクが切れている公園・神社など。リンクだけ外す）
+_sd = None
+
+def spot_drop():
+    global _sd
+    if _sd is None:
+        import json, os
+        try:
+            _sd = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "spot_drop.json"), encoding="utf-8"))
+        except Exception:
+            _sd = {}
+    return _sd
+
 def fix(s):
+    sd = spot_drop()
+    k0 = s["pref"] + "|" + s["name"]
+    if k0 in (sd.get("drop") or {}):
+        return None
+    if s["id"] in (sd.get("nourl") or {}) and s.get("url"):
+        s.pop("url")
     if small_worship(s):
         s["also"] = sorted(set(s.get("also") or []) - {SMALL_WORSHIP}) or None
         if s["also"] is None:
