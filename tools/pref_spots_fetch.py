@@ -16,8 +16,13 @@ S = {"11": (lambda n: "https://chocotabi-saitama.jp/spot/" + (f"page/{n}/" if n 
      # 2026-12-21 つぎに少ない県（熊本・宮崎・三重）。茨城は 403、広島は一覧が見つからず未
      "43": (lambda n: f"https://kumamoto.guide/spots?page={n}", r"/spots/detail/(\d+)", "https://kumamoto.guide/spots/detail/%s"),
      "45": (lambda n: f"https://www.kanko-miyazaki.jp/spot?st=acs&vw=tile&page={n}", r"kanko-miyazaki\.jp/spot/(\d+)", "https://www.kanko-miyazaki.jp/spot/%s"),
-     "24": (lambda n: f"https://www.kankomie.or.jp/spot/index?page={n}", r'href="/spot/(\d+)"', "https://www.kankomie.or.jp/spot/%s")}
-PN = {"11": "埼玉県", "12": "千葉県", "14": "神奈川県", "23": "愛知県", "40": "福岡県", "43": "熊本県", "45": "宮崎県", "24": "三重県"}
+     "24": (lambda n: f"https://www.kankomie.or.jp/spot/index?page={n}", r'href="/spot/(\d+)"', "https://www.kankomie.or.jp/spot/%s"),
+     # 2026-12-21 ナギサ「常設なら埼玉・茨城・千葉・広島…次はここお願い」。茨城は入口は断られるが spot.php は読める。広島は一覧ページが無く、サイトの地図（sitemap.xml）から
+     "08": (lambda n: f"https://www.ibarakiguide.jp/spot.php?page={n}", r"spot\.php\?mode=detail&(?:amp;)?code=(\d+)", "https://www.ibarakiguide.jp/spot.php?mode=detail&code=%s"),
+     # 市の観光サイト（キーは県コード＋1文字）。秩父観光協会は1ページに何か所もまとめて載る作りで読めず外した
+     "11s": (lambda n: f"https://visitsaitamacity.jp/spots?page={n}", r'href="/spots/(\d+)"', "https://visitsaitamacity.jp/spots/%s"),
+     "34": (lambda n: "https://dive-hiroshima.com/sitemap.xml" if n == 1 else "https://dive-hiroshima.com/sitemap.xml?n=%d" % n, r"dive-hiroshima\.com/explore/(\d+)/", "https://dive-hiroshima.com/explore/%s/")}
+PN = {"11": "埼玉県", "12": "千葉県", "14": "神奈川県", "23": "愛知県", "40": "福岡県", "43": "熊本県", "45": "宮崎県", "24": "三重県", "08": "茨城県", "34": "広島県"}
 
 def fetch(k):
     lst, rx, det = S[k]; ids, seen, n, miss = [], set(), 1, 0
@@ -48,7 +53,7 @@ def parse(k, i, h):
     if not re.search("<title>.*?</title>", h, re.S):
         return None, "題名なし"
     t = c.TX(h)
-    n = re.split(r" ?[|｜] ?", c.N(re.search("<title>(.*?)</title>", h, re.S).group(1)))[0]
+    n = re.split(r" ?[|｜] ?| [–—] ", c.N(re.search("<title>(.*?)</title>", h, re.S).group(1)))[0]     # 「秩父神社 – 秩父観光協会」
     n = re.sub(r"^【[^】]*】|【[^】]*】$|<[^>]*>$|〔[^〕]*〕$", "", n).strip() or n
     cat = ""
     if k == "11":
@@ -65,16 +70,16 @@ def parse(k, i, h):
     if not g:
         return None, "入れない"
     m = re.search(r'(?:q=|destination=|latitude": ?)(3[0-9]\.\d{3,}),(?:"longitude": ?)?\s*(1[234]\d\.\d{3,})', h)
-    a = ad.group(1); a = a if a.startswith(PN[k]) else PN[k] + a
+    a = ad.group(1); a = a if a.startswith(PN[k[:2]]) else PN[k[:2]] + a
     if m:
         la, lo = float(m.group(1)), float(m.group(2))
     else:
         import official_spots
         q = official_spots.geocode(a)
-        if not q or not q["title"].startswith(PN[k]) or q["title"] == PN[k]:
+        if not q or not q["title"].startswith(PN[k[:2]]) or q["title"] == PN[k[:2]]:
             return None, "位置なし"
         la, lo = q["lat"], q["lon"]
-    return dict(pref=k, name=n, cat=g, addr=a, lat=round(la, 5), lon=round(lo, 5), url=S[k][2] % i), "ok"
+    return dict(pref=k[:2], name=n, cat=g, addr=a, lat=round(la, 5), lon=round(lo, 5), url=S[k][2] % i), "ok"
 
 def main():
     ks = sys.argv[1:] or list(S)
