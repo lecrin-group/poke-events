@@ -12,8 +12,12 @@ S = {"11": (lambda n: "https://chocotabi-saitama.jp/spot/" + (f"page/{n}/" if n 
      "40": (lambda n: f"https://www.crossroadfukuoka.jp/spot?st=acs&vw=tile&page={n}", r"crossroadfukuoka\.jp/spot/(\d+)", "https://www.crossroadfukuoka.jp/spot/%s"),
      "12": (lambda n: f"https://maruchiba.jp/spot/index_{n}_2____0__.html", r'"(?:/spot/)?detail_(\d+)\.html', "https://maruchiba.jp/spot/detail_%s.html"),
      "14": (lambda n: f"https://www.kanagawa-kankou.or.jp/spot?page={n}", r'href="/spot/(\d+)"', "https://www.kanagawa-kankou.or.jp/spot/%s"),
-     "23": (lambda n: f"https://aichinow.pref.aichi.jp/spots?page={n}", r"/spots/detail/(\d+)/", "https://aichinow.pref.aichi.jp/spots/detail/%s/")}
-PN = {"11": "埼玉県", "12": "千葉県", "14": "神奈川県", "23": "愛知県", "40": "福岡県"}
+     "23": (lambda n: f"https://aichinow.pref.aichi.jp/spots?page={n}", r"/spots/detail/(\d+)/", "https://aichinow.pref.aichi.jp/spots/detail/%s/"),
+     # 2026-12-21 つぎに少ない県（熊本・宮崎・三重）。茨城は 403、広島は一覧が見つからず未
+     "43": (lambda n: f"https://kumamoto.guide/spots?page={n}", r"/spots/detail/(\d+)", "https://kumamoto.guide/spots/detail/%s"),
+     "45": (lambda n: f"https://www.kanko-miyazaki.jp/spot?st=acs&vw=tile&page={n}", r"kanko-miyazaki\.jp/spot/(\d+)", "https://www.kanko-miyazaki.jp/spot/%s"),
+     "24": (lambda n: f"https://www.kankomie.or.jp/spot/index?page={n}", r'href="/spot/(\d+)"', "https://www.kankomie.or.jp/spot/%s")}
+PN = {"11": "埼玉県", "12": "千葉県", "14": "神奈川県", "23": "愛知県", "40": "福岡県", "43": "熊本県", "45": "宮崎県", "24": "三重県"}
 
 def fetch(k):
     lst, rx, det = S[k]; ids, seen, n, miss = [], set(), 1, 0
@@ -52,7 +56,7 @@ def parse(k, i, h):
         cat = " ".join(re.findall("飲食店|物産品・直売所|お酒|美術館・博物館|日帰り入浴|レジャー施設|見学・体験施設|お菓子・スイーツ|お寺・神社|景観|宿泊施設|公園|歴史|自然|温泉", m.group(1)[-60:])) if m else ""
     if k == "14":
         cat = " ".join(re.findall(r'<span class="category">(#[^<]+)</span>', h))
-    if k == "40":
+    if k in ("40", "45"):
         cat = " ".join(c.TX(x) for x in re.findall(r"spot\?rtc[^>]*>(.*?)</a>", h[h.find("o-detail-contents__tag-box"):][:2500], re.S))
     ad = re.search(r"(?:住所|所在地) 〒?\s*(?:\d{3}-?\d{4})?\s*(\S+(?: ?[\d-]+)?)", t)
     if not ad:

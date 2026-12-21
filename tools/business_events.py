@@ -3,7 +3,7 @@
 # 2026-12-21 ナギサ「よし、ビジネス系も入れよう、イベントとして」。遊びの events.json とは混ぜない（サイトでも入口を分ける）
 # 取り先は主催者・会場の公式の一覧だけ（まとめサイトは使わない）。robots.txt で断っている所は読まない。申し込みが終わったもの・海外だけの会場は入れない
 #   cci 各地の商工会議所（下の CCI の表。同じ形の一覧を1つの読み方で読む。2026-12-21 ナギサ「ビジネスのイベントも」）
-#   jetro ジェトロ / hub 東京都 Startup Hub Tokyo / bigsight 東京ビッグサイト（入場区分が商談） / makuhari 幕張メッセ（対象がビジネス） / osakacci 大阪商工会議所 / sapporocci 札幌商工会議所
+#   jnet21 中小機構 J-Net21 のセミナー告知の新着 RSS（全国。前回分に足していく） / hub 東京都 Startup Hub Tokyo / bigsight 東京ビッグサイト（入場区分が商談） / makuhari 幕張メッセ（対象がビジネス） / osakacci 大阪商工会議所 / sapporocci 札幌商工会議所
 # 取れなかった取り先は、前回の分（まだ終わっていないもの）をそのまま残す
 import collections, datetime, hashlib, html, json, os, re, time, unicodedata, urllib.error, urllib.parse, urllib.request, urllib.robotparser
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -287,10 +287,49 @@ def cci(city):
         print("  ", name, n)
     return out
 
+# 2026-12-21 ナギサ「全部お願い」（東京・名古屋・横浜など大都市の商工会議所が読めない分）：国の中小企業基盤整備機構 J-Net21 の
+# 「セミナー・イベント」の新着 RSS（https://j-net21.smrj.go.jp/snavi/event/event.xml）。全国の国・県・支援機関の告知が毎日入る
+# RSS は新しい十数件だけなので、前回までの分（終わっていないもの）に足していく。リンクは主催者の公式ページ（「詳細情報を見る」）
+def jnet21(city):
+    old = json.load(open(OUT, encoding="utf-8")).get("events", []) if os.path.exists(OUT) else []
+    out = [e for e in old if e["id"].startswith("bz-jnet21-")]
+    have = {e.get("_a") for e in out}
+    x = get("https://j-net21.smrj.go.jp/snavi/event/event.xml")
+    for it in re.findall(r"<item>(.*?)</item>", x, re.S):
+        link = re.search(r"<link>(.*?)</link>", it).group(1).strip(); a = link.rstrip("/").split("/")[-1]
+        if a in have:
+            continue
+        title = TX(re.search(r"<title>(.*?)</title>", it, re.S).group(1))
+        title = re.sub(r"^(?:【[^】]{1,12}】)?\s*(?:セミナー・イベント|イベント出展者募集)\s*[:：]\s*", "", title)
+        title = title.strip()
+        if title.startswith("「") and title.endswith("」"):
+            title = title[1:-1]
+        if title.count("」") > title.count("「") and title.endswith("」"):
+            title = title[:-1]
+        prefs = [l for l in re.findall(r"<rdf:label>(.*?)</rdf:label>", it) if l in PREFS]
+        h = get(link)
+        per = re.search(r"開催期間</dt>.*?<p[^>]*>(.*?)</p>", h, re.S)
+        s, e = dates(TX(per.group(1))) if per else ("", "")
+        off = re.search(r"詳細情報を見る</span></h3>.*?<a href=\"(https://[^\"]+)\"", h, re.S)
+        desc = TX(re.search(r"<description>(.*?)</description>", it, re.S).group(1).replace("<![CDATA[", "").replace("]]>", ""))
+        ven = re.search(r"会場\s*[:：]\s*([^\s　]+)", desc)
+        if not s or NOTBIZ.search(title):
+            continue
+        v = ven.group(1) if ven else ""
+        pc, ar = place(v, city) if v else ("", "")
+        if len(prefs) == 1 and not pc:      # 会場の場所が分かればそちら（鳥取県の募集でも会場が東京ビッグサイトなら東京）
+            pc = f"{PREFS.index(prefs[0]) + 1:02d}"
+        e2 = ev("jnet21", title, s, e or s, off.group(1) if off else link, "J-Net21（中小機構）", pref=pc or "00", area=ar,
+                venue=v, online=bool(re.search(r"オンライン|Zoom|ウェビナー|Webセミナー|ライブ配信", desc + title, re.I)))
+        e2["_a"] = a; out.append(e2)
+    return out
+
+NOTBIZ = re.compile(r"募集を終了|中止|延期|公募|補助金|助成金|in\s*(?:ハノイ|ホーチミン|バンコク|上海|北京|台北|香港|シンガポール|ジャカルタ|マニラ|ソウル|ニューヨーク|ロンドン|パリ|ドバイ)")  # 海外の会場は入れない
+
 def main():
     old = json.load(open(OUT, encoding="utf-8")).get("events", []) if os.path.exists(OUT) else []
     city, out = cities(), []
-    for fn in (jetro, hub, bigsight, makuhari, osakacci, sapporocci, cci):
+    for fn in (jetro, hub, bigsight, makuhari, osakacci, sapporocci, cci, jnet21):
         mine = [e for e in old if e["id"].startswith(f"bz-{fn.__name__}-")]
         try:
             got = [e for e in fn(city) if e["start"] and e["end"] >= T and e["title"] and e["url"].startswith("https://")]
