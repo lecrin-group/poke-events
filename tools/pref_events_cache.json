@@ -14,6 +14,21 @@
 "area": ""
 }
 ],
+"http://inori.nara-kankou.or.jp/inori/hihou/shoryakuji/event/krgwq8cnu6/": [
+"2026-12-21",
+{
+"title": "冬至祭・秘仏特別公開｜正暦寺｜奈良市｜奈良エリア｜秘宝・秘仏　特別開帳｜祈りの回廊 [奈良県　秘宝・秘仏特別開帳]",
+"date": "2026年12月22日 ¶ （9:00～16:00 受付～15:30）",
+"ld": [
+"",
+""
+],
+"venue": "正暦寺",
+"addr": "〒630-8413 奈良市菩提山町157",
+"link": "",
+"area": ""
+}
+],
 "https://aichinow.pref.aichi.jp/events/detail/1063/": [
 "2026-12-20",
 {
@@ -5806,6 +5821,21 @@
 "venue": "大館市立総合病院前交差点～秋田看護福祉大学前",
 "addr": "",
 "link": "https://www.city.odate.lg.jp/city/kankou/festibal/festa/winter/street",
+"area": ""
+}
+],
+"https://akita-fun.jp/events/1543": [
+"2026-12-21",
+{
+"title": "秋田県立美術館企画展「平野政吉コレクションの人物像」【秋田市】 | イベント | アキタファン",
+"date": "2026年12月5日(土) ～ 2027年1月17日(日) ¶ ※休館日 ¶ 12月9日(水)～10日(木)、12月31日(木)～2027年1月3日(日)",
+"ld": [
+"",
+""
+],
+"venue": "秋田県立美術館 ３階ギャラリー",
+"addr": "",
+"link": "",
 "area": ""
 }
 ],
@@ -12030,6 +12060,36 @@
 "area": ""
 }
 ],
+"https://chocotabi-saitama.jp/event/162250/": [
+"2026-12-21",
+{
+"title": "ファン・ゴッホ　ひまわりの情熱　ー 兄と僕と《ひまわり》の物語 ー | イベント一覧 | 【公式】埼玉観光情報 - ちょこたび埼玉",
+"date": "2026年12月19日(土)～2027年8月30日(月) ¶ 絵画への没入から、画家の物語への没入に進化する",
+"ld": [
+"",
+""
+],
+"venue": "角川武蔵野ミュージアム1階 グランドギャラリー",
+"addr": "",
+"link": "",
+"area": ""
+}
+],
+"https://chocotabi-saitama.jp/event/162410/": [
+"2026-12-21",
+{
+"title": "北本クリスマスナイトマルシェ | イベント一覧 | 【公式】埼玉観光情報 - ちょこたび埼玉",
+"date": "2026年12月24日(木)～25日(金) ¶ クリスマスの食卓を彩るキッチンカーが今年も市役所にやってきます！ 今年は2日間の開催で、出店内容は日毎に変わります。",
+"ld": [
+"",
+""
+],
+"venue": "北本市役所",
+"addr": "",
+"link": "",
+"area": ""
+}
+],
 "https://chocotabi-saitama.jp/event/5048/": [
 "2026-12-20",
 {
@@ -16364,6 +16424,21 @@
 "area": ""
 }
 ],
+"https://ja.kyoto.travel/event/single.php?event_id=16052": [
+"2026-12-21",
+{
+"title": " 『Kyoto Kitayama Christmas Park 2026』【Re.Nova北山】　ライトアップ｜【京都市公式】京都観光Navi",
+"date": "2026年12月11日（金）～12月25日（金）",
+"ld": [
+"",
+""
+],
+"venue": "Re.Nova北山（京都府京都市左京区下鴨半木町1番4）",
+"addr": "",
+"link": "",
+"area": ""
+}
+],
 "https://ja.kyoto.travel/event/single.php?event_id=16053": [
 "2026-12-20",
 {
@@ -16499,6 +16574,36 @@
 "area": ""
 }
 ],
+"https://ja.kyoto.travel/event/single.php?event_id=2338": [
+"2026-12-21",
+{
+"title": "終（しま）い天神【北野天満宮】",
+"date": "2026年12月25日(金)",
+"ld": [
+"2026-12-25",
+"2026-12-25"
+],
+"venue": "北野天満宮",
+"addr": "",
+"link": "",
+"area": ""
+}
+],
+"https://ja.kyoto.travel/event/single.php?event_id=3799": [
+"2026-12-21",
+{
+"title": "企画展「今年の漢字展」【漢字ミュージアム】",
+"date": "2026年10月20日（火）～2027年2月14日（日）",
+"ld": [
+"2026-10-20",
+"2027-02-14"
+],
+"venue": "漢字ミュージアム２階 企画展示室",
+"addr": "",
+"link": "https://www.kanjimuseum.kyoto/kikakutenji/detail/kotoshinokanji-ten-2026.html",
+"area": ""
+}
+],
 "https://ja.kyoto.travel/event/single.php?event_id=3801": [
 "2026-12-21",
 {
@@ -16524,6 +16629,21 @@
 "2026-12-20"
 ],
 "venue": "西本願寺",
+"addr": "",
+"link": "",
+"area": ""
+}
+],
+"https://ja.kyoto.travel/event/single.php?event_id=4123": [
+"2026-12-21",
+{
+"title": "空也踊躍念仏【六波羅蜜寺】",
+"date": "2026年12月13日(日)～31日(木)",
+"ld": [
+"2026-12-13",
+"2026-12-31"
+],
+"venue": "六波羅蜜寺",
 "addr": "",
 "link": "",
 "area": ""
@@ -16601,6 +16721,21 @@
 "venue": "南座",
 "addr": "",
 "link": "https://www.kabuki-bito.jp/theaters/kyoto/play/994",
+"area": ""
+}
+],
+"https://ja.kyoto.travel/event/single.php?event_id=7062": [
+"2026-12-21",
+{
+"title": "2026年　京都市内除夜の鐘　主な一覧",
+"date": "2026年12月31日（木） ¶ ※知恩院の試し撞きは12月27日（日）",
+"ld": [
+"2026-12-31",
+"2026-12-31"
+],
+"venue": "-",
+"addr": "",
+"link": "",
 "area": ""
 }
 ],
@@ -21188,6 +21323,21 @@
 "link": "https://www.city.kamogawa.lg.jp/site/shiryoukan/993.html",
 "area": "南房総",
 "skip": 1
+}
+],
+"https://maruchiba.jp/event/detail_11174.html": [
+"2026-12-21",
+{
+"title": "きみつの地酒と肴フェア／久留里観光交流センター・水汲み広場",
+"date": "2027年1月24日（日）",
+"ld": [
+"2027-01-24",
+"2027-01-24"
+],
+"venue": "久留里観光交流センター前水汲み広場",
+"addr": "千葉県君津市久留里市場195-4",
+"link": "https://www.city.kimitsu.lg.jp/site/kanko/94514.html",
+"area": "かずさ・臨海"
 }
 ],
 "https://maruchiba.jp/event/detail_11176.html": [
@@ -32558,6 +32708,21 @@
 "venue": "キッセイ文化ホール 2F大ホール前ロビー、中ホール、大ホール、玄関ホール",
 "addr": "長野県松本市水汲69-2",
 "link": "https://www.matsubun.jp/sponsor/2026/12/-2026.php",
+"area": ""
+}
+],
+"https://visitmatsumoto.com/event/detail_5843.html": [
+"2026-12-21",
+{
+"title": "香りで旅する北アルプス・日常を支える森林浴体験ワークショップ",
+"date": "2027年1月15日",
+"ld": [
+"2027-01-15",
+"2027-01-15"
+],
+"venue": "松本市立博物館",
+"addr": "長野県松本市大手３丁目２−２１",
+"link": "",
 "area": ""
 }
 ],
@@ -46277,6 +46442,21 @@
 "area": ""
 }
 ],
+"https://www.biwako-visitors.jp/event/detail/30567/": [
+"2026-12-21",
+{
+"title": "特別公開　薬師如来像 | 滋賀県観光情報［公式観光サイト］滋賀・びわ湖のすべてがわかる！",
+"date": "2027年2月2日（火）〜2027年2月4日（木） 9時～16時30分",
+"ld": [
+"",
+""
+],
+"venue": "西教寺 ¶ 住所 : 大津市坂本5-13-1 ¶ place ¶ GoogleMAPで表示",
+"addr": "西教寺 ¶ 住所 : 大津市坂本5-13-1 ¶ place ¶ GoogleMAPで表示",
+"link": "",
+"area": ""
+}
+],
 "https://www.biwako-visitors.jp/event/detail/3079/": [
 "2026-12-20",
 {
@@ -46291,6 +46471,21 @@
 "link": "",
 "area": "",
 "skip": 1
+}
+],
+"https://www.biwako-visitors.jp/event/detail/31220/": [
+"2026-12-21",
+{
+"title": "幸先詣 | 滋賀県観光情報［公式観光サイト］滋賀・びわ湖のすべてがわかる！",
+"date": "2026年12月14日（月）〜2027年2月7日（日） 9時～17時（拝観受付は16時30分）",
+"ld": [
+"",
+""
+],
+"venue": "西教寺境内 ¶ 住所 : 大津市坂本5丁目13‐1 ¶ place ¶ GoogleMAPで表示",
+"addr": "西教寺境内 ¶ 住所 : 大津市坂本5丁目13‐1 ¶ place ¶ GoogleMAPで表示",
+"link": "",
+"area": ""
 }
 ],
 "https://www.biwako-visitors.jp/event/detail/31722/": [
@@ -58449,6 +58644,21 @@
 "skip": 1
 }
 ],
+"https://www.f-kankou.jp/event/44808": [
+"2026-12-21",
+{
+"title": "令和9年福島市消防出初式（イベント） | 福島市観光ノート - 福島市の観光Webメディア",
+"date": "2027年1月9日（土） ¶ 10:00～12:30",
+"ld": [
+"",
+""
+],
+"venue": "福島駅前通り・福島駅東口駅前広場",
+"addr": "",
+"link": "",
+"area": ""
+}
+],
 "https://www.feel-kobe.jp/event/34186/": [
 "2026-12-21",
 {
@@ -62063,6 +62273,51 @@
 "area": "あわら・坂井・福井市"
 }
 ],
+"https://www.fuku-e.com/event/detail_8519.html": [
+"2026-12-21",
+{
+"title": "エンゼルランドのお正月",
+"date": "1月5日(火)～11日(月・祝) ※【書道ガールズパフォーマンス】は1月10日のみの開催となります。",
+"ld": [
+"2027-01-05",
+"2027-01-11"
+],
+"venue": "ファンタジーエッグ",
+"addr": "福井県坂井市春江町東太郎丸３－１",
+"link": "",
+"area": "あわら・坂井・福井市"
+}
+],
+"https://www.fuku-e.com/event/detail_8520.html": [
+"2026-12-21",
+{
+"title": "プラネまつり　ほしのおはなし～キラキラいっぱい☆ふゆのほし～",
+"date": "1月11日(月・祝)",
+"ld": [
+"2027-01-11",
+"2027-01-11"
+],
+"venue": "スペースシアター",
+"addr": "福井県坂井市春江町東太郎丸３－１",
+"link": "",
+"area": "あわら・坂井・福井市"
+}
+],
+"https://www.fuku-e.com/event/detail_8521.html": [
+"2026-12-21",
+{
+"title": "サイエンスショー「どっかーん！空気の力」",
+"date": "2027年2月20日(土)、21日(日)、23日(月･祝)、27日(土)、28日(日) 3月6日(土)、7日(日)、13日(土)、14日(日)、20日(土)、21日(日)、22日(月･祝)、27日(土)、28日(日)",
+"ld": [
+"2027-02-20",
+"2027-03-28"
+],
+"venue": "サイエンス・ラボ",
+"addr": "福井県坂井市春江町東太郎丸３－１",
+"link": "",
+"area": "あわら・坂井・福井市"
+}
+],
 "https://www.fuku-e.com/event/detail_8522.html": [
 "2026-12-20",
 {
@@ -62075,6 +62330,21 @@
 "venue": "福井市自然史博物館",
 "addr": "福井県福井市福井市足羽上町147",
 "link": "https://www.city.fukui.lg.jp/kankou/kankou/jouhou/p073576.html",
+"area": "あわら・坂井・福井市"
+}
+],
+"https://www.fuku-e.com/event/detail_8525.html": [
+"2026-12-21",
+{
+"title": "サイエンスショー体験スペシャル「いろいろ実験してみよう」",
+"date": "2027年1月5日(火)、6日(水)、9日(土)、10日(日)、11日(月･祝)",
+"ld": [
+"2027-01-05",
+"2027-01-11"
+],
+"venue": "コミュニケーション・ラボ",
+"addr": "福井県坂井市春江町東太郎丸３－１",
+"link": "",
 "area": "あわら・坂井・福井市"
 }
 ],
@@ -62107,6 +62377,21 @@
 "link": "",
 "area": "",
 "skip": 1
+}
+],
+"https://www.ginzan-wm.jp/events_post/nimasandmuseum-nimanoumi/": [
+"2026-12-21",
+{
+"title": "\r\n\t\t【1/2～2/28まで】仁摩サンドミュージアム地域密着展「邇摩の海」清谷正人 作品展開催 | \t\t島根県大田市観光サイト\t",
+"date": "2027年01月02日(土) ～ 02月28日(日) ¶ 「懐かしいふるさとの記憶」をテーマに、大田市温泉津町出身で大田高校美術部OBでもある清谷正人氏の作品展が開催されます 。ふるさとの美しい海を繊細かつ力強く描いた作品の数々を、ぜひ会場でご堪能ください 。企画展期間中は、大田市民の方の入館料が無料となります ！",
+"ld": [
+"",
+""
+],
+"venue": "仁摩サンドミュージアム（島根県大田市仁摩町天河内975）",
+"addr": "",
+"link": "",
+"area": ""
 }
 ],
 "https://www.ginzan-wm.jp/events_post/oshiroexpo2026-inyokohama/": [
@@ -67555,6 +67840,36 @@
 "venue": "",
 "addr": "",
 "link": "",
+"area": ""
+}
+],
+"https://www.himeji-kanko.jp/event/2071/": [
+"2026-12-21",
+{
+"title": "ひめのみち",
+"date": "2027年1月9日(土)～2027年3月14日(日)",
+"ld": [
+"",
+""
+],
+"venue": "姫路市平和資料館 2階 多目的展示室",
+"addr": "",
+"link": "https://www.city.himeji.lg.jp/shisei/0000034947.html",
+"area": ""
+}
+],
+"https://www.himeji-kanko.jp/event/2072/": [
+"2026-12-21",
+{
+"title": "ひめのみち",
+"date": "2027年1月9日(土)～2027年3月14日(日)",
+"ld": [
+"",
+""
+],
+"venue": "見野の郷交流館",
+"addr": "",
+"link": "https://www.city.himeji.lg.jp/shisei/0000034944.html",
 "area": ""
 }
 ],
@@ -73013,6 +73328,36 @@
 "venue": "ひたちなか市、大洗町",
 "addr": "ひたちなか市、大洗町",
 "link": "https://how.pref.ibaraki.jp/contest2026",
+"area": "県央エリア"
+}
+],
+"https://www.ibarakiguide.jp/event.php?mode=detail&code=1479": [
+"2026-12-21",
+{
+"title": "まかべ朝市 -THE DAY MONTHLY PROJECT-（同時開催：Somewhere Free Market） | 観光いばらき公式ホームページ",
+"date": "2026-12-27 開催地住所 桜川市真壁町真壁198 電話番号 ¶ 印刷する ¶ 観光いばらき 観光パンフレット ¶ サイトポリシー ¶ サイトマップ ¶ お問い合わせ ¶ 事業者の皆様へ ¶ 協賛企業一覧 ¶ このページの先頭に戻る ¶ © IBARAKI PREFECTURAL GOVERNMENT.",
+"ld": [
+"",
+""
+],
+"venue": "桜川市真壁町真壁198",
+"addr": "桜川市真壁町真壁198",
+"link": "",
+"area": "県西エリア"
+}
+],
+"https://www.ibarakiguide.jp/event.php?mode=detail&code=1480": [
+"2026-12-21",
+{
+"title": "みんなでつくる25周年！水族館お仕事体験大作戦です！ | 観光いばらき公式ホームページ",
+"date": "2026-12-19～2027-03-31 開催地住所 電話番号 029－267－5151(音声案内) URL【1】 https://www.aquaworld-oarai.com/ ¶ 印刷する ¶ 観光いばらき 観光パンフレット ¶ サイトポリシー ¶ サイトマップ ¶ お問い合わせ ¶ 事業者の皆様へ ¶ 協賛企",
+"ld": [
+"",
+""
+],
+"venue": "",
+"addr": "",
+"link": "",
 "area": "県央エリア"
 }
 ],
@@ -97876,6 +98221,21 @@
 "skip": 1
 }
 ],
+"https://www.kanko-miyazaki.jp/event/1189": [
+"2026-12-21",
+{
+"title": "【毎月第4日曜】定期朝市 トロントロン軽トラ市",
+"date": "2026年12月27日（日）／毎月第4日曜 ※どしゃぶりでも開催",
+"ld": [
+"",
+""
+],
+"venue": "川南町トロントロン商店街",
+"addr": "〒889-1301 宮崎県児湯郡川南町川南13680-1 トロントロン商店街",
+"link": "https://www.town.kawaminami.miyazaki.jp/soshiki/7/1454.html",
+"area": "#川南町"
+}
+],
 "https://www.kanko-miyazaki.jp/event/1190": [
 "2026-12-20",
 {
@@ -106746,6 +107106,21 @@
 "addr": "宮崎県西諸県郡高原町西麓709-9",
 "link": "",
 "area": "#高原町"
+}
+],
+"https://www.kanko-miyazaki.jp/event/2761": [
+"2026-12-21",
+{
+"title": "【2026-2027】都農駅イルミネーション",
+"date": "2026年12月11日（金）～2027年1月11日（月・祝）",
+"ld": [
+"",
+""
+],
+"venue": "JR都農駅・駅前ロータリー",
+"addr": "宮崎県児湯郡都農町川北3604-7",
+"link": "",
+"area": "#都城市"
 }
 ],
 "https://www.kankomie.or.jp/event/10111": [
@@ -117240,6 +117615,21 @@
 "link": "https://www.sentabi.jp/news/143",
 "area": "仙台・松島エリア-仙台市",
 "skip": 1
+}
+],
+"https://www.miyagi-kankou.or.jp/kakikomi/detail.php?id=21606": [
+"2026-12-21",
+{
+"title": "泉ヶ岳スキー場開き'26.12.26(土)｜観光・旅行情報サイト 宮城まるごと探訪",
+"date": "2026.12.26(土)",
+"ld": [
+"",
+""
+],
+"venue": "宮城県仙台市泉区字岳山9-4",
+"addr": "",
+"link": "",
+"area": "仙台・松島エリア-仙台市"
 }
 ],
 "https://www.miyagi-kankou.or.jp/kakikomi/detail.php?id=21627": [
@@ -129633,6 +130023,21 @@
 "area": "備前エリア"
 }
 ],
+"https://www.okayama-kanko.jp/event/detail_1003119.html": [
+"2026-12-21",
+{
+"title": "【要予約】Out of KidZania in おかやま 2027",
+"date": "2027年2月27日（土）、28日（日）",
+"ld": [
+"2027-02-27",
+"2027-02-28"
+],
+"venue": "岡山天満屋 7階催場・岡山天満屋 表町北口（表町商店街）等 ¶ ※受付：6階みどりの広場",
+"addr": "〒700-0822 岡山県岡山市北区表町2-1-1",
+"link": "https://www.ksb.co.jp/outofkidzania-okayama/",
+"area": "備前エリア"
+}
+],
 "https://www.okayama-kanko.jp/event/detail_100370.html": [
 "2026-12-20",
 {
@@ -139050,6 +139455,21 @@
 "venue": "仙台市博物館",
 "addr": "仙台市青葉区川内26＜仙台城三の丸跡＞",
 "link": "https://www.city.sendai.jp/museum/shisetsuannai/huyuhaku2026.html",
+"area": ""
+}
+],
+"https://www.sentabi.jp/events/235": [
+"2026-12-21",
+{
+"title": "歩いて発見 伊達なまちあるきツアー 光のページェントが10倍楽しめる！？仙台っ子ガイドがご案内",
+"date": "12月19日（土）、27日（日）17:45～19:00（17:35集合）",
+"ld": [
+"2026-12-27",
+"2026-12-27"
+],
+"venue": "集合：せんだいメディアテーク 1階受付前",
+"addr": "仙台市青葉区春日町2-1 1F",
+"link": "https://www.sendai-furaran.com/4861.html",
 "area": ""
 }
 ],
@@ -149979,6 +150399,21 @@
 "area": ""
 }
 ],
+"https://www.visit-shizuoka.com/event/detail_718.html": [
+"2026-12-21",
+{
+"title": "第85回　A級順位決定戦最終局～将棋界の一番長い日～｜イベント｜【公式】静岡市観光ナビ - 静岡市の旅行情報",
+"date": "2027年3月２日（火）、3日（水）、7日（日）",
+"ld": [
+"",
+""
+],
+"venue": "",
+"addr": "",
+"link": "https://www.city.shizuoka.lg.jp/s9635/s012504.html",
+"area": ""
+}
+],
 "https://www.wakayama-kanko.or.jp/events/detail_20.html": [
 "2026-12-20",
 {
@@ -155327,6 +155762,21 @@
 "area": "元町・山手・中華街・山下公園"
 }
 ],
+"https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw13570": [
+"2026-12-21",
+{
+"title": "横浜ベイシェラトン ホテル＆タワーズ　フランスの美食とクリスマス限定メニューを満喫するオーダーブッフェ",
+"date": "2026年12月19日(土)～12月25日(金)",
+"ld": [
+"",
+""
+],
+"venue": "横浜ベイシェラトン ホテル＆タワーズ 2階 オールデイダイニング「コンパス」 Google map",
+"addr": "",
+"link": "https://ybsh.sotetsu-hotels.com/restaurants/compass/",
+"area": "横浜駅周辺"
+}
+],
 "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw1951": [
 "2026-12-21",
 {
@@ -155551,6 +156001,21 @@
 "addr": "",
 "link": "https://onlineshop.kiyoken.com/lnews/93/",
 "area": "横浜各所"
+}
+],
+"https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw9689": [
+"2026-12-21",
+{
+"title": "横浜ベイホテル東急　オンライン限定「開業30周年記念 福袋」",
+"date": "2027年1月1日(金・祝)10:00～1月10日(日)",
+"ld": [
+"",
+""
+],
+"venue": "オンライン限定",
+"addr": "",
+"link": "https://www.tokyuhotels.co.jp/yokohamabay-h/feature/fukubukuro-2027/index.html",
+"area": "オンライン"
 }
 ],
 "https://www.yamanashi-kankou.jp/event/art-museum_261120.html": [
@@ -163384,6 +163849,21 @@
 "addr": "山口県美祢市秋芳町嘉万4608-3",
 "link": "",
 "area": "下関・秋吉台・宇部エリア"
+}
+],
+"https://yamaguchi-tourism.jp/event/detail_20090.html": [
+"2026-12-21",
+{
+"title": "ONSEN KAWAII夜市",
+"date": "2027年2月20日(土)～2027年2月23日(火・祝)",
+"ld": [
+"2027-02-20",
+"2027-02-23"
+],
+"venue": "湯田温泉 湯の香通り",
+"addr": "山口県山口市湯田温泉3丁目",
+"link": "https://kawaii-yoichi.com/onsen/",
+"area": "山口・防府エリア"
 }
 ],
 "https://yamaguchi-tourism.jp/event/detail_20091.html": [
