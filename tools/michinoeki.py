@@ -26,8 +26,13 @@ def fetch():
         ids += list(dict.fromkeys(re.findall(r'/stations/views/(\d+)', h)))
     print("一覧", len(codes), "県", len(ids), "駅", flush=True)
     old = {r["id"]: r for r in json.load(open(OUT, encoding="utf-8"))} if os.path.exists(OUT) else {}
+    # 読んだページは tools/.pref_cache/michinoeki.json にためる（止まってもやり直すと続きから）
+    cp = os.path.join(HERE, ".pref_cache", "michinoeki.json"); os.makedirs(os.path.dirname(cp), exist_ok=True)
+    done = json.load(open(cp, encoding="utf-8")) if os.path.exists(cp) else {}
     out, bad = [], 0
     for i in ids:
+        if i in done:
+            out.append(done[i]); continue
         time.sleep(1)
         try:
             _, h = P.get(f"{base}/stations/views/{i}")
@@ -47,8 +52,9 @@ def fetch():
             bad += 1; continue
         out.append(dict(id=i, name=n.group(1).strip(), pref=f"{p + 1:02d}", addr=a, lat=float(g.group(1)), lon=float(g.group(2)),
                         url=f"{base}/stations/views/{i}", hp=hp.group(1) if hp else ""))
-        if len(out) % 100 == 0:
-            print(len(out), flush=True)
+        done[i] = out[-1]
+        if len(out) % 50 == 0:
+            print(len(out), flush=True); json.dump(done, open(cp, "w", encoding="utf-8"), ensure_ascii=False)
     if len(out) < 1000:
         print("少なすぎるので書きかえない", len(out)); return
     json.dump(out, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=0)

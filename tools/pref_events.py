@@ -140,13 +140,26 @@ SITES = {
  "13a": ("東京国際フォーラム", ["https://www.t-i-forum.co.jp/visitors/event/", "https://www.t-i-forum.co.jp/visitors/event/?year={Y}&month={M}"], r"t-i-forum\.co\.jp/visitors/event/detail\.html\?id=[\w-]+$", 1),
  "13b": ("江東区観光協会", ["https://koto-kanko.jp/event/", "https://koto-kanko.jp/event/?page={n}"], r"koto-kanko\.jp/event/detail\.php\?eid=\d+$", 8),
  "13c": ("八王子観光コンベンション協会", ["https://www.hkc.or.jp/event/"], r"hkc\.or\.jp/event/detail\.php\?id=\d+$", 1),
+ # 2026-12-21 ナギサ「東京もまだまだ足りてない」：東京の区・市の観光協会（gotokyo.org のリンク集から tools/find_event_sites.py で試し読み）
+ "13d": ("千代田区観光協会", ["https://visit-chiyoda.tokyo/app/event"], r"visit-chiyoda\.tokyo/app/event/detail/\d+$", 1),
+ "13e": ("中央区観光協会", ["https://www.chuo-kanko.or.jp/blogs/event"], r"chuo-kanko\.or\.jp/blogs/event/\d+$", 1),
+ "13f": ("新宿観光振興協会", ["https://www.kanko-shinjuku.jp/event/-/index.html"], r"kanko-shinjuku\.jp/event/-/article_\d+\.html$", 1),
+ "13g": ("文京区観光協会", ["https://b-kanko.jp/festival"], r"b-kanko\.jp/event/\d+$", 1),
+ "13h": ("しながわ観光協会", ["https://shinagawa-kanko.or.jp/event/"], r"shinagawa-kanko\.or\.jp/event/[^/?#]+/$", 1),
+ "13i": ("大田観光協会", ["https://www.o-2.jp/event/"], r"o-2\.jp/event/[^/?#]+/$", 1),
+ "13j": ("世田谷まちなか観光交流協会", ["https://www.kanko-setagaya.jp/event/"], r"kanko-setagaya\.jp/event/\d+$", 1),
+ "13k": ("板橋区観光協会", ["https://itabashi-kanko.jp/event/"], r"itabashi-kanko\.jp/event/detail\?id=\d+$", 1),
+ "13l": ("ねりま観光センター", ["https://www.nerimakanko.jp/event/"], r"nerimakanko\.jp/event/detail\.php\?event_id=e\d+$", 1),
+ "13m": ("立川観光協会", ["https://tokyo-tachikawa.org/event/"], r"tokyo-tachikawa\.org/event/\d+/$", 1),
+ "13n": ("武蔵野市観光機構", ["https://musashino-kanko.com/musashino-event/"], r"musashino-kanko\.com/musashino-event/[^/?#]+/$", 1),
+ "13o": ("青梅市観光協会", ["https://www.omekanko.gr.jp/"], r"omekanko\.gr\.jp/event/\d+/$", 1),
  "11c": ("さいたま観光国際協会", ["https://visitsaitamacity.jp/events"], r"visitsaitamacity\.jp/events/\d+(?:\?from=index)?$", 1),
  "27a": ("堺観光コンベンション協会", ["https://www.sakai-tcb.or.jp/event", "https://www.sakai-tcb.or.jp/event?page={n}"], r"sakai-tcb\.or\.jp/event/detail/\d+$", 6),
  "28c": ("西宮観光協会", ["https://nishinomiya-kanko.jp/event/", "https://nishinomiya-kanko.jp/event/?paged={n}"], r"nishinomiya-kanko\.jp/event/\d+/$", 5),
 }
 
 # 市の観光協会など、その市町村の中のイベントだけを載せているサイト
-HOME = {"13a": "千代田区", "13b": "江東区", "13c": "八王子市", "11c": "さいたま市", "27a": "堺市", "28c": "西宮市", "14a": "横浜市", "14b": "鎌倉市", "14c": "川崎市", "01b": "函館市", "28b": "姫路市", "04a": "仙台市", "09a": "宇都宮市", "09b": "日光市", "10a": "前橋市", "03a": "花巻市", "05a": "秋田市", "07a": "会津若松市", "07b": "福島市", "07c": "いわき市", "19a": "甲府市", "19b": "富士吉田市", "20a": "松本市", "20b": "長野市", "20c": "上田市",
+HOME = {"13d": "千代田区", "13e": "中央区", "13f": "新宿区", "13g": "文京区", "13h": "品川区", "13i": "大田区", "13j": "世田谷区", "13k": "板橋区", "13l": "練馬区", "13m": "立川市", "13n": "武蔵野市", "13o": "青梅市", "13a": "千代田区", "13b": "江東区", "13c": "八王子市", "11c": "さいたま市", "27a": "堺市", "28c": "西宮市", "14a": "横浜市", "14b": "鎌倉市", "14c": "川崎市", "01b": "函館市", "28b": "姫路市", "04a": "仙台市", "09a": "宇都宮市", "09b": "日光市", "10a": "前橋市", "03a": "花巻市", "05a": "秋田市", "07a": "会津若松市", "07b": "福島市", "07c": "いわき市", "19a": "甲府市", "19b": "富士吉田市", "20a": "松本市", "20b": "長野市", "20c": "上田市",
         "22b": "沼津市", "22c": "熱海市", "22d": "伊東市", "26": "京都市", "29a": "奈良市", "32a": "出雲市", "32b": "益田市", "32c": "安来市",
         "11a": "川越市", "12a": "銚子市", "34a": "尾道市", "34b": "三次市", "34c": "呉市", "34d": "庄原市", "34e": "竹原市", "05c": "由利本荘市", "32e": "津和野町", "32f": "益田市", "19f": "都留市", "31b": "鳥取市", "03b": "遠野市", "03c": "北上市", "03d": "宮古市", "05b": "仙北市",
         "19c": "北杜市", "19d": "山中湖村", "19e": "笛吹市", "32d": "大田市", "37a": "丸亀市", "39a": "四万十市", "43a": "熊本市", "43b": "阿蘇市", "43c": "天草市", "44a": "別府市", "44b": "大分市", "44c": "日田市"}
