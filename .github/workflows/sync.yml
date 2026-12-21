@@ -18,7 +18,10 @@ jobs:
   sync:
     runs-on: ubuntu-latest
     steps:
+      # 2026-12-21 順番待ちのあとに走る分が、待つ前の古い状態から始めて最新とぶつかっていた → いつも main の最新から始める
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - run: python3 .github/sync.py
       - name: フリーマーケット（東京リサイクル運動市民の会の公式スケジュール）を入れる
         run: python3 tools/flea.py
