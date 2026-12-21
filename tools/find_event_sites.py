@@ -80,6 +80,6 @@ def one(row):
 
 if __name__ == "__main__":
     rows = [l.rstrip("\n").split("\t") for l in open(sys.argv[1], encoding="utf-8") if l.count("\t") == 2]
-    with cf.ThreadPoolExecutor(8) as ex:
-        for r in ex.map(one, rows):
-            print("\t".join(str(x) for x in r), flush=True)
+    with cf.ThreadPoolExecutor(8) as ex:      # 終わった順に書く（遅いサイトで全部が止まらないように）
+        for f in cf.as_completed([ex.submit(one, r) for r in rows]):
+            print("\t".join(str(x) for x in f.result()), flush=True)
