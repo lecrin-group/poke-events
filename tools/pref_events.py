@@ -153,13 +153,24 @@ SITES = {
  "13m": ("立川観光協会", ["https://tokyo-tachikawa.org/event/"], r"tokyo-tachikawa\.org/event/\d+/$", 1),
  "13n": ("武蔵野市観光機構", ["https://musashino-kanko.com/musashino-event/"], r"musashino-kanko\.com/musashino-event/[^/?#]+/$", 1),
  "13o": ("青梅市観光協会", ["https://www.omekanko.gr.jp/"], r"omekanko\.gr\.jp/event/\d+/$", 1),
+ # 2026-12-21 ナギサ「全国の観光地を順番に攻めてこう。鎌倉・箱根・軽井沢・宮古島・佐渡島とか」（宮古島・佐渡〔営業のお知らせだけ〕・滝川〔日付の読み違い〕は外した）・北海道の市町村の観光協会（visit-hokkaido.jp のリンク集から）
+ "14e": ("箱根町観光協会", ["https://www.hakone.or.jp/22?gana=event"], r"hakone\.or\.jp/\d+\?gana=event$", 1),
+ "20d": ("軽井沢観光協会", ["https://karuizawa-kankokyokai.jp/event/"], r"karuizawa-kankokyokai\.jp/event/\d+/$", 1),
+ "01c": ("えべつ観光協会", ["https://www.ebetsu-kanko.jp/info/event.html"], r"ebetsu-kanko\.jp/archives/event_info/\d+\.html$", 1),
+ "01e": ("砂川観光協会", ["https://sunagawa-kankou.com/"], r"sunagawa-kankou\.com/event/\d+/$", 1),
+ "01f": ("倶知安観光協会", ["https://niseko.co.jp/events/"], r"niseko\.co\.jp/events/[^/?#]+/$", 1),
+ "01g": ("稚内観光協会", ["https://www.north-hokkaido.com/event/index.html"], r"north-hokkaido\.com/event/detail_\d+\.html$", 1),
+ "01h": ("北見市観光協会", ["https://kitamikanko.jp/"], r"kitamikanko\.jp/information/\d+/$", 1),
+ "01i": ("阿寒観光協会まちづくり推進機構", ["http://ja.kushiro-lakeakan.com/"], r"kushiro-lakeakan\.com/things_to_do/\d+/$", 1),
+ "27b": ("箕面市観光協会", ["https://minohkankou.net/"], r"minohkankou\.net/seasonalinfo/\d+/$", 1),
+ "27c": ("泉南市観光協会", ["https://welcome-sennan.com/events"], r"welcome-sennan\.com/events/[^/?#]+$", 1),
  "11c": ("さいたま観光国際協会", ["https://visitsaitamacity.jp/events"], r"visitsaitamacity\.jp/events/\d+(?:\?from=index)?$", 1),
  "27a": ("堺観光コンベンション協会", ["https://www.sakai-tcb.or.jp/event", "https://www.sakai-tcb.or.jp/event?page={n}"], r"sakai-tcb\.or\.jp/event/detail/\d+$", 6),
  "28c": ("西宮観光協会", ["https://nishinomiya-kanko.jp/event/", "https://nishinomiya-kanko.jp/event/?paged={n}"], r"nishinomiya-kanko\.jp/event/\d+/$", 5),
 }
 
 # 市の観光協会など、その市町村の中のイベントだけを載せているサイト
-HOME = {"13d": "千代田区", "13e": "中央区", "13f": "新宿区", "13g": "文京区", "13h": "品川区", "13i": "大田区", "13j": "世田谷区", "13k": "板橋区", "13l": "練馬区", "13m": "立川市", "13n": "武蔵野市", "13o": "青梅市", "13a": "千代田区", "13b": "江東区", "13c": "八王子市", "11c": "さいたま市", "27a": "堺市", "28c": "西宮市", "14a": "横浜市", "14b": "鎌倉市", "14c": "川崎市", "01b": "函館市", "28b": "姫路市", "04a": "仙台市", "09a": "宇都宮市", "09b": "日光市", "10a": "前橋市", "03a": "花巻市", "05a": "秋田市", "07a": "会津若松市", "07b": "福島市", "07c": "いわき市", "19a": "甲府市", "19b": "富士吉田市", "20a": "松本市", "20b": "長野市", "20c": "上田市",
+HOME = {"14e": "箱根町", "20d": "軽井沢町", "01c": "江別市", "01e": "砂川市", "01f": "倶知安町", "01g": "稚内市", "01h": "北見市", "01i": "釧路市", "27b": "箕面市", "27c": "泉南市", "13d": "千代田区", "13e": "中央区", "13f": "新宿区", "13g": "文京区", "13h": "品川区", "13i": "大田区", "13j": "世田谷区", "13k": "板橋区", "13l": "練馬区", "13m": "立川市", "13n": "武蔵野市", "13o": "青梅市", "13a": "千代田区", "13b": "江東区", "13c": "八王子市", "11c": "さいたま市", "27a": "堺市", "28c": "西宮市", "14a": "横浜市", "14b": "鎌倉市", "14c": "川崎市", "01b": "函館市", "28b": "姫路市", "04a": "仙台市", "09a": "宇都宮市", "09b": "日光市", "10a": "前橋市", "03a": "花巻市", "05a": "秋田市", "07a": "会津若松市", "07b": "福島市", "07c": "いわき市", "19a": "甲府市", "19b": "富士吉田市", "20a": "松本市", "20b": "長野市", "20c": "上田市",
         "22b": "沼津市", "22c": "熱海市", "22d": "伊東市", "26": "京都市", "29a": "奈良市", "32a": "出雲市", "32b": "益田市", "32c": "安来市",
         "11a": "川越市", "12a": "銚子市", "34a": "尾道市", "34b": "三次市", "34c": "呉市", "34d": "庄原市", "34e": "竹原市", "05c": "由利本荘市", "32e": "津和野町", "32f": "益田市", "19f": "都留市", "31b": "鳥取市", "03b": "遠野市", "03c": "北上市", "03d": "宮古市", "05b": "仙北市",
         "19c": "北杜市", "19d": "山中湖村", "19e": "笛吹市", "32d": "大田市", "37a": "丸亀市", "39a": "四万十市", "43a": "熊本市", "43b": "阿蘇市", "43c": "天草市", "44a": "別府市", "44b": "大分市", "44c": "日田市"}
@@ -532,6 +543,7 @@ def site(code, cache):
                 d["skip"] = 1
             continue
         title = tidy(d["title"], name)
+        title = re.split(r"\s+[|｜]\s+", title)[0].strip() if title else title     # 「題名 | えべつコレクション」の後ろの飾り
         if not title or NO.search(title):
             st["ng"] += 1; continue
         live = [(a, z) for a, z in live if not odd(title, a, z)]
