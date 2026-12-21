@@ -812,6 +812,18 @@
    "src": "横浜市観光情報 Yokohama Official Visitors' Guide"
   },
   {
+   "id": "pk27f-77217",
+   "title": "「超時空シアター復活プロジェクト」巡回展",
+   "pref": "27",
+   "area": "吹田市",
+   "venue": "万博記念公園",
+   "cat": "展示会",
+   "start": "2026-08-29",
+   "end": "2027-02-28",
+   "url": "https://www.expo70-park.jp/event/77217/",
+   "src": "万博記念公園"
+  },
+  {
    "id": "pk34-140403",
    "title": "世界遺産登録30周年記念電車",
    "pref": "34",
@@ -1946,6 +1958,18 @@
    "src": "姫路観光なび（姫路観光コンベンションビューロー）"
   },
   {
+   "id": "pk30-4491",
+   "title": "きのかわぐるりんシールラリー",
+   "pref": "30",
+   "area": "和歌山市",
+   "venue": "和歌山市",
+   "cat": "フェス・祭り",
+   "start": "2026-10-01",
+   "end": "2027-01-31",
+   "url": "https://www.wakayama-kanko.or.jp/events/detail_4491.html",
+   "src": "和歌山県公式観光サイト"
+  },
+  {
    "id": "pk33-1002928",
    "title": "井原線沿線山城めぐり ~井原鉄道に乗って出陣!~",
    "pref": "33",
@@ -2598,6 +2622,30 @@
    "src": "広島市現代美術館公式"
   },
   {
+   "id": "pk01k-5ukiyoeshi",
+   "title": "五大浮世絵師 歌麿に写楽、北斎と広重、そして国芳",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌芸術の森美術館",
+   "cat": "展示会",
+   "start": "2026-10-10",
+   "end": "2027-01-11",
+   "url": "https://artpark.or.jp/tenrankai-event/5ukiyoeshi/",
+   "src": "札幌芸術の森"
+  },
+  {
+   "id": "pk01k-llectionigarashitakenobu",
+   "title": "札幌芸術の森美術館所蔵品展 五十嵐威暢 アニマルイラストレーション",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌芸術の森美術館 B展示室",
+   "cat": "展示会",
+   "start": "2026-10-10",
+   "end": "2027-01-11",
+   "url": "https://artpark.or.jp/tenrankai-event/collection_igarashitakenobu/",
+   "src": "札幌芸術の森"
+  },
+  {
    "id": "pk04a-147",
    "title": "秋季特別展「ポケモン×工芸展―美とわざの大発見―」",
    "pref": "04",
@@ -2922,6 +2970,18 @@
    "end": "2027-02-14",
    "url": "https://www.hot-ishikawa.jp/event/detail_22462.html",
    "src": "ほっと石川旅ねっと"
+  },
+  {
+   "id": "pk28d-10605",
+   "title": "ペンギンの散歩",
+   "pref": "28",
+   "area": "神戸市須磨区",
+   "venue": "神戸須磨シーワールド",
+   "cat": "フェス・祭り",
+   "start": "2026-10-16",
+   "end": "2027-03-31",
+   "url": "https://www.kobesuma-seaworld.jp/guide/event/10605/",
+   "src": "神戸須磨シーワールド"
   },
   {
    "id": "pk34-145404",
@@ -3310,6 +3370,18 @@
    "url": "https://www.nagoya-info.jp/event/detail/1398/",
    "src": "名古屋コンシェルジュ（名古屋観光コンベンションビューロー）",
    "en": "Washi Paper Light Exhibition (Mazak Art Plaza)"
+  },
+  {
+   "id": "pk01l-661",
+   "title": "DESCENTE SKI 26FW SPECIAL EVENT SPACE",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "サッポロファクトリー 2条館2階 特別会場",
+   "cat": "フェス・祭り",
+   "start": "2026-10-23",
+   "end": "2027-02-28",
+   "url": "https://sapporofactory.jp/event/detail/661",
+   "src": "サッポロファクトリー"
   },
   {
    "id": "pk13d-952",
@@ -5602,6 +5674,18 @@
    "url": "https://www.nagoya-info.jp/event/detail/1101/",
    "src": "名古屋コンシェルジュ（名古屋観光コンベンションビューロー）",
    "en": "Marine Fantasia Illumination (Laguna Ten Bosch)"
+  },
+  {
+   "id": "pk22e-id3741",
+   "title": "グランシップ冬のおくりもの2026 グランシップオリジナルクリスマスツリー「Uru Sea Tree ~漆と深海のツリー~」 鳥羽漆芸×静岡大学 川原﨑デザイン",
+   "pref": "22",
+   "area": "静岡市",
+   "venue": "グランシップ 1階エントランスホール",
+   "cat": "フェス・祭り",
+   "start": "2026-11-08",
+   "end": "2026-12-25",
+   "url": "https://www.granship.or.jp/visitors/event/detail.php?id=3741",
+   "src": "グランシップ"
   },
   {
    "id": "pk14a-evbidyw11783",
@@ -9269,6 +9353,18 @@
    "src": "北見市観光協会"
   },
   {
+   "id": "pk01m-327",
+   "title": "サイエンスショー「奇跡の惑星 地球」",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌市青少年科学館",
+   "cat": "展示会",
+   "start": "2026-12-01",
+   "end": "2027-03-31",
+   "url": "https://www.ssc.slp.or.jp/event/single/327",
+   "src": "札幌市青少年科学館"
+  },
+  {
    "id": "pk02-1768",
    "title": "津軽鉄道・ストーブ列車",
    "pref": "02",
@@ -9977,6 +10073,18 @@
    "src": "箕面市観光協会"
   },
   {
+   "id": "pk27f-77875",
+   "title": "森のクラフト工房 まつぼっくりツリー",
+   "pref": "27",
+   "area": "吹田市",
+   "venue": "万博記念公園",
+   "cat": "公園・庭園",
+   "start": "2026-12-01",
+   "end": "2026-12-22",
+   "url": "https://www.expo70-park.jp/event/77875/",
+   "src": "万博記念公園"
+  },
+  {
    "id": "pk28-6846",
    "title": "「うずしおクリスマス2026」12月1日より開催",
    "pref": "28",
@@ -9999,6 +10107,18 @@
    "end": "2026-12-31",
    "url": "https://awaji-ribride.hp.peraichi.com/christmas2026",
    "src": "兵庫県公式観光サイト 兵庫観光ナビ"
+  },
+  {
+   "id": "pk28d-10042",
+   "title": "トワイライトチケット",
+   "pref": "28",
+   "area": "神戸市須磨区",
+   "venue": "神戸須磨シーワールド",
+   "cat": "フェス・祭り",
+   "start": "2026-12-01",
+   "end": "2027-01-03",
+   "url": "https://www.kobesuma-seaworld.jp/guide/event/10042/",
+   "src": "神戸須磨シーワールド"
   },
   {
    "id": "pk29-v56u2ix3di",
@@ -11107,6 +11227,18 @@
    "url": "https://www.tokyo-midtown.com/jp/event/8188/",
    "src": "https://www.tokyo-midtown.com/jp/event/8188/",
    "en": "RALPH LAUREN MIDTOWN ICE RINK (Tokyo Midtown)"
+  },
+  {
+   "id": "pk01l-662",
+   "title": "踊る大捜査線 THE MUSEUM ~事件はサッポロファクトリーで起きている!~",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "サッポロファクトリー ■1条館2F特設展示会場(ローソン・ユナイテッドシネマ札幌横)■2条館2Fグッズ販売特設会場",
+   "cat": "フェス・祭り",
+   "start": "2026-12-05",
+   "end": "2027-01-11",
+   "url": "https://sapporofactory.jp/event/detail/662",
+   "src": "サッポロファクトリー"
   },
   {
    "id": "pk03a-eventid849m",
@@ -13335,6 +13467,18 @@
    "src": "京都観光Navi（京都市観光協会）"
   },
   {
+   "id": "pk27e-49062",
+   "title": "天王寺動物園で企画展 「干支の動物展 SHEEPのDEEPな干支セトラ」",
+   "pref": "27",
+   "area": "大阪市天王寺区",
+   "venue": "天王寺動物園 TENNOJI ZOO MUSEUM",
+   "cat": "展示会",
+   "start": "2026-12-15",
+   "end": "2027-01-11",
+   "url": "https://www.tennojizoo.jp/event-info/49062/",
+   "src": "天王寺動物園"
+  },
+  {
    "id": "pk33-100831",
    "title": "平櫛田中美術館 企画展「鏡獅子完成ー22年の軌跡ー」",
    "pref": "33",
@@ -13552,6 +13696,18 @@
    "src": "グラントワ公式"
   },
   {
+   "id": "pk01l-690",
+   "title": "THE NORTH FACE+ SAPPORO FACTORY限定 サッポロファクトリーカードセゾンキャッシュバックキャンぺーン",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "サッポロファクトリー",
+   "cat": "フェス・祭り",
+   "start": "2026-12-18",
+   "end": "2027-01-17",
+   "url": "https://sapporofactory.jp/event/detail/690",
+   "src": "サッポロファクトリー"
+  },
+  {
    "id": "pk02-3973",
    "title": "アーツ・トワダ ウインターイルミネーション",
    "pref": "02",
@@ -13648,6 +13804,18 @@
    "src": "観光三重"
   },
   {
+   "id": "pk27e-50049",
+   "title": "ミャクミャクモニュメント設置記念 天王寺・あべの・新世界周遊スタンプラリー",
+   "pref": "27",
+   "area": "大阪市天王寺区",
+   "venue": "天王寺動物園",
+   "cat": "公園・庭園",
+   "start": "2026-12-18",
+   "end": "2027-02-28",
+   "url": "https://www.tennojizoo.jp/event-info/50049/",
+   "src": "天王寺動物園"
+  },
+  {
    "id": "pk28-6825",
    "title": "鮑尽くしのフルコースと湯村温泉ご散策",
    "pref": "28",
@@ -13682,6 +13850,18 @@
    "end": "2026-12-31",
    "url": "https://www.city.himeji.lg.jp/shisei/0000034771.html",
    "src": "姫路観光なび（姫路観光コンベンションビューロー）"
+  },
+  {
+   "id": "pk28d-11550",
+   "title": "生きものスマシースクール「ペンギンについて学んでみよう!」",
+   "pref": "28",
+   "area": "神戸市須磨区",
+   "venue": "神戸須磨シーワールド",
+   "cat": "フェス・祭り",
+   "start": "2026-12-18",
+   "end": "2026-12-24",
+   "url": "https://www.kobesuma-seaworld.jp/guide/event/11550/",
+   "src": "神戸須磨シーワールド"
   },
   {
    "id": "pk31b-3315",
@@ -13814,6 +13994,18 @@
    "end": "2026-12-27",
    "url": "https://arena.gmo/schedule/station-work-by-jr%e6%9d%b1%e6%97%a5%e6%9c%ac-toiro%ef%bc%88%e3%82%b7%e3%82%a7%e3%82%a2%e3%82%aa%e3%83%95%e3%82%a3%e3%82%b9%e3%83%bb%e3%82%b3%e3%83%af%e3%83%bc%e3%82%ad%e3%83%b3%e3%82%b0%e3%82%b9-6/",
    "src": "GMOアリーナさいたま"
+  },
+  {
+   "id": "pk01k-vestpocket2026w",
+   "title": "クラフトギャラリー VESTPOCKET \"静かな冬、白い森\"",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌芸術の森工芸館内 クラフトギャラリー“ベストポケット”",
+   "cat": "展示会",
+   "start": "2026-12-19",
+   "end": "2027-03-14",
+   "url": "https://artpark.or.jp/tenrankai-event/vestpocket_2026w/",
+   "src": "札幌芸術の森"
   },
   {
    "id": "pk03-8970",
@@ -14186,6 +14378,18 @@
    "end": "2027-03-20",
    "url": "https://www.city.himeji.lg.jp/shisei/0000034348.html",
    "src": "姫路観光なび（姫路観光コンベンションビューロー）"
+  },
+  {
+   "id": "pk28d-10753",
+   "title": "水族館で過ごす特別な夜「スマシークリスマス2026」",
+   "pref": "28",
+   "area": "神戸市須磨区",
+   "venue": "神戸須磨シーワールド",
+   "cat": "公園・庭園",
+   "start": "2026-12-19",
+   "end": "2026-12-25",
+   "url": "https://www.kobesuma-seaworld.jp/guide/event/10753/",
+   "src": "神戸須磨シーワールド"
   },
   {
    "id": "pk29-jygbsh31nl",
@@ -14633,6 +14837,18 @@
    "src": "横浜市観光情報 Yokohama Official Visitors' Guide"
   },
   {
+   "id": "pk22e-id3733",
+   "title": "第78回静岡県立静岡商業高等学校音楽部定期演奏会",
+   "pref": "22",
+   "area": "静岡市",
+   "venue": "グランシップ 中ホール・大地",
+   "cat": "ライブ",
+   "start": "2026-12-22",
+   "end": "2026-12-22",
+   "url": "https://www.granship.or.jp/visitors/event/detail.php?id=3733",
+   "src": "グランシップ"
+  },
+  {
    "id": "pk23-1882",
    "title": "かぼちゃサミット",
    "pref": "23",
@@ -14824,6 +15040,18 @@
    "end": "2027-02-28",
    "url": "https://www.furanotourism.com/jp/spot/spot_D.php?id=477",
    "src": "北海道観光機構 HOKKAIDO LOVE!"
+  },
+  {
+   "id": "pk01l-694",
+   "title": "ヤマハエレクトーン クリスマス・オンステージ",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "サッポロファクトリーアトリウム",
+   "cat": "フェス・祭り",
+   "start": "2026-12-23",
+   "end": "2026-12-25",
+   "url": "https://sapporofactory.jp/event/detail/694",
+   "src": "サッポロファクトリー"
   },
   {
    "id": "pk03a-eventid705m",
@@ -15030,6 +15258,18 @@
    "src": "姫路観光なび（姫路観光コンベンションビューロー）"
   },
   {
+   "id": "pk28d-11564",
+   "title": "神戸の海と陸の生きものを1ヶ月かけてゆっくり満喫! 「AQUARIUM×ART átoa」×「神戸どうぶつ王国」×「神戸須磨シーワールド」 3館セット券『KOB",
+   "pref": "28",
+   "area": "神戸市",
+   "venue": "神戸須磨シーワールド",
+   "cat": "フェス・祭り",
+   "start": "2026-12-23",
+   "end": "2027-03-31",
+   "url": "https://www.kobesuma-seaworld.jp/guide/event/11564/",
+   "src": "神戸須磨シーワールド"
+  },
+  {
    "id": "pk33-100075-1223",
    "title": "【2026-2027年】【要予約】岡山後楽園「和文化体験」",
    "pref": "33",
@@ -15177,6 +15417,18 @@
    "end": "2026-12-24",
    "url": "https://niseko.co.jp/events/santa-meet-and-greet-2026/",
    "src": "倶知安観光協会"
+  },
+  {
+   "id": "pk01m-126-1224",
+   "title": "札幌市天文台夜間公開",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌市青少年科学館",
+   "cat": "展示会",
+   "start": "2026-12-24",
+   "end": "2026-12-26",
+   "url": "https://www.ssc.slp.or.jp/event/single/126",
+   "src": "札幌市青少年科学館"
   },
   {
    "id": "pk02-10181",
@@ -15369,6 +15621,18 @@
    "end": "2026-12-24",
    "url": "https://www.city.gero.lg.jp/site/kanko/1367.html",
    "src": "岐阜の旅ガイド"
+  },
+  {
+   "id": "pk22e-id3730",
+   "title": "西陣美術織若冲動植綵絵展",
+   "pref": "22",
+   "area": "静岡市",
+   "venue": "グランシップ 6階展示ギャラリー3",
+   "cat": "展示会",
+   "start": "2026-12-24",
+   "end": "2026-12-28",
+   "url": "https://www.granship.or.jp/visitors/event/detail.php?id=3730",
+   "src": "グランシップ"
   },
   {
    "id": "pk23-2252-1224",
@@ -15796,6 +16060,18 @@
    "end": "2027-03-19",
    "url": "https://niseko.co.jp/events/ski-slope-fireworks/",
    "src": "倶知安観光協会"
+  },
+  {
+   "id": "pk01l-691",
+   "title": "『TOKYO MER~走る緊急救命室~』POP UP STORE",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "サッポロファクトリー 2条館1F イベントスペース by 0101",
+   "cat": "フェス・祭り",
+   "start": "2026-12-25",
+   "end": "2027-01-04",
+   "url": "https://sapporofactory.jp/event/detail/691",
+   "src": "サッポロファクトリー"
   },
   {
    "id": "pk02-8990",
@@ -16273,6 +16549,18 @@
    "end": "2027-01-17",
    "url": "https://www.hakobura.jp/events/458",
    "src": "はこぶら（函館市公式観光情報）"
+  },
+  {
+   "id": "pk01m-337-1226",
+   "title": "冬休み特別サイエンスショー「緊急ミッション!宇宙ロケットを発射せよ!」",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌市青少年科学館",
+   "cat": "展示会",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "url": "https://www.ssc.slp.or.jp/event/single/337",
+   "src": "札幌市青少年科学館"
   },
   {
    "id": "pk02-10178",
@@ -16755,6 +17043,18 @@
    "src": "滋賀・びわ湖観光情報"
   },
   {
+   "id": "pk27g-29016",
+   "title": "大道芸パフォーマンス 12/26(土)中央噴水周辺",
+   "pref": "27",
+   "area": "大阪市",
+   "venue": "花博記念公園鶴見緑地 中央噴水付近",
+   "cat": "公園・庭園",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "url": "https://www.tsurumi-ryokuchi.jp/events/29016/",
+   "src": "花博記念公園鶴見緑地"
+  },
+  {
    "id": "pk32b-event213854",
    "title": "令和8年度石見の夜神楽定期公演 島根県益田市",
    "pref": "32",
@@ -17063,6 +17363,18 @@
    "src": "https://www.fmfm-king.com/amaiseki12-27/"
   },
   {
+   "id": "pk01l-660",
+   "title": "トミカ・プラレールフェスティバル in SAPPORO",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "サッポロファクトリールーム/アトリウム",
+   "cat": "フェス・祭り",
+   "start": "2026-12-27",
+   "end": "2027-01-11",
+   "url": "https://sapporofactory.jp/event/detail/660",
+   "src": "サッポロファクトリー"
+  },
+  {
    "id": "pk03a-eventid1295m",
    "title": "行く食 来る食",
    "pref": "03",
@@ -17277,6 +17589,42 @@
    "end": "2026-12-27",
    "url": "https://www.ekimachinagahama.com/2026/12/04/11803/",
    "src": "滋賀・びわ湖観光情報"
+  },
+  {
+   "id": "pk27g-28931",
+   "title": "フリマ大陸主催 花博鶴見緑地フリーマーケット【2026.12.27】",
+   "pref": "27",
+   "area": "大阪市",
+   "venue": "花博記念公園鶴見緑地 ハナミズキ同附属展示場",
+   "cat": "公園・庭園",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "url": "https://www.tsurumi-ryokuchi.jp/events/28931/",
+   "src": "花博記念公園鶴見緑地"
+  },
+  {
+   "id": "pk27g-28954",
+   "title": "せせらぎマルシェ 12/27(日)",
+   "pref": "27",
+   "area": "大阪市",
+   "venue": "花博記念公園鶴見緑地 中央通",
+   "cat": "フェス・祭り",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "url": "https://www.tsurumi-ryokuchi.jp/events/28954/",
+   "src": "花博記念公園鶴見緑地"
+  },
+  {
+   "id": "pk27g-29017",
+   "title": "大道芸パフォーマンス 12/27(日)中央噴水周辺",
+   "pref": "27",
+   "area": "大阪市",
+   "venue": "花博記念公園鶴見緑地 中央噴水付近",
+   "cat": "公園・庭園",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "url": "https://www.tsurumi-ryokuchi.jp/events/29017/",
+   "src": "花博記念公園鶴見緑地"
   },
   {
    "id": "pk31b-3145",
@@ -17668,6 +18016,18 @@
    "end": "2027-02-28",
    "url": "https://www.kankou-gifu.jp/event/detail_1282.html",
    "src": "岐阜の旅ガイド"
+  },
+  {
+   "id": "pk30-4318",
+   "title": "WEST EXPRESS銀河×南紀熊野ジオパーク特別企画の実施 & まぐトル号臨時便が運行します!",
+   "pref": "30",
+   "area": "串本町",
+   "venue": "串本町",
+   "cat": "フェス・祭り",
+   "start": "2026-12-28",
+   "end": "2026-12-28",
+   "url": "https://nankikumanogeo.jp/magutorugo/",
+   "src": "和歌山県公式観光サイト"
   },
   {
    "id": "pk33-1003065",
@@ -19957,6 +20317,18 @@
    "src": "OSAKA-INFO（大阪観光局）"
   },
   {
+   "id": "pk27e-50179",
+   "title": "「推しが見つかる♡天王寺動物園ビンゴ」を実施します。",
+   "pref": "27",
+   "area": "大阪市天王寺区",
+   "venue": "天王寺動物園",
+   "cat": "公園・庭園",
+   "start": "2027-01-01",
+   "end": "2027-03-31",
+   "url": "https://www.tennojizoo.jp/event-info/50179/",
+   "src": "天王寺動物園"
+  },
+  {
    "id": "pk28-6855",
    "title": "2027年元旦限定「初日の出クルーズ」特別運航",
    "pref": "28",
@@ -22052,6 +22424,18 @@
    "en": "GINZA SUZURAN Happy New Year (Lion Dance & Fortune Lottery)"
   },
   {
+   "id": "pk01m-333-0105",
+   "title": "【1月】科学館の工作室「テンセグリティ」",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌市青少年科学館",
+   "cat": "展示会",
+   "start": "2027-01-05",
+   "end": "2027-01-07",
+   "url": "https://www.ssc.slp.or.jp/event/single/333",
+   "src": "札幌市青少年科学館"
+  },
+  {
    "id": "pk08-eventmodecode1464-0105",
    "title": "ユメノバ年末年始特別イベント",
    "pref": "08",
@@ -22218,6 +22602,18 @@
    "end": "2027-01-05",
    "url": "https://www.kankomie.or.jp/event/7672",
    "src": "観光三重"
+  },
+  {
+   "id": "pk27g-29063",
+   "title": "フリマジャパン主催フリーマーケット【2027.1.5】",
+   "pref": "27",
+   "area": "大阪市",
+   "venue": "花博記念公園鶴見緑地 ハナミズキ同附属展示場",
+   "cat": "公園・庭園",
+   "start": "2027-01-05",
+   "end": "2027-01-05",
+   "url": "https://www.tsurumi-ryokuchi.jp/events/29063/",
+   "src": "花博記念公園鶴見緑地"
   },
   {
    "id": "pk33-1003118",
@@ -22658,6 +23054,18 @@
    "src": "東京ズーネット"
   },
   {
+   "id": "vn-gmoarena-445f8e4c",
+   "title": "毎日その場でクーポンが当たるチャンス!交通系ICカードでオトク「タッチでクーポン~寄ってけヤキ!~」",
+   "pref": "11",
+   "area": "さいたま市中央区",
+   "venue": "GMOアリーナさいたま（さいたまスーパーアリーナ） けやきひろば",
+   "cat": "フェス・祭り",
+   "start": "2027-01-07",
+   "end": "2027-03-07",
+   "url": "https://arena.gmo/schedule/%e6%af%8e%e6%97%a5%e3%81%9d%e3%81%ae%e5%a0%b4%e3%81%a7%e3%82%af%e3%83%bc%e3%83%9d%e3%83%b3%e3%81%8c%e5%bd%93%e3%81%9f%e3%82%8b%e3%83%81%e3%83%a3%e3%83%b3%e3%82%b9%ef%bc%81%e4%ba%a4%e9%80%9a%e7%b3%bb-3/",
+   "src": "GMOアリーナさいたま"
+  },
+  {
    "id": "fj-3fe4e9-20270108",
    "title": "京都 岡崎公園 フリーマーケット＆ハンドメイドマルシェイベント",
    "pref": "26",
@@ -22789,6 +23197,18 @@
    "end": "2027-01-09",
    "url": "https://machiyuka.com/isawa/",
    "src": "笛吹市観光物産連盟"
+  },
+  {
+   "id": "pk22e-id3617",
+   "title": "静岡ガスグループ Presents グランシップ&静響 ニューイヤーコンサート Vol.25",
+   "pref": "22",
+   "area": "静岡市",
+   "venue": "グランシップ 中ホール・大地",
+   "cat": "ライブ",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "url": "https://www.granship.or.jp/visitors/event/detail.php?id=3617",
+   "src": "グランシップ"
   },
   {
    "id": "pk23-1976",
@@ -22938,6 +23358,30 @@
    "url": "https://pethaku.com/yokohama/",
    "src": "https://pethaku.com/yokohama/",
    "en": "Pet Expo 2027 Yokohama (Pacifico Yokohama)"
+  },
+  {
+   "id": "pk01k-a6e382a9e383bce382af2027",
+   "title": "芸森かんじきウォーク2027",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌芸術の森 野外美術館",
+   "cat": "展示会",
+   "start": "2027-01-09",
+   "end": "2027-03-14",
+   "url": "https://artpark.or.jp/tenrankai-event/%e4%ba%88%e5%91%8a%ef%bc%9a%e8%8a%b8%e6%a3%ae%e3%81%8b%e3%82%93%e3%81%98%e3%81%8d%e3%82%a6%e3%82%a9%e3%83%bc%e3%82%af2027/",
+   "src": "札幌芸術の森"
+  },
+  {
+   "id": "pk01m-335",
+   "title": "ペットボトルオープナー製作体験~ものづくりで身近な困りごとを解決しよう~",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌市青少年科学館",
+   "cat": "展示会",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "url": "https://www.ssc.slp.or.jp/event/single/335",
+   "src": "札幌市青少年科学館"
   },
   {
    "id": "pk03f-p20261211095119",
@@ -23540,6 +23984,18 @@
    "src": "箕面市観光協会"
   },
   {
+   "id": "pk27f-78934",
+   "title": "たこを作って上げよう<要事前申込>",
+   "pref": "27",
+   "area": "吹田市",
+   "venue": "万博記念公園",
+   "cat": "公園・庭園",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "url": "https://www.expo70-park.jp/event/78934/",
+   "src": "万博記念公園"
+  },
+  {
    "id": "pk28-6850",
    "title": "【開園50周年記念】ニューイヤーフラワーイルミネーション",
    "pref": "28",
@@ -23931,6 +24387,30 @@
    "en": "Nagoya City Fire Department New Year Parade 2027"
   },
   {
+   "id": "pk01m-333-0110",
+   "title": "【1月】科学館の工作室「テンセグリティ」",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌市青少年科学館",
+   "cat": "展示会",
+   "start": "2027-01-10",
+   "end": "2027-01-11",
+   "url": "https://www.ssc.slp.or.jp/event/single/333",
+   "src": "札幌市青少年科学館"
+  },
+  {
+   "id": "pk01m-337-0110",
+   "title": "冬休み特別サイエンスショー「緊急ミッション!宇宙ロケットを発射せよ!」",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌市青少年科学館",
+   "cat": "展示会",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "url": "https://www.ssc.slp.or.jp/event/single/337",
+   "src": "札幌市青少年科学館"
+  },
+  {
    "id": "pk02-9005",
    "title": "来さまい館 冬まつり",
    "pref": "02",
@@ -24183,6 +24663,18 @@
    "src": "あたみニュース（熱海市公式観光サイト）"
   },
   {
+   "id": "pk22e-id3743",
+   "title": "New Year ダンスフェスティバル in 2027",
+   "pref": "22",
+   "area": "静岡市",
+   "venue": "グランシップ 6階 交流ホール",
+   "cat": "フェス・祭り",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "url": "https://www.granship.or.jp/visitors/event/detail.php?id=3743",
+   "src": "グランシップ"
+  },
+  {
    "id": "pk23-1926",
    "title": "津島神社 きのえね祭",
    "pref": "23",
@@ -24277,6 +24769,30 @@
    "end": "2027-01-10",
    "url": "https://minohkankou.net/seasonalinfo/2643/",
    "src": "箕面市観光協会"
+  },
+  {
+   "id": "pk27f-78937",
+   "title": "越冬昆虫の観察会<要事前申込>",
+   "pref": "27",
+   "area": "吹田市",
+   "venue": "万博記念公園",
+   "cat": "公園・庭園",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "url": "https://www.expo70-park.jp/event/78937/",
+   "src": "万博記念公園"
+  },
+  {
+   "id": "pk27f-79295-0110",
+   "title": "万博お祭り広場ガレージセール",
+   "pref": "27",
+   "area": "吹田市",
+   "venue": "万博記念公園",
+   "cat": "フェス・祭り",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "url": "https://www.expo70-park.jp/event/79295/",
+   "src": "万博記念公園"
   },
   {
    "id": "pk28-6851",
@@ -24726,6 +25242,18 @@
    "en": "Osu Kannon Sagicho Fire Festival"
   },
   {
+   "id": "pk01m-336",
+   "title": "サイエンジャー科学教室「食卓探偵団~食べ物のナゾを解き明かせ!~」",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌市青少年科学館",
+   "cat": "展示会",
+   "start": "2027-01-11",
+   "end": "2027-01-11",
+   "url": "https://www.ssc.slp.or.jp/event/single/336",
+   "src": "札幌市青少年科学館"
+  },
+  {
    "id": "pk09a-20011",
    "title": "2027年 初市(だるま市)",
    "pref": "09",
@@ -24928,6 +25456,30 @@
    "end": "2027-01-11",
    "url": "https://www.kankomie.or.jp/event/7116",
    "src": "観光三重"
+  },
+  {
+   "id": "pk27f-78943",
+   "title": "プラネタリウムドームで星空観察<要事前申込>",
+   "pref": "27",
+   "area": "吹田市",
+   "venue": "万博記念公園",
+   "cat": "公園・庭園",
+   "start": "2027-01-11",
+   "end": "2027-01-11",
+   "url": "https://www.expo70-park.jp/event/78943/",
+   "src": "万博記念公園"
+  },
+  {
+   "id": "pk27g-29062",
+   "title": "フリマ大陸主催 花博鶴見緑地フリーマーケット【2027.1.11】",
+   "pref": "27",
+   "area": "大阪市",
+   "venue": "花博記念公園鶴見緑地 ハナミズキ同附属展示場",
+   "cat": "公園・庭園",
+   "start": "2027-01-11",
+   "end": "2027-01-11",
+   "url": "https://www.tsurumi-ryokuchi.jp/events/29062/",
+   "src": "花博記念公園鶴見緑地"
   },
   {
    "id": "pk30-3049",
@@ -25438,6 +25990,18 @@
    "src": "はこぶら（函館市公式観光情報）"
   },
   {
+   "id": "pk01m-126-0115",
+   "title": "札幌市天文台夜間公開",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌市青少年科学館",
+   "cat": "展示会",
+   "start": "2027-01-15",
+   "end": "2027-01-17",
+   "url": "https://www.ssc.slp.or.jp/event/single/126",
+   "src": "札幌市青少年科学館"
+  },
+  {
    "id": "pk07a-1115",
    "title": "御燈明行事 歳の神",
    "pref": "07",
@@ -25570,6 +26134,18 @@
    "src": "岐阜の旅ガイド"
   },
   {
+   "id": "pk22e-id3744",
+   "title": "第4回静岡ミネラルマルシェ",
+   "pref": "22",
+   "area": "静岡市",
+   "venue": "グランシップ 大ホール・海",
+   "cat": "フェス・祭り",
+   "start": "2027-01-15",
+   "end": "2027-01-17",
+   "url": "https://www.granship.or.jp/visitors/event/detail.php?id=3744",
+   "src": "グランシップ"
+  },
+  {
    "id": "pk23-1930",
    "title": "砥鹿神社 粥占祭",
    "pref": "23",
@@ -25592,6 +26168,18 @@
    "end": "2027-01-15",
    "url": "https://aichinow.pref.aichi.jp/events/detail/1931/",
    "src": "Aichi Now（愛知県公式観光サイト）"
+  },
+  {
+   "id": "pk27f-78715",
+   "title": "フレイル予防教室ボランティア養成講座<要事前申込>",
+   "pref": "27",
+   "area": "吹田市",
+   "venue": "万博記念公園",
+   "cat": "公園・庭園",
+   "start": "2027-01-15",
+   "end": "2027-01-15",
+   "url": "https://www.expo70-park.jp/event/78715/",
+   "src": "万博記念公園"
   },
   {
    "id": "pk33-101143",
@@ -26119,6 +26707,42 @@
    "src": "新まつもと物語（松本観光コンベンション協会）"
   },
   {
+   "id": "pk22e-id3745",
+   "title": "しずおか森林の仕事ガイダンス",
+   "pref": "22",
+   "area": "静岡市",
+   "venue": "グランシップ 6階 交流ホール",
+   "cat": "フェス・祭り",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "url": "https://www.granship.or.jp/visitors/event/detail.php?id=3745",
+   "src": "グランシップ"
+  },
+  {
+   "id": "pk22e-id3746",
+   "title": "レコードコンサートATグランシップ",
+   "pref": "22",
+   "area": "静岡市",
+   "venue": "グランシップ 2階 映像ホール",
+   "cat": "ライブ",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "url": "https://www.granship.or.jp/visitors/event/detail.php?id=3746",
+   "src": "グランシップ"
+  },
+  {
+   "id": "pk22e-id3747",
+   "title": "ジョイフル恵利 新作振袖展示会",
+   "pref": "22",
+   "area": "静岡市",
+   "venue": "グランシップ 6階 展示ギャラリー3",
+   "cat": "展示会",
+   "start": "2027-01-16",
+   "end": "2027-01-17",
+   "url": "https://www.granship.or.jp/visitors/event/detail.php?id=3747",
+   "src": "グランシップ"
+  },
+  {
    "id": "pk23-1927",
    "title": "北野天神社 筆まつり",
    "pref": "23",
@@ -26237,6 +26861,18 @@
    "end": "2027-03-28",
    "url": "https://welcome-sennan.com/events/260116-0328_sennan_oyster_festival",
    "src": "泉南市観光協会"
+  },
+  {
+   "id": "pk27f-78946",
+   "title": "野鳥観察会<要事前申込>",
+   "pref": "27",
+   "area": "吹田市",
+   "venue": "万博記念公園",
+   "cat": "公園・庭園",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "url": "https://www.expo70-park.jp/event/78946/",
+   "src": "万博記念公園"
   },
   {
    "id": "pk28-6830",
@@ -26674,6 +27310,18 @@
    "src": "えべつ観光協会"
   },
   {
+   "id": "pk01m-333-0117",
+   "title": "【1月】科学館の工作室「テンセグリティ」",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌市青少年科学館",
+   "cat": "展示会",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "url": "https://www.ssc.slp.or.jp/event/single/333",
+   "src": "札幌市青少年科学館"
+  },
+  {
    "id": "pk02-9847",
    "title": "冬の朝市 2027",
    "pref": "02",
@@ -26854,6 +27502,18 @@
    "src": "あたみニュース（熱海市公式観光サイト）"
   },
   {
+   "id": "pk22e-id3748",
+   "title": "志多ら静岡公演 つながる和太鼓「おもやひ」",
+   "pref": "22",
+   "area": "静岡市",
+   "venue": "グランシップ 中ホール・大地",
+   "cat": "ライブ",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "url": "https://www.granship.or.jp/visitors/event/detail.php?id=3748",
+   "src": "グランシップ"
+  },
+  {
    "id": "pk24-38645",
    "title": "五ヶ所湾 SUN!3!サンデー!ふれあい市 (12月)",
    "pref": "24",
@@ -26900,6 +27560,30 @@
    "end": "2027-01-17",
    "url": "https://osaka-info.jp/event/nambayasaka-tsunahikishinji/",
    "src": "OSAKA-INFO（大阪観光局）"
+  },
+  {
+   "id": "pk27e-50319",
+   "title": "成人の日記念イベント【未来への第一歩 in 天王寺動物園】",
+   "pref": "27",
+   "area": "大阪市天王寺区",
+   "venue": "天王寺動物園 TENNOJI ZOO MUSEUM だいしんワクワクホール",
+   "cat": "公園・庭園",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "url": "https://www.tennojizoo.jp/event-info/50319/",
+   "src": "天王寺動物園"
+  },
+  {
+   "id": "pk27f-79295-0117",
+   "title": "万博お祭り広場ガレージセール",
+   "pref": "27",
+   "area": "吹田市",
+   "venue": "万博記念公園",
+   "cat": "フェス・祭り",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "url": "https://www.expo70-park.jp/event/79295/",
+   "src": "万博記念公園"
   },
   {
    "id": "pk28-6828",
@@ -27555,6 +28239,18 @@
    "src": "幕張メッセ"
   },
   {
+   "id": "pk01m-214-0121",
+   "title": "0さいからのキッズプラネタリウム",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌市青少年科学館",
+   "cat": "展示会",
+   "start": "2027-01-21",
+   "end": "2027-01-21",
+   "url": "https://www.ssc.slp.or.jp/event/single/214",
+   "src": "札幌市青少年科学館"
+  },
+  {
    "id": "pk24-43930",
    "title": "道普請ツアー 「尾鷲藪漕隊」と一緒に山to道を守る",
    "pref": "24",
@@ -27785,6 +28481,18 @@
    "en": "Tokyo eSports Festa 2027 (Tokyo International Forum)"
   },
   {
+   "id": "vn-gmoarena-7a8d8d0c",
+   "title": "県民都民振袖販売会",
+   "pref": "11",
+   "area": "さいたま市中央区",
+   "venue": "GMOアリーナさいたま（さいたまスーパーアリーナ）",
+   "cat": "フェス・祭り",
+   "start": "2027-01-22",
+   "end": "2027-01-24",
+   "url": "https://arena.gmo/schedule/%e7%9c%8c%e6%b0%91%e9%83%bd%e6%b0%91%e6%8c%af%e8%a2%96%e8%b2%a9%e5%a3%b2%e4%bc%9a/",
+   "src": "GMOアリーナさいたま"
+  },
+  {
    "id": "vn-makuhari-53c8566c",
    "title": "冬スポ!!WINTER SPORTS FESTA season26",
    "pref": "12",
@@ -27905,6 +28613,18 @@
    "end": "2027-02-14",
    "url": "https://www.tokachigawa.net/event/sairinka.html",
    "src": "北海道観光機構 HOKKAIDO LOVE!"
+  },
+  {
+   "id": "pk01k-abstractpainting2026",
+   "title": "札幌美術展 わたしと世界のはかり方 往還する抽象絵画",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌芸術の森美術館",
+   "cat": "展示会",
+   "start": "2027-01-23",
+   "end": "2027-03-14",
+   "url": "https://artpark.or.jp/tenrankai-event/abstract_painting_2026/",
+   "src": "札幌芸術の森"
   },
   {
    "id": "pk02-9380",
@@ -28291,6 +29011,18 @@
    "src": "大阪市（イベントのお知らせ）"
   },
   {
+   "id": "pk27f-78857",
+   "title": "第6回OSAKAデュアスロン2027 IN 万博記念公園",
+   "pref": "27",
+   "area": "吹田市",
+   "venue": "万博記念公園",
+   "cat": "公園・庭園",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "url": "https://www.expo70-park.jp/event/78857/",
+   "src": "万博記念公園"
+  },
+  {
    "id": "pk29-l21zdl142w-0123",
    "title": "酒蔵見てある記|広報:山の辺・飛鳥・橿原・宇陀エリア",
    "pref": "29",
@@ -28630,6 +29362,18 @@
    "src": "https://www.fmfm-king.com/fukuoka1-24/"
   },
   {
+   "id": "pk01m-333-0124",
+   "title": "【1月】科学館の工作室「テンセグリティ」",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌市青少年科学館",
+   "cat": "展示会",
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "url": "https://www.ssc.slp.or.jp/event/single/333",
+   "src": "札幌市青少年科学館"
+  },
+  {
    "id": "pk02-9009",
    "title": "八戸いちごマルシェ",
    "pref": "02",
@@ -28798,6 +29542,18 @@
    "src": "沼津観光ポータル"
   },
   {
+   "id": "pk22e-id3612",
+   "title": "グランシップ伝統芸能シリーズ グランシップ静岡能(観世流) 能舞台に蘇る、静岡から始まった日本経済の父・渋沢栄一の志。",
+   "pref": "22",
+   "area": "静岡市",
+   "venue": "グランシップ 中ホール・大地",
+   "cat": "フェス・祭り",
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "url": "https://www.granship.or.jp/visitors/event/detail.php?id=3612",
+   "src": "グランシップ"
+  },
+  {
    "id": "pk23-1932",
    "title": "第48回 新城マラソン大会",
    "pref": "23",
@@ -28844,6 +29600,18 @@
    "end": "2027-01-25",
    "url": "https://osaka-info.jp/event/osakatenmangu-hatutenjinbaikasai/",
    "src": "OSAKA-INFO（大阪観光局）"
+  },
+  {
+   "id": "pk27f-79295-0124",
+   "title": "万博お祭り広場ガレージセール",
+   "pref": "27",
+   "area": "吹田市",
+   "venue": "万博記念公園",
+   "cat": "フェス・祭り",
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "url": "https://www.expo70-park.jp/event/79295/",
+   "src": "万博記念公園"
   },
   {
    "id": "pk28-6823",
@@ -29367,6 +30135,18 @@
    "src": "はこぶら（函館市公式観光情報）"
   },
   {
+   "id": "pk01m-126-0129",
+   "title": "札幌市天文台夜間公開",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌市青少年科学館",
+   "cat": "展示会",
+   "start": "2027-01-29",
+   "end": "2027-01-31",
+   "url": "https://www.ssc.slp.or.jp/event/single/126",
+   "src": "札幌市青少年科学館"
+  },
+  {
    "id": "pk07b-44611",
    "title": "ふくしま三名湯グルメフェア(イベント)",
    "pref": "07",
@@ -29560,6 +30340,30 @@
    "end": "2027-01-30",
    "url": "https://www.ebetsu-kanko.jp/archives/event_info/15312.html",
    "src": "えべつ観光協会"
+  },
+  {
+   "id": "pk01m-328-0130",
+   "title": "大人のための天文教室(中級編) ~天体の動き、惑星、流星群~",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌市青少年科学館",
+   "cat": "展示会",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "url": "https://www.ssc.slp.or.jp/event/single/328",
+   "src": "札幌市青少年科学館"
+  },
+  {
+   "id": "pk01m-332",
+   "title": "大学生による科学教室「オリオン座を横から見たら?~星座の3D模型を作ろう~」",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌市青少年科学館",
+   "cat": "展示会",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "url": "https://www.ssc.slp.or.jp/event/single/332",
+   "src": "札幌市青少年科学館"
   },
   {
    "id": "pk02-9006",
@@ -29778,6 +30582,18 @@
    "src": "大阪市（イベントのお知らせ）"
   },
   {
+   "id": "pk27f-78949",
+   "title": "野鳥観察会<要事前申込>",
+   "pref": "27",
+   "area": "吹田市",
+   "venue": "万博記念公園",
+   "cat": "公園・庭園",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "url": "https://www.expo70-park.jp/event/78949/",
+   "src": "万博記念公園"
+  },
+  {
    "id": "pk28-6848",
    "title": "【ひょうごの鉄道廃線跡探訪ツアー2日間】",
    "pref": "28",
@@ -29788,6 +30604,18 @@
    "end": "2027-01-31",
    "url": "https://va.apollon.nta.co.jp/7000025/",
    "src": "兵庫県公式観光サイト 兵庫観光ナビ"
+  },
+  {
+   "id": "pk29-fmnww23ui3",
+   "title": "【ウォーキングイベント】開山1300年を迎えた長谷寺と門前町をめぐる【桜井市(さくらいし)】",
+   "pref": "29",
+   "area": "桜井市",
+   "venue": "長谷寺、與喜天満神社、長谷寺門前町",
+   "cat": "公園・庭園",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "url": "https://yamatoji.nara-kankou.or.jp/04public/03hall/03east_area/6eeb81z0y9/event/fmnww23ui3/",
+   "src": "あをによし なら旅ネット（奈良県ビジターズビューロー）"
   },
   {
    "id": "pk30-3035",
@@ -30033,6 +30861,18 @@
    "url": "https://www.keyaki-marche.com/",
    "src": "https://www.saitama-arena.co.jp/schedule/2027/01/",
    "en": "Keyaki no Shita Marche (Keyaki Hiroba)"
+  },
+  {
+   "id": "pk01m-333-0131",
+   "title": "【1月】科学館の工作室「テンセグリティ」",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌市青少年科学館",
+   "cat": "展示会",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "url": "https://www.ssc.slp.or.jp/event/single/333",
+   "src": "札幌市青少年科学館"
   },
   {
    "id": "pk04a-221",
@@ -31599,6 +32439,18 @@
    "src": "沼津観光ポータル"
   },
   {
+   "id": "pk22e-id3618",
+   "title": "グランシップ プレミアム・ジャズ・ライヴ 松井秀太郎 CONCERT HALL LIVE 2027 \"ANCHOR\"",
+   "pref": "22",
+   "area": "静岡市",
+   "venue": "グランシップ 中ホール・大地",
+   "cat": "ライブ",
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "url": "https://www.granship.or.jp/visitors/event/detail.php?id=3618",
+   "src": "グランシップ"
+  },
+  {
    "id": "pk23-1219",
    "title": "徳川美術館 特別展「尾張徳川家の雛まつり」",
    "pref": "23",
@@ -31633,6 +32485,18 @@
    "end": "2027-04-04",
    "url": "https://aichinow.pref.aichi.jp/events/detail/3701/",
    "src": "Aichi Now（愛知県公式観光サイト）"
+  },
+  {
+   "id": "pk27f-78952",
+   "title": "冬の野鳥観察講座<要事前申込>",
+   "pref": "27",
+   "area": "吹田市",
+   "venue": "万博記念公園",
+   "cat": "公園・庭園",
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "url": "https://www.expo70-park.jp/event/78952/",
+   "src": "万博記念公園"
   },
   {
    "id": "pk28-6831",
@@ -32801,6 +33665,18 @@
    "src": "北海道観光機構 HOKKAIDO LOVE!"
   },
   {
+   "id": "pk01m-328-0213",
+   "title": "大人のための天文教室(中級編) ~天体の動き、惑星、流星群~",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌市青少年科学館",
+   "cat": "展示会",
+   "start": "2027-02-13",
+   "end": "2027-02-13",
+   "url": "https://www.ssc.slp.or.jp/event/single/328",
+   "src": "札幌市青少年科学館"
+  },
+  {
    "id": "pk05-1540-0213",
    "title": "かんじき歩き・雪中鍋体験",
    "pref": "05",
@@ -33027,6 +33903,18 @@
    "end": "2027-02-14",
    "url": "https://www.biwakokisen.co.jp/wonder-night/",
    "src": "滋賀・びわ湖観光情報"
+  },
+  {
+   "id": "pk27f-78955",
+   "title": "冬の星座観望会<要事前申込・抽選制>",
+   "pref": "27",
+   "area": "吹田市",
+   "venue": "万博記念公園",
+   "cat": "公園・庭園",
+   "start": "2027-02-13",
+   "end": "2027-02-13",
+   "url": "https://www.expo70-park.jp/event/78955/",
+   "src": "万博記念公園"
   },
   {
    "id": "pk28-6859",
@@ -34221,6 +35109,18 @@
    "src": "滋賀・びわ湖観光情報"
   },
   {
+   "id": "pk27f-79263-0220",
+   "title": "日本庭園ボランティアガイド(2027年2月)",
+   "pref": "27",
+   "area": "吹田市",
+   "venue": "万博記念公園",
+   "cat": "公園・庭園",
+   "start": "2027-02-20",
+   "end": "2027-02-20",
+   "url": "https://www.expo70-park.jp/event/79263/",
+   "src": "万博記念公園"
+  },
+  {
    "id": "pk28-6853",
    "title": "【開園50周年記念】サラセニア株分け体験",
    "pref": "28",
@@ -34798,6 +35698,18 @@
    "src": "沼津観光ポータル"
   },
   {
+   "id": "pk22e-id3642",
+   "title": "第2期グランシップ登録アーティスト 羽ばたきコンサート",
+   "pref": "22",
+   "area": "静岡市",
+   "venue": "グランシップ 中ホール・大地",
+   "cat": "ライブ",
+   "start": "2027-02-23",
+   "end": "2027-02-23",
+   "url": "https://www.granship.or.jp/visitors/event/detail.php?id=3642",
+   "src": "グランシップ"
+  },
+  {
    "id": "pk24-18990",
    "title": "有田神社地区御頭巡幸",
    "pref": "24",
@@ -35036,6 +35948,18 @@
    "end": "2027-02-28",
    "url": "https://www.north-hokkaido.com/event/detail_1158.html",
    "src": "稚内観光協会"
+  },
+  {
+   "id": "pk01m-328-0227",
+   "title": "大人のための天文教室(中級編) ~天体の動き、惑星、流星群~",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌市青少年科学館",
+   "cat": "展示会",
+   "start": "2027-02-27",
+   "end": "2027-02-27",
+   "url": "https://www.ssc.slp.or.jp/event/single/328",
+   "src": "札幌市青少年科学館"
   },
   {
    "id": "pk02-8572",
@@ -35302,6 +36226,18 @@
    "src": "静岡県観光情報 ハローナビしずおか（静岡県観光協会）"
   },
   {
+   "id": "pk22e-id3739",
+   "title": "静岡初開催! 阿佐ヶ谷姉妹 ミーツ オーケストラ 富士山静岡交響楽団と贈る名曲&歌謡祭",
+   "pref": "22",
+   "area": "静岡市",
+   "venue": "静岡県コンベンションアーツセンター グランシップ 大ホール・海",
+   "cat": "ライブ",
+   "start": "2027-02-28",
+   "end": "2027-02-28",
+   "url": "https://www.granship.or.jp/visitors/event/detail.php?id=3739",
+   "src": "グランシップ"
+  },
+  {
    "id": "pk24-5678",
    "title": "【花】中村川桜づつみ公園の桜",
    "pref": "24",
@@ -35324,6 +36260,18 @@
    "end": "2027-02-28",
    "url": "https://www.kankomie.or.jp/event/7797",
    "src": "観光三重"
+  },
+  {
+   "id": "pk27f-79263-0228",
+   "title": "日本庭園ボランティアガイド(2027年2月)",
+   "pref": "27",
+   "area": "吹田市",
+   "venue": "万博記念公園",
+   "cat": "公園・庭園",
+   "start": "2027-02-28",
+   "end": "2027-02-28",
+   "url": "https://www.expo70-park.jp/event/79263/",
+   "src": "万博記念公園"
   },
   {
    "id": "pk28b-2070",
@@ -35819,6 +36767,18 @@
    "src": "観光三重"
   },
   {
+   "id": "pk27f-79265-0306",
+   "title": "日本庭園ボランティアガイド(2027年3月)",
+   "pref": "27",
+   "area": "吹田市",
+   "venue": "万博記念公園",
+   "cat": "公園・庭園",
+   "start": "2027-03-06",
+   "end": "2027-03-06",
+   "url": "https://www.expo70-park.jp/event/79265/",
+   "src": "万博記念公園"
+  },
+  {
    "id": "pk28-6864",
    "title": "高砂寄席 桂米朝一門会",
    "pref": "28",
@@ -36119,6 +37079,18 @@
    "src": "古代出雲歴史博物館公式"
   },
   {
+   "id": "pk01m-214-0311",
+   "title": "0さいからのキッズプラネタリウム",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌市青少年科学館",
+   "cat": "展示会",
+   "start": "2027-03-11",
+   "end": "2027-03-11",
+   "url": "https://www.ssc.slp.or.jp/event/single/214",
+   "src": "札幌市青少年科学館"
+  },
+  {
    "id": "vn-johall-e7a5d428",
    "title": "東京スカパラダイスオーケストラ",
    "pref": "27",
@@ -36262,6 +37234,18 @@
    "end": "2027-03-14",
    "url": "https://www.fuku-e.com/event/detail_8521.html",
    "src": "ふくいドットコム（福井県観光連盟）"
+  },
+  {
+   "id": "pk22e-id3644",
+   "title": "グランシップ寄席 ~五街道雲助一門会~",
+   "pref": "22",
+   "area": "静岡市",
+   "venue": "グランシップ 11階 会議ホール・風",
+   "cat": "ライブ",
+   "start": "2027-03-13",
+   "end": "2027-03-13",
+   "url": "https://www.granship.or.jp/visitors/event/detail.php?id=3644",
+   "src": "グランシップ"
   },
   {
    "id": "pk24-40012",
@@ -36442,6 +37426,18 @@
    "end": "2027-03-14",
    "url": "https://aichinow.pref.aichi.jp/events/detail/57/",
    "src": "Aichi Now（愛知県公式観光サイト）"
+  },
+  {
+   "id": "pk27f-79265-0314",
+   "title": "日本庭園ボランティアガイド(2027年3月)",
+   "pref": "27",
+   "area": "吹田市",
+   "venue": "万博記念公園",
+   "cat": "公園・庭園",
+   "start": "2027-03-14",
+   "end": "2027-03-14",
+   "url": "https://www.expo70-park.jp/event/79265/",
+   "src": "万博記念公園"
   },
   {
    "id": "pk30-4266",
@@ -36742,6 +37738,18 @@
    "end": "2027-03-20",
    "url": "https://www.kankomie.or.jp/event/40818",
    "src": "観光三重"
+  },
+  {
+   "id": "pk27f-79265-0320",
+   "title": "日本庭園ボランティアガイド(2027年3月)",
+   "pref": "27",
+   "area": "吹田市",
+   "venue": "万博記念公園",
+   "cat": "公園・庭園",
+   "start": "2027-03-20",
+   "end": "2027-03-20",
+   "url": "https://www.expo70-park.jp/event/79265/",
+   "src": "万博記念公園"
   },
   {
    "id": "pk28b-1986-0320",
@@ -37344,6 +38352,18 @@
    "src": "観光三重"
   },
   {
+   "id": "pk27f-79265-0328",
+   "title": "日本庭園ボランティアガイド(2027年3月)",
+   "pref": "27",
+   "area": "吹田市",
+   "venue": "万博記念公園",
+   "cat": "公園・庭園",
+   "start": "2027-03-28",
+   "end": "2027-03-28",
+   "url": "https://www.expo70-park.jp/event/79265/",
+   "src": "万博記念公園"
+  },
+  {
    "id": "pk30-3099",
    "title": "動鳴気峡桜まつり",
    "pref": "30",
@@ -37882,6 +38902,18 @@
    "end": "2027-04-15",
    "url": "https://narashikanko.or.jp/event/detail_10337.html",
    "src": "奈良市観光協会"
+  },
+  {
+   "id": "pk01k-yoshitake",
+   "title": "ヨシタケシンスケ展かもしれない",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌芸術の森美術館",
+   "cat": "展示会",
+   "start": "2027-04-17",
+   "end": "2027-06-13",
+   "url": "https://artpark.or.jp/tenrankai-event/yoshitake/",
+   "src": "札幌芸術の森"
   },
   {
    "id": "pk07b-44610",

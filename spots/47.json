@@ -1905,7 +1905,7 @@
 {"id":"w169954331","name":"護国寺","grp":"神社・お寺","cat":"お寺","pref":"47","area":"那覇市","lat":26.22008,"lon":127.67158,"en":"Gokoku Temple","wd":"Q3109955","url":"http://w1.nirai.ne.jp/njm/"},
 {"id":"n11204812942","name":"hobbyおかも","grp":"ポップカルチャー","cat":"アニメ・ホビーショップ","pref":"47","area":"那覇市","lat":26.22348,"lon":127.70104,"en":"Hobby shop Okamo","url":"http://r.goope.jp/hobbyokamo/"},
 {"id":"n10087626224","name":"みぶろやさん","grp":"ポップカルチャー","cat":"アニメ・ホビーショップ","pref":"47","area":"那覇市","lat":26.21817,"lon":127.693,"m":1},
-{"id":"n5196679518","name":"アニメイト 那覇国際通り店","grp":"ポップカルチャー","cat":"アニメ・ホビーショップ","pref":"47","area":"那覇市","lat":26.21541,"lon":127.68494,"en":"Animate","url":"https://www.animate.co.jp/shop/naha/","hours":"Mo-Fr 11:00-20:00, Sa-Su 10:00-19:00"},
+{"id":"of-hand-annaha","name":"アニメイト那覇国際通り店","grp":"ポップカルチャー","cat":"アニメ・ホビーショップ","pref":"47","area":"那覇市","lat":26.21538,"lon":127.6849,"url":"https://www.animate.co.jp/shop/naha/"},
 {"id":"n10103469191","name":"サイコロ堂","grp":"ポップカルチャー","cat":"アニメ・ホビーショップ","pref":"47","area":"那覇市","lat":26.21041,"lon":127.69865,"en":"SAIKORODO","url":"https://saikorodo.com/"},
 {"id":"n8158328242","name":"玩拓","grp":"ポップカルチャー","cat":"アニメ・ホビーショップ","pref":"47","area":"那覇市","lat":26.21985,"lon":127.68899,"en":"Gantaku Co. Ltd.","url":"https://www.gantaku.co.jp/"},
 {"id":"n7838226010","name":"スカイウェルネススポーツ","grp":"スポーツ・体を動かす","cat":"アリーナ・体育館","pref":"47","area":"那覇市","lat":26.17863,"lon":127.6527,"en":"SKY WELLNESS SPORTS","m":1},
