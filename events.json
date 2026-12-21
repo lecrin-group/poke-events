@@ -1707,18 +1707,6 @@
    "src": "あをによし なら旅ネット（奈良県ビジターズビューロー）"
   },
   {
-   "id": "pk30-4491",
-   "title": "きのかわぐるりんシールラリー",
-   "pref": "30",
-   "area": "和歌山市",
-   "venue": "和歌山市",
-   "cat": "フェス・祭り",
-   "start": "2026-10-01",
-   "end": "2027-01-31",
-   "url": "https://www.wakayama-kanko.or.jp/events/detail_4491.html",
-   "src": "和歌山県公式観光サイト"
-  },
-  {
    "id": "pk33-1002928",
    "title": "井原線沿線山城めぐり ~井原鉄道に乗って出陣!~",
    "pref": "33",
@@ -12845,6 +12833,18 @@
    "src": "くれトリップ（呉観光協会）"
   },
   {
+   "id": "pk34d-5887",
+   "title": "すぐ行こ!すぐソコ!すごスノー!! スタンプラリー",
+   "pref": "34",
+   "area": "庄原市",
+   "venue": "広島県内7スキー場",
+   "cat": "フェス・祭り",
+   "start": "2026-12-18",
+   "end": "2027-02-28",
+   "url": "https://www.shobara-info.com/event/5887",
+   "src": "庄原観光ナビ（庄原観光推進機構）"
+  },
+  {
    "id": "pk43-7868",
    "title": "時を灯す、万田坑。",
    "pref": "43",
@@ -16242,18 +16242,6 @@
    "end": "2027-02-28",
    "url": "https://www.kankou-gifu.jp/event/detail_1282.html",
    "src": "岐阜の旅ガイド"
-  },
-  {
-   "id": "pk30-4318",
-   "title": "WEST EXPRESS銀河×南紀熊野ジオパーク特別企画の実施 & まぐトル号臨時便が運行します!",
-   "pref": "30",
-   "area": "串本町",
-   "venue": "串本町",
-   "cat": "フェス・祭り",
-   "start": "2026-12-28",
-   "end": "2026-12-28",
-   "url": "https://nankikumanogeo.jp/magutorugo/",
-   "src": "和歌山県公式観光サイト"
   },
   {
    "id": "pk33-1003065",
@@ -29182,6 +29170,18 @@
    "end": "2027-02-07",
    "url": "https://www.wakayama-kanko.or.jp/events/detail_3058.html",
    "src": "和歌山県公式観光サイト"
+  },
+  {
+   "id": "pk33-100662",
+   "title": "【要予約】第28回朗読会「永瀬清子の詩の世界」(赤磐市くまやまふれあいセンター)",
+   "pref": "33",
+   "area": "赤磐市",
+   "venue": "赤磐市くまやまふれあいセンター",
+   "cat": "フェス・祭り",
+   "start": "2027-02-07",
+   "end": "2027-02-07",
+   "url": "https://www.city.akaiwa.lg.jp/annai/kyouikuiinkai/kumayama/tenjisitu/13887.html",
+   "src": "岡山観光WEB"
   },
   {
    "id": "pk33-12827",
