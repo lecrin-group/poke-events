@@ -2,7 +2,7 @@
 # business_events.py — ビジネスのイベント（セミナー・展示会/商談会・交流会・相談会）を business.json に作る
 # 2026-12-21 ナギサ「よし、ビジネス系も入れよう、イベントとして」。遊びの events.json とは混ぜない（サイトでも入口を分ける）
 # 取り先は主催者・会場の公式の一覧だけ（まとめサイトは使わない）。robots.txt で断っている所は読まない。申し込みが終わったもの・海外だけの会場は入れない
-#   cci 各地の商工会議所（下の CCI の表。同じ形の一覧を1つの読み方で読む。2026-12-21 ナギサ「ビジネスのイベントも」）
+#   cci 各地の商工会議所・よろず支援拠点・県の産業支援センター（下の CCI の表。同じ形の一覧を1つの読み方で読む。2026-12-21 ナギサ「ビジネスのイベントも」）
 #   jnet21 中小機構 J-Net21 のセミナー告知の新着 RSS（全国。前回分に足していく） / hub 東京都 Startup Hub Tokyo / bigsight 東京ビッグサイト（入場区分が商談） / makuhari 幕張メッセ（対象がビジネス） / osakacci 大阪商工会議所 / sapporocci 札幌商工会議所
 # 取れなかった取り先は、前回の分（まだ終わっていないもの）をそのまま残す
 import collections, datetime, hashlib, html, json, os, re, time, unicodedata, urllib.error, urllib.parse, urllib.request, urllib.robotparser
@@ -213,6 +213,18 @@ CCI = [("sendai", "仙台商工会議所", "04", "仙台市", "https://www.senda
        ("kitakyushu", "北九州商工会議所", "40", "北九州市", "https://www.kitakyushucci.or.jp/seminar-event/seminar-event/"), ("saga", "佐賀商工会議所", "41", "佐賀市", "https://www.saga-cci.or.jp/seminar/"),
        ("oita", "大分商工会議所", "44", "大分市", "https://www.oita-cci.or.jp/"), ("kagoshima", "鹿児島商工会議所", "46", "鹿児島市", "https://www.kagoshima-cci.or.jp/"),
        ("naha", "那覇商工会議所", "47", "那覇市", "https://www.nahacci.or.jp/"),
+       # 2026-12-22 ナギサ「ビジネスイベント 0件の県が11あります…強化して」：県の産業支援センターなど（各県の中小企業の支援機関）と前橋・高崎
+       ("maebashi", "前橋商工会議所", "10", "前橋市", "https://www.maebashi-cci.or.jp/"), ("takasaki", "高崎商工会議所", "10", "高崎市", "https://www.takasakicci.or.jp/"),
+       ("sc02", "21あおもり産業総合支援センター", "02", "", "https://www.21aomori.or.jp/category/seminar"),
+       ("sc03", "いわて産業振興センター", "03", "", "https://www.joho-iwate.or.jp/"),
+       ("sc05", "あきた企業活性化センター", "05", "", "https://www.bic-akita.or.jp/"),
+       ("sc07", "福島県産業振興センター", "07", "", "https://www.f-open.or.jp/"),
+       ("sc08", "いばらき中小企業グローバル推進機構", "08", "", "https://www.iis-net.or.jp/"),
+       ("sc18", "ふくい産業支援センター", "18", "", "https://www.fisc.jp/"),
+       ("sc24", "三重県産業支援センター", "24", "", "https://www.miesc.or.jp/"),
+       ("sc31", "鳥取県産業振興機構", "31", "", "https://www.toriton.or.jp/"),
+       ("sc32", "しまね産業振興財団", "32", "", "https://www.joho-shimane.or.jp/"),
+       ("chuo42", "長崎県中小企業団体中央会", "42", "", "https://www.nagasaki-chuokai.or.jp/"),
        # 国の中小企業の相談所「よろず支援拠点」（各県に1つ。一覧 https://yorozu.smrj.go.jp/base/）。2026-12-21 セミナーが取れた県だけ。秋田・広島・山口は robots で断っている
        ("yorozu06", "山形県よろず支援拠点", "06", "", "https://yorozu-yamagata.com/"),
        ("yorozu15", "新潟県よろず支援拠点", "15", "", "https://www.nico.or.jp/yorozu/"),
@@ -265,7 +277,8 @@ def cci(city):
             host = href.split("/")[2] if href.startswith("http") else ""
             if not (8 <= len(t) <= 150) or href in seen or not (host.endswith(dom) or host.endswith((".lg.jp", ".go.jp", "nahacci.com"))) or not BIZ.search(t) or NOT.search(t) or OLD.search(t):
                 continue
-            a = day(re.split(r"申込|締切|しめきり|受付|まで", t)[0])   # 題名の日付（申込しめ切りの日は使わない）
+            tt = re.sub(r"^20\d\d\s*[年./]\s*\d{1,2}\s*[月./]\s*\d{1,2}\s*日?\s+(?=.*(?:開催日|\d{1,2}\s*[/月]\s*\d{1,2}))", "", t)   # 頭の「載せた日」は飛ばす（長崎県中央会など）
+            a = day(re.split(r"申込|締切|しめきり|受付|まで", tt)[0])   # 題名の日付（申込しめ切りの日は使わない）
             if not a and not href.lower().endswith(".pdf") and opened < MAXOPEN:   # 無ければページを開き「日時・開催日」の欄の日付
                 opened += 1
                 try:
@@ -278,6 +291,7 @@ def cci(city):
                 a = day(re.split(r"申込|締切|まで", TX(h[m.end():m.end() + 300])[:45])[0])
             if not a:
                 continue
+            t = re.sub(r"^(?:20\d\d\s*[年./]\s*\d{1,2}\s*[月./]\s*\d{1,2}\s*日?\s*)?(?:New!?\s*|NEW\s*|イベント・セミナー\s*|セミナー・講習会\s*|販路開拓\s*|募集中\s*)*", "", t).strip() or t   # 頭の「載せた日」「New!」などを外す
             t = re.sub(r"^(セミナー|イベント|お知らせ|その他お知らせ|その他|経営|創業|セミナー・イベント|会員限定)\s+|^開催日[:：]\S+\s*|\s*開催[:：].*$|\s+(?:個別相談会|セミナー)?\s*開催日(?:程)?[:：].*$|\s*掲載日[:：].*$|\s+20\d\d\.\d\d?\.\d\d?$", "", t)
             if t in seen or NOT.search(t):   # 同じ一覧に同じ講座が2回出るときは最初の1つ
                 continue
