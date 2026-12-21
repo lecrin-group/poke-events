@@ -25,7 +25,7 @@ jobs:
       - name: ビジネスのイベント（セミナー・展示会/商談会など）を公式の一覧から business.json に作る
         run: python3 tools/business_events.py
         continue-on-error: true
-        timeout-minutes: 15
+        timeout-minutes: 30
       - name: 公式の店舗一覧から動物カフェなどを足す（tools/official_spots.py。地図の作り直しのあとも毎日入れ直す）
         run: python3 tools/official_spots.py
       - name: 県の公式観光サイトのスポットを足す（tools/pref_spots.py。埼玉・千葉・神奈川・愛知・福岡）
