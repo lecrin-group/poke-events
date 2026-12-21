@@ -21,6 +21,7 @@ S = {"11": (lambda n: "https://chocotabi-saitama.jp/spot/" + (f"page/{n}/" if n 
      "08": (lambda n: f"https://www.ibarakiguide.jp/spot.php?page={n}", r"spot\.php\?mode=detail&(?:amp;)?code=(\d+)", "https://www.ibarakiguide.jp/spot.php?mode=detail&code=%s"),
      # 市の観光サイト（キーは県コード＋1文字）。秩父観光協会は1ページに何か所もまとめて載る作りで読めず外した
      "11s": (lambda n: f"https://visitsaitamacity.jp/spots?page={n}", r'href="/spots/(\d+)"', "https://visitsaitamacity.jp/spots/%s"),
+     "12c": (lambda n: "https://www.choshikanko.com/category/spot/" if n == 1 else f"https://www.choshikanko.com/category/spot/page/{n}/", r"choshikanko\.com/kankoDB/(\d+)/", "https://www.choshikanko.com/kankoDB/%s/"),     # 銚子市観光協会。千葉市の観光協会はボット除けで読めない
      "34": (lambda n: "https://dive-hiroshima.com/sitemap.xml" if n == 1 else "https://dive-hiroshima.com/sitemap.xml?n=%d" % n, r"dive-hiroshima\.com/explore/(\d+)/", "https://dive-hiroshima.com/explore/%s/")}
 PN = {"11": "埼玉県", "12": "千葉県", "14": "神奈川県", "23": "愛知県", "40": "福岡県", "43": "熊本県", "45": "宮崎県", "24": "三重県", "08": "茨城県", "34": "広島県"}
 
