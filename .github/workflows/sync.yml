@@ -10,6 +10,10 @@ on:
     paths: ["deltas/**", "tools/flea.py", "tools/pref_events.py", "tools/venue_events.py", "tools/business_events.py", "tools/business_hand.json", "tools/official_spots.py", "tools/pref_spots.json", "tools/pref_spots.py", "tools/michinoeki.py", "tools/michinoeki.json", "tools/famous_spots.json", "tools/aliases.json", "tools/build_search.py"]
 permissions:
   contents: write
+# 2026-12-21 続けて push したとき何本も同時に走り、生成ファイル（search.json など）がぶつかって失敗していた → 1本ずつ順番に（待っている分は最新の1本だけ残る）
+concurrency:
+  group: sync-events
+  cancel-in-progress: false
 jobs:
   sync:
     runs-on: ubuntu-latest
