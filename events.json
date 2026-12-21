@@ -3296,7 +3296,7 @@
    "cat": "展示会",
    "start": "2026-10-20",
    "end": "2027-02-28",
-   "url": "https://maruchiba.jp/event/detail_11544.html",
+   "url": "https://www.city.chiba.jp/kasori/index.html",
    "src": "まるごとe! ちば（千葉県公式観光サイト）"
   },
   {
@@ -7921,18 +7921,6 @@
    "end": "2027-01-24",
    "url": "https://chocotabi-saitama.jp/event/161875/",
    "src": "ちょこたび埼玉（埼玉県公式観光サイト）"
-  },
-  {
-   "id": "pk12-10881",
-   "title": "千葉ポートタワークリスマススノーファンタジー2026",
-   "pref": "12",
-   "area": "千葉市中央区",
-   "venue": "千葉ポートタワー",
-   "cat": "フェス・祭り",
-   "start": "2026-11-21",
-   "end": "2026-12-25",
-   "url": "https://chiba-porttower.com/article.php?id=102",
-   "src": "まるごとe! ちば（千葉県公式観光サイト）"
   },
   {
    "id": "pk13i-ryushiplusonekondou",
@@ -17911,18 +17899,6 @@
    "src": "岐阜の旅ガイド"
   },
   {
-   "id": "pk30-4318",
-   "title": "WEST EXPRESS銀河×南紀熊野ジオパーク特別企画の実施 & まぐトル号臨時便が運行します!",
-   "pref": "30",
-   "area": "串本町",
-   "venue": "串本町",
-   "cat": "フェス・祭り",
-   "start": "2026-12-28",
-   "end": "2026-12-28",
-   "url": "https://nankikumanogeo.jp/magutorugo/",
-   "src": "和歌山県公式観光サイト"
-  },
-  {
    "id": "pk33-1003065",
    "title": "倉敷駅前商店街スタンプラリー",
    "pref": "33",
@@ -25447,6 +25423,18 @@
    "end": "2027-01-11",
    "url": "https://www.m-messe.co.jp/event/detail/8913",
    "src": "幕張メッセ"
+  },
+  {
+   "id": "pk06-7878",
+   "title": "天童冬の陣 天童織田藩将軍家献上 寒中挽き抜きそばまつり 奉納奉告祭",
+   "pref": "06",
+   "area": "天童市",
+   "venue": "天童市",
+   "cat": "フェス・祭り",
+   "start": "2027-01-12",
+   "end": "2027-01-12",
+   "url": "https://yamagatakanko.com/festivals/detail_7878.html",
+   "src": "山形県公式観光サイト やまがたへの旅"
   },
   {
    "id": "pk13o-5064",
