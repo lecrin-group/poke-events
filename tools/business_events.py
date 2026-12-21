@@ -225,6 +225,16 @@ CCI = [("sendai", "仙台商工会議所", "04", "仙台市", "https://www.senda
        ("sc31", "鳥取県産業振興機構", "31", "", "https://www.toriton.or.jp/"),
        ("sc32", "しまね産業振興財団", "32", "", "https://www.joho-shimane.or.jp/"),
        ("chuo42", "長崎県中小企業団体中央会", "42", "", "https://www.nagasaki-chuokai.or.jp/"),
+       # 2026-12-22 ナギサ「その順で進めて」：人口の割にビジネスが少ない千葉・北海道・愛知・神奈川・埼玉と、1〜2件の滋賀・栃木
+       ("sc12", "千葉県産業振興センター", "12", "", "https://www.ccjc-net.or.jp/"),
+       ("noastec", "ノーステック財団", "01", "札幌市", "https://www.noastec.jp/"), ("obihiro", "帯広商工会議所", "01", "帯広市", "https://www.occi.or.jp/"),
+       ("okazaki", "岡崎商工会議所", "23", "岡崎市", "https://www.okazakicci.or.jp/"), ("ichinomiya", "一宮商工会議所", "23", "一宮市", "https://www.ichinomiya-cci.or.jp/"),
+       ("nipc", "名古屋産業振興公社", "23", "名古屋市", "https://www.nipc.or.jp/"),
+       ("sc14", "神奈川産業振興センター", "14", "", "https://www.kipc.or.jp/"), ("idec", "横浜企業経営支援財団", "14", "横浜市", "https://www.idec.or.jp/"),
+       ("fujisawa", "藤沢商工会議所", "14", "藤沢市", "https://www.fujisawa-cci.or.jp/"),
+       ("sc11", "埼玉県産業振興公社", "11", "", "https://www.saitama-j.or.jp/"), ("kawaguchi", "川口商工会議所", "11", "川口市", "https://www.kawaguchicci.or.jp/"),
+       ("koshigaya", "越谷商工会議所", "11", "越谷市", "https://www.koshigaya-cci.or.jp/"),
+       ("sc25", "滋賀県産業支援プラザ", "25", "", "https://www.shigaplaza.or.jp/"), ("sc09", "栃木県産業振興センター", "09", "", "https://www.tochigi-iin.or.jp/"),
        # 国の中小企業の相談所「よろず支援拠点」（各県に1つ。一覧 https://yorozu.smrj.go.jp/base/）。2026-12-21 セミナーが取れた県だけ。秋田・広島・山口は robots で断っている
        ("yorozu06", "山形県よろず支援拠点", "06", "", "https://yorozu-yamagata.com/"),
        ("yorozu15", "新潟県よろず支援拠点", "15", "", "https://www.nico.or.jp/yorozu/"),
@@ -275,7 +285,7 @@ def cci(city):
         for m in re.finditer(r'<a\s[^>]*href="([^"#]+)"[^>]*>(.*?)</a>', h, re.S):
             t, href = TX(m.group(2)), urllib.parse.urljoin(u, m.group(1).strip())
             host = href.split("/")[2] if href.startswith("http") else ""
-            if not (8 <= len(t) <= 150) or href in seen or not (host.endswith(dom) or host.endswith((".lg.jp", ".go.jp", "nahacci.com"))) or not BIZ.search(t) or NOT.search(t) or OLD.search(t):
+            if not (8 <= len(t) <= 150) or href in seen or not (host.endswith(dom) or host.endswith((".lg.jp", ".go.jp", "nahacci.com"))) or not BIZ.search(t) or NOT.search(t) or OLD.search(t) or re.fullmatch(r"(?:他団体)?(?:セミナー|イベント)\s*(?:[&＆・]|&amp;)?\s*(?:イベント|情報)?\s*", t):
                 continue
             tt = re.sub(r"^20\d\d\s*[年./]\s*\d{1,2}\s*[月./]\s*\d{1,2}\s*日?\s+(?=.*(?:開催日|\d{1,2}\s*[/月]\s*\d{1,2}))", "", t)   # 頭の「載せた日」は飛ばす（長崎県中央会など）
             a = day(re.split(r"申込|締切|しめきり|受付|まで", tt)[0])   # 題名の日付（申込しめ切りの日は使わない）
@@ -291,9 +301,9 @@ def cci(city):
                 a = day(re.split(r"申込|締切|まで", TX(h[m.end():m.end() + 300])[:45])[0])
             if not a:
                 continue
-            t = re.sub(r"^(?:20\d\d\s*[年./]\s*\d{1,2}\s*[月./]\s*\d{1,2}\s*日?\s*)?(?:New!?\s*|NEW\s*|イベント・セミナー\s*|セミナー・講習会\s*|販路開拓\s*|募集中\s*)*", "", t).strip() or t   # 頭の「載せた日」「New!」などを外す
+            t = re.sub(r"^(?:20\d\d\s*[年./]\s*\d{1,2}\s*[月./]\s*\d{1,2}\s*日?\s*)?(?:New!?\s*|NEW\s*|イベント・セミナー\s*|セミナー・講習会\s*|販路開拓\s*|募集中\s*|講演会・セミナー\s*|公開\s+|会員情報\s*|イベント\s+(?:20\d\d/\d+/\d+(?:\([^)]*\))?\s*)?)*", "", t).strip() or t   # 頭の「載せた日」「New!」などを外す
             t = re.sub(r"^(セミナー|イベント|お知らせ|その他お知らせ|その他|経営|創業|セミナー・イベント|会員限定)\s+|^開催日[:：]\S+\s*|\s*開催[:：].*$|\s+(?:個別相談会|セミナー)?\s*開催日(?:程)?[:：].*$|\s*掲載日[:：].*$|\s+20\d\d\.\d\d?\.\d\d?$", "", t)
-            if t in seen or NOT.search(t):   # 同じ一覧に同じ講座が2回出るときは最初の1つ
+            if t in seen or NOT.search(t) or len(t) < 8 or re.fullmatch(r"(?:他団体)?(?:セミナー|イベント)\s*(?:[&＆・]|&amp;)?\s*(?:イベント|情報)?\s*", t):   # 見出しだけの題名は入れない。同じ一覧に同じ講座が2回出るときは最初の1つ
                 continue
             on = bool(re.search(r"オンライン|Zoom|ウェビナー|Web配信|WEB", t, re.I))
             seen.add(href); seen.add(t); n += 1
@@ -338,7 +348,7 @@ def jnet21(city):
         e2["_a"] = a; out.append(e2)
     return out
 
-NOTBIZ = re.compile(r"募集を終了|中止|延期|公募|補助金|助成金|in\s*(?:ハノイ|ホーチミン|バンコク|上海|北京|台北|香港|シンガポール|ジャカルタ|マニラ|ソウル|ニューヨーク|ロンドン|パリ|ドバイ)")  # 海外の会場は入れない
+NOTBIZ = re.compile(r"^(?:他団体)?(?:セミナー|イベント)[&＆・]?(?:イベント|情報)?$|募集を終了|中止|延期|公募|補助金|助成金|in\s*(?:ハノイ|ホーチミン|バンコク|上海|北京|台北|香港|シンガポール|ジャカルタ|マニラ|ソウル|ニューヨーク|ロンドン|パリ|ドバイ)")  # 海外の会場は入れない
 
 def main():
     old = json.load(open(OUT, encoding="utf-8")).get("events", []) if os.path.exists(OUT) else []
