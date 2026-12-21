@@ -28,7 +28,10 @@ def get(u):
     if not ROB[b].can_fetch(UA["User-Agent"], u):
         raise RuntimeError("robots.txt で断っている " + u)
     time.sleep(0.6)
-    return urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=25).read().decode("utf-8", "ignore")
+    raw = urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=25).read()
+    m = re.search(rb'charset=["\']?([\w-]+)', raw[:3000])
+    enc = m.group(1).decode().lower() if m else "utf-8"
+    return raw.decode({"shift_jis": "cp932", "x-sjis": "cp932", "sjis": "cp932"}.get(enc, enc), "ignore")
 
 def iso(y, m, d):
     try:
@@ -201,7 +204,7 @@ CCI = [("sendai", "仙台商工会議所", "04", "仙台市", "https://www.senda
        ("yokohama", "横浜商工会議所", "14", "横浜市", "https://www.yokohama-cci.or.jp/event/"), ("kawasaki", "川崎商工会議所", "14", "川崎市", "https://www.kawasaki-cci.or.jp/"),
        ("kanazawa", "金沢商工会議所", "17", "金沢市", "https://www.kanazawa-cci.or.jp/"), ("kofu", "甲府商工会議所", "19", "甲府市", "https://www.kofucci.or.jp/seminar/"),
        ("nagano", "長野商工会議所", "20", "長野市", "https://www.nagano-cci.or.jp/"), ("shizuoka", "静岡商工会議所", "22", "静岡市", "https://www.shizuoka-cci.or.jp/"),
-       ("hamamatsu", "浜松商工会議所", "22", "浜松市", "https://www.hamamatsu-cci.or.jp/"), ("nagoya", "名古屋商工会議所", "23", "名古屋市", "https://www.nagoya-cci.or.jp/event/"),
+       ("hamamatsu", "浜松商工会議所", "22", "浜松市", "https://www.hamamatsu-cci.or.jp/events/"), ("nagoya", "名古屋商工会議所", "23", "名古屋市", "https://www.nagoya-cci.or.jp/event/"),
        ("tsu", "津商工会議所", "24", "津市", "https://www.tsucci.or.jp/"), ("sakai", "堺商工会議所", "27", "堺市", "https://sakaicci.or.jp/"),
        ("kobe", "神戸商工会議所", "28", "神戸市", "https://www.kobe-cci.or.jp/category/event/"), ("himeji", "姫路商工会議所", "28", "姫路市", "https://www.himeji-cci.or.jp/"),
        ("nara", "奈良商工会議所", "29", "奈良市", "https://www.nara-cci.or.jp/seminar"), ("wakayama", "和歌山商工会議所", "30", "和歌山市", "https://www.wakayama-cci.or.jp/"),
@@ -211,22 +214,26 @@ CCI = [("sendai", "仙台商工会議所", "04", "仙台市", "https://www.senda
        ("oita", "大分商工会議所", "44", "大分市", "https://www.oita-cci.or.jp/"), ("kagoshima", "鹿児島商工会議所", "46", "鹿児島市", "https://www.kagoshima-cci.or.jp/"),
        ("naha", "那覇商工会議所", "47", "那覇市", "https://www.nahacci.or.jp/")]
 BIZ = re.compile(r"セミナー|ウェビナー|講座|講演|講習|研修|交流会|相談会|商談会|説明会|勉強会|フォーラム|展示会|見本市|ワークショップ|塾|ゼミナール|研究会|シンポジウム|マッチング|ピッチ|EXPO|ビジネスフェア", re.I)
-NOT = re.compile(r"詳しく見る|ご相談ください|何でもご相談|主催オンライン講座$|日\s*時|^セミナー・イベント$|^セミナー/イベント$|各種セミナー|チケット|販売|^開催|検定|満席|定員に達|受付(を)?終了|締め?切|終了しました|中止|延期|入社式|採用|募集要項|アーカイブ|動画配信中|報告書|結果|一覧$|お知らせ$")
-DR = re.compile(r"(?:(20\d\d)\s*[年./-]\s*|令和\s*(\d{1,2})\s*年\s*)?(\d{1,2})\s*[月./]\s*(\d{1,2})(?!\d)")
+NOT = re.compile(r"更新しました|お申込みページ|一覧はこちら|掲載企業募集|マッチングサイト|詳しく見る|ご相談ください|何でもご相談|主催オンライン講座$|日\s*時|^セミナー・イベント$|^セミナー/イベント$|各種セミナー|チケット|販売|検定|満席|定員に達|受付(を)?終了|締め?切|終了しました|中止|延期|入社式|採用|募集要項|アーカイブ|動画配信中|報告書|結果|一覧$|お知らせ$")
+DR = re.compile(r"(?:(20\d\d)\s*[年./-]\s*|令和\s*(\d{1,2})\s*年\s*)?(\d{1,2})\s*[月./]\s*(\d{1,2})(?!\d)\s*日?\s*(?:[（(]\s*([月火水木金土日])|)")
+OLD = re.compile(r"平成|令和\s*元年|令和\s*[1-7]年(?!度)|20(?:0\d|1\d|2[0-5])年")
 
 def day(x):
-    """文の最初の日付。年が無いときは近い先（120日以内）だけ"""
-    for y, r, m, d in DR.findall(x):
+    """文の最初の日付。年が無いときは近い先（120日以内）だけ。曜日が書いてあれば合うかも見る。古い年（平成など）が書いてあれば入れない"""
+    if OLD.search(x):
+        return ""
+    for y, r, m, d, w in DR.findall(x):
         y = int(y) if y else (2018 + int(r) if r else 0)
         for yy in ([y] if y else [TODAY.year, TODAY.year + 1]):
             try:
                 v = datetime.date(yy, int(m), int(d))
             except ValueError:
                 continue
+            if w and "月火水木金土日"[v.weekday()] != w:
+                continue
             if v >= TODAY and (v - TODAY).days <= (300 if y else 120):
                 return v.isoformat()
-        if y or r:
-            return ""
+        return ""
     return ""
 
 def cci(city):
@@ -240,7 +247,7 @@ def cci(city):
         for m in re.finditer(r'<a\s[^>]*href="([^"#]+)"[^>]*>(.*?)</a>', h, re.S):
             t, href = TX(m.group(2)), urllib.parse.urljoin(u, m.group(1).strip())
             host = href.split("/")[2] if href.startswith("http") else ""
-            if not (8 <= len(t) <= 150) or href in seen or not (host.endswith(dom) or host.endswith((".lg.jp", ".go.jp", "nahacci.com"))) or not BIZ.search(t) or NOT.search(t):
+            if not (8 <= len(t) <= 150) or href in seen or not (host.endswith(dom) or host.endswith((".lg.jp", ".go.jp", "nahacci.com"))) or not BIZ.search(t) or NOT.search(t) or OLD.search(t):
                 continue
             a = day(re.split(r"申込|締切|しめきり|受付|まで", t)[0])   # 題名の日付（申込しめ切りの日は使わない）
             if not a and not href.lower().endswith(".pdf") and opened < 25:   # 無ければページを開き「日時・開催日」の欄の日付
@@ -255,7 +262,7 @@ def cci(city):
                 a = day(re.split(r"申込|締切|まで", TX(h[m.end():m.end() + 300])[:45])[0])
             if not a:
                 continue
-            t = re.sub(r"^(セミナー|イベント|お知らせ|その他お知らせ|その他|経営|創業|セミナー・イベント|会員限定)\s+|\s*開催[:：].*$|\s+20\d\d\.\d\d?\.\d\d?$", "", t)
+            t = re.sub(r"^(セミナー|イベント|お知らせ|その他お知らせ|その他|経営|創業|セミナー・イベント|会員限定)\s+|^開催日[:：]\S+\s*|\s*開催[:：].*$|\s+20\d\d\.\d\d?\.\d\d?$", "", t)
             if t in seen or NOT.search(t):   # 同じ一覧に同じ講座が2回出るときは最初の1つ
                 continue
             on = bool(re.search(r"オンライン|Zoom|ウェビナー|Web配信|WEB", t, re.I))
