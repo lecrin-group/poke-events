@@ -1184,6 +1184,7 @@
 {"id":"n14246484955","name":"金沢プリン亭","grp":"カフェ・食べる","cat":"スイーツ","pref":"17","area":"金沢市","lat":36.57073,"lon":136.65638,"en":"Kanazawa Pudding Tei","url":"https://kanazawa-puddingtei.com","hours":"Mo-Tu,Th-Su,PH 10:00-16:00; We off"},
 {"id":"n13956955474","name":"金澤烏鶏庵 東山店","grp":"カフェ・食べる","cat":"スイーツ","pref":"17","area":"金沢市","lat":36.57298,"lon":136.6652,"en":"Ukeian Higashiyama Store","url":"https://www.ukokkei.co.jp/f/shopinfo#higashiyama","hours":"Mo-Su 09:30-17:00"},
 {"id":"w1220492415","name":"金沢市営医王山スキー場","grp":"スポーツ・体を動かす","cat":"スキー場","pref":"17","area":"金沢市","lat":36.52577,"lon":136.7521,"en":"Kanazawa Municipal Ski Resort","url":"https://www.kanazawa-sports.jp/use/search/546/"},
+{"id":"of-hand-sk0f1a6b9c","name":"健民スポレクプラザ","grp":"スポーツ・体を動かす","cat":"スケートリンク","pref":"17","area":"金沢市","lat":36.55505,"lon":136.62753,"url":"http://www.kenminsporec-plaza.jp/"},
 {"id":"w665455539","name":"石川県陸上競技場","grp":"スポーツ・体を動かす","cat":"スタジアム","pref":"17","area":"金沢市","lat":36.57583,"lon":136.60528,"en":"Ishikawa Athletics Stadium","wd":"Q11586043","url":"https://ishikawa-odekake.jp/westpark/facilities/athletics/"},
 {"id":"w1540734292","name":"金沢スタジアム","grp":"スポーツ・体を動かす","cat":"スタジアム","pref":"17","area":"金沢市","lat":36.59593,"lon":136.65768,"en":"Kanazawa Stadium","wd":"Q6360900","url":"https://www.kanazawa-stadium.jp"},
 {"id":"w183548571","name":"金沢市民野球場","grp":"スポーツ・体を動かす","cat":"スタジアム","pref":"17","area":"金沢市","lat":36.59911,"lon":136.6571,"wd":"Q11647431"},

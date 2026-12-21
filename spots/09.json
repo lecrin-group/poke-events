@@ -1,4 +1,5 @@
 {"schema":1,"updated":"2026-12-21T14:48+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
+{"id":"of-hand-sk05c4fdf8","name":"今市青少年スポーツセンター屋内スケートリンク","grp":"スポーツ・体を動かす","cat":"スケートリンク","pref":"09","area":"","lat":36.56591,"lon":139.88359,"url":"http://www.tochigi-sports.jp/imaichi_outline.html"},
 {"id":"of-capsule-S90001120","name":"ガシャポンバンダイオフィシャルショップ ビッグワンTSUTAYA400号西那須野店","grp":"ポップカルチャー","cat":"ガチャガチャ専門店","pref":"09","area":" 那須塩原市","lat":36.88461,"lon":139.97298,"url":"https://gashapon.jp/shop/shop.php?shop_code=S90001120","aka":"カプセルトイ ガチャガチャ ガシャポン"},
 {"id":"of-capsule-S90001144","name":"ガシャポンバンダイオフィシャルショップ ビッグワンTSUTAYA黒磯店","grp":"ポップカルチャー","cat":"ガチャガチャ専門店","pref":"09","area":" 那須塩原市","lat":36.95595,"lon":140.04596,"url":"https://gashapon.jp/shop/shop.php?shop_code=S90001144","aka":"カプセルトイ ガチャガチャ ガシャポン"},
 {"id":"n6467962292","name":"ギフトショップ サトウ","grp":"買う・街歩き","cat":"お土産・物産館","pref":"09","area":"さくら市","lat":36.68415,"lon":139.96862,"m":1},
@@ -387,6 +388,7 @@
 {"id":"w427157552","name":"蛸屋","grp":"カフェ・食べる","cat":"スイーツ","pref":"09","area":"宇都宮市","lat":36.53477,"lon":139.91348,"m":1},
 {"id":"w584617747","name":"蛸屋菓子店 南宇都宮店","grp":"カフェ・食べる","cat":"スイーツ","pref":"09","area":"宇都宮市","lat":36.54477,"lon":139.87236,"m":1},
 {"id":"w1212802215","name":"雅洞","grp":"カフェ・食べる","cat":"スイーツ","pref":"09","area":"宇都宮市","lat":36.48603,"lon":139.87131,"m":1},
+{"id":"of-hand-skd68e1b75","name":"宇都宮市スケートセンター","grp":"スポーツ・体を動かす","cat":"スケートリンク","pref":"09","area":"宇都宮市","lat":36.51078,"lon":139.88161,"url":"http://www.miya-sp.jp/skate/"},
 {"id":"w1327267272","name":"エイジェックスタジアム","grp":"スポーツ・体を動かす","cat":"スタジアム","pref":"09","area":"宇都宮市","lat":36.5098,"lon":139.86099},
 {"id":"w1025951191","name":"カンセキスタジアムとちぎ","grp":"スポーツ・体を動かす","cat":"スタジアム","pref":"09","area":"宇都宮市","lat":36.51502,"lon":139.85745,"en":"Kanseki Stadium Tochigi","wd":"Q97378670","url":"https://www.gsz-northcentralarea.com/facility/stadium.html"},
 {"id":"w240410988","name":"ブレックスアリーナ宇都宮","grp":"スポーツ・体を動かす","cat":"スタジアム","pref":"09","area":"宇都宮市","lat":36.56127,"lon":139.911,"en":"Brex Arena Utsunomiya","wd":"Q11449742"},
@@ -728,6 +730,9 @@
 {"id":"n13410038504","name":"盛永本店","grp":"カフェ・食べる","cat":"スイーツ","pref":"09","area":"日光市","lat":36.82762,"lon":139.71913,"m":1},
 {"id":"w1458424098","name":"エーデルワイススキーリゾート","grp":"スポーツ・体を動かす","cat":"スキー場","pref":"09","area":"日光市","lat":36.91888,"lon":139.75255,"en":"Edelweiss Ski Resort"},
 {"id":"w1221236963","name":"日光湯元温泉スキー場","grp":"スポーツ・体を動かす","cat":"スキー場","pref":"09","area":"日光市","lat":36.80454,"lon":139.41256,"en":"Nikko Yumoto Onsen Ski Park","url":"https://www.nikkoyumoto-ski.com/","wd":"Q109594461"},
+{"id":"of-hand-sk2f1b4b89","name":"日光霧降アイスアリーナ（室内アイスアリーナ）","grp":"スポーツ・体を動かす","cat":"スケートリンク","pref":"09","area":"日光市","lat":36.76798,"lon":139.61182,"url":"http://www.pref.tochigi.lg.jp/m07/education/sports/shisetsu/icearena.html"},
+{"id":"of-hand-sk0c4ce388","name":"日光霧降スケートセンター（屋外スピードリンク）","grp":"スポーツ・体を動かす","cat":"スケートリンク","pref":"09","area":"日光市","lat":36.76798,"lon":139.61182,"url":"http://www.kousha.or.jp/skate.php"},
+{"id":"of-hand-ske2d64fd8","name":"細尾ドームリンク","grp":"スポーツ・体を動かす","cat":"スケートリンク","pref":"09","area":"日光市","lat":36.72995,"lon":139.52484,"url":"http://www.kousha.or.jp/skate_hosoo.php"},
 {"id":"w418050623","name":"日光霧降アイスアリーナ","grp":"スポーツ・体を動かす","cat":"スタジアム","pref":"09","area":"日光市","lat":36.76082,"lon":139.60993,"wd":"Q7035313","url":"https://www.pref.tochigi.lg.jp/m07/education/sports/shisetsu/icearena.html"},
 {"id":"w418050654","name":"日光霧降スケートセンター","grp":"スポーツ・体を動かす","cat":"スタジアム","pref":"09","area":"日光市","lat":36.75945,"lon":139.61084},
 {"id":"r9908216","name":"ほの香","grp":"温泉・リラックス","cat":"スーパー銭湯・日帰り温泉","pref":"09","area":"日光市","lat":36.75839,"lon":139.61792,"en":"Honoka","url":"https://www.nikko-casual.jp/spa.html","hours":"10:00-22:00"},

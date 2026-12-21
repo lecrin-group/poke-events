@@ -1102,6 +1102,7 @@
 {"id":"w365556860","name":"豊永酒造","grp":"カフェ・食べる","cat":"酒蔵・ワイナリー・ブルワリー","pref":"43","area":"湯前町","lat":32.28069,"lon":130.98431,"m":1},
 {"id":"of-capsule-S90001516","name":"ガシャポンバンダイオフィシャルショップ ゆめタウンサンピアン店","grp":"ポップカルチャー","cat":"ガチャガチャ専門店","pref":"43","area":"熊本市","lat":32.8273,"lon":130.76358,"url":"https://gashapon.jp/shop/shop.php?shop_code=S90001516","aka":"カプセルトイ ガチャガチャ ガシャポン"},
 {"id":"of-namco-NAM00182","name":"ゆめタウンサンピアンアミューズパーク","grp":"ゲーム・アミューズメント","cat":"ゲームセンター","pref":"43","area":"熊本市","lat":32.82665,"lon":130.76296,"url":"https://bandainamco-am.co.jp/game_center/loc/sanpian/"},
+{"id":"of-hand-skbb5aee24","name":"アクアドームくまもと（熊本市総合屋内プール）","grp":"スポーツ・体を動かす","cat":"スケートリンク","pref":"43","area":"熊本市","lat":32.80333,"lon":130.70805,"url":"https://kc-sks.jp/aqua/"},
 {"id":"of-sanrio-4847100","name":"鶴屋百貨店 本館6F サンリオ","grp":"ポップカルチャー","cat":"公式キャラクターショップ","pref":"43","area":"熊本市","lat":32.80333,"lon":130.70805,"url":"https://stores.sanrio.co.jp/4847100","aka":"サンリオショップ サンリオ Sanrio ハローキティ キティちゃん"},
 {"id":"n14026358728","name":"くまモンビレッジ","grp":"買う・街歩き","cat":"お土産・物産館","pref":"43","area":"熊本市中央区","lat":32.80044,"lon":130.7034,"en":"Kumamon Village","url":"https://www.kumamon-village.jp","hours":"Mo-Su 10:00-20:00"},
 {"id":"n10902323251","name":"みはらし","grp":"買う・街歩き","cat":"お土産・物産館","pref":"43","area":"熊本市中央区","lat":32.79121,"lon":130.73352,"m":1},

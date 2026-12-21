@@ -647,6 +647,7 @@
 {"id":"w521631082","name":"イオン南風原ショッピングセンター","grp":"買う・街歩き","cat":"ショッピングモール","pref":"47","area":"南風原町","lat":26.20083,"lon":127.73772,"en":"AEON Haebaru Shopping Centre","url":"https://aeon-ryukyu.jp","hours":"Mo-Su 10:00-24:00","wd":"Q11286239"},
 {"id":"w375636905","name":"サンエーつかざんシティ","grp":"買う・街歩き","cat":"ショッピングモール","pref":"47","area":"南風原町","lat":26.19044,"lon":127.70972,"wd":"Q11305469"},
 {"id":"n14480857530","name":"ジミー","grp":"カフェ・食べる","cat":"スイーツ","pref":"47","area":"南風原町","lat":26.196,"lon":127.72015,"m":1},
+{"id":"of-hand-sk19714fd0","name":"スポーツワールドサザンヒル アイスアリーナ","grp":"スポーツ・体を動かす","cat":"スケートリンク","pref":"47","area":"南風原町","lat":26.20416,"lon":127.73125,"url":"https://www.southern-hill.com/live/"},
 {"id":"w1029973128","name":"南風原町立南風原文化センター","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"47","area":"南風原町","lat":26.18691,"lon":127.73051,"en":"Haebaru Town Museum","hours":"09:00-18:00; We off","wd":"Q104784712","url":"https://www.town.haebaru.lg.jp/docs/2013022800327/"},
 {"id":"n7914430529","name":"金城哲夫資料館","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"47","area":"南風原町","lat":26.19156,"lon":127.71192,"en":"Kinjo Tetsuo Museum","url":"https://www.haebaru-kankou.jp/kinjo-web-museum/kinjo-museum/","hours":"Mo-Su 11:30-17:00"},
 {"id":"w552329194","name":"黄金森公園","grp":"公園・自然","cat":"大きな公園","pref":"47","area":"南風原町","lat":26.18873,"lon":127.73236,"ha":33.0},
