@@ -7,7 +7,7 @@ on:
   push:
     # 毎日のタスクが deltas/ に差分を置いたら、すぐ取り込む
     branches: [main]
-    paths: ["deltas/**", "tools/flea.py", "tools/pref_events.py", "tools/business_events.py", "tools/business_hand.json", "tools/official_spots.py", "tools/pref_spots.json", "tools/pref_spots.py", "tools/famous_spots.json", "tools/aliases.json", "tools/build_search.py"]
+    paths: ["deltas/**", "tools/flea.py", "tools/pref_events.py", "tools/venue_events.py", "tools/business_events.py", "tools/business_hand.json", "tools/official_spots.py", "tools/pref_spots.json", "tools/pref_spots.py", "tools/famous_spots.json", "tools/aliases.json", "tools/build_search.py"]
 permissions:
   contents: write
 jobs:
@@ -22,6 +22,10 @@ jobs:
         run: python3 tools/pref_events.py
         continue-on-error: true
         timeout-minutes: 60
+      - name: 大きな会場（東京ビッグサイト・幕張メッセ）の一般向けの催しを入れる（tools/venue_events.py）
+        run: python3 tools/venue_events.py
+        continue-on-error: true
+        timeout-minutes: 10
       - name: ビジネスのイベント（セミナー・展示会/商談会など）を公式の一覧から business.json に作る
         run: python3 tools/business_events.py
         continue-on-error: true

@@ -13795,6 +13795,18 @@
    "src": "みやざき観光ナビ"
   },
   {
+   "id": "vn-bigsight-51b38628",
+   "title": "令和8年度TOKYO障害者マッチング応援フェスタ",
+   "pref": "13",
+   "area": "江東区",
+   "venue": "東京ビッグサイト 南3・4ホール",
+   "cat": "フェス・祭り",
+   "start": "2026-12-22",
+   "end": "2026-12-23",
+   "url": "https://syougai-matching.metro.tokyo.lg.jp/",
+   "src": "東京ビッグサイト"
+  },
+  {
    "id": "fj-1aa437-20261223",
    "title": "京都 お東さん広場 フリーマーケット＆ハンドメイドマルシェ＆キッチンカー",
    "pref": "26",
@@ -14544,6 +14556,18 @@
    "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261224Fr-H202612017",
    "src": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20261224Fr-H202612017",
    "en": "Disney on Classic - A Magical Night of Music 2026 (Tokyo International Forum)"
+  },
+  {
+   "id": "vn-bigsight-7e29bdaf",
+   "title": "WOODコレクション(モクコレ)2026Plus",
+   "pref": "13",
+   "area": "江東区",
+   "venue": "東京ビッグサイト 西1・2ホール",
+   "cat": "フェス・祭り",
+   "start": "2026-12-24",
+   "end": "2026-12-25",
+   "url": "https://www.mokucolle.com/",
+   "src": "東京ビッグサイト"
   },
   {
    "id": "xmas26-hiroshima-1224",
@@ -21909,6 +21933,18 @@
    "en": "Tokyo City Flea Market (Oi Racecourse)"
   },
   {
+   "id": "vn-makuhari-4e542066",
+   "title": "第54回バトントワーリング全国大会",
+   "pref": "12",
+   "area": "千葉市美浜区",
+   "venue": "幕張メッセ",
+   "cat": "フェス・祭り",
+   "start": "2027-01-09",
+   "end": "2027-01-10",
+   "url": "https://www.m-messe.co.jp/event/detail/8943",
+   "src": "幕張メッセ"
+  },
+  {
    "id": "akaboo-20270110-supercomiccity-kansai",
    "title": "SUPER COMIC CITY 関西",
    "pref": "27",
@@ -22684,6 +22720,30 @@
    "en": "Horse Petting Event at Tsurumi Ryokuchi Riding Ground"
   },
   {
+   "id": "vn-makuhari-3f5755eb",
+   "title": "新春ユニアリパーティー2027 in幕張",
+   "pref": "12",
+   "area": "千葉市美浜区",
+   "venue": "幕張メッセ",
+   "cat": "フェス・祭り",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "url": "https://www.m-messe.co.jp/event/detail/9009",
+   "src": "幕張メッセ"
+  },
+  {
+   "id": "vn-makuhari-48bb9757",
+   "title": "『アークナイツ:エンドフィールド』1st Anniversary Festival",
+   "pref": "12",
+   "area": "千葉市美浜区",
+   "venue": "幕張メッセ",
+   "cat": "フェス・祭り",
+   "start": "2027-01-10",
+   "end": "2027-01-11",
+   "url": "https://www.m-messe.co.jp/event/detail/8949",
+   "src": "幕張メッセ"
+  },
+  {
    "id": "osukannon-sagicho-2027",
    "title": "大須観音 左義長火祭り",
    "pref": "23",
@@ -23057,6 +23117,30 @@
    "end": "2027-01-11",
    "url": "https://trx.jp/schejule",
    "src": "https://trx.jp/schejule"
+  },
+  {
+   "id": "vn-makuhari-ab34565f",
+   "title": "古着メッセ by OCB UNDER ¥10,000",
+   "pref": "12",
+   "area": "千葉市美浜区",
+   "venue": "幕張メッセ",
+   "cat": "展示会",
+   "start": "2027-01-11",
+   "end": "2027-01-11",
+   "url": "https://www.m-messe.co.jp/event/detail/8981",
+   "src": "幕張メッセ"
+  },
+  {
+   "id": "vn-makuhari-c1964b22",
+   "title": "Devil ANTHEM. 12th Anniversary TOUR 2026 FINAL ONE MAN LIVE \"Winter Mirage of Sonic\"",
+   "pref": "12",
+   "area": "千葉市美浜区",
+   "venue": "幕張メッセ",
+   "cat": "ライブ",
+   "start": "2027-01-11",
+   "end": "2027-01-11",
+   "url": "https://www.m-messe.co.jp/event/detail/8913",
+   "src": "幕張メッセ"
   },
   {
    "id": "digiconx-20270113",
@@ -25140,6 +25224,30 @@
    "src": "クロスロードふくおか（福岡県観光連盟）"
   },
   {
+   "id": "vn-makuhari-71aa3f5b",
+   "title": "ちば起業家大交流会",
+   "pref": "12",
+   "area": "千葉市美浜区",
+   "venue": "幕張メッセ",
+   "cat": "フェス・祭り",
+   "start": "2027-01-20",
+   "end": "2027-01-20",
+   "url": "https://www.m-messe.co.jp/event/detail/9020",
+   "src": "幕張メッセ"
+  },
+  {
+   "id": "vn-makuhari-b2a3fc3c",
+   "title": "Chiba Innovation Hub(千葉県スタートアップ総合支援拠点事業)CHIBA REVERSE PITCH 2027",
+   "pref": "12",
+   "area": "千葉市美浜区",
+   "venue": "幕張メッセ",
+   "cat": "フェス・祭り",
+   "start": "2027-01-20",
+   "end": "2027-01-20",
+   "url": "https://www.m-messe.co.jp/event/detail/9019",
+   "src": "幕張メッセ"
+  },
+  {
    "id": "pk24-43930",
    "title": "道普請ツアー 「尾鷲藪漕隊」と一緒に山to道を守る",
    "pref": "24",
@@ -25356,6 +25464,30 @@
    "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20270122_0914",
    "src": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20270122_0914",
    "en": "Tokyo eSports Festa 2027 (Tokyo International Forum)"
+  },
+  {
+   "id": "vn-makuhari-53c8566c",
+   "title": "冬スポ!!WINTER SPORTS FESTA season26",
+   "pref": "12",
+   "area": "千葉市美浜区",
+   "venue": "幕張メッセ",
+   "cat": "フェス・祭り",
+   "start": "2027-01-22",
+   "end": "2027-01-24",
+   "url": "https://www.m-messe.co.jp/event/detail/8947",
+   "src": "幕張メッセ"
+  },
+  {
+   "id": "vn-makuhari-af0e90b0",
+   "title": "家具メッセバザールin幕張メッセ",
+   "pref": "12",
+   "area": "千葉市美浜区",
+   "venue": "幕張メッセ",
+   "cat": "展示会",
+   "start": "2027-01-22",
+   "end": "2027-01-24",
+   "url": "https://www.m-messe.co.jp/event/detail/8962",
+   "src": "幕張メッセ"
   },
   {
    "id": "azamino-photo-collection-2027",
@@ -25996,6 +26128,54 @@
    "url": "https://trx.jp/schejule",
    "src": "https://trx.jp/schejule",
    "en": "Tokyo City Flea Market (Oi Racecourse)"
+  },
+  {
+   "id": "vn-makuhari-3a3a1b03",
+   "title": "ONE PIECEカードゲーム チャンピオンシップ26-27 Season 2 エリア決勝大会 マッチングバトル",
+   "pref": "12",
+   "area": "千葉市美浜区",
+   "venue": "幕張メッセ",
+   "cat": "フェス・祭り",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "url": "https://www.m-messe.co.jp/event/detail/9015",
+   "src": "幕張メッセ"
+  },
+  {
+   "id": "vn-makuhari-4f7a316f",
+   "title": "Hype Like it!",
+   "pref": "12",
+   "area": "千葉市美浜区",
+   "venue": "幕張メッセ",
+   "cat": "フェス・祭り",
+   "start": "2027-01-23",
+   "end": "2027-01-24",
+   "url": "https://www.m-messe.co.jp/event/detail/8892",
+   "src": "幕張メッセ"
+  },
+  {
+   "id": "vn-makuhari-b002cd00",
+   "title": "ブルアカふぇす!~ろっく・うぃず・みー♪~",
+   "pref": "12",
+   "area": "千葉市美浜区",
+   "venue": "幕張メッセ",
+   "cat": "フェス・祭り",
+   "start": "2027-01-23",
+   "end": "2027-01-24",
+   "url": "https://www.m-messe.co.jp/event/detail/8957",
+   "src": "幕張メッセ"
+  },
+  {
+   "id": "vn-makuhari-d40d0328",
+   "title": "315 Production presents F@NTASTIC BATTLE FES ~Wanna step in~ 幕張公演",
+   "pref": "12",
+   "area": "千葉市美浜区",
+   "venue": "幕張メッセ",
+   "cat": "ライブ",
+   "start": "2027-01-23",
+   "end": "2027-01-24",
+   "url": "https://www.m-messe.co.jp/event/detail/8960",
+   "src": "幕張メッセ"
   },
   {
    "id": "akarenga-aozora-relay-2027",
@@ -31385,6 +31565,18 @@
    "src": "大阪模型展示会公式"
   },
   {
+   "id": "vn-bigsight-4ee51fd2",
+   "title": "VALENTINE ROSE FES 2027",
+   "pref": "13",
+   "area": "江東区",
+   "venue": "東京ビッグサイト 東1-8ホール、西1-4ホール",
+   "cat": "フェス・祭り",
+   "start": "2027-02-21",
+   "end": "2027-02-21",
+   "url": "https://www.akaboo.jp/guide/item/p0085.html",
+   "src": "東京ビッグサイト"
+  },
+  {
    "id": "pk13a-id202702220717",
    "title": "吉井和哉 TOUR 2027 イ・キ・モ・ノ・エ・ネ・ジ・ー | 東京国際フォーラム",
    "pref": "13",
@@ -31623,6 +31815,30 @@
    "end": "2027-02-26",
    "url": "https://www.city.kobayashi.lg.jp/soshikikarasagasu/keizaibushokokankoka/event/4514.html",
    "src": "みやざき観光ナビ"
+  },
+  {
+   "id": "vn-bigsight-8193f380",
+   "title": "第10回 資産運用EXPO【春】",
+   "pref": "13",
+   "area": "江東区",
+   "venue": "東京ビッグサイト 南1・2ホール",
+   "cat": "展示会",
+   "start": "2027-02-26",
+   "end": "2027-02-28",
+   "url": "https://www.am-expo.jp/tokyo-1/ja-jp.html",
+   "src": "東京ビッグサイト"
+  },
+  {
+   "id": "vn-bigsight-a59efa25",
+   "title": "株フェス - 第1回 IR・株式投資フェス [東京] -",
+   "pref": "13",
+   "area": "江東区",
+   "venue": "東京ビッグサイト 南3ホール",
+   "cat": "フェス・祭り",
+   "start": "2027-02-26",
+   "end": "2027-02-27",
+   "url": "https://www.am-expo.jp/kabufes/ja-jp.html",
+   "src": "東京ビッグサイト"
   },
   {
    "id": "pk02-8572",
@@ -32562,6 +32778,18 @@
    "src": "おきなわ物語（沖縄観光コンベンションビューロー）"
   },
   {
+   "id": "vn-bigsight-06885ccd",
+   "title": "I・Doll VOL.79",
+   "pref": "13",
+   "area": "江東区",
+   "venue": "東京ビッグサイト 南3・4ホール",
+   "cat": "フェス・祭り",
+   "start": "2027-03-07",
+   "end": "2027-03-07",
+   "url": "https://i-doll.jp/",
+   "src": "東京ビッグサイト"
+  },
+  {
    "id": "pk29a-10177",
    "title": "人形供養/正暦寺",
    "pref": "29",
@@ -33235,6 +33463,18 @@
    "src": "おきなわ物語（沖縄観光コンベンションビューロー）"
   },
   {
+   "id": "vn-bigsight-c32a8905",
+   "title": "第11回有明骨董ワールド",
+   "pref": "13",
+   "area": "江東区",
+   "venue": "東京ビッグサイト 西3ホール",
+   "cat": "展示会",
+   "start": "2027-03-20",
+   "end": "2027-03-22",
+   "url": "https://www.kottouichi.com",
+   "src": "東京ビッグサイト"
+  },
+  {
    "id": "pk14a-evbidyw12186",
    "title": "第37回 よこはまシティウォーク",
    "pref": "14",
@@ -33329,6 +33569,18 @@
    "end": "2027-03-21",
    "url": "https://www.okinawastory.jp/event/600023425",
    "src": "おきなわ物語（沖縄観光コンベンションビューロー）"
+  },
+  {
+   "id": "vn-bigsight-d0ad76e9",
+   "title": "HARU COMIC CITY 東京 2027",
+   "pref": "13",
+   "area": "江東区",
+   "venue": "東京ビッグサイト 東1-8ホール",
+   "cat": "展示会",
+   "start": "2027-03-21",
+   "end": "2027-03-21",
+   "url": "https://www.akaboo.jp/event/item/20207630.html",
+   "src": "東京ビッグサイト"
   },
   {
    "id": "pk09a-30061",
@@ -33677,6 +33929,18 @@
    "end": "2027-04-01",
    "url": "https://narashikanko.or.jp/event/detail_10180.html",
    "src": "奈良市観光協会"
+  },
+  {
+   "id": "vn-bigsight-c1e7dd0c",
+   "title": "インターペット東京~人とペットの豊かな暮らしフェア~",
+   "pref": "13",
+   "area": "江東区",
+   "venue": "東京ビッグサイト 東1-4・7・8ホール",
+   "cat": "展示会",
+   "start": "2027-04-01",
+   "end": "2027-04-04",
+   "url": "https://interpets.jp.messefrankfurt.com/tokyo/ja.html",
+   "src": "東京ビッグサイト"
   },
   {
    "id": "mu-tprm-pokemon",
@@ -34133,6 +34397,18 @@
    "end": "2027-05-11",
    "url": "https://www.okinawastory.jp/event/600023718",
    "src": "おきなわ物語（沖縄観光コンベンションビューロー）"
+  },
+  {
+   "id": "vn-bigsight-e7e772b0",
+   "title": "サイクルモード東京",
+   "pref": "13",
+   "area": "江東区",
+   "venue": "東京ビッグサイト 東7ホール",
+   "cat": "フェス・祭り",
+   "start": "2027-04-17",
+   "end": "2027-04-18",
+   "url": "https://cyclemode.net/",
+   "src": "東京ビッグサイト"
   },
   {
    "id": "pk25-13835",
