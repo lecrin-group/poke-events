@@ -212,9 +212,23 @@ CCI = [("sendai", "仙台商工会議所", "04", "仙台市", "https://www.senda
        ("tokushima", "徳島商工会議所", "36", "徳島市", "https://www.tokushimacci.or.jp/seminar/"), ("fukuoka", "福岡商工会議所", "40", "福岡市", "https://www.fukunet.or.jp/jinzaisaiyo/training/tcci-list/"),
        ("kitakyushu", "北九州商工会議所", "40", "北九州市", "https://www.kitakyushucci.or.jp/seminar-event/seminar-event/"), ("saga", "佐賀商工会議所", "41", "佐賀市", "https://www.saga-cci.or.jp/seminar/"),
        ("oita", "大分商工会議所", "44", "大分市", "https://www.oita-cci.or.jp/"), ("kagoshima", "鹿児島商工会議所", "46", "鹿児島市", "https://www.kagoshima-cci.or.jp/"),
-       ("naha", "那覇商工会議所", "47", "那覇市", "https://www.nahacci.or.jp/")]
+       ("naha", "那覇商工会議所", "47", "那覇市", "https://www.nahacci.or.jp/"),
+       # 国の中小企業の相談所「よろず支援拠点」（各県に1つ。一覧 https://yorozu.smrj.go.jp/base/）。2026-12-21 セミナーが取れた県だけ。秋田・広島・山口は robots で断っている
+       ("yorozu06", "山形県よろず支援拠点", "06", "", "https://yorozu-yamagata.com/"),
+       ("yorozu15", "新潟県よろず支援拠点", "15", "", "https://www.nico.or.jp/yorozu/"),
+       ("yorozu19", "山梨県よろず支援拠点", "19", "", "https://yamanashiyorozu.go.jp/list/"),
+       ("yorozu21", "岐阜県よろず支援拠点", "21", "", "https://www.gifu-yorozushien.go.jp/"),
+       ("yorozu23", "愛知県よろず支援拠点", "23", "", "https://www.aibsc.jp/"),
+       ("yorozu28", "兵庫県よろず支援拠点", "28", "", "https://web.hyogo-iic.ne.jp/keiei/yorozu"),
+       ("yorozu36", "徳島県よろず支援拠点", "36", "", "https://yorozu-tokushima.go.jp/"),
+       ("yorozu38", "愛媛県よろず支援拠点", "38", "", "https://yorozu-ehime.go.jp/"),
+       ("yorozu39", "高知県よろず支援拠点", "39", "", "https://yorozu-kochi.go.jp/events/"),
+       ("yorozu40", "福岡県よろず支援拠点", "40", "", "https://yorozu-fukuoka.go.jp/webinar/"),
+       ("yorozu43", "熊本県よろず支援拠点", "43", "", "https://yorozu-kumamoto.go.jp/%e3%83%96%e3%83%ad%e3%82%b0/?cat=5"),
+       ("yorozu44", "大分県よろず支援拠点", "44", "", "https://www.yorozu-oita.go.jp/"),
+       ("yorozu47", "沖縄県よろず支援拠点", "47", "", "https://yorozu-okinawa.go.jp/?post_type=seminar_info")]
 BIZ = re.compile(r"セミナー|ウェビナー|講座|講演|講習|研修|交流会|相談会|商談会|説明会|勉強会|フォーラム|展示会|見本市|ワークショップ|塾|ゼミナール|研究会|シンポジウム|マッチング|ピッチ|EXPO|ビジネスフェア", re.I)
-NOT = re.compile(r"更新しました|お申込みページ|一覧はこちら|掲載企業募集|マッチングサイト|詳しく見る|ご相談ください|何でもご相談|主催オンライン講座$|日\s*時|^セミナー・イベント$|^セミナー/イベント$|各種セミナー|チケット|販売|検定|満席|定員に達|受付(を)?終了|締め?切|終了しました|中止|延期|入社式|採用|募集要項|アーカイブ|動画配信中|報告書|結果|一覧$|お知らせ$")
+NOT = re.compile(r"^終了|【終了】|コーディネーター募集|公募|更新しました|お申込みページ|一覧はこちら|掲載企業募集|マッチングサイト|詳しく見る|ご相談ください|何でもご相談|主催オンライン講座$|日\s*時|^セミナー・イベント$|^セミナー/イベント$|各種セミナー|チケット|販売|検定|満席|定員に達|受付(を)?終了|締め?切|終了しました|中止|延期|入社式|採用|募集要項|アーカイブ|動画配信中|報告書|結果|一覧$|お知らせ$")
 DR = re.compile(r"(?:(20\d\d)\s*[年./-]\s*|令和\s*(\d{1,2})\s*年\s*)?(\d{1,2})\s*[月./]\s*(\d{1,2})(?!\d)\s*日?\s*(?:[（(]\s*([月火水木金土日])|)")
 OLD = re.compile(r"平成|令和\s*元年|令和\s*[1-7]年(?!度)|20(?:0\d|1\d|2[0-5])年")
 
@@ -236,6 +250,8 @@ def day(x):
         return ""
     return ""
 
+MAXOPEN = 25   # 1つの一覧で開く催しのページの数の上限
+
 def cci(city):
     out = []
     for sid, name, pref, cty, u in CCI:
@@ -250,7 +266,7 @@ def cci(city):
             if not (8 <= len(t) <= 150) or href in seen or not (host.endswith(dom) or host.endswith((".lg.jp", ".go.jp", "nahacci.com"))) or not BIZ.search(t) or NOT.search(t) or OLD.search(t):
                 continue
             a = day(re.split(r"申込|締切|しめきり|受付|まで", t)[0])   # 題名の日付（申込しめ切りの日は使わない）
-            if not a and not href.lower().endswith(".pdf") and opened < 25:   # 無ければページを開き「日時・開催日」の欄の日付
+            if not a and not href.lower().endswith(".pdf") and opened < MAXOPEN:   # 無ければページを開き「日時・開催日」の欄の日付
                 opened += 1
                 try:
                     x = TX(get(href))
@@ -262,7 +278,7 @@ def cci(city):
                 a = day(re.split(r"申込|締切|まで", TX(h[m.end():m.end() + 300])[:45])[0])
             if not a:
                 continue
-            t = re.sub(r"^(セミナー|イベント|お知らせ|その他お知らせ|その他|経営|創業|セミナー・イベント|会員限定)\s+|^開催日[:：]\S+\s*|\s*開催[:：].*$|\s+20\d\d\.\d\d?\.\d\d?$", "", t)
+            t = re.sub(r"^(セミナー|イベント|お知らせ|その他お知らせ|その他|経営|創業|セミナー・イベント|会員限定)\s+|^開催日[:：]\S+\s*|\s*開催[:：].*$|\s+(?:個別相談会|セミナー)?\s*開催日(?:程)?[:：].*$|\s*掲載日[:：].*$|\s+20\d\d\.\d\d?\.\d\d?$", "", t)
             if t in seen or NOT.search(t):   # 同じ一覧に同じ講座が2回出るときは最初の1つ
                 continue
             on = bool(re.search(r"オンライン|Zoom|ウェビナー|Web配信|WEB", t, re.I))
