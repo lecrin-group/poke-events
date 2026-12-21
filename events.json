@@ -295,6 +295,18 @@
    "src": "前橋まるごとガイド（前橋観光コンベンション協会）"
   },
   {
+   "id": "pk11b-006349",
+   "title": "キリンのバックヤードツアー",
+   "pref": "11",
+   "area": "東松山市",
+   "venue": "埼玉県こども動物自然公園 キリンテラス 参加費 1人500円(3歳以下無料) 定員",
+   "cat": "公園・庭園",
+   "start": "2026-07-04",
+   "end": "2026-12-27",
+   "url": "https://www.parks.or.jp/sczoo/event/006/006349.html",
+   "src": "埼玉県こども動物自然公園"
+  },
+  {
    "id": "pk40-17278",
    "title": "Munakata Treasure Hunt Cycling",
    "pref": "40",
@@ -341,6 +353,18 @@
    "end": "2027-03-31",
    "url": "https://www.city.amakusa.kumamoto.jp/kiji00314371/index.html",
    "src": "天草宝島観光協会"
+  },
+  {
+   "id": "pk11b-008921",
+   "title": "ワークシートの問題・解答・解説",
+   "pref": "11",
+   "area": "東松山市",
+   "venue": "埼玉県こども動物自然公園",
+   "cat": "公園・庭園",
+   "start": "2026-07-18",
+   "end": "2027-03-31",
+   "url": "https://www.parks.or.jp/sczoo/event/008/008921.html",
+   "src": "埼玉県こども動物自然公園"
   },
   {
    "id": "pk12-15996",
@@ -1028,6 +1052,18 @@
    "src": "おきなわ物語（沖縄観光コンベンションビューロー）"
   },
   {
+   "id": "pk08d-infoid601",
+   "title": "テーマ展「国立美術館 コレクション・プラス 近代ヨーロッパの工芸とデザイン」",
+   "pref": "08",
+   "area": "笠間市",
+   "venue": "茨城県陶芸美術館 2階 第2展示室",
+   "cat": "展示会",
+   "start": "2026-09-03",
+   "end": "2026-12-24",
+   "url": "https://www.tougei.museum.ibk.ed.jp/viewer/info.html?id=601",
+   "src": "茨城県陶芸美術館"
+  },
+  {
    "id": "hamagin-20260905-conan-planetarium",
    "title": "プラネタリウム 名探偵コナン 閃光の宇宙船（ペイロード）",
    "pref": "14",
@@ -1537,6 +1573,30 @@
    "end": "2026-12-31",
    "url": "https://gunma-kanko.jp/events/344",
    "src": "心にググっと観光ぐんま（群馬県公式観光サイト）"
+  },
+  {
+   "id": "pk11b-009309",
+   "title": "アートフェスタ2026「watch! Animal sign」",
+   "pref": "11",
+   "area": "東松山市",
+   "venue": "埼玉県こども動物自然公園 こどもの城からキツネザル舎への道",
+   "cat": "フェス・祭り",
+   "start": "2026-10-01",
+   "end": "2027-02-14",
+   "url": "https://www.parks.or.jp/sczoo/event/009/009309.html",
+   "src": "埼玉県こども動物自然公園"
+  },
+  {
+   "id": "pk11e-13634",
+   "title": "『東武動物公園×むさしの村×ぐるり森コラボスタンプラリー』",
+   "pref": "11",
+   "area": "宮代町",
+   "venue": "東武動物公園 以下の4カ所すべての利用が必須となります。",
+   "cat": "公園・庭園",
+   "start": "2026-10-01",
+   "end": "2027-03-31",
+   "url": "https://www.tobuzoo.com/event/13634.html",
+   "src": "東武動物公園"
   },
   {
    "id": "pk12-10887",
@@ -2988,6 +3048,18 @@
    "src": "はこぶら（函館市公式観光情報）"
   },
   {
+   "id": "pk11e-13645",
+   "title": "「アイカツ! 10th STORY ~未来へのSTARWAY~×東武動物公園」",
+   "pref": "11",
+   "area": "宮代町",
+   "venue": "東武動物公園",
+   "cat": "公園・庭園",
+   "start": "2026-10-17",
+   "end": "2027-01-11",
+   "url": "https://www.tobuzoo.com/event/13645.html",
+   "src": "東武動物公園"
+  },
+  {
    "id": "pk13d-954",
    "title": "フォンタネージ――イタリアの光・心の風景",
    "pref": "13",
@@ -3373,6 +3445,18 @@
    "end": "2026-12-27",
    "url": "https://www.art.pref.tochigi.lg.jp/exhibition/t261024/index.html",
    "src": "宇都宮観光ナビ（宇都宮観光コンベンション協会）"
+  },
+  {
+   "id": "pk11e-13759",
+   "title": "ウインターイルミネーション2026-2027",
+   "pref": "11",
+   "area": "宮代町",
+   "venue": "東武動物公園 東ゲート~遊園地各所/ハートフルガーデン/動物園一部",
+   "cat": "公園・庭園",
+   "start": "2026-10-24",
+   "end": "2027-02-28",
+   "url": "https://www.tobuzoo.com/event/13759.html",
+   "src": "東武動物公園"
   },
   {
    "id": "pk12-10895",
@@ -3875,6 +3959,18 @@
    "end": "2027-05-30",
    "url": "https://www.yamada-kankou.jp/kakigoya/",
    "src": "岩手県公式観光サイト いわての旅"
+  },
+  {
+   "id": "pk11d-48226",
+   "title": "【期間限定】ペアジップライン「ふたりでならんで大冒険 ~2本のジップラインで、二人同時にスタート~」",
+   "pref": "11",
+   "area": "飯能市",
+   "venue": "ムーミンバレーパーク 飛行おにのジップラインアドベンチャー",
+   "cat": "フェス・祭り",
+   "start": "2026-10-31",
+   "end": "2027-03-28",
+   "url": "https://metsa-hanno.com/event/48226/",
+   "src": "ムーミンバレーパーク"
   },
   {
    "id": "pk12-10889",
@@ -5677,6 +5773,18 @@
    "src": "山形県公式観光サイト やまがたへの旅"
   },
   {
+   "id": "pk11b-009405",
+   "title": "第83回ズーオリエンテーリング「コアラからまなぶ動物のなぞ~おかげさまで来園40周年~」",
+   "pref": "11",
+   "area": "東松山市",
+   "venue": "埼玉県こども動物自然公園",
+   "cat": "公園・庭園",
+   "start": "2026-11-10",
+   "end": "2027-03-07",
+   "url": "https://www.parks.or.jp/sczoo/event/009/009405.html",
+   "src": "埼玉県こども動物自然公園"
+  },
+  {
    "id": "pk40-14927",
    "title": "ヒルトン福岡シーホーク「クリスマストレイン」",
    "pref": "40",
@@ -5931,6 +6039,18 @@
    "src": "茨城県近代美術館公式"
   },
   {
+   "id": "pk08c-infoid578",
+   "title": "カフェ&レストラン「Senba PALETTE」",
+   "pref": "08",
+   "area": "水戸市",
+   "venue": "茨城県近代美術館",
+   "cat": "展示会",
+   "start": "2026-11-12",
+   "end": "2027-01-17",
+   "url": "https://www.modernart.museum.ibk.ed.jp/viewer/info.html?id=578",
+   "src": "茨城県近代美術館"
+  },
+  {
    "id": "pk13d-964",
    "title": "丸の内イルミネーション 2026",
    "pref": "13",
@@ -6079,6 +6199,18 @@
    "end": "2027-01-11",
    "url": "https://www.opam.jp/exhibitions",
    "src": "大分県立美術館公式"
+  },
+  {
+   "id": "pk08b-id5231prevurleventlist",
+   "title": "KAGAYA写真展 オーロラの調べ",
+   "pref": "08",
+   "area": "つくば市",
+   "venue": "つくばエキスポセンター 2階 多目的ホール",
+   "cat": "展示会",
+   "start": "2026-11-13",
+   "end": "2027-01-24",
+   "url": "https://www.expocenter.or.jp/event/detail/id=5231?prev_url=eventlist",
+   "src": "つくばエキスポセンター"
   },
   {
    "id": "pk14a-evbidyw4148",
@@ -8192,6 +8324,18 @@
    "src": "山形県公式観光サイト やまがたへの旅"
   },
   {
+   "id": "pk11e-13340",
+   "title": "ギャラクシーウォーカードイベント開催!缶バッジ販売もあるよ!",
+   "pref": "11",
+   "area": "宮代町",
+   "venue": "東武動物公園 ギャラクシーウォーカーズ",
+   "cat": "公園・庭園",
+   "start": "2026-11-22",
+   "end": "2027-01-31",
+   "url": "https://www.tobuzoo.com/event/13340.html",
+   "src": "東武動物公園"
+  },
+  {
    "id": "pk18-8471",
    "title": "エンゼルランドのクリスマス",
    "pref": "18",
@@ -8449,6 +8593,18 @@
    "src": "はこぶら（函館市公式観光情報）"
   },
   {
+   "id": "pk08d-infoid643",
+   "title": "11/27~3/23【常陽銀行本店ショーウィンドウの展示】",
+   "pref": "08",
+   "area": "水戸市",
+   "venue": "茨城県陶芸美術館 常陽銀行本店1階 ショーウィンドウ",
+   "cat": "展示会",
+   "start": "2026-11-27",
+   "end": "2027-03-23",
+   "url": "https://www.tougei.museum.ibk.ed.jp/viewer/info.html?id=643",
+   "src": "茨城県陶芸美術館"
+  },
+  {
    "id": "pk16-102971",
    "title": "高岡市 まちなか冬のイルミネーション",
    "pref": "16",
@@ -8703,6 +8859,18 @@
    "end": "2027-01-31",
    "url": "https://nakanojo-kanko.jp/events/%E4%B8%AD%E4%B9%8B%E6%9D%A1%E9%A7%85%E5%89%8D%E3%82%A4%E3%83%AB%E3%83%9F%E3%83%8D%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3/",
    "src": "心にググっと観光ぐんま（群馬県公式観光サイト）"
+  },
+  {
+   "id": "pk11b-009487",
+   "title": "お正月イベント 2027",
+   "pref": "11",
+   "area": "東松山市",
+   "venue": "埼玉県こども動物自然公園 彩ポッポ正門のりば付近",
+   "cat": "公園・庭園",
+   "start": "2026-11-28",
+   "end": "2027-01-11",
+   "url": "https://www.parks.or.jp/sczoo/event/009/009487.html",
+   "src": "埼玉県こども動物自然公園"
   },
   {
    "id": "pk13j-291",
@@ -9460,6 +9628,30 @@
    "end": "2026-12-25",
    "url": "https://www.nikko-kankou.org/event/1514",
    "src": "日光旅ナビ（日光市観光協会）"
+  },
+  {
+   "id": "pk11b-006724",
+   "title": "ZOO HOPPER GUIDE(ズーホッパーガイド)",
+   "pref": "11",
+   "area": "東松山市",
+   "venue": "埼玉県こども動物自然公園",
+   "cat": "公園・庭園",
+   "start": "2026-12-01",
+   "end": "2027-01-30",
+   "url": "https://www.parks.or.jp/sczoo/event/006/006724.html",
+   "src": "埼玉県こども動物自然公園"
+  },
+  {
+   "id": "pk11b-009436",
+   "title": "カピバラ温泉2026",
+   "pref": "11",
+   "area": "東松山市",
+   "venue": "埼玉県こども動物自然公園 カピバラ広場",
+   "cat": "公園・庭園",
+   "start": "2026-12-01",
+   "end": "2027-03-14",
+   "url": "https://www.parks.or.jp/sczoo/event/009/009436.html",
+   "src": "埼玉県こども動物自然公園"
   },
   {
    "id": "pk12-10859",
@@ -11240,6 +11432,30 @@
    "end": "2026-12-27",
    "url": "https://chocotabi-saitama.jp/event/161206/",
    "src": "ちょこたび埼玉（埼玉県公式観光サイト）"
+  },
+  {
+   "id": "pk11b-009437",
+   "title": "足湯体験",
+   "pref": "11",
+   "area": "東松山市",
+   "venue": "埼玉県こども動物自然公園",
+   "cat": "公園・庭園",
+   "start": "2026-12-05",
+   "end": "2027-03-14",
+   "url": "https://www.parks.or.jp/sczoo/event/009/009437.html",
+   "src": "埼玉県こども動物自然公園"
+  },
+  {
+   "id": "pk11e-13825",
+   "title": "Paradox Live × 東武動物公園 【PHANTOM ROAR】",
+   "pref": "11",
+   "area": "宮代町",
+   "venue": "東武動物公園",
+   "cat": "ライブ",
+   "start": "2026-12-05",
+   "end": "2027-02-28",
+   "url": "https://www.tobuzoo.com/event/13825.html",
+   "src": "東武動物公園"
   },
   {
    "id": "pk12-10896",
@@ -13457,6 +13673,18 @@
    "src": "福島市観光ノート"
   },
   {
+   "id": "pk08d-infoid648",
+   "title": "木村武山生誕150周年記念 生徒作品展「墨画表現の世界にふれる」",
+   "pref": "08",
+   "area": "笠間市",
+   "venue": "茨城県陶芸美術館",
+   "cat": "展示会",
+   "start": "2026-12-17",
+   "end": "2026-12-24",
+   "url": "https://www.tougei.museum.ibk.ed.jp/viewer/info.html?id=648",
+   "src": "茨城県陶芸美術館"
+  },
+  {
    "id": "pk13n-sunroadwinterscratch2026",
    "title": "サンロード2026 ウインタースクラッチセール",
    "pref": "13",
@@ -13923,6 +14151,42 @@
    "end": "2027-08-30",
    "url": "https://chocotabi-saitama.jp/event/162250/",
    "src": "ちょこたび埼玉（埼玉県公式観光サイト）"
+  },
+  {
+   "id": "pk11e-13886",
+   "title": "冬の企画展「どうぶつのウンチ大研究」",
+   "pref": "11",
+   "area": "宮代町",
+   "venue": "東武動物公園 ふれあい動物の森 ふれあいハウス ヒヨコ部屋",
+   "cat": "展示会",
+   "start": "2026-12-19",
+   "end": "2027-01-11",
+   "url": "https://www.tobuzoo.com/event/13886.html",
+   "src": "東武動物公園"
+  },
+  {
+   "id": "pk11e-13893",
+   "title": "『クリスマスマジックオブレジーナII開催!』",
+   "pref": "11",
+   "area": "宮代町",
+   "venue": "東武動物公園 水上木製コースターレジーナII",
+   "cat": "公園・庭園",
+   "start": "2026-12-19",
+   "end": "2026-12-25",
+   "url": "https://www.tobuzoo.com/event/13893.html",
+   "src": "東武動物公園"
+  },
+  {
+   "id": "pk11e-13926",
+   "title": "あかげ365露天風呂",
+   "pref": "11",
+   "area": "宮代町",
+   "venue": "東武動物公園 あかげ365(サル山)",
+   "cat": "公園・庭園",
+   "start": "2026-12-19",
+   "end": "2027-02-13",
+   "url": "https://www.tobuzoo.com/event/13926.html",
+   "src": "東武動物公園"
   },
   {
    "id": "pk12-11479",
@@ -14454,6 +14718,18 @@
    "en": "Samukawa Shrine New Year Nebuta Lanterns"
   },
   {
+   "id": "pk11e-13824",
+   "title": "キャットウォーク探検隊~上からのぞくヒョウ・ジャガー~(1月17日)",
+   "pref": "11",
+   "area": "宮代町",
+   "venue": "東武動物公園 ヒョウ・ジャガー舎 集合",
+   "cat": "公園・庭園",
+   "start": "2026-12-21",
+   "end": "2027-01-16",
+   "url": "https://www.tobuzoo.com/event/13824.html",
+   "src": "東武動物公園"
+  },
+  {
    "id": "pk17-30131",
    "title": "天神堂飾り展",
    "pref": "17",
@@ -14864,6 +15140,18 @@
    "src": "いわき市観光サイト"
   },
   {
+   "id": "pk10d-13533",
+   "title": "片品村の冬の名物「はげ盛」開催!!",
+   "pref": "10",
+   "area": "片品村",
+   "venue": "片品村",
+   "cat": "フェス・祭り",
+   "start": "2026-12-23",
+   "end": "2027-03-22",
+   "url": "https://oze-katashina.info/event/13533/",
+   "src": "片品村観光協会"
+  },
+  {
    "id": "pk13m-16838",
    "title": "「こぐまちゃん と しろくまちゃん」展",
    "pref": "13",
@@ -15227,6 +15515,30 @@
    "end": "2026-12-25",
    "url": "https://chocotabi-saitama.jp/event/162410/",
    "src": "ちょこたび埼玉（埼玉県公式観光サイト）"
+  },
+  {
+   "id": "pk11e-13864",
+   "title": "どうぶつたちのクリスマスフォト2026年",
+   "pref": "11",
+   "area": "宮代町",
+   "venue": "東武動物公園 ペンギンの大地前",
+   "cat": "公園・庭園",
+   "start": "2026-12-24",
+   "end": "2026-12-25",
+   "url": "https://www.tobuzoo.com/event/13864.html",
+   "src": "東武動物公園"
+  },
+  {
+   "id": "pk11e-13877",
+   "title": "『観覧車 エマさんのチーズ風車優先乗車券販売!』",
+   "pref": "11",
+   "area": "宮代町",
+   "venue": "東武動物公園 観覧車「エマさんのチーズ風車」入口周辺",
+   "cat": "公園・庭園",
+   "start": "2026-12-24",
+   "end": "2026-12-25",
+   "url": "https://www.tobuzoo.com/event/13877.html",
+   "src": "東武動物公園"
   },
   {
    "id": "pk13l-eventide000003061",
@@ -15824,6 +16136,18 @@
    "src": "遠野時間（遠野市観光協会）"
   },
   {
+   "id": "pk08b-id5247prevurleventlist",
+   "title": "ピカッとかがやく!「光の年賀状」",
+   "pref": "08",
+   "area": "つくば市",
+   "venue": "つくばエキスポセンター 1階 エントランスホール",
+   "cat": "フェス・祭り",
+   "start": "2026-12-25",
+   "end": "2026-12-28",
+   "url": "https://www.expocenter.or.jp/event/detail/id=5247?prev_url=eventlist",
+   "src": "つくばエキスポセンター"
+  },
+  {
    "id": "pk13b-eid2391",
    "title": "2026年末 江東区内の神社仏閣の祭事",
    "pref": "13",
@@ -16419,6 +16743,66 @@
    "end": "2026-12-26",
    "url": "https://koedo.or.jp/event/%e4%bc%9d%e7%b5%b1%e5%92%8c%e8%8a%b8%e9%91%91%e8%b3%9e%e4%bc%9a-103/",
    "src": "小江戸川越ウェブ（小江戸川越観光協会）"
+  },
+  {
+   "id": "pk11b-009417",
+   "title": "年末ビンゴ大会2026",
+   "pref": "11",
+   "area": "東松山市",
+   "venue": "埼玉県こども動物自然公園 野外ステージ 定員 300名様(おひとり1枚まで)",
+   "cat": "公園・庭園",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "url": "https://www.parks.or.jp/sczoo/event/009/009417.html",
+   "src": "埼玉県こども動物自然公園"
+  },
+  {
+   "id": "pk11d-48782",
+   "title": "WINTER WONDERLAND in MOOMINVALLEY PARK 2026",
+   "pref": "11",
+   "area": "飯能市",
+   "venue": "ムーミンバレーパーク",
+   "cat": "フェス・祭り",
+   "start": "2026-12-26",
+   "end": "2027-02-23",
+   "url": "https://metsa-hanno.com/event/48782/",
+   "src": "ムーミンバレーパーク"
+  },
+  {
+   "id": "pk11e-13412",
+   "title": "春日部市立豊野中学校「吹奏楽演奏会」",
+   "pref": "11",
+   "area": "春日部市",
+   "venue": "イベントステージ 東武動物公園HOLA!(オーラ)発着~ハートフルタウン周辺",
+   "cat": "ライブ",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "url": "https://www.tobuzoo.com/event/13412.html",
+   "src": "東武動物公園"
+  },
+  {
+   "id": "pk11e-13574",
+   "title": "【期間限定】宝石探し12月の営業日について",
+   "pref": "11",
+   "area": "宮代町",
+   "venue": "東武動物公園 POP UP SHOP前",
+   "cat": "公園・庭園",
+   "start": "2026-12-26",
+   "end": "2026-12-27",
+   "url": "https://www.tobuzoo.com/event/13574.html",
+   "src": "東武動物公園"
+  },
+  {
+   "id": "pk11e-13921-1226",
+   "title": "東武動物公園で新春イベント開催",
+   "pref": "11",
+   "area": "宮代町",
+   "venue": "東武動物公園",
+   "cat": "公園・庭園",
+   "start": "2026-12-26",
+   "end": "2026-12-27",
+   "url": "https://www.tobuzoo.com/event/13921.html",
+   "src": "東武動物公園"
   },
   {
    "id": "pk12-13625",
@@ -17029,6 +17413,30 @@
    "src": "観光いばらき（茨城県観光物産協会）"
   },
   {
+   "id": "pk11b-006293",
+   "title": "園長ガイド",
+   "pref": "11",
+   "area": "東松山市",
+   "venue": "埼玉県こども動物自然公園 森の教室 参加費",
+   "cat": "公園・庭園",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "url": "https://www.parks.or.jp/sczoo/event/006/006293.html",
+   "src": "埼玉県こども動物自然公園"
+  },
+  {
+   "id": "pk11e-13865",
+   "title": "「Paradox Live」キャストトークイベント「Paradox Phantom Party」vol.1",
+   "pref": "11",
+   "area": "宮代町",
+   "venue": "イベントステージ 東武動物公園HOLA!(オーラ)",
+   "cat": "ライブ",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "url": "https://www.tobuzoo.com/event/13865.html",
+   "src": "東武動物公園"
+  },
+  {
    "id": "pk14a-evbidyw13539",
    "title": "12月 おさんぽクルーズ with SUITAKU",
    "pref": "14",
@@ -17514,6 +17922,18 @@
    "url": "https://www.jfa.jp/match/alljapan_highschool_2026/",
    "src": "https://www.jfa.jp/match/alljapan_highschool_2026/schedule_result/",
    "en": "105th All Japan High School Soccer Tournament"
+  },
+  {
+   "id": "pk11e-13885",
+   "title": "モルモットのもぐもぐ研究室",
+   "pref": "11",
+   "area": "宮代町",
+   "venue": "東武動物公園 ふれあい動物の森 ふれあいハウス モルモット部屋",
+   "cat": "公園・庭園",
+   "start": "2026-12-28",
+   "end": "2026-12-28",
+   "url": "https://www.tobuzoo.com/event/13885.html",
+   "src": "東武動物公園"
   },
   {
    "id": "pk14a-evbidyw13551",
@@ -20697,6 +21117,54 @@
    "src": "観光いばらき（茨城県観光物産協会）"
   },
   {
+   "id": "pk08d-infoid623",
+   "title": "企画展「茨城県立笠間陶芸大学校10周年記念展 笠間陶芸大学校の10年と現代陶芸」",
+   "pref": "08",
+   "area": "笠間市",
+   "venue": "茨城県陶芸美術館 地下1階企画展示室、2階第2展示室、1階ロビー",
+   "cat": "展示会",
+   "start": "2027-01-02",
+   "end": "2027-03-07",
+   "url": "https://www.tougei.museum.ibk.ed.jp/viewer/info.html?id=623",
+   "src": "茨城県陶芸美術館"
+  },
+  {
+   "id": "pk08d-infoid630",
+   "title": "ケラモんのワンダールーム(企画展の開催期間中)",
+   "pref": "08",
+   "area": "笠間市",
+   "venue": "茨城県陶芸美術館 地下1階 オープンギャラリー",
+   "cat": "展示会",
+   "start": "2027-01-02",
+   "end": "2027-03-07",
+   "url": "https://www.tougei.museum.ibk.ed.jp/viewer/info.html?id=630",
+   "src": "茨城県陶芸美術館"
+  },
+  {
+   "id": "pk11b-004551-0102",
+   "title": "工作教室",
+   "pref": "11",
+   "area": "東松山市",
+   "venue": "埼玉県こども動物自然公園",
+   "cat": "公園・庭園",
+   "start": "2027-01-02",
+   "end": "2027-01-02",
+   "url": "https://www.parks.or.jp/sczoo/event/004/004551.html",
+   "src": "埼玉県こども動物自然公園"
+  },
+  {
+   "id": "pk11e-13921-0102",
+   "title": "東武動物公園で新春イベント開催",
+   "pref": "11",
+   "area": "宮代町",
+   "venue": "東武動物公園",
+   "cat": "公園・庭園",
+   "start": "2027-01-02",
+   "end": "2027-01-03",
+   "url": "https://www.tobuzoo.com/event/13921.html",
+   "src": "東武動物公園"
+  },
+  {
    "id": "pk12a-0421",
    "title": "1月2日(土)、3日(日)開催!外川大感謝祭",
    "pref": "12",
@@ -21206,6 +21674,18 @@
    "src": "心にググっと観光ぐんま（群馬県公式観光サイト）"
   },
   {
+   "id": "pk11b-004730",
+   "title": "キーパーガイド",
+   "pref": "11",
+   "area": "東松山市",
+   "venue": "埼玉県こども動物自然公園 コンタクトエリア 参加費",
+   "cat": "公園・庭園",
+   "start": "2027-01-03",
+   "end": "2027-01-03",
+   "url": "https://www.parks.or.jp/sczoo/event/004/004730.html",
+   "src": "埼玉県こども動物自然公園"
+  },
+  {
    "id": "pk17-31207-0103",
    "title": "ガンの飛び立ちを見よう ~鴨池観察館~",
    "pref": "17",
@@ -21616,6 +22096,18 @@
    "end": "2027-03-04",
    "url": "https://www.city.omitama.lg.jp/0948/info-0000012888-0.html",
    "src": "観光いばらき（茨城県観光物産協会）"
+  },
+  {
+   "id": "pk08b-id5304prevurleventlist",
+   "title": "【お正月】を「ふしぎなコマたち」で楽しもう!",
+   "pref": "08",
+   "area": "つくば市",
+   "venue": "つくばエキスポセンター 1階 エントランスホール",
+   "cat": "フェス・祭り",
+   "start": "2027-01-04",
+   "end": "2027-01-08",
+   "url": "https://www.expocenter.or.jp/event/detail/id=5304?prev_url=eventlist",
+   "src": "つくばエキスポセンター"
   },
   {
    "id": "pk13a-id20270104091002",
@@ -22906,6 +23398,42 @@
    "src": "いわき市観光サイト"
   },
   {
+   "id": "pk08b-id5305prevurleventlist-0109",
+   "title": "まん丸♪かわいい♪「光るスノードーム」",
+   "pref": "08",
+   "area": "つくば市",
+   "venue": "つくばエキスポセンター 1階 エントランスホール",
+   "cat": "フェス・祭り",
+   "start": "2027-01-09",
+   "end": "2027-01-11",
+   "url": "https://www.expocenter.or.jp/event/detail/id=5305?prev_url=eventlist",
+   "src": "つくばエキスポセンター"
+  },
+  {
+   "id": "pk08c-infoid606",
+   "title": "1/9(土)開催 担当学芸員によるギャラリートーク",
+   "pref": "08",
+   "area": "水戸市",
+   "venue": "茨城県近代美術館 2階企画展示室",
+   "cat": "展示会",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "url": "https://www.modernart.museum.ibk.ed.jp/viewer/info.html?id=606",
+   "src": "茨城県近代美術館"
+  },
+  {
+   "id": "pk08d-infoid624",
+   "title": "1/9(土)【つくば美術館土曜講座】企画展「笠間陶芸大学校の10年と現代陶芸」",
+   "pref": "08",
+   "area": "笠間市",
+   "venue": "茨城県陶芸美術館 茨城県つくば美術館 2階 アルスホール",
+   "cat": "展示会",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "url": "https://www.tougei.museum.ibk.ed.jp/viewer/info.html?id=624",
+   "src": "茨城県陶芸美術館"
+  },
+  {
    "id": "pk10a-2001",
    "title": "前橋初市まつり",
    "pref": "10",
@@ -22928,6 +23456,18 @@
    "end": "2027-01-09",
    "url": "https://koedo.or.jp/event/%e4%bc%9d%e7%b5%b1%e5%92%8c%e8%8a%b8%e9%91%91%e8%b3%9e%e4%bc%9a-104/",
    "src": "小江戸川越ウェブ（小江戸川越観光協会）"
+  },
+  {
+   "id": "pk11b-004551-0109",
+   "title": "工作教室",
+   "pref": "11",
+   "area": "東松山市",
+   "venue": "埼玉県こども動物自然公園",
+   "cat": "公園・庭園",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "url": "https://www.parks.or.jp/sczoo/event/004/004551.html",
+   "src": "埼玉県こども動物自然公園"
   },
   {
    "id": "pk12-10379",
@@ -23753,6 +24293,18 @@
    "src": "会津若松観光ナビ"
   },
   {
+   "id": "pk11e-13899",
+   "title": "シャボン玉パフォーマンス",
+   "pref": "11",
+   "area": "宮代町",
+   "venue": "東武動物公園 12 イベントステージHOLA!後方芝生エリア",
+   "cat": "公園・庭園",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "url": "https://www.tobuzoo.com/event/13899.html",
+   "src": "東武動物公園"
+  },
+  {
    "id": "pk12-15313",
    "title": "梅園",
    "pref": "12",
@@ -24522,6 +25074,18 @@
    "end": "2027-01-11",
    "url": "https://www.utsunomiya-cvb.org/event/detail_30202.html",
    "src": "宇都宮観光ナビ（宇都宮観光コンベンション協会）"
+  },
+  {
+   "id": "pk11d-48895",
+   "title": "【1.11】超ニョロニョロの日",
+   "pref": "11",
+   "area": "飯能市",
+   "venue": "ムーミンバレーパーク",
+   "cat": "フェス・祭り",
+   "start": "2027-01-11",
+   "end": "2027-01-11",
+   "url": "https://metsa-hanno.com/event/48895/",
+   "src": "ムーミンバレーパーク"
   },
   {
    "id": "pk13a-id202701111208",
@@ -25651,6 +26215,54 @@
    "end": "2027-01-24",
    "url": "https://www.city.naka.lg.jp/event-kankou/event-info/page011921.html",
    "src": "観光いばらき（茨城県観光物産協会）"
+  },
+  {
+   "id": "pk08b-id5318prevurleventlist-0116",
+   "title": "【1-2月】”ビリッ”の季節がやって来た!「静電気」",
+   "pref": "08",
+   "area": "つくば市",
+   "venue": "つくばエキスポセンター 2階 創造の森“ワンダーラボ”",
+   "cat": "フェス・祭り",
+   "start": "2027-01-16",
+   "end": "2027-01-17",
+   "url": "https://www.expocenter.or.jp/event/detail/id=5318?prev_url=eventlist",
+   "src": "つくばエキスポセンター"
+  },
+  {
+   "id": "pk08b-id5532prevurleventlist",
+   "title": "1月の天体観望会「土星」",
+   "pref": "08",
+   "area": "つくば市",
+   "venue": "つくばエキスポセンター 正門前広場、プラネタリウムホール",
+   "cat": "フェス・祭り",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "url": "https://www.expocenter.or.jp/event/detail/id=5532?prev_url=eventlist",
+   "src": "つくばエキスポセンター"
+  },
+  {
+   "id": "pk11b-004551-0116",
+   "title": "工作教室",
+   "pref": "11",
+   "area": "東松山市",
+   "venue": "埼玉県こども動物自然公園",
+   "cat": "公園・庭園",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "url": "https://www.parks.or.jp/sczoo/event/004/004551.html",
+   "src": "埼玉県こども動物自然公園"
+  },
+  {
+   "id": "pk11e-13682",
+   "title": "「東武動物公園イベントステージHOLA!」特撮がるず&特撮Boyz&裏原BROTHERZ&原宿YANKEEZフリーライブ",
+   "pref": "11",
+   "area": "宮代町",
+   "venue": "東武動物公園 イベントステージHOLA!",
+   "cat": "ライブ",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "url": "https://www.tobuzoo.com/event/13682.html",
+   "src": "東武動物公園"
   },
   {
    "id": "pk12-13469-0116",
@@ -27705,6 +28317,18 @@
    "src": "いわき市観光サイト"
   },
   {
+   "id": "pk08b-id5305prevurleventlist-0123",
+   "title": "まん丸♪かわいい♪「光るスノードーム」",
+   "pref": "08",
+   "area": "つくば市",
+   "venue": "つくばエキスポセンター 1階 エントランスホール",
+   "cat": "フェス・祭り",
+   "start": "2027-01-23",
+   "end": "2027-01-24",
+   "url": "https://www.expocenter.or.jp/event/detail/id=5305?prev_url=eventlist",
+   "src": "つくばエキスポセンター"
+  },
+  {
    "id": "pk09b-1368",
    "title": "アウトドアデイズ 日光",
    "pref": "09",
@@ -28378,6 +29002,18 @@
    "end": "2027-01-24",
    "url": "https://ibk-lantern.com/tc-events/flower_lantern_festival/",
    "src": "観光いばらき（茨城県観光物産協会）"
+  },
+  {
+   "id": "pk08d-infoid625",
+   "title": "1/24(日)【茨城県立図書館「茨城県陶芸美術館美術講座」】企画展「笠間陶芸大学校の10年と現代陶芸」",
+   "pref": "08",
+   "area": "笠間市",
+   "venue": "茨城県陶芸美術館 茨城県立図書館 3階 会議室1・2",
+   "cat": "展示会",
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "url": "https://www.tougei.museum.ibk.ed.jp/viewer/info.html?id=625",
+   "src": "茨城県陶芸美術館"
   },
   {
    "id": "pk12-11174",
@@ -29300,6 +29936,54 @@
    "src": "山形県公式観光サイト やまがたへの旅"
   },
   {
+   "id": "pk08b-id5318prevurleventlist-0130",
+   "title": "【1-2月】”ビリッ”の季節がやって来た!「静電気」",
+   "pref": "08",
+   "area": "つくば市",
+   "venue": "つくばエキスポセンター 2階 創造の森“ワンダーラボ”",
+   "cat": "フェス・祭り",
+   "start": "2027-01-30",
+   "end": "2027-01-31",
+   "url": "https://www.expocenter.or.jp/event/detail/id=5318?prev_url=eventlist",
+   "src": "つくばエキスポセンター"
+  },
+  {
+   "id": "pk08d-infoid640",
+   "title": "1/30(土)【オープン大学校&アーティストトーク】企画展「笠間陶芸大学校の10年と現代陶芸」",
+   "pref": "08",
+   "area": "笠間市",
+   "venue": "茨城県陶芸美術館 茨城県立笠間陶芸大学校",
+   "cat": "展示会",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "url": "https://www.tougei.museum.ibk.ed.jp/viewer/info.html?id=640",
+   "src": "茨城県陶芸美術館"
+  },
+  {
+   "id": "pk10b-20270130-0130",
+   "title": "たてび☆キッズウォーク",
+   "pref": "10",
+   "area": "館林市",
+   "venue": "群馬県立館林美術館",
+   "cat": "展示会",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "url": "https://gmat.pref.gunma.jp/event/ev/20270130/",
+   "src": "群馬県立館林美術館"
+  },
+  {
+   "id": "pk11b-004551-0130",
+   "title": "工作教室",
+   "pref": "11",
+   "area": "東松山市",
+   "venue": "埼玉県こども動物自然公園",
+   "cat": "公園・庭園",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "url": "https://www.parks.or.jp/sczoo/event/004/004551.html",
+   "src": "埼玉県こども動物自然公園"
+  },
+  {
    "id": "pk12-16185",
    "title": "大髙正人展 ―建築と都市のヒューマニズム―",
    "pref": "12",
@@ -29723,6 +30407,18 @@
    "end": "2027-01-31",
    "url": "https://www.f-kankou.jp/event/44292",
    "src": "福島市観光ノート"
+  },
+  {
+   "id": "pk08b-id5530prevurleventlist",
+   "title": "ジュニアサイエンス講座「トポロジーってなに?マジックボールをつくろう」",
+   "pref": "08",
+   "area": "つくば市",
+   "venue": "つくばエキスポセンター 1階 第1休憩室",
+   "cat": "フェス・祭り",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "url": "https://www.expocenter.or.jp/event/detail/id=5530?prev_url=eventlist",
+   "src": "つくばエキスポセンター"
   },
   {
    "id": "pk12-11385",
@@ -31097,6 +31793,30 @@
    "src": "山形県公式観光サイト やまがたへの旅"
   },
   {
+   "id": "pk08b-id5318prevurleventlist-0206",
+   "title": "【1-2月】”ビリッ”の季節がやって来た!「静電気」",
+   "pref": "08",
+   "area": "つくば市",
+   "venue": "つくばエキスポセンター 2階 創造の森“ワンダーラボ”",
+   "cat": "フェス・祭り",
+   "start": "2027-02-06",
+   "end": "2027-02-07",
+   "url": "https://www.expocenter.or.jp/event/detail/id=5318?prev_url=eventlist",
+   "src": "つくばエキスポセンター"
+  },
+  {
+   "id": "pk08d-infoid638",
+   "title": "2/6(土)【担当学芸員によるギャラリートーク】企画展「笠間陶芸大学校の10年と現代陶芸」",
+   "pref": "08",
+   "area": "笠間市",
+   "venue": "茨城県陶芸美術館 地下1階企画展示室、2階第2展示室、1階ロビー",
+   "cat": "展示会",
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "url": "https://www.tougei.museum.ibk.ed.jp/viewer/info.html?id=638",
+   "src": "茨城県陶芸美術館"
+  },
+  {
    "id": "pk09b-1710",
    "title": "雪上の湯元温泉花火大会",
    "pref": "09",
@@ -32022,6 +32742,18 @@
    "src": "水戸観光コンベンション協会"
   },
   {
+   "id": "pk08b-id5531prevurleventlist-0211",
+   "title": "「手作りmyカイロ」 かえりみちは ポカポカ!",
+   "pref": "08",
+   "area": "つくば市",
+   "venue": "つくばエキスポセンター 1階 エントランスホール",
+   "cat": "フェス・祭り",
+   "start": "2027-02-11",
+   "end": "2027-02-11",
+   "url": "https://www.expocenter.or.jp/event/detail/id=5531?prev_url=eventlist",
+   "src": "つくばエキスポセンター"
+  },
+  {
    "id": "pk13a-id202702111109",
    "title": "TBSラジオ75周年 大感謝祭 ザ・ファイナル! ~打ち上げ会場はこちらです~ produced by アフター6ジャンクション2",
    "pref": "13",
@@ -32465,6 +33197,18 @@
    "end": "2027-02-14",
    "url": "https://www.ouchi-juku.com/detail/622/news/event-273160.html",
    "src": "会津若松観光ナビ"
+  },
+  {
+   "id": "pk08b-id5531prevurleventlist-0213",
+   "title": "「手作りmyカイロ」 かえりみちは ポカポカ!",
+   "pref": "08",
+   "area": "つくば市",
+   "venue": "つくばエキスポセンター 1階 エントランスホール",
+   "cat": "フェス・祭り",
+   "start": "2027-02-13",
+   "end": "2027-02-14",
+   "url": "https://www.expocenter.or.jp/event/detail/id=5531?prev_url=eventlist",
+   "src": "つくばエキスポセンター"
   },
   {
    "id": "pk11a-c95e59b9ecoedoe88a8bpark",
@@ -33515,6 +34259,42 @@
    "src": "いわき市観光サイト"
   },
   {
+   "id": "pk08b-id5318prevurleventlist-0220",
+   "title": "【1-2月】”ビリッ”の季節がやって来た!「静電気」",
+   "pref": "08",
+   "area": "つくば市",
+   "venue": "つくばエキスポセンター 2階 創造の森“ワンダーラボ”",
+   "cat": "フェス・祭り",
+   "start": "2027-02-20",
+   "end": "2027-02-23",
+   "url": "https://www.expocenter.or.jp/event/detail/id=5318?prev_url=eventlist",
+   "src": "つくばエキスポセンター"
+  },
+  {
+   "id": "pk08d-infoid639",
+   "title": "2/20(土)【笠間でやきものができるまでバックヤードツアー】企画展「笠間陶芸大学校の10年と現代陶芸」",
+   "pref": "08",
+   "area": "笠間市",
+   "venue": "茨城県陶芸美術館 笠間焼協同組合",
+   "cat": "展示会",
+   "start": "2027-02-20",
+   "end": "2027-02-20",
+   "url": "https://www.tougei.museum.ibk.ed.jp/viewer/info.html?id=639",
+   "src": "茨城県陶芸美術館"
+  },
+  {
+   "id": "pk10b-270220",
+   "title": "たてび☆びじゅつ部 「凹版(おうはん)をつくって摺ってみよう!」",
+   "pref": "10",
+   "area": "館林市",
+   "venue": "群馬県立館林美術館 別館ワークショップ室",
+   "cat": "展示会",
+   "start": "2027-02-20",
+   "end": "2027-02-20",
+   "url": "https://gmat.pref.gunma.jp/event/ev/270220/",
+   "src": "群馬県立館林美術館"
+  },
+  {
    "id": "pk12-11506",
    "title": "ダイヤモンド富士を観賞しよう",
    "pref": "12",
@@ -33959,6 +34739,18 @@
    "src": "会津若松観光ナビ"
   },
   {
+   "id": "pk08c-infoid620",
+   "title": "2/21(日)開催 講演会 「ポップ・アートの作家たち」",
+   "pref": "08",
+   "area": "水戸市",
+   "venue": "茨城県近代美術館 地階講堂",
+   "cat": "展示会",
+   "start": "2027-02-21",
+   "end": "2027-02-21",
+   "url": "https://www.modernart.museum.ibk.ed.jp/viewer/info.html?id=620",
+   "src": "茨城県近代美術館"
+  },
+  {
    "id": "pk09a-20031",
    "title": "フェスタin大谷2027",
    "pref": "09",
@@ -34379,6 +35171,18 @@
    "src": "うどん県旅ネット（香川県観光協会）"
   },
   {
+   "id": "pk08c-infoid619",
+   "title": "2/24(水)開催 ミュージアムコンサート 「ザ・ビートルズ ピアノ・トリオ コンサート」",
+   "pref": "08",
+   "area": "水戸市",
+   "venue": "茨城県近代美術館 1階エントランスホール",
+   "cat": "ライブ",
+   "start": "2027-02-24",
+   "end": "2027-02-24",
+   "url": "https://www.modernart.museum.ibk.ed.jp/viewer/info.html?id=619",
+   "src": "茨城県近代美術館"
+  },
+  {
    "id": "pk13a-id20270224r202703081",
    "title": "第二回 経済安全保障 東京フォーラム",
    "pref": "13",
@@ -34583,6 +35387,30 @@
    "src": "山形県公式観光サイト やまがたへの旅"
   },
   {
+   "id": "pk08b-id5531prevurleventlist-0227",
+   "title": "「手作りmyカイロ」 かえりみちは ポカポカ!",
+   "pref": "08",
+   "area": "つくば市",
+   "venue": "つくばエキスポセンター 1階 エントランスホール",
+   "cat": "フェス・祭り",
+   "start": "2027-02-27",
+   "end": "2027-02-27",
+   "url": "https://www.expocenter.or.jp/event/detail/id=5531?prev_url=eventlist",
+   "src": "つくばエキスポセンター"
+  },
+  {
+   "id": "pk10b-20270130-0227",
+   "title": "たてび☆キッズウォーク",
+   "pref": "10",
+   "area": "館林市",
+   "venue": "群馬県立館林美術館",
+   "cat": "展示会",
+   "start": "2027-02-27",
+   "end": "2027-02-27",
+   "url": "https://gmat.pref.gunma.jp/event/ev/20270130/",
+   "src": "群馬県立館林美術館"
+  },
+  {
    "id": "pk15-12395",
    "title": "越後妻有 雪花火",
    "pref": "15",
@@ -34737,6 +35565,18 @@
    "end": "2027-02-28",
    "url": "https://aomori-tourism.com/event/detail_9792.html",
    "src": "青森県観光情報サイト Amazing AOMORI"
+  },
+  {
+   "id": "pk08c-infoid625",
+   "title": "2/28(日)開催 ギャラリートーク",
+   "pref": "08",
+   "area": "水戸市",
+   "venue": "茨城県近代美術館 2階企画展示室",
+   "cat": "展示会",
+   "start": "2027-02-28",
+   "end": "2027-02-28",
+   "url": "https://www.modernart.museum.ibk.ed.jp/viewer/info.html?id=625",
+   "src": "茨城県近代美術館"
   },
   {
    "id": "pk13a-id202702281116",
@@ -35148,6 +35988,18 @@
    "src": "草津温泉観光協会"
   },
   {
+   "id": "pk08c-infoid621",
+   "title": "3/6(土)開催 美術館アカデミー 講演会 「1960年代アメリカ/カウンターカルチャーの時代とポップ・アート―反戦・ヒッピー・映画・ロック そしてビートルズも",
+   "pref": "08",
+   "area": "水戸市",
+   "venue": "茨城県近代美術館 地階講堂",
+   "cat": "展示会",
+   "start": "2027-03-06",
+   "end": "2027-03-06",
+   "url": "https://www.modernart.museum.ibk.ed.jp/viewer/info.html?id=621",
+   "src": "茨城県近代美術館"
+  },
+  {
    "id": "pk09a-20052",
    "title": "2027年 宇都宮城桜まつり",
    "pref": "09",
@@ -35158,6 +36010,18 @@
    "end": "2027-03-06",
    "url": "https://www.utsunomiya-jo.jp/event/sakura_fes.html",
    "src": "宇都宮観光ナビ（宇都宮観光コンベンション協会）"
+  },
+  {
+   "id": "pk10b-270306",
+   "title": "技法実演「銅版画のできるまで」",
+   "pref": "10",
+   "area": "館林市",
+   "venue": "群馬県立館林美術館 別館ワークショップ室・展示室",
+   "cat": "展示会",
+   "start": "2027-03-06",
+   "end": "2027-03-06",
+   "url": "https://gmat.pref.gunma.jp/event/ev/270306/",
+   "src": "群馬県立館林美術館"
   },
   {
    "id": "pk12-13167",
@@ -35362,6 +36226,18 @@
    "end": "2027-03-07",
    "url": "https://www.f-kankou.jp/event/44809",
    "src": "福島市観光ノート"
+  },
+  {
+   "id": "pk08c-infoid627-0307",
+   "title": "3/7(日)、4/3(土)開催 対話型鑑賞",
+   "pref": "08",
+   "area": "水戸市",
+   "venue": "茨城県近代美術館 2階企画展示室",
+   "cat": "展示会",
+   "start": "2027-03-07",
+   "end": "2027-03-07",
+   "url": "https://www.modernart.museum.ibk.ed.jp/viewer/info.html?id=627",
+   "src": "茨城県近代美術館"
   },
   {
    "id": "pk13a-id202703071109",
@@ -36301,6 +37177,30 @@
    "src": "大阪城ホール"
   },
   {
+   "id": "pk08c-infoid626",
+   "title": "3/21(日・祝)開催 鑑賞講座",
+   "pref": "08",
+   "area": "水戸市",
+   "venue": "茨城県近代美術館 地階講堂",
+   "cat": "展示会",
+   "start": "2027-03-21",
+   "end": "2027-03-21",
+   "url": "https://www.modernart.museum.ibk.ed.jp/viewer/info.html?id=626",
+   "src": "茨城県近代美術館"
+  },
+  {
+   "id": "pk10b-270321",
+   "title": "ポンポン・ツアー & フランス調査レポート",
+   "pref": "10",
+   "area": "館林市",
+   "venue": "群馬県立館林美術館 展示室、別館「彫刻家のアトリエ」",
+   "cat": "展示会",
+   "start": "2027-03-21",
+   "end": "2027-03-21",
+   "url": "https://gmat.pref.gunma.jp/event/ev/270321/",
+   "src": "群馬県立館林美術館"
+  },
+  {
    "id": "pk14a-evbidyw12186",
    "title": "第37回 よこはまシティウォーク",
    "pref": "14",
@@ -36935,6 +37835,18 @@
    "end": "2027-04-02",
    "url": "https://www.kankomie.or.jp/event/32383",
    "src": "観光三重"
+  },
+  {
+   "id": "pk08c-infoid627-0403",
+   "title": "3/7(日)、4/3(土)開催 対話型鑑賞",
+   "pref": "08",
+   "area": "水戸市",
+   "venue": "茨城県近代美術館 2階企画展示室",
+   "cat": "展示会",
+   "start": "2027-04-03",
+   "end": "2027-04-03",
+   "url": "https://www.modernart.museum.ibk.ed.jp/viewer/info.html?id=627",
+   "src": "茨城県近代美術館"
   },
   {
    "id": "pk23-4111",
