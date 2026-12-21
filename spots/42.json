@@ -729,7 +729,6 @@
 {"id":"n6859383387","name":"山の上カフェGarden","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"42","area":"島原市","lat":32.78755,"lon":130.33931,"hours":"Th-Tu 11:00-17:00","m":1},
 {"id":"of-banban-3a-karaoke-shin-jp-shop-list-00461-html","name":"カラオケBanBan島原店","grp":"ゲーム・アミューズメント","cat":"カラオケ","pref":"42","area":"島原市","lat":32.79862,"lon":130.36731,"url":"https://karaoke-shin.jp/shop-list/00461.html"},
 {"id":"of-gigo-shimabara","name":"GiGOイオン島原ショッピングセンター","grp":"ゲーム・アミューズメント","cat":"ゲームセンター","pref":"42","area":"島原市","lat":32.78288,"lon":130.3723,"url":"https://www.gigo.co.jp/shops/shimabara"},
-{"id":"w1144847022","name":"トライアル","grp":"買う・街歩き","cat":"ショッピングセンター（中規模）","pref":"42","area":"島原市","lat":32.80797,"lon":130.35794,"en":"Trial","url":"http://trial-net.co.jp","hours":"24/7","ha":1.0},
 {"id":"w1141853113","name":"丸政水産","grp":"買う・街歩き","cat":"ショッピングセンター（中規模）","pref":"42","area":"島原市","lat":32.85904,"lon":130.32837,"url":"https://www.marumasa-suisan.co.jp/","ha":0.1},
 {"id":"w1141858886","name":"丸政水産 贈答品センター","grp":"買う・街歩き","cat":"ショッピングセンター（中規模）","pref":"42","area":"島原市","lat":32.85923,"lon":130.32773,"ha":0.2},
 {"id":"w1147975976","name":"国立大学法人九州大学 大学院理学研究院附属 地震火山観測研究センター","grp":"買う・街歩き","cat":"ショッピングセンター（中規模）","pref":"42","area":"島原市","lat":32.77387,"lon":130.36104,"en":"Institute of Seismology and Volcanology, Faculty of Science, Kyushu University","url":"https://www.sevo.kyushu-u.ac.jp/","ha":0.8},
