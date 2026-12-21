@@ -668,6 +668,11 @@ def main():
         by.setdefault(s["pref"], []).append(s)
     idx_p = os.path.join(ROOT, "spots", "index.json")
     idx = json.load(open(idx_p, encoding="utf-8"))
+    g = idx["groups"].setdefault("神社・お寺", [])   # 小さい神社・お寺（tools/spot_fix.py）は「お寺」のすぐ後ろ
+    if spot_fix.SMALL_WORSHIP not in g:
+        g.insert(g.index("お寺") + 1 if "お寺" in g else len(g), spot_fix.SMALL_WORSHIP)
+    if spot_fix.SMALL_WORSHIP not in idx["genres"]:
+        idx["genres"].insert(idx["genres"].index("お寺") + 1 if "お寺" in idx["genres"] else len(idx["genres"]), spot_fix.SMALL_WORSHIP)
     for s in allo:   # 公式の店だけのジャンル（公式キャラクターショップなど）も、大分類と絞り込みに出す
         g = idx["groups"].setdefault(s["grp"], [])
         if s["cat"] not in g:
