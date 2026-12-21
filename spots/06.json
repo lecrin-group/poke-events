@@ -1,4 +1,4 @@
-{"schema":1,"updated":"2026-12-20T10:09+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
+{"schema":1,"updated":"2026-12-21T14:48+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
 {"id":"w404327817","name":"三川町役場 町民体育館","grp":"スポーツ・体を動かす","cat":"アリーナ・体育館","pref":"06","area":"三川町","lat":38.78513,"lon":139.84593,"en":"Mikawa Town Gymansium","url":"http://town.mikawa.yamagata.jp/kurashi/sports/taiikukan.html","hours":"09:00-21:30"},
 {"id":"of-gigo-shonai","name":"GiGO庄内","grp":"ゲーム・アミューズメント","cat":"ゲームセンター","pref":"06","area":"三川町","lat":38.82028,"lon":139.83405,"url":"https://www.gigo.co.jp/shops/shonai"},
 {"id":"of-fantasy-www-fantasy-co-jp-shoplist-shop-1055041","name":"PRIZE SPOT PALO 三川店","grp":"ゲーム・アミューズメント","cat":"ゲームセンター","pref":"06","area":"三川町","lat":38.81575,"lon":139.83566,"url":"https://www.fantasy.co.jp/shoplist/shop-1055041/"},
@@ -732,6 +732,7 @@
 {"id":"n5008959429","name":"後藤美術館","grp":"見る・学ぶ","cat":"美術館・ギャラリー","pref":"06","area":"山形市","lat":38.30863,"lon":140.43946,"en":"Goto Museum"},
 {"id":"n12189841535","name":"快活CLUB","grp":"ゲーム・アミューズメント","cat":"複合アミューズメント","pref":"06","area":"山形市","lat":38.23914,"lon":140.30651,"en":"Kaikatsu Club"},
 {"id":"n5491441793","name":"Belvedere","grp":"展望・景色","cat":"観光名所","pref":"06","area":"山形市","lat":38.23367,"lon":140.35948,"m":1},
+{"id":"n5585614957","name":"エムズファクトリー スロット専門店","grp":"展望・景色","cat":"観光名所","pref":"06","area":"山形市","lat":38.21901,"lon":140.32843,"m":1},
 {"id":"n5442165087","name":"ゼスト 山形北町店","grp":"展望・景色","cat":"観光名所","pref":"06","area":"山形市","lat":38.26892,"lon":140.33016,"m":1},
 {"id":"n5510926922","name":"パーラー国際 山形北店","grp":"展望・景色","cat":"観光名所","pref":"06","area":"山形市","lat":38.27218,"lon":140.32625,"m":1},
 {"id":"n6077829986","name":"七日町御殿堰","grp":"展望・景色","cat":"観光名所","pref":"06","area":"山形市","lat":38.25326,"lon":140.33948,"m":1},

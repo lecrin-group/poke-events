@@ -1,4 +1,4 @@
-{"schema":1,"updated":"2026-12-20T10:09+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
+{"schema":1,"updated":"2026-12-21T14:48+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
 {"id":"n3914552826","name":"誕生寺","grp":"神社・お寺","cat":"お寺","pref":"33","area":"久米南町","lat":34.9556,"lon":133.95295,"wd":"Q11631487","url":"https://www.tanjoji.or.jp/"},
 {"id":"w1314348706","name":"ミヤオスコーヒー","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"33","area":"久米南町","lat":34.90504,"lon":133.93211,"m":1},
 {"id":"n11436220369","name":"上籾の棚田","grp":"公園・自然","cat":"キャンプ・グランピング","pref":"33","area":"久米南町","lat":34.94151,"lon":133.90812},
@@ -362,6 +362,7 @@
 {"id":"w1462807446","name":"パティスリーオクサリス","grp":"カフェ・食べる","cat":"スイーツ","pref":"33","area":"倉敷市","lat":34.56613,"lon":133.76495,"url":"https://www.p-oxalis.com/"},
 {"id":"n6953463498","name":"ピアジェ","grp":"カフェ・食べる","cat":"スイーツ","pref":"33","area":"倉敷市","lat":34.47069,"lon":133.82197,"m":1},
 {"id":"n6953441199","name":"ピーコモンド","grp":"カフェ・食べる","cat":"スイーツ","pref":"33","area":"倉敷市","lat":34.46669,"lon":133.80473,"m":1},
+{"id":"n13059156169","name":"フルーツタルトファクトリー Gowdy","grp":"カフェ・食べる","cat":"スイーツ","pref":"33","area":"倉敷市","lat":34.60152,"lon":133.76574,"url":"https://gowdy-tarte.com/"},
 {"id":"n13366742147","name":"マネケン JR倉敷駅店","grp":"カフェ・食べる","cat":"スイーツ","pref":"33","area":"倉敷市","lat":34.60208,"lon":133.76548,"url":"https://www.manneken.co.jp/smp/"},
 {"id":"n13068010577","name":"モロゾフ","grp":"カフェ・食べる","cat":"スイーツ","pref":"33","area":"倉敷市","lat":34.60155,"lon":133.76701,"url":"https://www.morozoff.co.jp/shop/okayama/"},
 {"id":"w682189441","name":"ル・フォワイエ 天城本店","grp":"カフェ・食べる","cat":"スイーツ","pref":"33","area":"倉敷市","lat":34.5736,"lon":133.79419,"url":"https://le-foyer.net/","hours":"10:00-20:00"},

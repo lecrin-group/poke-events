@@ -1,4 +1,4 @@
-{"schema":1,"updated":"2026-12-20T10:09+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
+{"schema":1,"updated":"2026-12-21T14:48+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
 {"id":"n8242064819","name":"Book & Cafe こ・らっしぇ","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"04","area":"七ケ宿町","lat":37.99754,"lon":140.43888,"m":1},
 {"id":"n8242080721","name":"くらけんCafe","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"04","area":"七ケ宿町","lat":38.00525,"lon":140.33577,"hours":"Su,Mo,Th-Sa 10:00-18:00","m":1},
 {"id":"n8242080918","name":"七ヶ宿オートキャンプ場 きららの森","grp":"公園・自然","cat":"キャンプ・グランピング","pref":"04","area":"七ケ宿町","lat":37.99767,"lon":140.36729,"en":"Kirara no Mori"},
@@ -886,6 +886,7 @@
 {"id":"n7418509685","name":"コーヒーショップ YOU","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"04","area":"仙台市若林区","lat":38.2474,"lon":140.88136,"en":"Coffee Shop YOU","hours":"Mo-Sa 10:00-18:30","m":1},
 {"id":"n4501698395","name":"チャッピー","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"04","area":"仙台市若林区","lat":38.22306,"lon":140.91696,"m":1},
 {"id":"n9089228553","name":"フォンテーヌ","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"04","area":"仙台市若林区","lat":38.24091,"lon":140.89585,"en":"Fontaine","url":"https://www.ice-fontaine.com/top.html"},
+{"id":"n6901767293","name":"フラット ホワイト コーヒー ファクトリー IGOONE 荒井店","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"04","area":"仙台市若林区","lat":38.24231,"lon":140.94827,"en":"Flat White Coffee Factory IGOONE","url":"https://www.flatwhite.jp/","hours":"Mo-Su 10:00-19:00"},
 {"id":"n6765678490","name":"リュミヌー珈琲","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"04","area":"仙台市若林区","lat":38.22362,"lon":140.90987,"en":"Luminuex Coffee","url":"https://lumineuxcoffee.com/","hours":"We-Mo 12:00-21:00"},
 {"id":"n4482456198","name":"右岸の羊座","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"04","area":"仙台市若林区","lat":38.24033,"lon":140.90292,"m":1},
 {"id":"n10739952345","name":"喫茶 結香珈︎","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"04","area":"仙台市若林区","lat":38.24894,"lon":140.88498,"en":"Yukako","url":"https://kissayukako.wixsite.com/sendai","hours":"Tu-Sa,PH 11:00-17:00"},
@@ -1194,6 +1195,7 @@
 {"id":"n4484216291","name":"パンケーキ&カフェ Mitsubachi","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"04","area":"仙台市青葉区","lat":38.27097,"lon":140.86913,"en":"Pancake & Cafe Mitsubachi","m":1},
 {"id":"n10030721717","name":"パーラーREBECCA","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"04","area":"仙台市青葉区","lat":38.25923,"lon":140.87316,"hours":"Mo-Su 09:00-16:00","m":1},
 {"id":"n3528560185","name":"ヒヒヒ","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"04","area":"仙台市青葉区","lat":38.25509,"lon":140.87581,"m":1},
+{"id":"n4994360429","name":"フラットホワイトコーヒーファクトリー ダウンタウン店","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"04","area":"仙台市青葉区","lat":38.2611,"lon":140.87105,"en":"FLATWHITE COFFEE FACTORY","url":"https://flatwhite.jp/"},
 {"id":"n6253283597","name":"フレーバー","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"04","area":"仙台市青葉区","lat":38.26081,"lon":140.86758,"m":1},
 {"id":"n5211585727","name":"プチカフェ","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"04","area":"仙台市青葉区","lat":38.27001,"lon":140.86877,"en":"Petit Cafe","m":1},
 {"id":"n4485575692","name":"ベニー田町店","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"04","area":"仙台市青葉区","lat":38.25032,"lon":140.87883,"m":1},
@@ -1996,6 +1998,7 @@
 {"id":"n9936238310","name":"スーパー銭湯 極楽湯 名取店","grp":"温泉・リラックス","cat":"スーパー銭湯・日帰り温泉","pref":"04","area":"名取市","lat":38.17987,"lon":140.87698,"en":"Gokurakuyu","url":"https://natori.gokurakuyu.jp/"},
 {"id":"w805310588","name":"名取ドッグランパーク","grp":"公園・自然","cat":"ドッグラン","pref":"04","area":"名取市","lat":38.20999,"lon":140.8335,"en":"Natori Dog Run Park"},
 {"id":"w1285499982","name":"太陽バッティングセンター","grp":"ゲーム・アミューズメント","cat":"バッティングセンター","pref":"04","area":"名取市","lat":38.17221,"lon":140.89209,"en":"Taiyo Batting Center"},
+{"id":"n11799239394","name":"陣中閖上ファクトリーガーデン","grp":"公園・自然","cat":"バーベキュー場","pref":"04","area":"名取市","lat":38.16993,"lon":140.95112,"en":"Jinchu Yuriage Factory Garden","url":"https://jinchufactory.jp/garden/"},
 {"id":"n11780031286","name":"スターBOWL","grp":"ゲーム・アミューズメント","cat":"ボウリング","pref":"04","area":"名取市","lat":38.1611,"lon":140.85686,"en":"Star Bowl","url":"https://sbowl.jp/","hours":"Mo,We,Su 09:30-19:30; Tu,Fr,Sa 09:30-22:00"},
 {"id":"of-sanrio-0777100","name":"Sanrio イオンモール名取店","grp":"ポップカルチャー","cat":"公式キャラクターショップ","pref":"04","area":"名取市","lat":38.16373,"lon":140.89578,"url":"https://stores.sanrio.co.jp/0777100","aka":"サンリオショップ サンリオ Sanrio ハローキティ キティちゃん"},
 {"id":"r15559727","name":"タイハクホール名取（名取市文化会館）","grp":"観る・聴く","cat":"劇場・ホール","pref":"04","area":"名取市","lat":38.16812,"lon":140.89146,"en":"Taihaku Hall Natori (Natori Performing Arts Center)"},

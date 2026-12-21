@@ -1,4 +1,4 @@
-{"schema":1,"updated":"2026-12-20T10:09+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
+{"schema":1,"updated":"2026-12-21T14:48+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
 {"id":"pk-12-10476","name":"光福寺","grp":"神社・お寺","cat":"お寺","pref":"12","area":"いすみ市","lat":35.51281,"lon":140.17736,"url":"https://maruchiba.jp/spot/detail_10476.html"},
 {"id":"n2474914296","name":"坂東32番 音羽山 清水寺","grp":"神社・お寺","cat":"お寺","pref":"12","area":"いすみ市","lat":35.29018,"lon":140.35636,"en":"Kiyomizudera Temple","url":"http://www.kiyomizudera.info/","wd":"Q3081222"},
 {"id":"pk-12-10477","name":"長福寺","grp":"神社・お寺","cat":"お寺","pref":"12","area":"いすみ市","lat":35.23706,"lon":140.35839,"url":"https://maruchiba.jp/spot/detail_10477.html"},
@@ -3007,6 +3007,7 @@
 {"id":"n3694736718","name":"キス・デ・ガール・ファッション","grp":"買う・街歩き","cat":"お土産・物産館","pref":"12","area":"浦安市","lat":35.62685,"lon":139.88283,"en":"Kiss de Girl Fashions","url":"https://www.tokyodisneyresort.jp/shop/detail/str_id:ml_kiss/"},
 {"id":"n3693820628","name":"キングダム・トレジャー","grp":"買う・街歩き","cat":"お土産・物産館","pref":"12","area":"浦安市","lat":35.6319,"lon":139.8812,"en":"Kingdom Treasures","url":"https://www.tokyodisneyresort.jp/shop/detail/str_id:fl_treasure/"},
 {"id":"n12107177321","name":"ギフト・プラネット","grp":"買う・街歩き","cat":"お土産・物産館","pref":"12","area":"浦安市","lat":35.62607,"lon":139.87536,"m":1},
+{"id":"n3693837252","name":"ギャグファクトリー / ファイブ・アンド・ダイム","grp":"買う・街歩き","cat":"お土産・物産館","pref":"12","area":"浦安市","lat":35.63003,"lon":139.88016,"en":"Gag Factory/ Toontown Five & Dine","url":"https://www.tokyodisneyresort.jp/shop/detail/str_id:tt_gag/"},
 {"id":"n3693725425","name":"クリスタルアーツ","grp":"買う・街歩き","cat":"お土産・物産館","pref":"12","area":"浦安市","lat":35.63438,"lon":139.88145,"en":"Cristal Arts","url":"https://www.tokyodisneyresort.jp/shop/detail/str_id:al_cristal/"},
 {"id":"n3692911379","name":"グランドエンポーリアム","grp":"買う・街歩き","cat":"お土産・物産館","pref":"12","area":"浦安市","lat":35.63439,"lon":139.8793,"en":"Grand Emporium","url":"https://www.tokyodisneyresort.jp/shop/detail/str_id:wb_emporium/"},
 {"id":"w365460218","name":"グロットフォトギフト","grp":"買う・街歩き","cat":"お土産・物産館","pref":"12","area":"浦安市","lat":35.62746,"lon":139.88382,"en":"Grotto Photos & Gifts","url":"https://www.tokyodisneyresort.jp/shop/detail/str_id:ml_gift/"},
@@ -3398,6 +3399,7 @@
 {"id":"n3151891912","name":"Fitness Anytime","grp":"スポーツ・体を動かす","cat":"アリーナ・体育館","pref":"12","area":"船橋市","lat":35.69681,"lon":139.99152,"m":1},
 {"id":"n3710112931","name":"ユアースポーツ","grp":"スポーツ・体を動かす","cat":"アリーナ・体育館","pref":"12","area":"船橋市","lat":35.72763,"lon":140.03956,"m":1},
 {"id":"n3145421039","name":"ＡＸＩＳ柔術アカデミー千葉支部","grp":"スポーツ・体を動かす","cat":"アリーナ・体育館","pref":"12","area":"船橋市","lat":35.70344,"lon":140.00792,"url":"http://homepage3.nifty.com/axis-chiba/"},
+{"id":"w1085483033","name":"BREEZE","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"12","area":"船橋市","lat":35.73093,"lon":140.04412,"m":1},
 {"id":"n3377000436","name":"Bali2","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"12","area":"船橋市","lat":35.72255,"lon":139.98297,"m":1},
 {"id":"n3122140831","name":"Café Blenny","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"12","area":"船橋市","lat":35.71893,"lon":139.97067,"m":1},
 {"id":"n3122140832","name":"Café Deja Vu","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"12","area":"船橋市","lat":35.72292,"lon":139.98371,"m":1},
@@ -3510,7 +3512,7 @@
 {"id":"n2971529773","name":"佃の匠","grp":"カフェ・食べる","cat":"スイーツ","pref":"12","area":"船橋市","lat":35.70344,"lon":139.98332,"m":1},
 {"id":"n4306355726","name":"和菓子 伊勢屋","grp":"カフェ・食べる","cat":"スイーツ","pref":"12","area":"船橋市","lat":35.72898,"lon":140.02918,"m":1},
 {"id":"w386017249","name":"廣瀬直船堂","grp":"カフェ・食べる","cat":"スイーツ","pref":"12","area":"船橋市","lat":35.69732,"lon":139.98846,"wd":"Q85562739"},
-{"id":"n8539154422","name":"御菓子司扇屋","grp":"カフェ・食べる","cat":"スイーツ","pref":"12","area":"船橋市","lat":35.73224,"lon":140.04607,"en":"Ougiya Wagashi","url":"https://ougiya-wagashi.com/","hours":"Mo-Su 09:00-19:00"},
+{"id":"w1595651715","name":"御菓子司扇屋","grp":"カフェ・食べる","cat":"スイーツ","pref":"12","area":"船橋市","lat":35.73226,"lon":140.04607,"m":1},
 {"id":"n4536754828","name":"梅翁総本舗","grp":"カフェ・食べる","cat":"スイーツ","pref":"12","area":"船橋市","lat":35.70905,"lon":139.95857,"m":1},
 {"id":"n4306355738","name":"紀間馬","grp":"カフェ・食べる","cat":"スイーツ","pref":"12","area":"船橋市","lat":35.72987,"lon":140.02995,"m":1},
 {"id":"n8539249319","name":"菓匠・白妙 北習志野本店","grp":"カフェ・食べる","cat":"スイーツ","pref":"12","area":"船橋市","lat":35.72393,"lon":140.04896,"en":"Shirotae Wagashi","url":"https://www.shirotae.com/","hours":"Th-Mo 09:30-19:00"},

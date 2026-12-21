@@ -1,4 +1,4 @@
-{"schema":1,"updated":"2026-12-20T10:09+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
+{"schema":1,"updated":"2026-12-21T14:48+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
 {"id":"n11846963988","name":"okinawaマリンブルー津堅島店","grp":"買う・街歩き","cat":"お土産・物産館","pref":"47","area":"うるま市","lat":26.24395,"lon":127.93904,"m":1},
 {"id":"w550756692","name":"B&G海洋センター","grp":"スポーツ・体を動かす","cat":"アリーナ・体育館","pref":"47","area":"うるま市","lat":26.31438,"lon":127.89312,"m":1},
 {"id":"n13603091691","name":"GANJUU CrossFit","grp":"スポーツ・体を動かす","cat":"アリーナ・体育館","pref":"47","area":"うるま市","lat":26.32713,"lon":127.88642,"m":1},
@@ -621,7 +621,6 @@
 {"id":"n2568407088","name":"大池","grp":"展望・景色","cat":"展望スポット・夜景","pref":"47","area":"南大東村","lat":25.85921,"lon":131.23913},
 {"id":"w1387545215","name":"展望台","grp":"展望・景色","cat":"展望スポット・夜景","pref":"47","area":"南大東村","lat":25.83236,"lon":131.2666},
 {"id":"n2568407091","name":"日の丸山展望台","grp":"展望・景色","cat":"展望スポット・夜景","pref":"47","area":"南大東村","lat":25.82125,"lon":131.24299,"en":"Hinomaruyama Observatory","url":"http://www.vill.minamidaito.okinawa.jp/sight_06.html"},
-{"id":"n5986615659","name":"沖ノ鳥島灯台","grp":"展望・景色","cat":"灯台","pref":"47","area":"南大東村","lat":20.42394,"lon":136.07571,"wd":"Q17224489"},
 {"id":"n4269647026","name":"大東神社","grp":"神社・お寺","cat":"神社","pref":"47","area":"南大東村","lat":25.84242,"lon":131.22658,"wd":"Q11436160"},
 {"id":"n12844319583","name":"バリバリ岩","grp":"展望・景色","cat":"観光名所","pref":"47","area":"南大東村","lat":25.86867,"lon":131.23869,"en":"Baribariiwa","url":"https://www.okinawastory.jp/spot/600010426"},
 {"id":"n2568407097","name":"塩屋プール","grp":"展望・景色","cat":"観光名所","pref":"47","area":"南大東村","lat":25.82736,"lon":131.21569,"en":"Shioya Pool","m":1},

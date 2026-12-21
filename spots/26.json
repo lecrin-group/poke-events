@@ -1,4 +1,4 @@
-{"schema":1,"updated":"2026-12-20T10:09+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
+{"schema":1,"updated":"2026-12-21T14:48+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
 {"id":"n10539240478","name":"シルクのお店","grp":"買う・街歩き","cat":"お土産・物産館","pref":"26","area":"与謝野町","lat":35.52842,"lon":135.07761,"m":1},
 {"id":"w739020094","name":"トリカネ","grp":"買う・街歩き","cat":"お土産・物産館","pref":"26","area":"与謝野町","lat":35.50225,"lon":135.09383,"m":1},
 {"id":"w1130885106","name":"Dandelion Cafe","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"26","area":"与謝野町","lat":35.52652,"lon":135.11818,"m":1},
@@ -1352,6 +1352,7 @@
 {"id":"n9499968057","name":"See You","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"26","area":"京都市伏見区","lat":34.9277,"lon":135.76608,"m":1},
 {"id":"n14419039723","name":"WHITE MAGIC ICE CAFE","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"26","area":"京都市伏見区","lat":34.93064,"lon":135.76002,"m":1},
 {"id":"n11682987861","name":"Wheeichair cafe SPRING","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"26","area":"京都市伏見区","lat":34.97001,"lon":135.77128,"m":1},
+{"id":"n14250563676","name":"ZAM ZAM","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"26","area":"京都市伏見区","lat":34.96295,"lon":135.76906,"m":1},
 {"id":"n2697500338","name":"kanoko café","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"26","area":"京都市伏見区","lat":34.96827,"lon":135.76911,"m":1},
 {"id":"n12234335426","name":"natty","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"26","area":"京都市伏見区","lat":34.9548,"lon":135.77183,"m":1},
 {"id":"n4623697389","name":"vermillon","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"26","area":"京都市伏見区","lat":34.96844,"lon":135.77412,"en":"Vermillion Cafe","url":"https://www.vermillioncafe.com/"},

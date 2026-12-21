@@ -1,4 +1,4 @@
-{"schema":1,"updated":"2026-12-20T10:09+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
+{"schema":1,"updated":"2026-12-21T14:48+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
 {"id":"w485769807","name":"大社のよりどころ","grp":"買う・街歩き","cat":"お土産・物産館","pref":"22","area":"三島市","lat":35.12107,"lon":138.91955,"en":"Taisha-no-Yoridokoro","m":1},
 {"id":"n9459814664","name":"箱根八里","grp":"買う・街歩き","cat":"お土産・物産館","pref":"22","area":"三島市","lat":35.11989,"lon":138.9185,"en":"Hakone-Hachiri","m":1},
 {"id":"n11014938535","name":"伊豆国分寺","grp":"神社・お寺","cat":"お寺","pref":"22","area":"三島市","lat":35.1201,"lon":138.90991,"en":"Izu Kokubunji Temple","wd":"Q1096698"},
@@ -2462,6 +2462,7 @@
 {"id":"n14057908452","name":"春根の画遊彩","grp":"見る・学ぶ","cat":"美術館・ギャラリー","pref":"22","area":"浜松市中央区","lat":34.72855,"lon":137.70911},
 {"id":"w1081172034","name":"木工品ギャラリー","grp":"見る・学ぶ","cat":"美術館・ギャラリー","pref":"22","area":"浜松市中央区","lat":34.72224,"lon":137.62862},
 {"id":"n6172794871","name":"浜名湖オルゴールミュージアム","grp":"見る・学ぶ","cat":"美術館・ギャラリー","pref":"22","area":"浜松市中央区","lat":34.77002,"lon":137.62043,"en":"Hamanako Orgel Museum","url":"https://www.hamanako-orgel.jp/","wd":"Q11557595"},
+{"id":"n13991436509","name":"浜松ジオラマファクトリー","grp":"見る・学ぶ","cat":"美術館・ギャラリー","pref":"22","area":"浜松市中央区","lat":34.70463,"lon":137.7294,"url":"https://www.hamamatsu-diorama.com"},
 {"id":"n1420992599","name":"浜松市美術館","grp":"見る・学ぶ","cat":"美術館・ギャラリー","pref":"22","area":"浜松市中央区","lat":34.71184,"lon":137.72374,"en":"Hamamatsu City Museum of Art","wd":"Q11557851","url":"https://www.city.hamamatsu.shizuoka.jp/artmuse/"},
 {"id":"n13619834069","name":"ラウンドワン","grp":"ゲーム・アミューズメント","cat":"複合アミューズメント","pref":"22","area":"浜松市中央区","lat":34.73789,"lon":137.7641,"also":["ボウリング","カラオケ","ゲームセンター","ダーツ","ビリヤード"],"en":"ROUND1"},
 {"id":"w574743181","name":"快活CLUB","grp":"ゲーム・アミューズメント","cat":"複合アミューズメント","pref":"22","area":"浜松市中央区","lat":34.74487,"lon":137.74083,"en":"Kaikatsu Club"},
