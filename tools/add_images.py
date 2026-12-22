@@ -125,7 +125,7 @@ def collect(items, cache, bl):
 def hand(res, items, cache, bl):
     """og:image で取れなかった所を足す（2026-12-23 ナギサ「画像拾ってきてなくない？」）
     ・お店：目で見て選んだページの中の写真（tools/image_hand.json。id → 画像の URL）
-    ・学校のイベント（sc-）：ページの中のいちばん上の写真・ポスターを自動で（tools/page_photo.py）"""
+    ・学校のイベント（sc-）と初詣（hm-）：ページの中のいちばん上の写真・ポスターを自動で（tools/page_photo.py）"""
     import page_photo
     ih = load(os.path.join(ROOT, "tools", "image_hand.json"), {})
     pick, ng = ih.get("images", {}), set(ih.get("none", []))
@@ -142,7 +142,7 @@ def hand(res, items, cache, bl):
             return r[0] if r else ""
         except Exception:
             return None
-    pages = sorted({p for k, p in todo if k.startswith("sc-") and k not in res})
+    pages = sorted({p for k, p in todo if k.startswith(("sc-", "hm-")) and k not in res})
     new = [p for p in pages if "photo:" + p not in cache or (TODAY - datetime.date.fromisoformat(cache["photo:" + p][1])).days > REFRESH_DAYS]
     with cf.ThreadPoolExecutor(8) as ex:
         for p, u in zip(new, ex.map(one, new)):
@@ -150,7 +150,7 @@ def hand(res, items, cache, bl):
                 cache["photo:" + p] = [u, str(TODAY), 1]
     for k, p in todo:
         u = (cache.get("photo:" + p) or [""])[0]
-        if k.startswith("sc-") and k not in res and u and not is_blocked(bl, k, p, u):
+        if k.startswith(("sc-", "hm-")) and k not in res and u and not is_blocked(bl, k, p, u):
             res[k] = u; n += 1
     print("ページの中の写真で足した", n)
 
@@ -163,6 +163,8 @@ def main():
         items = [(e["id"], e["url"]) for e in ev if e.get("url", "").startswith("http")]
         res["events"] = collect(items, cache, bl)
         hand(res["events"], items, cache, bl)
+        for k in load(os.path.join(ROOT, "tools", "hatsumode_hand.json"), {}).get("noimage", {}):   # 初詣：目で見て、ロゴ・地図・別の写真だったもの
+            res["events"].pop(k, None)
         print("イベントの画像", len(res["events"]), "/", len(ev))
     if what in ("spots", "all"):
         items = []
