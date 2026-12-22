@@ -13906,6 +13906,18 @@
    "src": "クロスロードふくおか（福岡県観光連盟）"
   },
   {
+   "id": "pk42c-59362",
+   "title": "jazz singer akiko",
+   "pref": "42",
+   "area": "長崎市",
+   "venue": "長崎スタジアムシティ スタジアムシティホテル長崎14階 「THE CLUB NAGASAKI」",
+   "cat": "フェス・祭り",
+   "start": "2026-12-12",
+   "end": "2026-12-23",
+   "url": "https://www.nagasakistadiumcity.com/event/59362/",
+   "src": "長崎スタジアムシティ"
+  },
+  {
    "id": "pk47-600023474",
    "title": "幻想的なナイトイベント「イルミ―バンタ 海辺の夜あかり」",
    "pref": "47",
@@ -26557,18 +26569,6 @@
    "src": "岐阜の旅ガイド"
   },
   {
-   "id": "pk23-1922",
-   "title": "熱田神宮 初えびす",
-   "pref": "23",
-   "area": "名古屋市熱田区",
-   "venue": "熱田神宮正門近く(大国主社・事代主社(上知我麻神社))",
-   "cat": "フェス・祭り",
-   "start": "2027-01-05",
-   "end": "2027-01-05",
-   "url": "https://aichinow.pref.aichi.jp/events/detail/1922/",
-   "src": "Aichi Now（愛知県公式観光サイト）"
-  },
-  {
    "id": "pk23-2883",
    "title": "石作神社 初えびす",
    "pref": "23",
@@ -26930,6 +26930,18 @@
    "end": "2027-01-06",
    "url": "https://zoo.city.fukuoka.lg.jp/information/detail/1399",
    "src": "クロスロードふくおか（福岡県観光連盟）"
+  },
+  {
+   "id": "pk42c-59001",
+   "title": "AI “WHO’S AI !?” TOUR長崎公演",
+   "pref": "42",
+   "area": "長崎市",
+   "venue": "長崎スタジアムシティ HAPPINESS ARENA(ハピネスアリーナ)",
+   "cat": "ライブ",
+   "start": "2027-01-06",
+   "end": "2027-01-18",
+   "url": "https://www.nagasakistadiumcity.com/event/59001/",
+   "src": "長崎スタジアムシティ"
   },
   {
    "id": "pk47-600023738",
@@ -33241,6 +33253,18 @@
    "src": "長崎県美術館"
   },
   {
+   "id": "pk42c-57243",
+   "title": "内村航平の運動教室 ~体を動かす楽しさを体験しよう!~",
+   "pref": "42",
+   "area": "長崎市",
+   "venue": "長崎スタジアムシティ",
+   "cat": "フェス・祭り",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "url": "https://www.nagasakistadiumcity.com/event/57243/",
+   "src": "長崎スタジアムシティ"
+  },
+  {
    "id": "pk43-7875",
    "title": "くまむらアートフェス",
    "pref": "43",
@@ -39455,18 +39479,6 @@
    "start": "2027-02-03",
    "end": "2027-02-03",
    "url": "https://aichinow.pref.aichi.jp/events/detail/2022/",
-   "src": "Aichi Now（愛知県公式観光サイト）"
-  },
-  {
-   "id": "pk23-2024",
-   "title": "岩津天満宮 節分祭",
-   "pref": "23",
-   "area": "岡崎市",
-   "venue": "岩津天満宮",
-   "cat": "フェス・祭り",
-   "start": "2027-02-03",
-   "end": "2027-02-03",
-   "url": "https://aichinow.pref.aichi.jp/events/detail/2024/",
    "src": "Aichi Now（愛知県公式観光サイト）"
   },
   {
