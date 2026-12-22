@@ -127,8 +127,11 @@ def hand(res, items, cache, bl):
     ・お店：目で見て選んだページの中の写真（tools/image_hand.json。id → 画像の URL）
     ・学校のイベント（sc-）：ページの中のいちばん上の写真・ポスターを自動で（tools/page_photo.py）"""
     import page_photo
-    pick = load(os.path.join(ROOT, "tools", "image_hand.json"), {}).get("images", {})
-    todo = [(k, p) for k, p in items if k not in res]
+    ih = load(os.path.join(ROOT, "tools", "image_hand.json"), {})
+    pick, ng = ih.get("images", {}), set(ih.get("none", []))
+    for k in [k for k in res if res[k] in ng]:   # none：大学のロゴ・地図など、写真でないと目で見て分かったもの
+        del res[k]
+    todo = [(k, p) for k, p in items if k not in res or k in pick]   # 目で選んだ写真があれば og:image（大学のロゴなど）より先に使う
     n = 0
     for k, p in todo:
         if k in pick and not is_blocked(bl, k, p, pick[k]):
