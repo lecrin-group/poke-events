@@ -8,7 +8,7 @@ on:
     - cron: "40 8 * * *"
   push:
     branches: [main]
-    paths: ["noimage.txt", "spots/index.json", "events.json"]
+    paths: ["noimage.txt", "spots/index.json", "events.json", "tools/image_hand.json"]
   workflow_dispatch:
 permissions:
   contents: write
@@ -25,7 +25,7 @@ jobs:
           fetch-depth: 2
       - name: 集める
         run: |
-          if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q '^spots/' || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+          if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -qE "^(spots/|tools/image_hand)" || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             python3 tools/add_images.py all
           else
             python3 tools/add_images.py events

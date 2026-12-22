@@ -668,7 +668,10 @@ def main():
     # 閉店・リンク切れと決めた公式の店は、ここで外す（2026-12-23。pref_spots.py は県サイトのある県しか通らず、ほかの県では毎日戻ってきていた）
     allo = [dict(s) for k, v in store.items() if k != "cpla_pages" for s in v if not spot_fix.dead(s)]
     nou, seu = spot_fix.spot_drop().get("nourl") or {}, spot_fix.spot_drop().get("seturl") or {}
+    mvc = spot_fix.spot_drop().get("movecat") or {}
     for s in allo:
+        if s["pref"] + "|" + s["cat"] + "|" + s["name"] in mvc:      # 公式の店もジャンルを移せるように（2026-12-23。GiGO のコラボカフェ → カフェ・飲食）
+            s["grp"], s["cat"] = mvc[s["pref"] + "|" + s["cat"] + "|" + s["name"]]
         if s["id"] in nou:
             s.pop("url", None)
         elif s["id"] in seu:

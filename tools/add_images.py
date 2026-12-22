@@ -5,6 +5,7 @@
 # ⚠️ 権利者から「外して」と言われたら noimage.txt に id かドメインを1行足して push する（images.yml がすぐ動いて消える）
 import sys, os, re, json, datetime, urllib.request, urllib.parse
 import concurrent.futures as cf
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "images.json")
@@ -111,7 +112,7 @@ def collect(items, cache, bl):
     from collections import Counter
     uses = Counter()
     for page, c in cache.items():
-        img = c[0]
+        img = "" if page.startswith("photo:") else c[0]
         if img:
             uses[img] += 1
     out = {}
@@ -121,13 +122,44 @@ def collect(items, cache, bl):
             out[key] = img
     return out
 
+def hand(res, items, cache, bl):
+    """og:image で取れなかった所を足す（2026-12-23 ナギサ「画像拾ってきてなくない？」）
+    ・お店：目で見て選んだページの中の写真（tools/image_hand.json。id → 画像の URL）
+    ・学校のイベント（sc-）：ページの中のいちばん上の写真・ポスターを自動で（tools/page_photo.py）"""
+    import page_photo
+    pick = load(os.path.join(ROOT, "tools", "image_hand.json"), {}).get("images", {})
+    todo = [(k, p) for k, p in items if k not in res]
+    n = 0
+    for k, p in todo:
+        if k in pick and not is_blocked(bl, k, p, pick[k]):
+            res[k] = pick[k]; n += 1
+    def one(p):
+        try:
+            r = page_photo.photos(p, 1)
+            return r[0] if r else ""
+        except Exception:
+            return None
+    pages = sorted({p for k, p in todo if k.startswith("sc-") and k not in res})
+    new = [p for p in pages if "photo:" + p not in cache or (TODAY - datetime.date.fromisoformat(cache["photo:" + p][1])).days > REFRESH_DAYS]
+    with cf.ThreadPoolExecutor(8) as ex:
+        for p, u in zip(new, ex.map(one, new)):
+            if u is not None:
+                cache["photo:" + p] = [u, str(TODAY), 1]
+    for k, p in todo:
+        u = (cache.get("photo:" + p) or [""])[0]
+        if k.startswith("sc-") and k not in res and u and not is_blocked(bl, k, p, u):
+            res[k] = u; n += 1
+    print("ページの中の写真で足した", n)
+
 def main():
     what = sys.argv[1] if len(sys.argv) > 1 else "all"
     cache, bl = load(CACHE, {}), blocked()
     res = load(OUT, {"events": {}, "spots": {}})
     if what in ("events", "all"):
         ev = load(os.path.join(ROOT, "events.json"), {"events": []})["events"]
-        res["events"] = collect([(e["id"], e["url"]) for e in ev if e.get("url", "").startswith("http")], cache, bl)
+        items = [(e["id"], e["url"]) for e in ev if e.get("url", "").startswith("http")]
+        res["events"] = collect(items, cache, bl)
+        hand(res["events"], items, cache, bl)
         print("イベントの画像", len(res["events"]), "/", len(ev))
     if what in ("spots", "all"):
         items = []
@@ -138,6 +170,7 @@ def main():
                     if s.get("url"):
                         items.append((s["id"], s["url"]))
         res["spots"] = collect(items, cache, bl)
+        hand(res["spots"], items, cache, bl)
         print("スポットの画像", len(res["spots"]), "/", len(items))
     else:
         # events だけのときも、ブロックは spots にも当てる
