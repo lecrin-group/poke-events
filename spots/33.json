@@ -2039,7 +2039,7 @@
 {"id":"n4787481521","name":"醍醐桜","grp":"展望・景色","cat":"観光名所","pref":"33","area":"真庭市","lat":35.0241,"lon":133.64719,"wd":"Q55527106","url":"https://www.city.maniwa.lg.jp/soshiki/57/2586.html"},
 {"id":"n3846433683","name":"道の駅蒜山高原","grp":"カフェ・食べる","cat":"道の駅","pref":"33","area":"真庭市","lat":35.29467,"lon":133.66777,"wd":"Q11641490","url":"https://www.michi-no-eki.jp/stations/views/19564"},
 {"id":"n3846434451","name":"道の駅醍醐の里","grp":"カフェ・食べる","cat":"道の駅","pref":"33","area":"真庭市","lat":34.99128,"lon":133.72528,"url":"https://www.cgr.mlit.go.jp/douro/Michi-no-Eki/index.html"},
-{"id":"w499208812","name":"道の駅風の家","grp":"カフェ・食べる","cat":"道の駅","pref":"33","area":"真庭市","lat":35.2768,"lon":133.62359,"wd":"Q11641559"},
+{"id":"w499208812","name":"道の駅風の家","grp":"カフェ・食べる","cat":"道の駅","pref":"33","area":"真庭市","lat":35.2768,"lon":133.62359,"wd":"Q11641559","url":"https://www.michi-no-eki.jp/stations/views/19565"},
 {"id":"r2165157","name":"ひるぜんワイナリー (Hiruzen Winery)","grp":"カフェ・食べる","cat":"酒蔵・ワイナリー・ブルワリー","pref":"33","area":"真庭市","lat":35.29968,"lon":133.63196,"en":"Hiruzen Winery","hours":"Dec-Mar 10:00-16:00;Apr-Nov 09:00-17:00; Tu off","m":1},
 {"id":"w593406415","name":"宮芝グラウンド","grp":"スポーツ・体を動かす","cat":"野球場・サッカー場","pref":"33","area":"真庭市","lat":35.08584,"lon":133.74479,"m":1},
 {"id":"w563053343","name":"白梅サッカーグラウンド","grp":"スポーツ・体を動かす","cat":"野球場・サッカー場","pref":"33","area":"真庭市","lat":35.02409,"lon":133.74161,"m":1},
