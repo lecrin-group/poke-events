@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-21T15:45:00+09:00",
+ "updated": "2026-12-22T15:48:00+09:00",
  "events": [
   {
    "id": "expo70-20260314-beforeafter",
@@ -3674,18 +3674,6 @@
    "src": "おきなわ物語（沖縄観光コンベンションビューロー）"
   },
   {
-   "id": "pk13i-furuhamalightup2026",
-   "title": "ふるはまライトアップ",
-   "pref": "13",
-   "area": "大田区",
-   "venue": "大森ふるさとの浜辺公園",
-   "cat": "公園・庭園",
-   "start": "2026-10-29",
-   "end": "2026-12-25",
-   "url": "https://www.o-2.jp/event/furuhamalightup2026/",
-   "src": "大田観光協会"
-  },
-  {
    "id": "pk14-1670",
    "title": "よみうりランド ジュエルミネーション2026 Growing Light",
    "pref": "14",
@@ -4489,18 +4477,6 @@
    "start": "2026-11-01",
    "end": "2026-12-25",
    "url": "https://pickles-home.com/news/66474/",
-   "src": "横浜市観光情報 Yokohama Official Visitors' Guide"
-  },
-  {
-   "id": "pk14a-evbidyw13476",
-   "title": "~ ウインター・カクテル ~ 【The Union Bar & Lounge ザ・ユニオンバー&ラウンジ】",
-   "pref": "14",
-   "area": "横浜市",
-   "venue": "ハイアット リージェンシー 横浜 1階 The Union Bar & Lounge ザ・ユニオン バー & ラウンジ ",
-   "cat": "フェス・祭り",
-   "start": "2026-11-01",
-   "end": "2027-01-12",
-   "url": "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw13476",
    "src": "横浜市観光情報 Yokohama Official Visitors' Guide"
   },
   {
@@ -8872,6 +8848,18 @@
    "src": "ふくいドットコム（福井県観光連盟）"
   },
   {
+   "id": "pk18-8527",
+   "title": "福井市立郷土歴史博物館 館蔵品ギャラリー「橋本左内ゆかりの書簡」",
+   "pref": "18",
+   "area": "福井市",
+   "venue": "福井市立郷土歴史博物館 館蔵品ギャラリー",
+   "cat": "展示会",
+   "start": "2026-11-28",
+   "end": "2027-01-24",
+   "url": "https://www.city.fukui.lg.jp/kyoiku/gakusyu/museum/p073563.html",
+   "src": "ふくいドットコム（福井県観光連盟）"
+  },
+  {
    "id": "pk19-christmaskiyosato",
    "title": "「清なる里のクリスマス」清里高原で楽しむクリスマス企画",
    "pref": "19",
@@ -9773,18 +9761,6 @@
    "src": "横浜市観光情報 Yokohama Official Visitors' Guide"
   },
   {
-   "id": "pk14a-evbidyw13488",
-   "title": "ヨコハマ グランド インターコンチネンタル ホテル「あまおうのパフェ」",
-   "pref": "14",
-   "area": "横浜市",
-   "venue": "ヨコハマ グランド インターコンチネンタル ホテル 2階 ラウンジ&バー「マリンブルー」 Google map",
-   "cat": "フェス・祭り",
-   "start": "2026-12-01",
-   "end": "2027-02-28",
-   "url": "https://www.icyokohama-grand.com/offer_restaurant/strawberryparfait/",
-   "src": "横浜市観光情報 Yokohama Official Visitors' Guide"
-  },
-  {
    "id": "pk14a-evbidyw7463",
    "title": "ホテルニューグランド 「苺フェア」",
    "pref": "14",
@@ -9795,18 +9771,6 @@
    "end": "2027-02-28",
    "url": "https://www.hotel-newgrand.co.jp/menu/thecafe-strawberry/",
    "src": "横浜市観光情報 Yokohama Official Visitors' Guide"
-  },
-  {
-   "id": "pk14e-10451ganaevent",
-   "title": "12月1日(火)~1月24日(日)箱根芦ノ湖”夢”劇場『浮世絵』風重ねおしスタンプラリー",
-   "pref": "14",
-   "area": "箱根町",
-   "venue": "箱根町",
-   "cat": "フェス・祭り",
-   "start": "2026-12-01",
-   "end": "2027-01-24",
-   "url": "https://www.hakone.or.jp/10451?gana=event",
-   "src": "箱根町観光協会"
   },
   {
    "id": "pk14e-10452ganaevent",
@@ -10784,6 +10748,18 @@
    "end": "2027-01-25",
    "url": "https://unkomuseum.com/news/5413/",
    "src": "江東区観光協会"
+  },
+  {
+   "id": "pk18-8528",
+   "title": "帰ってきた!! みんみん民具展~敦博むかしの道具展~",
+   "pref": "18",
+   "area": "敦賀市",
+   "venue": "敦賀市立博物館",
+   "cat": "展示会",
+   "start": "2026-12-03",
+   "end": "2027-01-31",
+   "url": "https://tsuruga-municipal-museum.jp/events/event/%e5%b8%b0%e3%81%a3%e3%81%a6%e3%81%8d%e3%81%9f-%e3%83%9f%e3%83%b3%e3%83%9f%e3%83%b3%e6%b0%91%e5%85%b7%e5%b1%95%ef%bd%9e%e6%95%a6%e5%8d%9a%e3%82%80%e3%81%8b%e3%81%97%e3%81%ae%e9%81%93%e5%85%b7/",
+   "src": "ふくいドットコム（福井県観光連盟）"
   },
   {
    "id": "pk27-11475",
@@ -12827,16 +12803,16 @@
    "src": "せんだい旅日和（仙台観光国際協会）"
   },
   {
-   "id": "pk05-227",
+   "id": "pk05c-e382b9e58897e8bb8ae3808d",
    "title": "由利高原鉄道「クリスマス列車」",
    "pref": "05",
    "area": "由利本荘市",
-   "venue": "鳥海山ろく線(羽後本荘駅から矢島駅)",
+   "venue": "由利本荘市",
    "cat": "フェス・祭り",
    "start": "2026-12-12",
    "end": "2026-12-25",
-   "url": "https://www.obako5.com/ev_train/%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e5%88%97%e8%bb%8a2026/",
-   "src": "秋田県公式観光サイト アキタファン"
+   "url": "https://yurihonjo-kanko.jp/event/%e7%94%b1%e5%88%a9%e9%ab%98%e5%8e%9f%e9%89%84%e9%81%93%e3%80%8c%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e5%88%97%e8%bb%8a%e3%80%8d/",
+   "src": "由利本荘市観光協会"
   },
   {
    "id": "pk11-161442",
@@ -13720,6 +13696,18 @@
    "src": "青森県観光情報サイト Amazing AOMORI"
   },
   {
+   "id": "pk10d-13540",
+   "title": "『 KATASHINA Winter Illumination “ Colorful Hinterland 2026-27 ” 』",
+   "pref": "10",
+   "area": "片品村",
+   "venue": "片品村",
+   "cat": "フェス・祭り",
+   "start": "2026-12-18",
+   "end": "2027-02-28",
+   "url": "https://oze-katashina.info/event/13540/",
+   "src": "片品村観光協会"
+  },
+  {
    "id": "pk14-6883",
    "title": "横須賀くりはま花の国・12/18~開花情報",
    "pref": "14",
@@ -14260,6 +14248,18 @@
    "src": "ほっと石川旅ねっと"
   },
   {
+   "id": "pk17-31267",
+   "title": "第9回 加賀市美術館友の会 作品展",
+   "pref": "17",
+   "area": "加賀市",
+   "venue": "加賀市",
+   "cat": "展示会",
+   "start": "2026-12-19",
+   "end": "2027-01-09",
+   "url": "https://www.hot-ishikawa.jp/event/detail_31267.html",
+   "src": "ほっと石川旅ねっと"
+  },
+  {
    "id": "pk21-3237",
    "title": "牧歌の里 ウインターシーズン",
    "pref": "21",
@@ -14282,6 +14282,18 @@
    "end": "2027-01-31",
    "url": "https://numazukanko.jp/event/50105",
    "src": "沼津観光ポータル"
+  },
+  {
+   "id": "pk23-2881",
+   "title": "のんほいパーク 冬イベント",
+   "pref": "23",
+   "area": "豊橋市",
+   "venue": "豊橋総合動植物公園(のんほいパーク)",
+   "cat": "公園・庭園",
+   "start": "2026-12-19",
+   "end": "2027-02-28",
+   "url": "https://aichinow.pref.aichi.jp/events/detail/2881/",
+   "src": "Aichi Now（愛知県公式観光サイト）"
   },
   {
    "id": "pk23-3535",
@@ -17043,6 +17055,18 @@
    "src": "滋賀・びわ湖観光情報"
   },
   {
+   "id": "pk25-32908",
+   "title": "びわ湖クルーズ 年末年始情報",
+   "pref": "25",
+   "area": "大津市",
+   "venue": "びわこクルーズ(大津港)(琵琶湖汽船)",
+   "cat": "フェス・祭り",
+   "start": "2026-12-26",
+   "end": "2027-01-03",
+   "url": "https://www.biwakokisen.co.jp/season_event/18233/",
+   "src": "滋賀・びわ湖観光情報"
+  },
+  {
    "id": "pk27g-29016",
    "title": "大道芸パフォーマンス 12/26(土)中央噴水周辺",
    "pref": "27",
@@ -17444,6 +17468,18 @@
    "start": "2026-12-27",
    "end": "2026-12-27",
    "url": "https://www.tobuzoo.com/event/13865.html",
+   "src": "東武動物公園"
+  },
+  {
+   "id": "pk11e-9973",
+   "title": "アニマルマスターになろう!",
+   "pref": "11",
+   "area": "宮代町",
+   "venue": "東武動物公園 ふれあいどうぶつの森 ふれあいハウス【ヒヨコ部屋】",
+   "cat": "公園・庭園",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "url": "https://www.tobuzoo.com/event/9973.html",
    "src": "東武動物公園"
   },
   {
@@ -19290,6 +19326,30 @@
    "src": "ながさき旅ネット（長崎県観光連盟）"
   },
   {
+   "id": "pk44-14589",
+   "title": "宇佐神宮 年越の大祓",
+   "pref": "44",
+   "area": "宇佐市",
+   "venue": "宇佐神宮(大分県宇佐市南宇佐2859)",
+   "cat": "フェス・祭り",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "url": "https://www.visit-oita.jp/events/detail/14589",
+   "src": "日本一のおんせん県 大分県の観光情報"
+  },
+  {
+   "id": "pk44-14590",
+   "title": "宇佐神宮 除夜祭",
+   "pref": "44",
+   "area": "宇佐市",
+   "venue": "宇佐神宮(大分県宇佐市南宇佐2859)",
+   "cat": "フェス・祭り",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "url": "https://www.visit-oita.jp/events/detail/14590",
+   "src": "日本一のおんせん県 大分県の観光情報"
+  },
+  {
    "id": "pk47-600023213",
    "title": "琉球の宴 in 万国津梁館",
    "pref": "47",
@@ -19436,6 +19496,19 @@
    "url": "https://www.jfa.jp/match/emperorscup_2026/news/00037037/",
    "src": "https://www.jfa.jp/match/emperorscup_2026/",
    "en": "Emperor's Cup JFA 106th Japan Football Championship Final"
+  },
+  {
+   "id": "katori-jingu-hatsumode-2027",
+   "title": "香取神宮 初詣（令和9年）",
+   "pref": "12",
+   "area": "香取市",
+   "venue": "香取神宮",
+   "cat": "フェス・祭り",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "url": "https://katori-jingu.or.jp/2026/12/21/%e4%bb%a4%e5%92%8c9%e5%b9%b4%e5%88%9d%e8%a9%a3%e6%83%85%e5%a0%b1/",
+   "src": "https://katori-jingu.or.jp/2026/12/21/%e4%bb%a4%e5%92%8c9%e5%b9%b4%e5%88%9d%e8%a9%a3%e6%83%85%e5%a0%b1/",
+   "en": "New Year Shrine Visit at Katori Jingu 2027"
   },
   {
    "id": "kawasakidaishi-ganchoo-2027",
@@ -20254,6 +20327,18 @@
    "start": "2027-01-01",
    "end": "2027-01-04",
    "url": "https://www.kankomie.or.jp/event/44087",
+   "src": "観光三重"
+  },
+  {
+   "id": "pk24-5853",
+   "title": "常福寺 木造五大明王の御開帳",
+   "pref": "24",
+   "area": "伊賀市",
+   "venue": "常福寺",
+   "cat": "フェス・祭り",
+   "start": "2027-01-01",
+   "end": "2027-01-03",
+   "url": "https://www.kankomie.or.jp/event/5853",
    "src": "観光三重"
   },
   {
@@ -21658,6 +21743,19 @@
    "en": "New Year at Boso-no-Mura"
   },
   {
+   "id": "dezome-minoh-2027",
+   "title": "令和9年 箕面市消防出初式",
+   "pref": "27",
+   "area": "箕面市",
+   "venue": "箕面市立西小学校",
+   "cat": "フェス・祭り",
+   "start": "2027-01-03",
+   "end": "2027-01-03",
+   "url": "https://www.city.minoh.lg.jp/syoubousoumu/syouboudezomesiki.html",
+   "src": "https://www.city.minoh.lg.jp/syoubousoumu/syouboudezomesiki.html",
+   "en": "Minoh New Year Fire Brigade Review 2027"
+  },
+  {
    "id": "hakozaki-tamatorisai-2027",
    "title": "筥崎宮 玉取祭（玉せせり）",
    "pref": "40",
@@ -21730,6 +21828,18 @@
    "end": "2027-01-03",
    "url": "https://www.parks.or.jp/sczoo/event/004/004730.html",
    "src": "埼玉県こども動物自然公園"
+  },
+  {
+   "id": "pk14a-evbidyw12795",
+   "title": "ホテルニューグランド「抹茶ババロア」",
+   "pref": "14",
+   "area": "横浜市",
+   "venue": "S.Weil by HOTEL NEW GRAND 横浜髙島屋店 (横浜髙島屋 地下1階 Foodies’Port2) ",
+   "cat": "フェス・祭り",
+   "start": "2027-01-03",
+   "end": "2027-04-30",
+   "url": "https://www.hotel-newgrand.co.jp/s_weil_takashimaya/",
+   "src": "横浜市観光情報 Yokohama Official Visitors' Guide"
   },
   {
    "id": "pk17-31207-0103",
@@ -22070,6 +22180,19 @@
    "src": "大阪城ホール"
   },
   {
+   "id": "dezome-mie-kumano-2027",
+   "title": "令和9年 熊野市消防出初式",
+   "pref": "24",
+   "area": "熊野市",
+   "venue": "熊野市民会館・記念通り",
+   "cat": "フェス・祭り",
+   "start": "2027-01-04",
+   "end": "2027-01-04",
+   "url": "https://www.pref.mie.lg.jp/TOPICS/m0021700221.htm",
+   "src": "https://www.pref.mie.lg.jp/TOPICS/m0021700221.htm",
+   "en": "Kumano (Mie) New Year Fire Brigade Review 2027"
+  },
+  {
    "id": "haruko-volley-79-2027",
    "title": "春の高校バレー JVA第79回全日本バレーボール高等学校選手権大会",
    "pref": "13",
@@ -22300,6 +22423,18 @@
    "src": "滋賀・びわ湖観光情報"
   },
   {
+   "id": "pk33-100626",
+   "title": "猫城主さんじゅーろー仕事始め! 高梁稲荷神社へ初詣",
+   "pref": "33",
+   "area": "高梁市",
+   "venue": "備中高梁 稲荷神社",
+   "cat": "フェス・祭り",
+   "start": "2027-01-04",
+   "end": "2027-01-04",
+   "url": "https://takahasikanko.or.jp/modules/event/index.php?content_id=286",
+   "src": "岡山観光WEB"
+  },
+  {
    "id": "pk33-12799",
    "title": "【要予約】旧閑谷学校「読初の儀」(2027年)",
    "pref": "33",
@@ -22387,6 +22522,45 @@
    "src": "鳥取県立美術館公式"
   },
   {
+   "id": "dezome-mie-mihama-2027",
+   "title": "令和9年 御浜町消防出初式",
+   "pref": "24",
+   "area": "御浜町",
+   "venue": "阿田和小学校",
+   "cat": "フェス・祭り",
+   "start": "2027-01-05",
+   "end": "2027-01-05",
+   "url": "https://www.pref.mie.lg.jp/TOPICS/m0021700221.htm",
+   "src": "https://www.pref.mie.lg.jp/TOPICS/m0021700221.htm",
+   "en": "Mihama (Mie) New Year Fire Brigade Review 2027"
+  },
+  {
+   "id": "dezome-shimane-misato-2027",
+   "title": "令和9年 美郷町消防出初式",
+   "pref": "32",
+   "area": "美郷町",
+   "venue": "みさと館・粕渕商店街",
+   "cat": "フェス・祭り",
+   "start": "2027-01-05",
+   "end": "2027-01-05",
+   "url": "https://www.pref.shimane.lg.jp/press_release/2026/bdavbdrh4ksc.html",
+   "src": "https://www.pref.shimane.lg.jp/press_release/2026/bdavbdrh4ksc.html",
+   "en": "Misato (Shimane) New Year Fire Brigade Review 2027"
+  },
+  {
+   "id": "dezome-yokohama-minami-2027",
+   "title": "令和9年 横浜市南区消防出初式",
+   "pref": "14",
+   "area": "横浜市南区",
+   "venue": "南公会堂・南消防署",
+   "cat": "フェス・祭り",
+   "start": "2027-01-05",
+   "end": "2027-01-05",
+   "url": "https://www.city.yokohama.lg.jp/kanko-bunka/kanko-event/eventannai/kyoku-sagasu/shobo/minamidezome2027.html",
+   "src": "https://www.city.yokohama.lg.jp/kanko-bunka/kanko-event/eventannai/kyoku-sagasu/shobo/minamidezome2027.html",
+   "en": "Yokohama Minami Ward New Year Fire Brigade Review 2027"
+  },
+  {
    "id": "fj-1aa437-20270105",
    "title": "京都 お東さん広場 フリーマーケット＆ハンドメイドマルシェ＆キッチンカー",
    "pref": "26",
@@ -22446,6 +22620,18 @@
    "end": "2027-01-07",
    "url": "https://www.shimodate.jp/news/20261130-1.html",
    "src": "観光いばらき（茨城県観光物産協会）"
+  },
+  {
+   "id": "pk14a-evbidyw12800",
+   "title": "ザ・カハラ・ホテル&リゾート 横浜 「ストロベリー・オン・ザ・シンパンケーキ」",
+   "pref": "14",
+   "area": "横浜市",
+   "venue": "THE KAHALA Lounge (ザ・カハラ・ホテル&リゾート 横浜 14階) Google map",
+   "cat": "フェス・祭り",
+   "start": "2027-01-05",
+   "end": "2027-04-30",
+   "url": "https://thekahala.jp/yokohama/event/5430/",
+   "src": "横浜市観光情報 Yokohama Official Visitors' Guide"
   },
   {
    "id": "pk14b-id96",
@@ -22664,6 +22850,32 @@
    "src": "GMOアリーナさいたま"
   },
   {
+   "id": "dezome-osaka-2027",
+   "title": "令和9年 大阪市消防出初式",
+   "pref": "27",
+   "area": "大阪市住之江区",
+   "venue": "ATC（アジア太平洋トレードセンター）オズ岸壁周辺",
+   "cat": "フェス・祭り",
+   "start": "2027-01-06",
+   "end": "2027-01-06",
+   "url": "https://www.city.osaka.lg.jp/hodoshiryo/shobo/0000694431.html",
+   "src": "https://www.city.osaka.lg.jp/hodoshiryo/shobo/0000694431.html",
+   "en": "Osaka City New Year Fire Brigade Review 2027"
+  },
+  {
+   "id": "dezome-tokyo-2027",
+   "title": "令和9年 東京消防出初式",
+   "pref": "13",
+   "area": "江東区",
+   "venue": "有明ガーデン（展示会場・自由入場）／東京臨海広域防災公園（式典・当選者のみ）",
+   "cat": "フェス・祭り",
+   "start": "2027-01-06",
+   "end": "2027-01-06",
+   "url": "https://www.tfd.metro.tokyo.lg.jp/inf/dezome/index.html",
+   "src": "https://www.tfd.metro.tokyo.lg.jp/inf/dezome/index.html",
+   "en": "Tokyo New Year Fire Brigade Review 2027"
+  },
+  {
    "id": "oizumi-20270106-yacho",
    "title": "大泉緑地 大泉の野鳥展",
    "pref": "27",
@@ -22723,6 +22935,18 @@
    "end": "2027-01-06",
    "url": "https://www.trip-kamakura.com/event/detail.php?id=97",
    "src": "鎌倉市観光協会"
+  },
+  {
+   "id": "pk18-8032",
+   "title": "冬の武家屋敷で、ほっとひと休み",
+   "pref": "18",
+   "area": "大野市",
+   "venue": "武家屋敷旧内山家、武家屋敷旧田村家",
+   "cat": "フェス・祭り",
+   "start": "2027-01-06",
+   "end": "2027-03-29",
+   "url": "https://www.city.ono.fukui.jp/kanko/kanko-joho/kanko0012025121811.html",
+   "src": "ふくいドットコム（福井県観光連盟）"
   },
   {
    "id": "pk22b-40113",
@@ -22844,6 +23068,30 @@
    "end": "2027-01-07",
    "url": "https://www.city.kimitsu.lg.jp/site/kanko/2163.html",
    "src": "まるごとe! ちば（千葉県公式観光サイト）"
+  },
+  {
+   "id": "pk14e-10484ganaevent",
+   "title": "郷土資料館で「お正月を楽しむ会」",
+   "pref": "14",
+   "area": "箱根町",
+   "venue": "郷土資料館",
+   "cat": "展示会",
+   "start": "2027-01-07",
+   "end": "2027-01-07",
+   "url": "https://www.town.hakone.kanagawa.jp/www/contents/1100000000727/index.html",
+   "src": "箱根町観光協会"
+  },
+  {
+   "id": "pk23-2886",
+   "title": "足助八幡宮七草粥の振る舞い",
+   "pref": "23",
+   "area": "豊田市",
+   "venue": "足助八幡宮境内",
+   "cat": "フェス・祭り",
+   "start": "2027-01-07",
+   "end": "2027-01-07",
+   "url": "https://aichinow.pref.aichi.jp/events/detail/2886/",
+   "src": "Aichi Now（愛知県公式観光サイト）"
   },
   {
    "id": "pk23-3955",
@@ -23321,6 +23569,253 @@
    "en": "My Hero Academia in Yomiuriland - PLUS ULTRA!"
   },
   {
+   "id": "dezome-abiko-2027",
+   "title": "令和9年 我孫子市消防出初式",
+   "pref": "12",
+   "area": "我孫子市",
+   "venue": "我孫子市民体育館",
+   "cat": "フェス・祭り",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "url": "https://www.pref.chiba.lg.jp/kc-toukatsu/toukatsu/dezomeshiki.html",
+   "src": "https://www.pref.chiba.lg.jp/kc-toukatsu/toukatsu/dezomeshiki.html",
+   "en": "Abiko New Year Fire Brigade Review 2027"
+  },
+  {
+   "id": "dezome-chiba-2027",
+   "title": "令和9年 千葉市消防出初式",
+   "pref": "12",
+   "area": "千葉市中央区",
+   "venue": "フェスティバルウォーク蘇我 隣接会場",
+   "cat": "フェス・祭り",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "url": "https://www.city.chiba.jp/shobo/somu/somu/r9dezomeshiki.html",
+   "src": "https://www.city.chiba.jp/shobo/somu/somu/r9dezomeshiki.html",
+   "en": "Chiba City New Year Fire Brigade Review 2027"
+  },
+  {
+   "id": "dezome-fukuoka-2027",
+   "title": "令和9年 福岡市消防出初式",
+   "pref": "40",
+   "area": "福岡市博多区",
+   "venue": "マリンメッセ福岡A館",
+   "cat": "フェス・祭り",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "url": "https://www.city.fukuoka.lg.jp/syobo/somu/topics/dezomesiki_r09_1.html",
+   "src": "https://www.city.fukuoka.lg.jp/syobo/somu/topics/dezomesiki_r09_1.html",
+   "en": "Fukuoka City New Year Fire Brigade Review 2027"
+  },
+  {
+   "id": "dezome-funabashi-2027",
+   "title": "令和9年 船橋市消防出初式",
+   "pref": "12",
+   "area": "船橋市",
+   "venue": "船橋アリーナ",
+   "cat": "フェス・祭り",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "url": "https://www.city.funabashi.lg.jp/kurashi/shoubou/001/p121321.html",
+   "src": "https://www.city.funabashi.lg.jp/kurashi/shoubou/001/p121321.html",
+   "en": "Funabashi New Year Fire Brigade Review 2027"
+  },
+  {
+   "id": "dezome-ichikawa-2027",
+   "title": "令和9年 市川市消防出初式",
+   "pref": "12",
+   "area": "市川市",
+   "venue": "国府台市民体育館",
+   "cat": "フェス・祭り",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "url": "https://www.pref.chiba.lg.jp/kc-toukatsu/toukatsu/dezomeshiki.html",
+   "src": "https://www.pref.chiba.lg.jp/kc-toukatsu/toukatsu/dezomeshiki.html",
+   "en": "Ichikawa New Year Fire Brigade Review 2027"
+  },
+  {
+   "id": "dezome-kamagaya-2027",
+   "title": "令和9年 鎌ケ谷市消防出初式",
+   "pref": "12",
+   "area": "鎌ケ谷市",
+   "venue": "鎌ケ谷市総合福祉保健センター",
+   "cat": "フェス・祭り",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "url": "https://www.pref.chiba.lg.jp/kc-toukatsu/toukatsu/dezomeshiki.html",
+   "src": "https://www.pref.chiba.lg.jp/kc-toukatsu/toukatsu/dezomeshiki.html",
+   "en": "Kamagaya New Year Fire Brigade Review 2027"
+  },
+  {
+   "id": "dezome-kawasaki-asao-2027",
+   "title": "令和9年 川崎市麻生地区消防出初式",
+   "pref": "14",
+   "area": "川崎市麻生区",
+   "venue": "麻生水処理センター あさおふれあいの広場",
+   "cat": "フェス・祭り",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "url": "https://www.city.kawasaki.jp/templates/prs/840/0000192420.html",
+   "src": "https://www.city.kawasaki.jp/templates/prs/840/0000192420.html",
+   "en": "Asao Ward New Year Fire Brigade Review 2027"
+  },
+  {
+   "id": "dezome-kawasaki-kawasaki-2027",
+   "title": "令和9年 川崎市川崎地区消防出初式",
+   "pref": "14",
+   "area": "川崎市川崎区",
+   "venue": "富士見公園 エントランス広場",
+   "cat": "フェス・祭り",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "url": "https://www.city.kawasaki.jp/templates/prs/840/0000192420.html",
+   "src": "https://www.city.kawasaki.jp/templates/prs/840/0000192420.html",
+   "en": "Kawasaki Ward New Year Fire Brigade Review 2027"
+  },
+  {
+   "id": "dezome-kawasaki-miyamae-2027",
+   "title": "令和9年 川崎市宮前地区消防出初式",
+   "pref": "14",
+   "area": "川崎市宮前区",
+   "venue": "川崎市消防訓練センター",
+   "cat": "フェス・祭り",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "url": "https://www.city.kawasaki.jp/templates/prs/840/0000192420.html",
+   "src": "https://www.city.kawasaki.jp/templates/prs/840/0000192420.html",
+   "en": "Miyamae Ward New Year Fire Brigade Review 2027"
+  },
+  {
+   "id": "dezome-matsudo-2027",
+   "title": "令和9年 松戸市消防出初式",
+   "pref": "12",
+   "area": "松戸市",
+   "venue": "松戸市消防訓練センター",
+   "cat": "フェス・祭り",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "url": "https://www.pref.chiba.lg.jp/kc-toukatsu/toukatsu/dezomeshiki.html",
+   "src": "https://www.pref.chiba.lg.jp/kc-toukatsu/toukatsu/dezomeshiki.html",
+   "en": "Matsudo New Year Fire Brigade Review 2027"
+  },
+  {
+   "id": "dezome-mie-owase-2027",
+   "title": "令和9年 尾鷲市消防出初式",
+   "pref": "24",
+   "area": "尾鷲市",
+   "venue": "尾鷲市中央公民館・尾鷲市役所前",
+   "cat": "フェス・祭り",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "url": "https://www.pref.mie.lg.jp/TOPICS/m0021700221.htm",
+   "src": "https://www.pref.mie.lg.jp/TOPICS/m0021700221.htm",
+   "en": "Owase (Mie) New Year Fire Brigade Review 2027"
+  },
+  {
+   "id": "dezome-mie-toba-2027",
+   "title": "令和9年 鳥羽市消防出初式",
+   "pref": "24",
+   "area": "鳥羽市",
+   "venue": "鳥羽市民体育館・マリンターミナル前",
+   "cat": "フェス・祭り",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "url": "https://www.pref.mie.lg.jp/TOPICS/m0021700221.htm",
+   "src": "https://www.pref.mie.lg.jp/TOPICS/m0021700221.htm",
+   "en": "Toba (Mie) New Year Fire Brigade Review 2027"
+  },
+  {
+   "id": "dezome-nagareyama-2027",
+   "title": "令和9年 流山市消防出初式",
+   "pref": "12",
+   "area": "流山市",
+   "venue": "キッコーマンアリーナ",
+   "cat": "フェス・祭り",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "url": "https://www.pref.chiba.lg.jp/kc-toukatsu/toukatsu/dezomeshiki.html",
+   "src": "https://www.pref.chiba.lg.jp/kc-toukatsu/toukatsu/dezomeshiki.html",
+   "en": "Nagareyama New Year Fire Brigade Review 2027"
+  },
+  {
+   "id": "dezome-sakai-2027",
+   "title": "令和9年 堺市消防出初式",
+   "pref": "27",
+   "area": "堺市美原区",
+   "venue": "堺市総合防災センター",
+   "cat": "フェス・祭り",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "url": "https://www.city.sakai.lg.jp/kurashi/bosai/shobo/shimin/event/31329520221207115554611.html",
+   "src": "https://www.city.sakai.lg.jp/kurashi/bosai/shobo/shimin/event/31329520221207115554611.html",
+   "en": "Sakai New Year Fire Brigade Review 2027"
+  },
+  {
+   "id": "dezome-shimane-kawamoto-2027",
+   "title": "令和9年 川本町消防出初式",
+   "pref": "32",
+   "area": "川本町",
+   "venue": "悠邑ふるさと会館・川本小学校",
+   "cat": "フェス・祭り",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "url": "https://www.pref.shimane.lg.jp/press_release/2026/bdavbdrh4ksc.html",
+   "src": "https://www.pref.shimane.lg.jp/press_release/2026/bdavbdrh4ksc.html",
+   "en": "Kawamoto (Shimane) New Year Fire Brigade Review 2027"
+  },
+  {
+   "id": "dezome-shimane-matsue-2027",
+   "title": "令和9年 松江市消防出初式",
+   "pref": "32",
+   "area": "松江市",
+   "venue": "くにびきメッセ・松江城内堀",
+   "cat": "フェス・祭り",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "url": "https://www.pref.shimane.lg.jp/press_release/2026/bdavbdrh4ksc.html",
+   "src": "https://www.pref.shimane.lg.jp/press_release/2026/bdavbdrh4ksc.html",
+   "en": "Matsue (Shimane) New Year Fire Brigade Review 2027"
+  },
+  {
+   "id": "dezome-shimane-onan-2027",
+   "title": "令和9年 邑南町消防出初式",
+   "pref": "32",
+   "area": "邑南町",
+   "venue": "井原グラウンド・井原公民館",
+   "cat": "フェス・祭り",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "url": "https://www.pref.shimane.lg.jp/press_release/2026/bdavbdrh4ksc.html",
+   "src": "https://www.pref.shimane.lg.jp/press_release/2026/bdavbdrh4ksc.html",
+   "en": "Onan (Shimane) New Year Fire Brigade Review 2027"
+  },
+  {
+   "id": "dezome-yokohama-kanagawa-2027",
+   "title": "令和9年 横浜市神奈川区消防出初式",
+   "pref": "14",
+   "area": "横浜市神奈川区",
+   "venue": "反町公園",
+   "cat": "フェス・祭り",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "url": "https://www.city.yokohama.lg.jp/kurashi/bousai-kyukyu-bohan/shobo/shobosho/kanagawa/kanagawa-inf.html",
+   "src": "https://www.city.yokohama.lg.jp/kurashi/bousai-kyukyu-bohan/shobo/shobosho/kanagawa/kanagawa-inf.html",
+   "en": "Yokohama Kanagawa Ward New Year Fire Brigade Review 2027"
+  },
+  {
+   "id": "dezome-yokohama-naka-2027",
+   "title": "令和9年 横浜市中区消防出初式",
+   "pref": "14",
+   "area": "横浜市中区",
+   "venue": "横浜マリンタワー・山下公園",
+   "cat": "フェス・祭り",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "url": "https://www.city.yokohama.lg.jp/bousai-kyukyu-bohan/shobo/shobosho/naka/nakadezome.html",
+   "src": "https://www.city.yokohama.lg.jp/bousai-kyukyu-bohan/shobo/shobosho/naka/nakadezome.html",
+   "en": "Yokohama Naka Ward New Year Fire Brigade Review 2027"
+  },
+  {
    "id": "imamiya-tokaebisu-2027",
    "title": "今宮戎神社 十日戎",
    "pref": "27",
@@ -23417,6 +23912,18 @@
    "start": "2027-01-09",
    "end": "2027-01-10",
    "url": "https://k-akita.com/manabi-asobi/#index.html",
+   "src": "秋田県公式観光サイト アキタファン"
+  },
+  {
+   "id": "pk05-1544",
+   "title": "【ふれあーるAKITA】令和9年「新春初笑い!」",
+   "pref": "05",
+   "area": "秋田市",
+   "venue": "フォンテAKITA6F あきた文化交流発信センター「ふれあーるAKITA」",
+   "cat": "フェス・祭り",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "url": "https://akita-fun.jp/events/1544",
    "src": "秋田県公式観光サイト アキタファン"
   },
   {
@@ -23624,6 +24131,18 @@
    "src": "東京国際フォーラム"
   },
   {
+   "id": "pk13h-okyocityfleamarket202701-0109",
+   "title": "大井競馬場フリーマーケット -Tokyo City Flea Market- 1月",
+   "pref": "13",
+   "area": "品川区",
+   "venue": "大井競馬場 第一駐車場",
+   "cat": "スポーツ",
+   "start": "2027-01-09",
+   "end": "2027-01-10",
+   "url": "https://shinagawa-kanko.or.jp/event/tokyo-city-flea-market-202701/",
+   "src": "しながわ観光協会"
+  },
+  {
    "id": "pk14-7930",
    "title": "江の島特別周遊クルーズ",
    "pref": "14",
@@ -23816,6 +24335,18 @@
    "src": "Aichi Now（愛知県公式観光サイト）"
   },
   {
+   "id": "pk23-1973",
+   "title": "白鳥庭園のお正月",
+   "pref": "23",
+   "area": "名古屋市熱田区",
+   "venue": "白鳥庭園",
+   "cat": "公園・庭園",
+   "start": "2027-01-09",
+   "end": "2027-01-11",
+   "url": "https://aichinow.pref.aichi.jp/events/detail/1973/",
+   "src": "Aichi Now（愛知県公式観光サイト）"
+  },
+  {
    "id": "pk23-3507",
    "title": "メナード美術館 所蔵企画「祈りのありか」",
    "pref": "23",
@@ -23958,6 +24489,18 @@
    "end": "2027-01-09",
    "url": "https://www.kankomie.or.jp/event/44092",
    "src": "観光三重"
+  },
+  {
+   "id": "pk27-11520",
+   "title": "扇町ナイトミュージアム vol.5 『劇場のグラフィズム―日本傑作ポスター半世紀』",
+   "pref": "27",
+   "area": "大阪市北区",
+   "venue": "大阪市北区",
+   "cat": "展示会",
+   "start": "2027-01-09",
+   "end": "2027-02-07",
+   "url": "https://osaka-info.jp/event/ogimachi-night-museum2027/",
+   "src": "OSAKA-INFO（大阪観光局）"
   },
   {
    "id": "pk27a-896",
@@ -24361,6 +24904,357 @@
    "en": "Ado Utattemita Tour 2027 (Ariake Arena)"
   },
   {
+   "id": "dezome-kagoshima-2027",
+   "title": "令和9年 鹿児島市消防出初式",
+   "pref": "46",
+   "area": "鹿児島市",
+   "venue": "鹿児島市消防総合訓練研修センター",
+   "cat": "フェス・祭り",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "url": "https://www.city.kagoshima.lg.jp/shobo/sbsoumu/reiwa9dezomeshiki.html",
+   "src": "https://www.city.kagoshima.lg.jp/shobo/sbsoumu/reiwa9dezomeshiki.html",
+   "en": "Kagoshima City New Year Fire Brigade Review 2027"
+  },
+  {
+   "id": "dezome-kashiwa-2027",
+   "title": "令和9年 柏市消防出初式",
+   "pref": "12",
+   "area": "柏市",
+   "venue": "大堀川防災レクリエーション公園",
+   "cat": "フェス・祭り",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "url": "https://www.city.kashiwa.lg.jp/kikakusomu/fdk/iroiro/topix/r8dezomeshiki.html",
+   "src": "https://www.city.kashiwa.lg.jp/kikakusomu/fdk/iroiro/topix/r8dezomeshiki.html",
+   "en": "Kashiwa New Year Fire Brigade Review 2027"
+  },
+  {
+   "id": "dezome-kawasaki-nakahara-2027",
+   "title": "令和9年 川崎市中原地区消防出初式",
+   "pref": "14",
+   "area": "川崎市中原区",
+   "venue": "東急ドレッセとどろきアリーナ・宮内中学校",
+   "cat": "フェス・祭り",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "url": "https://www.city.kawasaki.jp/templates/prs/840/0000192420.html",
+   "src": "https://www.city.kawasaki.jp/templates/prs/840/0000192420.html",
+   "en": "Nakahara Ward New Year Fire Brigade Review 2027"
+  },
+  {
+   "id": "dezome-kawasaki-rinko-2027",
+   "title": "令和9年 川崎市臨港地区消防出初式",
+   "pref": "14",
+   "area": "川崎市川崎区",
+   "venue": "川崎マリエン",
+   "cat": "フェス・祭り",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "url": "https://www.city.kawasaki.jp/templates/prs/840/0000192420.html",
+   "src": "https://www.city.kawasaki.jp/templates/prs/840/0000192420.html",
+   "en": "Rinko (Kawasaki) New Year Fire Brigade Review 2027"
+  },
+  {
+   "id": "dezome-kawasaki-saiwai-2027",
+   "title": "令和9年 川崎市幸地区消防出初式",
+   "pref": "14",
+   "area": "川崎市幸区",
+   "venue": "御幸小学校",
+   "cat": "フェス・祭り",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "url": "https://www.city.kawasaki.jp/templates/prs/840/0000192420.html",
+   "src": "https://www.city.kawasaki.jp/templates/prs/840/0000192420.html",
+   "en": "Saiwai Ward New Year Fire Brigade Review 2027"
+  },
+  {
+   "id": "dezome-kawasaki-takatsu-2027",
+   "title": "令和9年 川崎市高津地区消防出初式",
+   "pref": "14",
+   "area": "川崎市高津区",
+   "venue": "かながわサイエンスパーク",
+   "cat": "フェス・祭り",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "url": "https://www.city.kawasaki.jp/templates/prs/840/0000192420.html",
+   "src": "https://www.city.kawasaki.jp/templates/prs/840/0000192420.html",
+   "en": "Takatsu Ward New Year Fire Brigade Review 2027"
+  },
+  {
+   "id": "dezome-kawasaki-tama-2027",
+   "title": "令和9年 川崎市多摩地区消防出初式",
+   "pref": "14",
+   "area": "川崎市多摩区",
+   "venue": "稲田中学校",
+   "cat": "フェス・祭り",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "url": "https://www.city.kawasaki.jp/templates/prs/840/0000192420.html",
+   "src": "https://www.city.kawasaki.jp/templates/prs/840/0000192420.html",
+   "en": "Tama Ward New Year Fire Brigade Review 2027"
+  },
+  {
+   "id": "dezome-kobe-2027",
+   "title": "令和9年 神戸市消防出初式",
+   "pref": "28",
+   "area": "神戸市中央区",
+   "venue": "メリケンパーク",
+   "cat": "フェス・祭り",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "url": "https://www.city.kobe.lg.jp/a08868/655417419124.html",
+   "src": "https://www.city.kobe.lg.jp/a08868/655417419124.html",
+   "en": "Kobe New Year Fire Brigade Review 2027"
+  },
+  {
+   "id": "dezome-mie-kameyama-2027",
+   "title": "令和9年 亀山市消防出初式",
+   "pref": "24",
+   "area": "亀山市",
+   "venue": "亀山西小学校・池の側",
+   "cat": "フェス・祭り",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "url": "https://www.pref.mie.lg.jp/TOPICS/m0021700221.htm",
+   "src": "https://www.pref.mie.lg.jp/TOPICS/m0021700221.htm",
+   "en": "Kameyama (Mie) New Year Fire Brigade Review 2027"
+  },
+  {
+   "id": "dezome-mie-kawagoe-asahi-2027",
+   "title": "令和9年 川越町・朝日町消防出初式",
+   "pref": "24",
+   "area": "川越町・朝日町",
+   "venue": "川越町総合運動場",
+   "cat": "フェス・祭り",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "url": "https://www.pref.mie.lg.jp/TOPICS/m0021700221.htm",
+   "src": "https://www.pref.mie.lg.jp/TOPICS/m0021700221.htm",
+   "en": "Kawagoe-Asahi (Mie) New Year Fire Brigade Review 2027"
+  },
+  {
+   "id": "dezome-mie-kiho-2027",
+   "title": "令和9年 紀宝町消防出初式",
+   "pref": "24",
+   "area": "紀宝町",
+   "venue": "生涯学習センターまなびの郷・鵜殿運動場",
+   "cat": "フェス・祭り",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "url": "https://www.pref.mie.lg.jp/TOPICS/m0021700221.htm",
+   "src": "https://www.pref.mie.lg.jp/TOPICS/m0021700221.htm",
+   "en": "Kiho (Mie) New Year Fire Brigade Review 2027"
+  },
+  {
+   "id": "dezome-mie-komono-2027",
+   "title": "令和9年 菰野町消防出初式",
+   "pref": "24",
+   "area": "菰野町",
+   "venue": "菰野町保健福祉センターけやき・三滝川河川敷",
+   "cat": "フェス・祭り",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "url": "https://www.pref.mie.lg.jp/TOPICS/m0021700221.htm",
+   "src": "https://www.pref.mie.lg.jp/TOPICS/m0021700221.htm",
+   "en": "Komono (Mie) New Year Fire Brigade Review 2027"
+  },
+  {
+   "id": "dezome-mie-nabari-2027",
+   "title": "令和9年 名張市消防出初式",
+   "pref": "24",
+   "area": "名張市",
+   "venue": "名張市防災センター・名張川",
+   "cat": "フェス・祭り",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "url": "https://www.pref.mie.lg.jp/TOPICS/m0021700221.htm",
+   "src": "https://www.pref.mie.lg.jp/TOPICS/m0021700221.htm",
+   "en": "Nabari (Mie) New Year Fire Brigade Review 2027"
+  },
+  {
+   "id": "dezome-mie-odai-2027",
+   "title": "令和9年 大台町消防出初式",
+   "pref": "24",
+   "area": "大台町",
+   "venue": "大台中学校",
+   "cat": "フェス・祭り",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "url": "https://www.pref.mie.lg.jp/TOPICS/m0021700221.htm",
+   "src": "https://www.pref.mie.lg.jp/TOPICS/m0021700221.htm",
+   "en": "Odai (Mie) New Year Fire Brigade Review 2027"
+  },
+  {
+   "id": "dezome-mie-suzuka-2027",
+   "title": "令和9年 鈴鹿市消防出初式",
+   "pref": "24",
+   "area": "鈴鹿市",
+   "venue": "鈴鹿サーキット",
+   "cat": "フェス・祭り",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "url": "https://www.pref.mie.lg.jp/TOPICS/m0021700221.htm",
+   "src": "https://www.pref.mie.lg.jp/TOPICS/m0021700221.htm",
+   "en": "Suzuka (Mie) New Year Fire Brigade Review 2027"
+  },
+  {
+   "id": "dezome-mie-tamaki-2027",
+   "title": "令和9年 玉城町消防出初式",
+   "pref": "24",
+   "area": "玉城町",
+   "venue": "玉城町お城広場",
+   "cat": "フェス・祭り",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "url": "https://www.pref.mie.lg.jp/TOPICS/m0021700221.htm",
+   "src": "https://www.pref.mie.lg.jp/TOPICS/m0021700221.htm",
+   "en": "Tamaki (Mie) New Year Fire Brigade Review 2027"
+  },
+  {
+   "id": "dezome-mie-toin-2027",
+   "title": "令和9年 東員町消防出初式",
+   "pref": "24",
+   "area": "東員町",
+   "venue": "東員町保健福祉センター・神田池公園",
+   "cat": "フェス・祭り",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "url": "https://www.pref.mie.lg.jp/TOPICS/m0021700221.htm",
+   "src": "https://www.pref.mie.lg.jp/TOPICS/m0021700221.htm",
+   "en": "Toin (Mie) New Year Fire Brigade Review 2027"
+  },
+  {
+   "id": "dezome-mie-tsu-2027",
+   "title": "令和9年 津市消防出初式",
+   "pref": "24",
+   "area": "津市",
+   "venue": "メッセウイングNHW",
+   "cat": "フェス・祭り",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "url": "https://www.pref.mie.lg.jp/TOPICS/m0021700221.htm",
+   "src": "https://www.pref.mie.lg.jp/TOPICS/m0021700221.htm",
+   "en": "Tsu (Mie) New Year Fire Brigade Review 2027"
+  },
+  {
+   "id": "dezome-mie-yokkaichi-2027",
+   "title": "令和9年 四日市市消防出初式",
+   "pref": "24",
+   "area": "四日市市",
+   "venue": "四日市ドーム",
+   "cat": "フェス・祭り",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "url": "https://www.pref.mie.lg.jp/TOPICS/m0021700221.htm",
+   "src": "https://www.pref.mie.lg.jp/TOPICS/m0021700221.htm",
+   "en": "Yokkaichi (Mie) New Year Fire Brigade Review 2027"
+  },
+  {
+   "id": "dezome-nishinomiya-2027",
+   "title": "令和9年 西宮市消防出初式",
+   "pref": "28",
+   "area": "西宮市",
+   "venue": "阪神南広域防災拠点",
+   "cat": "フェス・祭り",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "url": "https://www.nishi.or.jp/kurashi/anshin/shobokyoku/shobo/oshirase/kaji.html",
+   "src": "https://www.nishi.or.jp/kurashi/anshin/shobokyoku/shobo/oshirase/kaji.html",
+   "en": "Nishinomiya New Year Fire Brigade Review 2027"
+  },
+  {
+   "id": "dezome-okayama-2027",
+   "title": "令和9年 岡山市消防出初式",
+   "pref": "33",
+   "area": "岡山市北区",
+   "venue": "岡山芸術創造劇場ハレノワ・岡山城周辺",
+   "cat": "フェス・祭り",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "url": "https://www.city.okayama.jp/kurashi/0000087290.html",
+   "src": "https://www.city.okayama.jp/kurashi/0000087290.html",
+   "en": "Okayama City New Year Fire Brigade Review 2027"
+  },
+  {
+   "id": "dezome-shimane-gotsu-2027",
+   "title": "令和9年 江津市消防出初式",
+   "pref": "32",
+   "area": "江津市",
+   "venue": "江津市総合市民センター・江の川左岸",
+   "cat": "フェス・祭り",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "url": "https://www.pref.shimane.lg.jp/press_release/2026/bdavbdrh4ksc.html",
+   "src": "https://www.pref.shimane.lg.jp/press_release/2026/bdavbdrh4ksc.html",
+   "en": "Gotsu (Shimane) New Year Fire Brigade Review 2027"
+  },
+  {
+   "id": "dezome-shimane-izumo-2027",
+   "title": "令和9年 出雲市消防出初式",
+   "pref": "32",
+   "area": "出雲市",
+   "venue": "出雲市役所",
+   "cat": "フェス・祭り",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "url": "https://www.pref.shimane.lg.jp/press_release/2026/bdavbdrh4ksc.html",
+   "src": "https://www.pref.shimane.lg.jp/press_release/2026/bdavbdrh4ksc.html",
+   "en": "Izumo (Shimane) New Year Fire Brigade Review 2027"
+  },
+  {
+   "id": "dezome-shimane-oda-2027",
+   "title": "令和9年 大田市消防出初式",
+   "pref": "32",
+   "area": "大田市",
+   "venue": "大田市民会館・三瓶川右岸",
+   "cat": "フェス・祭り",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "url": "https://www.pref.shimane.lg.jp/press_release/2026/bdavbdrh4ksc.html",
+   "src": "https://www.pref.shimane.lg.jp/press_release/2026/bdavbdrh4ksc.html",
+   "en": "Oda (Shimane) New Year Fire Brigade Review 2027"
+  },
+  {
+   "id": "dezome-shimane-unnan-2027",
+   "title": "令和9年 雲南市消防出初式",
+   "pref": "32",
+   "area": "雲南市",
+   "venue": "三刀屋文化体育館アスパル・三刀屋川河川敷",
+   "cat": "フェス・祭り",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "url": "https://www.pref.shimane.lg.jp/press_release/2026/bdavbdrh4ksc.html",
+   "src": "https://www.pref.shimane.lg.jp/press_release/2026/bdavbdrh4ksc.html",
+   "en": "Unnan (Shimane) New Year Fire Brigade Review 2027"
+  },
+  {
+   "id": "dezome-shizuoka-2027",
+   "title": "令和9年 静岡市消防出初式",
+   "pref": "22",
+   "area": "静岡市清水区",
+   "venue": "清水マリンターミナル・清水港日の出埠頭",
+   "cat": "フェス・祭り",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "url": "https://www.city.shizuoka.lg.jp/s3854/s006420.html",
+   "src": "https://www.city.shizuoka.lg.jp/s3854/s006420.html",
+   "en": "Shizuoka City New Year Fire Brigade Review 2027"
+  },
+  {
+   "id": "dezome-urayasu-2027",
+   "title": "令和9年 浦安市消防出初式",
+   "pref": "12",
+   "area": "浦安市",
+   "venue": "バルドラール浦安アリーナ",
+   "cat": "フェス・祭り",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "url": "https://www.pref.chiba.lg.jp/kc-toukatsu/toukatsu/dezomeshiki.html",
+   "src": "https://www.pref.chiba.lg.jp/kc-toukatsu/toukatsu/dezomeshiki.html",
+   "en": "Urayasu New Year Fire Brigade Review 2027"
+  },
+  {
    "id": "kyoceradome-20270110-heysayjump",
    "title": "Hey! Say! JUMP DOME TOUR 2026-2027 Juliet",
    "pref": "27",
@@ -24421,6 +25315,18 @@
    "end": "2027-01-10",
    "url": "https://aomori-tourism.com/event/detail_9005.html",
    "src": "青森県観光情報サイト Amazing AOMORI"
+  },
+  {
+   "id": "pk05-1545",
+   "title": "【ふれあーるAKITA】秋田万歳継承会 定期公演2027初春",
+   "pref": "05",
+   "area": "秋田市",
+   "venue": "フォンテAKITA6F あきた文化交流発信センター「ふれあーるAKITA」",
+   "cat": "ライブ",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "url": "https://akita-fun.jp/events/1545",
+   "src": "秋田県公式観光サイト アキタファン"
   },
   {
    "id": "pk05c-e381bde3828de381a3e38193",
@@ -24660,6 +25566,18 @@
    "start": "2027-01-10",
    "end": "2027-01-10",
    "url": "https://www.ataminews.gr.jp/event/205",
+   "src": "あたみニュース（熱海市公式観光サイト）"
+  },
+  {
+   "id": "pk22c-220",
+   "title": "第42回どんどん焼き(2027)",
+   "pref": "22",
+   "area": "熱海市",
+   "venue": "熱海サンビーチ(西側)",
+   "cat": "フェス・祭り",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "url": "https://www.ataminews.gr.jp/event/220",
    "src": "あたみニュース（熱海市公式観光サイト）"
   },
   {
@@ -25229,6 +26147,19 @@
    "src": "幕張メッセ"
   },
   {
+   "id": "dezome-mie-taki-2027",
+   "title": "令和9年 多気町消防出初式",
+   "pref": "24",
+   "area": "多気町",
+   "venue": "BANKYO文化会館",
+   "cat": "フェス・祭り",
+   "start": "2027-01-11",
+   "end": "2027-01-11",
+   "url": "https://www.pref.mie.lg.jp/TOPICS/m0021700221.htm",
+   "src": "https://www.pref.mie.lg.jp/TOPICS/m0021700221.htm",
+   "en": "Taki (Mie) New Year Fire Brigade Review 2027"
+  },
+  {
    "id": "osukannon-sagicho-2027",
    "title": "大須観音 左義長火祭り",
    "pref": "23",
@@ -25395,6 +26326,18 @@
    "start": "2027-01-11",
    "end": "2027-01-11",
    "url": "https://aichinow.pref.aichi.jp/events/detail/1970/",
+   "src": "Aichi Now（愛知県公式観光サイト）"
+  },
+  {
+   "id": "pk23-2885",
+   "title": "尾張国分寺 国分寺福だるま 国分寺 福だるま だるま 愛知県 稲沢市",
+   "pref": "23",
+   "area": "稲沢市",
+   "venue": "尾張国分寺",
+   "cat": "フェス・祭り",
+   "start": "2027-01-11",
+   "end": "2027-01-11",
+   "url": "https://aichinow.pref.aichi.jp/events/detail/2885/",
    "src": "Aichi Now（愛知県公式観光サイト）"
   },
   {
@@ -26026,6 +26969,18 @@
    "src": "宇都宮観光ナビ（宇都宮観光コンベンション協会）"
   },
   {
+   "id": "pk13i-nogekamatashi2026",
+   "title": "野毛軍vs蒲田軍 全面戦争だニャン!",
+   "pref": "13",
+   "area": "大田区",
+   "venue": "大田区",
+   "cat": "フェス・祭り",
+   "start": "2027-01-15",
+   "end": "2027-01-31",
+   "url": "https://www.o-2.jp/event/nogekamatashi2026/",
+   "src": "大田観光協会"
+  },
+  {
    "id": "pk14-6054",
    "title": "チャッキラコ",
    "pref": "14",
@@ -26455,6 +27410,18 @@
    "src": "秋田県公式観光サイト アキタファン"
   },
   {
+   "id": "pk05-1546",
+   "title": "【ふれあーるAKITA】第141回 秋田弁の昔っこ",
+   "pref": "05",
+   "area": "秋田市",
+   "venue": "フォンテAKITA6F あきた文化交流発信センター「ふれあーるAKITA」",
+   "cat": "フェス・祭り",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "url": "https://akita-fun.jp/events/1546",
+   "src": "秋田県公式観光サイト アキタファン"
+  },
+  {
    "id": "pk06-13336",
    "title": "【蔵王坊平高原】樹氷マジックアワー",
    "pref": "06",
@@ -26573,6 +27540,18 @@
    "end": "2027-01-16",
    "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20270116Fr-H202701018",
    "src": "東京国際フォーラム"
+  },
+  {
+   "id": "pk13h-okyocityfleamarket202701-0116",
+   "title": "大井競馬場フリーマーケット -Tokyo City Flea Market- 1月",
+   "pref": "13",
+   "area": "品川区",
+   "venue": "大井競馬場 第一駐車場",
+   "cat": "スポーツ",
+   "start": "2027-01-16",
+   "end": "2027-01-17",
+   "url": "https://shinagawa-kanko.or.jp/event/tokyo-city-flea-market-202701/",
+   "src": "しながわ観光協会"
   },
   {
    "id": "pk13h-tennozmarket202612",
@@ -26873,6 +27852,18 @@
    "end": "2027-01-16",
    "url": "https://www.expo70-park.jp/event/78946/",
    "src": "万博記念公園"
+  },
+  {
+   "id": "pk27g-29098",
+   "title": "むらさき亭点出しコーナー開店! 【2027.1/16.17】",
+   "pref": "27",
+   "area": "大阪市",
+   "venue": "花博記念公園鶴見緑地 むらさき亭",
+   "cat": "公園・庭園",
+   "start": "2027-01-16",
+   "end": "2027-01-17",
+   "url": "https://www.tsurumi-ryokuchi.jp/events/29098/",
+   "src": "花博記念公園鶴見緑地"
   },
   {
    "id": "pk28-6830",
@@ -27285,6 +28276,97 @@
    "src": "ポートメッセなごや"
   },
   {
+   "id": "dezome-kitakyushu-2027",
+   "title": "令和9年 北九州市消防出初式",
+   "pref": "40",
+   "area": "北九州市小倉北区",
+   "venue": "北九州国際会議場 ほか",
+   "cat": "フェス・祭り",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "url": "https://www.city.kitakyushu.lg.jp/shoubou/v13500009.html",
+   "src": "https://www.city.kitakyushu.lg.jp/shoubou/v13500009.html",
+   "en": "Kitakyushu New Year Fire Brigade Review 2027"
+  },
+  {
+   "id": "dezome-mie-ise-2027",
+   "title": "令和9年 伊勢市消防出初式",
+   "pref": "24",
+   "area": "伊勢市",
+   "venue": "伊勢市防災センター",
+   "cat": "フェス・祭り",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "url": "https://www.pref.mie.lg.jp/TOPICS/m0021700221.htm",
+   "src": "https://www.pref.mie.lg.jp/TOPICS/m0021700221.htm",
+   "en": "Ise (Mie) New Year Fire Brigade Review 2027"
+  },
+  {
+   "id": "dezome-mie-kisosaki-2027",
+   "title": "令和9年 木曽岬町消防出初式",
+   "pref": "24",
+   "area": "木曽岬町",
+   "venue": "木曽岬町町民ホール・木曽岬小学校",
+   "cat": "フェス・祭り",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "url": "https://www.pref.mie.lg.jp/TOPICS/m0021700221.htm",
+   "src": "https://www.pref.mie.lg.jp/TOPICS/m0021700221.htm",
+   "en": "Kisosaki (Mie) New Year Fire Brigade Review 2027"
+  },
+  {
+   "id": "dezome-mie-kuwana-2027",
+   "title": "令和9年 桑名市消防出初式",
+   "pref": "24",
+   "area": "桑名市",
+   "venue": "柿安シティホール・揖斐川右岸",
+   "cat": "フェス・祭り",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "url": "https://www.pref.mie.lg.jp/TOPICS/m0021700221.htm",
+   "src": "https://www.pref.mie.lg.jp/TOPICS/m0021700221.htm",
+   "en": "Kuwana (Mie) New Year Fire Brigade Review 2027"
+  },
+  {
+   "id": "dezome-mie-matsusaka-2027",
+   "title": "令和9年 松阪市消防出初式",
+   "pref": "24",
+   "area": "松阪市",
+   "venue": "クラギ文化ホール・鈴の森公園",
+   "cat": "フェス・祭り",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "url": "https://www.pref.mie.lg.jp/TOPICS/m0021700221.htm",
+   "src": "https://www.pref.mie.lg.jp/TOPICS/m0021700221.htm",
+   "en": "Matsusaka (Mie) New Year Fire Brigade Review 2027"
+  },
+  {
+   "id": "dezome-mie-shima-2027",
+   "title": "令和9年 志摩市消防出初式",
+   "pref": "24",
+   "area": "志摩市",
+   "venue": "阿児アリーナ・神明漁港",
+   "cat": "フェス・祭り",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "url": "https://www.pref.mie.lg.jp/TOPICS/m0021700221.htm",
+   "src": "https://www.pref.mie.lg.jp/TOPICS/m0021700221.htm",
+   "en": "Shima (Mie) New Year Fire Brigade Review 2027"
+  },
+  {
+   "id": "dezome-mie-taiki-2027",
+   "title": "令和9年 大紀町消防出初式",
+   "pref": "24",
+   "area": "大紀町",
+   "venue": "大紀町コンベンションホール・紀勢大橋付近",
+   "cat": "フェス・祭り",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "url": "https://www.pref.mie.lg.jp/TOPICS/m0021700221.htm",
+   "src": "https://www.pref.mie.lg.jp/TOPICS/m0021700221.htm",
+   "en": "Taiki (Mie) New Year Fire Brigade Review 2027"
+  },
+  {
    "id": "konodai-tsujikiri-2027",
    "title": "国府台辻切り",
    "pref": "12",
@@ -27584,6 +28666,18 @@
    "end": "2027-01-17",
    "url": "https://www.expo70-park.jp/event/79295/",
    "src": "万博記念公園"
+  },
+  {
+   "id": "pk27g-29061",
+   "title": "フリマ大陸主催 花博鶴見緑地フリーマーケット【2027.1.17】",
+   "pref": "27",
+   "area": "大阪市",
+   "venue": "花博記念公園鶴見緑地 ハナミズキ同附属展示場",
+   "cat": "公園・庭園",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "url": "https://www.tsurumi-ryokuchi.jp/events/29061/",
+   "src": "花博記念公園鶴見緑地"
   },
   {
    "id": "pk28-6828",
@@ -27922,6 +29016,18 @@
    "src": "八王子観光コンベンション協会"
   },
   {
+   "id": "pk14a-evbidyw13578",
+   "title": "横浜ベイホテル東急 非日常空間で料理×お酒×音楽を楽しむ大人のマンスリーイベント「Breeze Night」",
+   "pref": "14",
+   "area": "横浜市",
+   "venue": "横浜ベイホテル東急 2階 オールデイダイニング「カフェ トスカ」 Google map",
+   "cat": "フェス・祭り",
+   "start": "2027-01-18",
+   "end": "2027-01-18",
+   "url": "https://www.tokyuhotels.co.jp/yokohamabay-h/eat/cafe_tosca/menu/breeze-night/index.html",
+   "src": "横浜市観光情報 Yokohama Official Visitors' Guide"
+  },
+  {
    "id": "pk30-3994",
    "title": "紀三井寺 初観音",
    "pref": "30",
@@ -28007,6 +29113,18 @@
    "end": "2027-01-19",
    "url": "https://k-akita.com/facility/10271/",
    "src": "秋田県公式観光サイト アキタファン"
+  },
+  {
+   "id": "pk12-13534",
+   "title": "「昔のあそび展」",
+   "pref": "12",
+   "area": "野田市",
+   "venue": "千葉県立関宿城博物館 3階多目的室",
+   "cat": "展示会",
+   "start": "2027-01-19",
+   "end": "2027-04-18",
+   "url": "https://maruchiba.jp/event/detail_13534.html",
+   "src": "まるごとe! ちば（千葉県公式観光サイト）"
   },
   {
    "id": "pk28-6829",
@@ -28769,6 +29887,18 @@
    "end": "2027-01-23",
    "url": "https://www.town.tako.chiba.jp/docs/2026092600018/",
    "src": "まるごとe! ちば（千葉県公式観光サイト）"
+  },
+  {
+   "id": "pk13h-okyocityfleamarket202701-0123",
+   "title": "大井競馬場フリーマーケット -Tokyo City Flea Market- 1月",
+   "pref": "13",
+   "area": "品川区",
+   "venue": "大井競馬場 第一駐車場",
+   "cat": "スポーツ",
+   "start": "2027-01-23",
+   "end": "2027-01-24",
+   "url": "https://shinagawa-kanko.or.jp/event/tokyo-city-flea-market-202701/",
+   "src": "しながわ観光協会"
   },
   {
    "id": "pk13h-shinagawaten36",
@@ -30462,6 +31592,18 @@
    "src": "まるごとe! ちば（千葉県公式観光サイト）"
   },
   {
+   "id": "pk13h-okyocityfleamarket202701-0130",
+   "title": "大井競馬場フリーマーケット -Tokyo City Flea Market- 1月",
+   "pref": "13",
+   "area": "品川区",
+   "venue": "大井競馬場 第一駐車場",
+   "cat": "スポーツ",
+   "start": "2027-01-30",
+   "end": "2027-01-31",
+   "url": "https://shinagawa-kanko.or.jp/event/tokyo-city-flea-market-202701/",
+   "src": "しながわ観光協会"
+  },
+  {
    "id": "pk13h-recurrent2026",
    "title": "昭和医科大学上條ホール 講演会「ひろみちお兄さんと考える ~10年先の健康と運動の大切さ~」",
    "pref": "13",
@@ -30875,6 +32017,18 @@
    "src": "札幌市青少年科学館"
   },
   {
+   "id": "pk03c-e7af80e58886e4bc9ae3808d",
+   "title": "福はうち!鬼もうち!「福豆鬼節分会」",
+   "pref": "03",
+   "area": "北上市",
+   "venue": "北上市立鬼の館",
+   "cat": "フェス・祭り",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "url": "https://kitakami-kanko.jp/event/%e7%a6%8f%e3%81%af%e3%81%86%e3%81%a1%ef%bc%81%e9%ac%bc%e3%82%82%e3%81%86%e3%81%a1%ef%bc%81%e3%80%8c%e7%a6%8f%e8%b1%86%e9%ac%bc%e7%af%80%e5%88%86%e4%bc%9a%e3%80%8d/",
+   "src": "きたかみ観光コンベンション協会"
+  },
+  {
    "id": "pk04a-221",
    "title": "せんだいメディアテーク 手ではなすおはなしの会2027・冬",
    "pref": "04",
@@ -31019,6 +32173,18 @@
    "src": "姫路観光なび（姫路観光コンベンションビューロー）"
   },
   {
+   "id": "pk33-1002261",
+   "title": "2027 恩原高原 氷紋雪合戦大会",
+   "pref": "33",
+   "area": "鏡野町",
+   "venue": "恩原高原スキー場 パノラマゲレンデ クリスタルパレス前",
+   "cat": "フェス・祭り",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "url": "https://www.kagamino.holiday/news/entry-1133.html",
+   "src": "岡山観光WEB"
+  },
+  {
    "id": "pk33-1003097",
    "title": "第41回 備中たかはし観光写真コンテスト",
    "pref": "33",
@@ -31077,6 +32243,18 @@
    "end": "2027-01-31",
    "url": "https://visit-hofu.jp/event/%e9%98%b2%e5%ba%9c%e3%81%8a%e9%87%9d%e7%a5%ad%e3%82%8a/",
    "src": "おいでませ山口へ（山口県観光連盟）"
+  },
+  {
+   "id": "pk36-64881",
+   "title": "とくしまエシカルday2027",
+   "pref": "36",
+   "area": "徳島市",
+   "venue": "徳島市 両国橋東公園・両国橋西公園",
+   "cat": "公園・庭園",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "url": "https://www.awanavi.jp/archives/event/64881",
+   "src": "阿波ナビ（徳島県観光情報サイト）"
   },
   {
    "id": "pk42-50196",
@@ -31597,6 +32775,18 @@
    "src": "沼津観光ポータル"
   },
   {
+   "id": "pk23-1990",
+   "title": "甚目寺観音 節分会",
+   "pref": "23",
+   "area": "あま市",
+   "venue": "鳳凰山 甚目寺",
+   "cat": "フェス・祭り",
+   "start": "2027-02-03",
+   "end": "2027-02-03",
+   "url": "https://aichinow.pref.aichi.jp/events/detail/1990/",
+   "src": "Aichi Now（愛知県公式観光サイト）"
+  },
+  {
    "id": "pk23-2017",
    "title": "荒子観音寺 節分会",
    "pref": "23",
@@ -31822,6 +33012,18 @@
    "start": "2027-02-03",
    "end": "2027-02-03",
    "url": "https://www.okayama-kanko.jp/event/detail_12436.html",
+   "src": "岡山観光WEB"
+  },
+  {
+   "id": "pk33-12822",
+   "title": "最上稲荷 節分豆まき式",
+   "pref": "33",
+   "area": "岡山市北区",
+   "venue": "最上稲荷",
+   "cat": "フェス・祭り",
+   "start": "2027-02-03",
+   "end": "2027-02-03",
+   "url": "https://inari.ne.jp/setubun/",
    "src": "岡山観光WEB"
   },
   {
@@ -32812,6 +34014,18 @@
    "src": "和歌山県公式観光サイト"
   },
   {
+   "id": "pk33-1003120",
+   "title": "西大寺会陽 水垢離行",
+   "pref": "33",
+   "area": "岡山市東区",
+   "venue": "西大寺観音院 垢離取り場",
+   "cat": "フェス・祭り",
+   "start": "2027-02-07",
+   "end": "2027-02-20",
+   "url": "https://www.saidaiji.jp/%E4%BB%A4%E5%92%8C%EF%BC%99%E5%B9%B4-%E5%A5%89%E4%BF%AE%E7%AC%AC%EF%BC%95%EF%BC%91%EF%BC%98%E4%BC%9A-%E8%A5%BF%E5%A4%A7%E5%AF%BA%E4%BC%9A%E9%99%BD%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85/",
+   "src": "岡山観光WEB"
+  },
+  {
    "id": "pk33-100662",
    "title": "【要予約】第28回朗読会「永瀬清子の詩の世界」(赤磐市くまやまふれあいセンター)",
    "pref": "33",
@@ -32833,6 +34047,18 @@
    "start": "2027-02-07",
    "end": "2027-02-07",
    "url": "https://www.city.kasaoka.okayama.jp/soshiki/44/61776.html",
+   "src": "岡山観光WEB"
+  },
+  {
+   "id": "pk33-12829",
+   "title": "源平放水合戦(備前市消防団日生方面隊放水訓練)",
+   "pref": "33",
+   "area": "備前市",
+   "venue": "日生中学校グラウンド、日生港湾内",
+   "cat": "フェス・祭り",
+   "start": "2027-02-07",
+   "end": "2027-02-07",
+   "url": "https://www.okayama-kanko.jp/event/detail_12829.html",
    "src": "岡山観光WEB"
   },
   {
@@ -33424,6 +34650,18 @@
    "src": "岡山観光WEB"
   },
   {
+   "id": "pk33-12838",
+   "title": "【要予約】第74回 備前市えびす駅伝競走大会",
+   "pref": "33",
+   "area": "備前市",
+   "venue": "備前市チオビタ運動公園多目的(陸上)競技場 発着点",
+   "cat": "スポーツ",
+   "start": "2027-02-11",
+   "end": "2027-02-11",
+   "url": "https://www.city.bizen.okayama.jp/site/bizen-ebisuekiden/",
+   "src": "岡山観光WEB"
+  },
+  {
    "id": "pk35-15082",
    "title": "阿月神明祭",
    "pref": "35",
@@ -33831,6 +35069,18 @@
    "end": "2027-02-13",
    "url": "https://lake-yamanakako.com/event/10568",
    "src": "山中湖観光協会"
+  },
+  {
+   "id": "pk20-id23213",
+   "title": "第44回 いいやま雪まつり",
+   "pref": "20",
+   "area": "飯山市",
+   "venue": "飯山市街地(北陸新幹線飯山駅周辺)",
+   "cat": "フェス・祭り",
+   "start": "2027-02-13",
+   "end": "2027-02-14",
+   "url": "https://db.go-nagano.net/topics_detail11/id=23213",
+   "src": "長野県公式観光サイト Go NAGANO"
   },
   {
    "id": "pk23-1993",
@@ -34423,6 +35673,18 @@
    "src": "奈良市観光協会"
   },
   {
+   "id": "pk12-16170",
+   "title": "会所・麻綿原ハイキング",
+   "pref": "12",
+   "area": "鴨川市",
+   "venue": "内浦山県民の森",
+   "cat": "フェス・祭り",
+   "start": "2027-02-16",
+   "end": "2027-02-16",
+   "url": "https://maruchiba.jp/event/detail_16170.html",
+   "src": "まるごとe! ちば（千葉県公式観光サイト）"
+  },
+  {
    "id": "pk22-717",
    "title": "久能山東照宮御具足祭",
    "pref": "22",
@@ -34831,6 +36093,30 @@
    "end": "2027-02-20",
    "url": "https://gmat.pref.gunma.jp/event/ev/270220/",
    "src": "群馬県立館林美術館"
+  },
+  {
+   "id": "pk11c-7fromindex",
+   "title": "第24回人形のまち岩槻 まちかど雛めぐり",
+   "pref": "11",
+   "area": "さいたま市",
+   "venue": "岩槻駅東口周辺商店街",
+   "cat": "フェス・祭り",
+   "start": "2027-02-20",
+   "end": "2027-03-07",
+   "url": "https://visitsaitamacity.jp/events/7?from=index",
+   "src": "さいたま観光国際協会"
+  },
+  {
+   "id": "pk12-10828",
+   "title": "花摘み",
+   "pref": "12",
+   "area": "鴨川市",
+   "venue": "道の駅 鴨川オーシャンパーク",
+   "cat": "フェス・祭り",
+   "start": "2027-02-20",
+   "end": "2027-04-15",
+   "url": "https://maruchiba.jp/event/detail_10828.html",
+   "src": "まるごとe! ちば（千葉県公式観光サイト）"
   },
   {
    "id": "pk12-11506",
@@ -35518,6 +36804,18 @@
    "src": "岡山観光WEB"
   },
   {
+   "id": "pk33-14743",
+   "title": "会陽後祭り",
+   "pref": "33",
+   "area": "岡山市東区",
+   "venue": "西大寺観音院",
+   "cat": "フェス・祭り",
+   "start": "2027-02-21",
+   "end": "2027-03-07",
+   "url": "https://www.saidaiji.jp/20230205-2/",
+   "src": "岡山観光WEB"
+  },
+  {
    "id": "pk37-4503",
    "title": "善通寺にお参りし、お大師さんと共に香色山の山頂を目指そう",
    "pref": "37",
@@ -35756,6 +37054,18 @@
    "end": "2027-02-23",
    "url": "https://www.ononavi.jp/sightseeing/calendar/detail.html?detail_id=4665&ym=202702",
    "src": "おのなび（尾道観光協会）"
+  },
+  {
+   "id": "pk35-18739",
+   "title": "「工場夜景の日」記念イベント",
+   "pref": "35",
+   "area": "周南市",
+   "venue": "周南市",
+   "cat": "フェス・祭り",
+   "start": "2027-02-23",
+   "end": "2027-02-23",
+   "url": "https://www.city.shunan.lg.jp/site/kanko/109154.html",
+   "src": "おいでませ山口へ（山口県観光連盟）"
   },
   {
    "id": "pk37-4613",
@@ -36923,6 +38233,18 @@
    "src": "ほっと石川旅ねっと"
   },
   {
+   "id": "pk18-8531",
+   "title": "ガイドとまち歩き【石の文化を訪ねて愛宕坂・足羽山を歩く(福井市)】",
+   "pref": "18",
+   "area": "福井市",
+   "venue": "足羽山 愛宕坂下",
+   "cat": "フェス・祭り",
+   "start": "2027-03-07",
+   "end": "2027-03-07",
+   "url": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=3cN26d6iQkq0i0ynjsaU2V7c8vmTJjRAgEiZodLw_kRUQkdONVZXSjVFMU5CV1ZRUExGRkhIUFdWWC4u&origin=QRCode&qrcodeorigin=presentation&route=shorturl",
+   "src": "ふくいドットコム（福井県観光連盟）"
+  },
+  {
    "id": "pk22-718-0307",
    "title": "第85回 A級順位決定戦最終局~将棋界の一番長い日~",
    "pref": "22",
@@ -37968,6 +39290,18 @@
    "src": "岡山観光WEB"
   },
   {
+   "id": "pk35-16878",
+   "title": "やない白壁 花香遊",
+   "pref": "35",
+   "area": "柳井市",
+   "venue": "柳井市白壁通り",
+   "cat": "フェス・祭り",
+   "start": "2027-03-21",
+   "end": "2027-03-21",
+   "url": "https://yamaguchi-tourism.jp/event/detail_16878.html",
+   "src": "おいでませ山口へ（山口県観光連盟）"
+  },
+  {
    "id": "pk47-600023425",
    "title": "第7回いとまん平和マラソン",
    "pref": "47",
@@ -38664,6 +39998,18 @@
    "src": "観光三重"
   },
   {
+   "id": "pk35-15052",
+   "title": "伊陸天神祭(通称牛天神)",
+   "pref": "35",
+   "area": "柳井市",
+   "venue": "氷室亀山神社",
+   "cat": "フェス・祭り",
+   "start": "2027-04-04",
+   "end": "2027-04-04",
+   "url": "https://yamaguchi-tourism.jp/event/detail_15052.html",
+   "src": "おいでませ山口へ（山口県観光連盟）"
+  },
+  {
    "id": "vn-johall-fa3aaee5",
    "title": "ハンブレッダーズ",
    "pref": "27",
@@ -39034,6 +40380,18 @@
    "end": "2027-04-18",
    "url": "https://www.takeharakankou.jp/event/8289/",
    "src": "竹原市観光協会"
+  },
+  {
+   "id": "pk35-15053",
+   "title": "柳井天神春まつり",
+   "pref": "35",
+   "area": "柳井市",
+   "venue": "柳井天満宮一帯",
+   "cat": "フェス・祭り",
+   "start": "2027-04-18",
+   "end": "2027-04-18",
+   "url": "https://yamaguchi-tourism.jp/event/detail_15053.html",
+   "src": "おいでませ山口へ（山口県観光連盟）"
   },
   {
    "id": "pk45-2061",
