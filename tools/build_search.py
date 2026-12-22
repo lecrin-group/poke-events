@@ -34,3 +34,13 @@ rp = os.path.join(ROOT, "spots", "rare.json")
 if rs != (open(rp, encoding="utf-8").read() if os.path.exists(rp) else ""):
     open(rp, "w", encoding="utf-8").write(rs)
 print("rare.json", len(rs.encode()) // 1024, "KB", len(cats), "ジャンル")
+
+# spots/fun.json：サイトの4つ目の入口「エンタメカフェ・学校」（#/fun）が読む、全国まとめ（2026-12-23 ナギサ「4つ目作ってカテゴリー」「両方まとめて一つ」）
+# 学校のイベントは events.json の id が sc- で始まるもの（サイト側でまぜる）
+FUN = ["エンタメレストラン", "テーマカフェ・キャラクターカフェ", "コンセプトカフェ・メイドカフェ", "イケメン・執事カフェ", "動物カフェ", "学食（一般OK）"]
+fs = set(FUN)
+fj = json.dumps({"cats": FUN, "spots": [x for x in allsp if fs & {x["cat"], *x.get("also", [])}]}, ensure_ascii=False, separators=(",", ":"))
+fp = os.path.join(ROOT, "spots", "fun.json")
+if fj != (open(fp, encoding="utf-8").read() if os.path.exists(fp) else ""):
+    open(fp, "w", encoding="utf-8").write(fj)
+print("fun.json", len(fj.encode()) // 1024, "KB", fj.count('"id"'), "件")

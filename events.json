@@ -3152,6 +3152,18 @@
    "src": "おきなわ物語（沖縄観光コンベンションビューロー）"
   },
   {
+   "id": "sc-niigata-u-b614de55",
+   "title": "【新大WeeK】新潟大学キャンパスまるごとミュージアムNEXUS",
+   "pref": "15",
+   "area": "新潟市",
+   "venue": "新潟大学 五十嵐キャンパス・旭町キャンパス各所",
+   "cat": "展示会",
+   "start": "2026-10-13",
+   "end": "2027-02-19",
+   "url": "https://www.niigata-u.ac.jp/news/event/2026/1245745/",
+   "src": "新潟大学"
+  },
+  {
    "id": "pk34i-17042",
    "title": "ベビーカー アートナビ・ツアー コレクション展2026-II",
    "pref": "34",
@@ -3453,6 +3465,18 @@
    "end": "2027-02-23",
    "url": "https://www.okinawastory.jp/event/600023095",
    "src": "おきなわ物語（沖縄観光コンベンションビューロー）"
+  },
+  {
+   "id": "sc-mie-u-49a64c03",
+   "title": "「伊賀連携フィールド 2026年度後期市民講座 忍者・忍術学講座」",
+   "pref": "24",
+   "area": "伊賀市",
+   "venue": "ハイトピア伊賀3階 コミュニティ情報プラザホール",
+   "cat": "フェス・祭り",
+   "start": "2026-10-17",
+   "end": "2027-03-27",
+   "url": "https://www.mie-u.ac.jp/news/event/2026/09/post-810.html",
+   "src": "三重大学"
   },
   {
    "id": "pk09c-7095",
@@ -7267,6 +7291,18 @@
    "src": "Aichi Now（愛知県公式観光サイト）"
   },
   {
+   "id": "sc-tokushima-u-76225115",
+   "title": "連続公開講義「徳島で観光まちづくりを考える」(全7回)",
+   "pref": "36",
+   "area": "徳島市",
+   "venue": "徳島大学 常三島キャンパス 地域連携大ホール",
+   "cat": "フェス・祭り",
+   "start": "2026-11-16",
+   "end": "2027-01-18",
+   "url": "https://www.tokushima-u.ac.jp/docs/74527.html",
+   "src": "徳島大学"
+  },
+  {
    "id": "pk20a-5917",
    "title": "太田南海と香取秀真",
    "pref": "20",
@@ -7313,6 +7349,18 @@
    "end": "2027-03-07",
    "url": "https://www.crossroadfukuoka.jp/event/17400",
    "src": "クロスロードふくおか（福岡県観光連盟）"
+  },
+  {
+   "id": "sc-kanazawa-u-c49c538b",
+   "title": "学生企画展「ココロ展」",
+   "pref": "17",
+   "area": "金沢市",
+   "venue": "金沢大学 角間キャンパス 附属図書館中央図書館 資料館棟 資料館展示室",
+   "cat": "展示会",
+   "start": "2026-11-17",
+   "end": "2027-01-20",
+   "url": "https://www.kanazawa-u.ac.jp/event/190867/",
+   "src": "金沢大学"
   },
   {
    "id": "bayquarter-sapphire-xmas-2026",
@@ -7985,6 +8033,18 @@
    "end": "2027-02-28",
    "url": "https://www.okinawastory.jp/event/600023543",
    "src": "おきなわ物語（沖縄観光コンベンションビューロー）"
+  },
+  {
+   "id": "sc-kanazawa-u-9264ba12",
+   "title": "次世代型太陽電池 金沢大学と金沢市が連携した実証実験の啓発展示",
+   "pref": "17",
+   "area": "金沢市",
+   "venue": "金沢駅東広場(兼六園口側) もてなしドーム",
+   "cat": "展示会",
+   "start": "2026-11-20",
+   "end": "2027-02-25",
+   "url": "https://www.kanazawa-u.ac.jp/event/192083/",
+   "src": "金沢大学"
   },
   {
    "id": "tokyo-xmas-market-shintoyosu-2026",
@@ -11069,6 +11129,18 @@
    "src": "おきなわ物語（沖縄観光コンベンションビューロー）"
   },
   {
+   "id": "sc-mie-u-0a07ad93",
+   "title": "三重大学イルミネーション2026",
+   "pref": "24",
+   "area": "津市",
+   "venue": "三重大学",
+   "cat": "公園・庭園",
+   "start": "2026-12-01",
+   "end": "2026-12-25",
+   "url": "https://www.mie-u.ac.jp/news/event/2026/12/post-827.html",
+   "src": "三重大学"
+  },
+  {
    "id": "skytree-sanrio-hokusai-2026",
    "title": "雲の上の浮世絵～サンリオキャラクターズとめぐる北斎展～in TOKYO SKYTREE",
    "pref": "13",
@@ -11408,6 +11480,18 @@
    "end": "2027-01-25",
    "url": "https://www.okinawastory.jp/event/600023604",
    "src": "おきなわ物語（沖縄観光コンベンションビューロー）"
+  },
+  {
+   "id": "sc-teikyo-u-42c84500",
+   "title": "板橋キャンパスにてWinter Illumination Teikyo University 2026",
+   "pref": "13",
+   "area": "板橋区",
+   "venue": "帝京大学板橋キャンパス 芝生広場1段目",
+   "cat": "フェス・祭り",
+   "start": "2026-12-03",
+   "end": "2027-01-11",
+   "url": "https://www.teikyo-u.ac.jp/topics/2026/1204",
+   "src": "帝京大学"
   },
   {
    "id": "america-yama-winter-illumi-2026",
@@ -12633,6 +12717,18 @@
    "src": "おきなわ物語（沖縄観光コンベンションビューロー）"
   },
   {
+   "id": "sc-kitakyu-u-dfef53b3",
+   "title": "2026ひびきのイルミネーション実施",
+   "pref": "40",
+   "area": "",
+   "venue": "北九州学術研究都市 学術情報センター前広場",
+   "cat": "公園・庭園",
+   "start": "2026-12-05",
+   "end": "2026-12-25",
+   "url": "https://www.kitakyu-u.ac.jp/news/2026/12/007019.html",
+   "src": "北九州市立大学"
+  },
+  {
    "id": "winter-wonder-park-yokohama-2026",
    "title": "Winter Wonder Park Yokohama 2026-27",
    "pref": "14",
@@ -13336,6 +13432,18 @@
    "src": "おきなわ物語（沖縄観光コンベンションビューロー）"
   },
   {
+   "id": "sc-kanazawa-u-64195cd9",
+   "title": "HaKaSe+「博士学生の研究と挑戦、その先の未来を知ろう!『Doctoral Research & Life Showcase』」",
+   "pref": "17",
+   "area": "金沢市",
+   "venue": "金沢大学 角間キャンパス 自然科学本館 アカデミックプロムナード",
+   "cat": "フェス・祭り",
+   "start": "2026-12-11",
+   "end": "2026-12-24",
+   "url": "https://www.kanazawa-u.ac.jp/event/192537/",
+   "src": "金沢大学"
+  },
+  {
    "id": "xmas26-aomori-aspam",
    "title": "クリスマスマーケット2026 in アスパム",
    "pref": "02",
@@ -13858,6 +13966,18 @@
    "src": "おきなわ物語（沖縄観光コンベンションビューロー）"
   },
   {
+   "id": "sc-kcua-bda1d944",
+   "title": "景聴園「画の時代、絵の呼吸」",
+   "pref": "26",
+   "area": "京都市",
+   "venue": "京都市立芸術大学ギャラリー@KCUA",
+   "cat": "展示会",
+   "start": "2026-12-12",
+   "end": "2027-02-14",
+   "url": "https://gallery.kcua.ac.jp/archives/2026/15106/",
+   "src": "京都市立芸術大学ギャラリー@KCUA"
+  },
+  {
    "id": "uminaka-candlenight-2026",
    "title": "うみなかキャンドルナイト2026",
    "pref": "40",
@@ -14148,6 +14268,18 @@
    "end": "2027-05-09",
    "url": "https://www.okinawastory.jp/event/600023606",
    "src": "おきなわ物語（沖縄観光コンベンションビューロー）"
+  },
+  {
+   "id": "sc-u-ryukyu-7ba10b75",
+   "title": "学外企画展「琉大資料でみる中城の今昔(こんじゃく)」",
+   "pref": "47",
+   "area": "西原町",
+   "venue": "琉球大学 附属図書館本館2階 ラーニング・コモンズ",
+   "cat": "展示会",
+   "start": "2026-12-15",
+   "end": "2026-12-23",
+   "url": "https://www.u-ryukyu.ac.jp/event/99112/",
+   "src": "琉球大学"
   },
   {
    "id": "pk13j-311",
@@ -15387,6 +15519,18 @@
    "src": "おきなわ物語（沖縄観光コンベンションビューロー）"
   },
   {
+   "id": "sc-shoin-92b86040",
+   "title": "[12/19~24]丸山果織准教授の本学着任10年を記念した書作品展「神戸にて」が神戸のトアギャラリーにて",
+   "pref": "28",
+   "area": "神戸市",
+   "venue": "神戸松蔭大学",
+   "cat": "展示会",
+   "start": "2026-12-19",
+   "end": "2026-12-24",
+   "url": "https://www.shoin.ac.jp/event/2026/12/004589.html",
+   "src": "神戸松蔭大学"
+  },
+  {
    "id": "pk13o-10658",
    "title": "イラストワークショップ開催",
    "pref": "13",
@@ -16047,6 +16191,30 @@
    "end": "2026-12-23",
    "url": "https://www.okinawastory.jp/event/600023723",
    "src": "おきなわ物語（沖縄観光コンベンションビューロー）"
+  },
+  {
+   "id": "sc-aichi-fam-u-6ee8afcf",
+   "title": "愛知県立芸術大学ドクトラル・コンサート Vol. 52",
+   "pref": "23",
+   "area": "長久手市",
+   "venue": "愛知県立芸術大学室内楽ホール",
+   "cat": "ライブ",
+   "start": "2026-12-23",
+   "end": "2026-12-23",
+   "url": "https://www.aichi-fam-u.ac.jp/event/00007271.html",
+   "src": "愛知県立芸術大学"
+  },
+  {
+   "id": "sc-nagoya-cu-01f91932",
+   "title": "M.B.club MUSICBELL CHRISTMAS MINICONCERT",
+   "pref": "23",
+   "area": "名古屋市",
+   "venue": "名古屋市立大学医学部附属リハビリテーション病院",
+   "cat": "フェス・祭り",
+   "start": "2026-12-23",
+   "end": "2026-12-23",
+   "url": "https://www.nagoya-cu.ac.jp/event-list/2026120110000/index.html",
+   "src": "名古屋市立大学"
   },
   {
    "id": "tif-20261223-1023",
@@ -18492,6 +18660,30 @@
    "end": "2026-12-26",
    "url": "https://www.okinawastory.jp/event/600023698",
    "src": "おきなわ物語（沖縄観光コンベンションビューロー）"
+  },
+  {
+   "id": "sc-okayama-u-e7316610",
+   "title": "レインボーコンサート バレエとピアノと語りによる「くるみ割り人形」ハイライト",
+   "pref": "33",
+   "area": "",
+   "venue": "Junko Fukutake Hall",
+   "cat": "ライブ",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "url": "https://www.okayama-u.ac.jp/tp/event/event_id3956.html",
+   "src": "岡山大学"
+  },
+  {
+   "id": "sc-tsukuba-tech-ea04d9ed",
+   "title": "12月26日 「学ぼう!TX講座~TXのユニバーサルデザイン~」",
+   "pref": "08",
+   "area": "つくば市",
+   "venue": "筑波技術大学",
+   "cat": "フェス・祭り",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "url": "https://www.tsukuba-tech.ac.jp/announcements/2026/12/04002158.html",
+   "src": "筑波技術大学"
   },
   {
    "id": "skytree-newyear-2027",
@@ -24709,6 +24901,18 @@
    "src": "岡山観光WEB"
   },
   {
+   "id": "sc-kochi-u-6352642b",
+   "title": "AI時代に人間らしく生きる展覧会Vol.1「食の記憶」",
+   "pref": "39",
+   "area": "高知市",
+   "venue": "高知大学朝倉キャンパス 教育学部3号館1階 ART GALLERY",
+   "cat": "展示会",
+   "start": "2027-01-05",
+   "end": "2027-01-13",
+   "url": "https://www.kochi-u.ac.jp/events/20270105/39061/",
+   "src": "高知大学"
+  },
+  {
    "id": "vn-gmoarena-09277d8d",
    "title": "フリーマーケットinさいたま新都心けやきひろば",
    "pref": "11",
@@ -25496,6 +25700,42 @@
    "end": "2027-01-11",
    "url": "https://www.tooka-ebisu.or.jp/newyear/specialguide/",
    "src": "クロスロードふくおか（福岡県観光連盟）"
+  },
+  {
+   "title": "多摩美術大学 卒業制作展・大学院修了制作展 2027（1月・A日程）",
+   "pref": "13",
+   "area": "八王子市",
+   "venue": "多摩美術大学 八王子キャンパス",
+   "cat": "展示会",
+   "start": "2027-01-08",
+   "end": "2027-01-11",
+   "url": "https://www.tamabi.ac.jp/campus-life/events/exhibitions/",
+   "src": "多摩美術大学",
+   "id": "sc-hand-a3848d92"
+  },
+  {
+   "id": "sc-kochi-u-7536cba8",
+   "title": "文化共創会議VOL.6「想像と創造 すべてのイノチにやさしい世界へ」",
+   "pref": "39",
+   "area": "高知市",
+   "venue": "高知大学",
+   "cat": "フェス・祭り",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "url": "https://www.kochi-u.ac.jp/events/20270108/39282/",
+   "src": "高知大学"
+  },
+  {
+   "id": "sc-u-ryukyu-fd4b6433",
+   "title": "【特別講演会】琉大卒業生・豊永浩平さんに聞く 大学生活と文学活動",
+   "pref": "47",
+   "area": "西原町",
+   "venue": "琉球大学附属図書館 本館2階 ラーニング・コモンズ",
+   "cat": "フェス・祭り",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "url": "https://www.u-ryukyu.ac.jp/event/99363/",
+   "src": "琉球大学"
   },
   {
    "id": "tif-20270108-1001",
@@ -26984,6 +27224,42 @@
    "end": "2027-01-09",
    "url": "https://www.okinawastory.jp/event/600023721",
    "src": "おきなわ物語（沖縄観光コンベンションビューロー）"
+  },
+  {
+   "id": "sc-aichi-fam-u-9a718fe9",
+   "title": "倉地比沙支退任展 Retirement Exhibition of Hisashi KURACHI 「Charming Losers - 魅力的な敗走者たち」",
+   "pref": "23",
+   "area": "長久手市",
+   "venue": "愛知県立芸術大学 サテライトギャラリーSA・KURA",
+   "cat": "展示会",
+   "start": "2027-01-09",
+   "end": "2027-01-31",
+   "url": "https://www.aichi-fam-u.ac.jp/event/002637.html",
+   "src": "愛知県立芸術大学"
+  },
+  {
+   "title": "倉敷芸術科学大学 大学院 修了制作展",
+   "pref": "33",
+   "area": "倉敷市",
+   "venue": "加計美術館",
+   "cat": "展示会",
+   "start": "2027-01-09",
+   "end": "2027-02-28",
+   "url": "https://www.kusa.ac.jp/academics/arts/ge/2026/",
+   "src": "倉敷芸術科学大学",
+   "id": "sc-hand-07da6e9e"
+  },
+  {
+   "id": "sc-ritsumei-0077ddf0",
+   "title": "【立命館土曜講座】ハイブリッド講座「都市を遊び直すスケートボード」",
+   "pref": "26",
+   "area": "京都市",
+   "venue": "立命館大学衣笠キャンパス末川記念会館所",
+   "cat": "フェス・祭り",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "url": "https://www.ritsumei.ac.jp/events/detail/?id=2025",
+   "src": "立命館大学"
   },
   {
    "id": "tif-20270109-0612",
@@ -29451,6 +29727,18 @@
    "src": "おきなわ物語（沖縄観光コンベンションビューロー）"
   },
   {
+   "title": "倉敷芸術科学大学 卒業制作展「Proof（証明）」",
+   "pref": "33",
+   "area": "倉敷市",
+   "venue": "倉敷市立美術館・愛美赤煉瓦館",
+   "cat": "展示会",
+   "start": "2027-01-13",
+   "end": "2027-01-17",
+   "url": "https://www.kusa.ac.jp/academics/arts/ge/2026/",
+   "src": "倉敷芸術科学大学",
+   "id": "sc-hand-378cf841"
+  },
+  {
    "id": "ueno-tnm-raden",
    "title": "儒烏風亭らでん meets 東京国立博物館",
    "pref": "13",
@@ -29618,6 +29906,42 @@
    "end": "2027-01-25",
    "url": "https://www.okinawastory.jp/event/600023712",
    "src": "おきなわ物語（沖縄観光コンベンションビューロー）"
+  },
+  {
+   "title": "多摩美術大学 統合デザイン学科 卒業・修了制作展2027",
+   "pref": "13",
+   "area": "世田谷区",
+   "venue": "多摩美術大学 上野毛キャンパス",
+   "cat": "展示会",
+   "start": "2027-01-14",
+   "end": "2027-01-17",
+   "url": "https://www.tamabi.ac.jp/campus-life/events/exhibitions/",
+   "src": "多摩美術大学",
+   "id": "sc-hand-280a7fad"
+  },
+  {
+   "title": "武蔵野美術大学 卒業・修了制作展（鷹の台キャンパス）",
+   "pref": "13",
+   "area": "小平市",
+   "venue": "武蔵野美術大学 鷹の台キャンパス",
+   "cat": "展示会",
+   "start": "2027-01-14",
+   "end": "2027-01-17",
+   "url": "https://www.musabi.ac.jp/student_life/event/degree_show/",
+   "src": "武蔵野美術大学",
+   "id": "sc-hand-fa814cdc"
+  },
+  {
+   "id": "sc-shizuoka-u-ec5e683e",
+   "title": "「サイエンスカフェ in 静岡 第43シーズン」",
+   "pref": "22",
+   "area": "静岡市",
+   "venue": "B-nest静岡市産学交流センター(ペガサート6階 プレゼンテーションルーム)",
+   "cat": "フェス・祭り",
+   "start": "2027-01-14",
+   "end": "2027-01-14",
+   "url": "https://www.shizuoka.ac.jp/event/detail.html?CN=12244",
+   "src": "静岡大学"
   },
   {
    "id": "pk01-10015",
@@ -31249,6 +31573,30 @@
    "src": "稲葉怜 個展公式"
   },
   {
+   "id": "sc-nagoya-cu-52055e48",
+   "title": "市民公開講座 名市大病院での臨床研究の取組み",
+   "pref": "23",
+   "area": "名古屋市",
+   "venue": "名古屋市立大学病院 救急災害医療センター1階 ホールA・B",
+   "cat": "フェス・祭り",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "url": "https://www.nagoya-cu.ac.jp/event-list/202612101000/index.html",
+   "src": "名古屋市立大学"
+  },
+  {
+   "id": "sc-ritsumei-d42170dc",
+   "title": "【立命館土曜講座】ハイブリッド講座「移動する身体のゆくえ――デジタル時代のモビリティーズ」",
+   "pref": "26",
+   "area": "京都市",
+   "venue": "立命館大学衣笠キャンパス末川記念会館所",
+   "cat": "フェス・祭り",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "url": "https://www.ritsumei.ac.jp/events/detail/?id=2026",
+   "src": "立命館大学"
+  },
+  {
    "id": "tif-20270116-0807",
    "title": "ジョン・ウィリアムズ：シネマ・スペクタキュラー・コンサート",
    "pref": "13",
@@ -32255,6 +32603,18 @@
    "src": "https://www2.recycler.jp/hall_detail.php?eventautonum=004270117"
   },
   {
+   "id": "sc-nagoya-cu-87472779",
+   "title": "宇宙で暮らすと、からだと歯はどうなる?",
+   "pref": "23",
+   "area": "名古屋市",
+   "venue": "名古屋市立大学病院 大ホール",
+   "cat": "フェス・祭り",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "url": "https://www.nagoya-cu.ac.jp/event-list/202612011200/index.html",
+   "src": "名古屋市立大学"
+  },
+  {
    "id": "tt-kani24",
    "title": "第24回カニ感謝祭",
    "pref": "31",
@@ -32484,6 +32844,30 @@
    "end": "2027-01-19",
    "url": "https://www.asobo-saga.jp/events/detail/c0ffd9eb-a625-4593-9af3-d1098b9928cf",
    "src": "あそぼーさが（佐賀県観光連盟）"
+  },
+  {
+   "id": "sc-kyushu-u-350348d3",
+   "title": "【中央図書館】第63回貴重文物展示「歴史の玉手箱―檜垣文庫から広がる世界―」",
+   "pref": "40",
+   "area": "福岡市",
+   "venue": "九州大学 伊都キャンパス",
+   "cat": "展示会",
+   "start": "2027-01-19",
+   "end": "2027-02-04",
+   "url": "https://www.kyushu-u.ac.jp/ja/events/view/2546",
+   "src": "九州大学"
+  },
+  {
+   "id": "sc-okayama-u-3d0781f7",
+   "title": "レインボーコンサート 珠玉の室内楽シリーズ ニューイヤーコンサート 木管五重奏",
+   "pref": "33",
+   "area": "",
+   "venue": "Junko Fukutake Hall",
+   "cat": "ライブ",
+   "start": "2027-01-19",
+   "end": "2027-01-19",
+   "url": "https://www.okayama-u.ac.jp/tp/event/event_id4004.html",
+   "src": "岡山大学"
   },
   {
    "id": "tokyodome-20270119-equallove",
@@ -33027,6 +33411,18 @@
    "end": "2027-01-24",
    "url": "https://www.okinawastory.jp/event/600023729",
    "src": "おきなわ物語（沖縄観光コンベンションビューロー）"
+  },
+  {
+   "id": "sc-aichi-fam-u-96b86187",
+   "title": "愛知県立芸術大学 弦楽合奏 第21回定期演奏会",
+   "pref": "23",
+   "area": "",
+   "venue": "電気文化会館 ザ・コンサートホール",
+   "cat": "ライブ",
+   "start": "2027-01-22",
+   "end": "2027-01-22",
+   "url": "https://www.aichi-fam-u.ac.jp/event/002492.html",
+   "src": "愛知県立芸術大学"
   },
   {
    "id": "tif-20270122-0914",
@@ -35342,6 +35738,18 @@
    "end": "2027-01-31",
    "url": "https://www.okinawastory.jp/event/600023725",
    "src": "おきなわ物語（沖縄観光コンベンションビューロー）"
+  },
+  {
+   "title": "武蔵野美術大学 卒業・修了制作展（市ヶ谷キャンパス）",
+   "pref": "13",
+   "area": "新宿区",
+   "venue": "武蔵野美術大学 市ヶ谷キャンパス",
+   "cat": "展示会",
+   "start": "2027-01-29",
+   "end": "2027-01-31",
+   "url": "https://www.musabi.ac.jp/student_life/event/degree_show/",
+   "src": "武蔵野美術大学",
+   "id": "sc-hand-5535c096"
   },
   {
    "id": "tif-20270129-0825",
@@ -38488,6 +38896,18 @@
    "src": "おきなわ物語（沖縄観光コンベンションビューロー）"
   },
   {
+   "id": "sc-jiu-b38cf442",
+   "title": "第9回川淵三郎杯 城西国際大学小学生サッカー大会",
+   "pref": "12",
+   "area": "東金市",
+   "venue": "城西国際大学 PRINCE TAKAMADO MEMORIAL SPORTS PARK",
+   "cat": "スポーツ",
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "url": "https://www.jiu.ac.jp/events/detail/id=22491",
+   "src": "城西国際大学"
+  },
+  {
    "id": "trx-c3f3c4-20270206",
    "title": "大井競馬場 東京シティフリーマーケット",
    "pref": "13",
@@ -39641,6 +40061,18 @@
    "src": "https://www2.recycler.jp/hall_detail.php?eventautonum=004270211"
   },
   {
+   "id": "sc-okayama-u-4db6e15c",
+   "title": "レインボーコンサートvol.113 大原美術館とコラボレーション -エル・グレコ「受胎告知」をめぐる音楽と対話",
+   "pref": "33",
+   "area": "",
+   "venue": "Junko Fukutake Hall",
+   "cat": "ライブ",
+   "start": "2027-02-11",
+   "end": "2027-02-11",
+   "url": "https://www.okayama-u.ac.jp/tp/event/event_id4007.html",
+   "src": "岡山大学"
+  },
+  {
    "id": "trx-7e5d73-20270211",
    "title": "むさ村フリーマーケット",
    "pref": "13",
@@ -39855,6 +40287,18 @@
    "end": "2027-02-12",
    "url": "https://karusuto.com/jitabi/geoguide-ryougozenjinoashiato/",
    "src": "おいでませ山口へ（山口県観光連盟）"
+  },
+  {
+   "title": "神戸芸術工科大学 卒展 カオス2027",
+   "pref": "28",
+   "area": "神戸市",
+   "venue": "兵庫県立美術館ギャラリー棟・原田の森ギャラリー",
+   "cat": "展示会",
+   "start": "2027-02-12",
+   "end": "2027-02-14",
+   "url": "https://www.kobe-du.ac.jp/news/2026/11/104615/",
+   "src": "神戸芸術工科大学",
+   "id": "sc-hand-6838f0f1"
   },
   {
    "id": "ariake-20270213-ayafubumi",
@@ -40856,6 +41300,18 @@
    "src": "https://www2.recycler.jp/hall_detail.php?eventautonum=011270214"
   },
   {
+   "id": "sc-aichi-fam-u-68bbc489",
+   "title": "愛知県立芸術大学ウインドオーケストラ 第27回定期演奏会",
+   "pref": "23",
+   "area": "名古屋市",
+   "venue": "名古屋市青少年文化センター アートピアホール",
+   "cat": "ライブ",
+   "start": "2027-02-14",
+   "end": "2027-02-14",
+   "url": "https://www.aichi-fam-u.ac.jp/event/002567.html",
+   "src": "愛知県立芸術大学"
+  },
+  {
    "id": "vn-gmoarena-93ab5ade",
    "title": "さいたまマラソン2027",
    "pref": "11",
@@ -41193,6 +41649,18 @@
    "src": "住友生命いずみホール"
   },
   {
+   "id": "sc-aichi-fam-u-22e28583",
+   "title": "令和8年度 愛知県立芸術大学卒業・修了制作展《木木木(もり)の卒展》",
+   "pref": "23",
+   "area": "長久手市",
+   "venue": "愛知県立芸術大学キャンパス",
+   "cat": "展示会",
+   "start": "2027-02-18",
+   "end": "2027-02-24",
+   "url": "https://www.aichi-fam-u.ac.jp/event/00007262.html",
+   "src": "愛知県立芸術大学"
+  },
+  {
    "id": "pk01b-110-0219",
    "title": "Hakodate Winter Lights-はこだて冬花火(ベイエリア)",
    "pref": "01",
@@ -41287,6 +41755,18 @@
    "end": "2027-02-19",
    "url": "https://www.kagoshima-kankou.com/event/50341",
    "src": "かごしまの旅（鹿児島県観光連盟）"
+  },
+  {
+   "title": "第50回 東京五美術大学連合卒業・修了制作展",
+   "pref": "13",
+   "area": "港区",
+   "venue": "国立新美術館",
+   "cat": "展示会",
+   "start": "2027-02-19",
+   "end": "2027-02-28",
+   "url": "https://www.musabi.ac.jp/student_life/event/degree_show/",
+   "src": "武蔵野美術大学",
+   "id": "sc-hand-46655d0f"
   },
   {
    "id": "mu-tprm-tabi",
@@ -44856,6 +45336,18 @@
    "src": "おきなわ物語（沖縄観光コンベンションビューロー）"
   },
   {
+   "id": "sc-shizuoka-u-39f622d1",
+   "title": "科学者講演会「時を超えるナスカの地上絵 ~2000年後の君たちへ、古代の人々からのメッセージ~」",
+   "pref": "22",
+   "area": "浜松市",
+   "venue": "静岡大学浜松キャンパス 共通講義棟21教室",
+   "cat": "フェス・祭り",
+   "start": "2027-03-07",
+   "end": "2027-03-07",
+   "url": "https://www.shizuoka.ac.jp/event/detail.html?CN=12580",
+   "src": "静岡大学"
+  },
+  {
    "id": "vn-bigsight-06885ccd",
    "title": "I・Doll VOL.79",
    "pref": "13",
@@ -45431,6 +45923,30 @@
    "end": "2027-04-06",
    "url": "https://www.okinawastory.jp/event/600023717",
    "src": "おきなわ物語（沖縄観光コンベンションビューロー）"
+  },
+  {
+   "title": "多摩美術大学 卒業制作展・大学院修了制作展 2027（3月・B日程）",
+   "pref": "13",
+   "area": "八王子市",
+   "venue": "多摩美術大学 八王子キャンパス",
+   "cat": "展示会",
+   "start": "2027-03-13",
+   "end": "2027-03-15",
+   "url": "https://www.tamabi.ac.jp/campus-life/events/exhibitions/",
+   "src": "多摩美術大学",
+   "id": "sc-hand-836f1bbb"
+  },
+  {
+   "id": "sc-ous-11cca9c3",
+   "title": "【岡山理科大学市民公開講座】ものづくり体験! ~コインのつくり方今・昔~",
+   "pref": "33",
+   "area": "岡山市",
+   "venue": "岡山理科大学 岡山キャンパス A1号館 1階プレゼンテーションルーム",
+   "cat": "フェス・祭り",
+   "start": "2027-03-13",
+   "end": "2027-03-13",
+   "url": "https://www.ous.ac.jp/event/detail.php?id=446",
+   "src": "岡山理科大学"
   },
   {
    "id": "vn-johall-782ce52c",
@@ -46991,6 +47507,18 @@
    "end": "2027-03-27",
    "url": "https://machinakadash.in/kenkyakugyo/",
    "src": "もっと、もーっと！くまもっと。（熊本県観光連盟）"
+  },
+  {
+   "id": "sc-okayama-u-abee741b",
+   "title": "環境部ECOLO「リサイクル市2027」",
+   "pref": "33",
+   "area": "岡山市",
+   "venue": "岡山大学",
+   "cat": "フェス・祭り",
+   "start": "2027-03-27",
+   "end": "2027-03-28",
+   "url": "https://www.okayama-u.ac.jp/tp/event/event_id3990.html",
+   "src": "岡山大学"
   },
   {
    "id": "vn-johall-a9ca16d3",

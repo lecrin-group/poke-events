@@ -1,0 +1,104 @@
+{
+ "note": "公式ページで日付と一般公開を確かめて手で足した分。終わったら自動で出なくなる（2026-12-23）",
+ "events": [
+  {
+   "title": "多摩美術大学 卒業制作展・大学院修了制作展 2027（1月・A日程）",
+   "pref": "13",
+   "area": "八王子市",
+   "venue": "多摩美術大学 八王子キャンパス",
+   "cat": "展示会",
+   "start": "2027-01-08",
+   "end": "2027-01-11",
+   "url": "https://www.tamabi.ac.jp/campus-life/events/exhibitions/",
+   "src": "多摩美術大学"
+  },
+  {
+   "title": "多摩美術大学 卒業制作展・大学院修了制作展 2027（3月・B日程）",
+   "pref": "13",
+   "area": "八王子市",
+   "venue": "多摩美術大学 八王子キャンパス",
+   "cat": "展示会",
+   "start": "2027-03-13",
+   "end": "2027-03-15",
+   "url": "https://www.tamabi.ac.jp/campus-life/events/exhibitions/",
+   "src": "多摩美術大学"
+  },
+  {
+   "title": "多摩美術大学 統合デザイン学科 卒業・修了制作展2027",
+   "pref": "13",
+   "area": "世田谷区",
+   "venue": "多摩美術大学 上野毛キャンパス",
+   "cat": "展示会",
+   "start": "2027-01-14",
+   "end": "2027-01-17",
+   "url": "https://www.tamabi.ac.jp/campus-life/events/exhibitions/",
+   "src": "多摩美術大学"
+  },
+  {
+   "title": "武蔵野美術大学 卒業・修了制作展（鷹の台キャンパス）",
+   "pref": "13",
+   "area": "小平市",
+   "venue": "武蔵野美術大学 鷹の台キャンパス",
+   "cat": "展示会",
+   "start": "2027-01-14",
+   "end": "2027-01-17",
+   "url": "https://www.musabi.ac.jp/student_life/event/degree_show/",
+   "src": "武蔵野美術大学"
+  },
+  {
+   "title": "武蔵野美術大学 卒業・修了制作展（市ヶ谷キャンパス）",
+   "pref": "13",
+   "area": "新宿区",
+   "venue": "武蔵野美術大学 市ヶ谷キャンパス",
+   "cat": "展示会",
+   "start": "2027-01-29",
+   "end": "2027-01-31",
+   "url": "https://www.musabi.ac.jp/student_life/event/degree_show/",
+   "src": "武蔵野美術大学"
+  },
+  {
+   "title": "第50回 東京五美術大学連合卒業・修了制作展",
+   "pref": "13",
+   "area": "港区",
+   "venue": "国立新美術館",
+   "cat": "展示会",
+   "start": "2027-02-19",
+   "end": "2027-02-28",
+   "url": "https://www.musabi.ac.jp/student_life/event/degree_show/",
+   "src": "武蔵野美術大学"
+  },
+  {
+   "title": "神戸芸術工科大学 卒展 カオス2027",
+   "pref": "28",
+   "area": "神戸市",
+   "venue": "兵庫県立美術館ギャラリー棟・原田の森ギャラリー",
+   "cat": "展示会",
+   "start": "2027-02-12",
+   "end": "2027-02-14",
+   "url": "https://www.kobe-du.ac.jp/news/2026/11/104615/",
+   "src": "神戸芸術工科大学"
+  },
+  {
+   "title": "倉敷芸術科学大学 卒業制作展「Proof（証明）」",
+   "pref": "33",
+   "area": "倉敷市",
+   "venue": "倉敷市立美術館・愛美赤煉瓦館",
+   "cat": "展示会",
+   "start": "2027-01-13",
+   "end": "2027-01-17",
+   "url": "https://www.kusa.ac.jp/academics/arts/ge/2026/",
+   "src": "倉敷芸術科学大学"
+  },
+  {
+   "title": "倉敷芸術科学大学 大学院 修了制作展",
+   "pref": "33",
+   "area": "倉敷市",
+   "venue": "加計美術館",
+   "cat": "展示会",
+   "start": "2027-01-09",
+   "end": "2027-02-28",
+   "url": "https://www.kusa.ac.jp/academics/arts/ge/2026/",
+   "src": "倉敷芸術科学大学"
+  }
+ ]
+}

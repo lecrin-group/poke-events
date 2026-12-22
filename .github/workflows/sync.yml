@@ -7,7 +7,7 @@ on:
   push:
     # 毎日のタスクが deltas/ に差分を置いたら、すぐ取り込む
     branches: [main]
-    paths: ["deltas/**", "tools/flea.py", "tools/pref_events.py", "tools/venue_events.py", "tools/business_events.py", "tools/business_hand.json", "tools/official_spots.py", "tools/pref_spots.json", "tools/pref_spots.py", "tools/michinoeki.py", "tools/michinoeki.json", "tools/famous_spots.json", "tools/aliases.json", "tools/build_search.py"]
+    paths: ["deltas/**", "tools/flea.py", "tools/pref_events.py", "tools/venue_events.py", "tools/school_events.py", "tools/school_hand.json", "tools/hand_spots.json", "tools/business_events.py", "tools/business_hand.json", "tools/official_spots.py", "tools/pref_spots.json", "tools/pref_spots.py", "tools/michinoeki.py", "tools/michinoeki.json", "tools/famous_spots.json", "tools/aliases.json", "tools/build_search.py"]
 permissions:
   contents: write
 # 2026-12-21 続けて push したとき何本も同時に走り、生成ファイル（search.json など）がぶつかって失敗していた → 1本ずつ順番に（待っている分は最新の1本だけ残る）
@@ -33,6 +33,10 @@ jobs:
         run: python3 tools/venue_events.py
         continue-on-error: true
         timeout-minutes: 10
+      - name: 大学の「だれでも入れる」催しと、一般入場OKの文化祭を入れる（tools/school_events.py。文化祭は週1の school-fes.yml が見つけた分）
+        run: python3 tools/school_events.py
+        continue-on-error: true
+        timeout-minutes: 15
       - name: ビジネスのイベント（セミナー・展示会/商談会など）を公式の一覧から business.json に作る
         run: python3 tools/business_events.py
         continue-on-error: true
@@ -51,5 +55,5 @@ jobs:
       - run: |
           git config user.name "poke-events-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add events.json business.json COVERAGE.md spots tools/official_spots.json tools/official_geocache.json tools/pref_events_cache.json
+          git add events.json business.json COVERAGE.md spots tools/official_spots.json tools/official_geocache.json tools/pref_events_cache.json tools/school_events_cache.json
           git diff --cached --quiet || (git commit -m "daily sync $(date -u +%F)" && (git push || (git pull --rebase && git push)))

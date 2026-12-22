@@ -1,0 +1,26 @@
+name: school-fes
+# 週1回（日曜の朝4:20 日本時間）、全国の高校・大学 約5,250校の公式サイトを見て、一般の人も入れる文化祭・学園祭を探す（tools/school_fes.py → tools/school_fes.json）
+# 見つけた分は、毎日の sync.yml（tools/school_events.py）が events.json に入れる
+on:
+  schedule:
+    - cron: "20 19 * * 6"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: sync-events
+  cancel-in-progress: false
+jobs:
+  fes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python3 tools/school_fes.py
+      - run: |
+          git config user.name "poke-events-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tools/school_fes.json
+          git diff --cached --quiet || (git commit -m "school fes $(date -u +%F)" && (git push || (git pull --rebase && git push)))
