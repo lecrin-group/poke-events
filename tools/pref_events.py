@@ -194,11 +194,81 @@ SITES = {
  "11c": ("さいたま観光国際協会", ["https://visitsaitamacity.jp/events"], r"visitsaitamacity\.jp/events/\d+(?:\?from=index)?$", 1),
  "27a": ("堺観光コンベンション協会", ["https://www.sakai-tcb.or.jp/event", "https://www.sakai-tcb.or.jp/event?page={n}"], r"sakai-tcb\.or\.jp/event/detail/\d+$", 6),
  "28c": ("西宮観光協会", ["https://nishinomiya-kanko.jp/event/", "https://nishinomiya-kanko.jp/event/?paged={n}"], r"nishinomiya-kanko\.jp/event/\d+/$", 5),
+ # 2026-12-23 ナギサ「どんどん新しいところを増やしていこう。薄いところを」：群馬・栃木・熊本・京都・兵庫・大阪・静岡・埼玉・広島の劇場・美術館・科学館・公園
+ "10c": ("群馬県立近代美術館", ["https://mmag.pref.gunma.jp/event"], r"mmag\.pref\.gunma\.jp/event/event-\d+$", 1),
+ "10f": ("群馬県立歴史博物館", ["https://grekisi.pref.gunma.jp/exhibition/history/"], r"grekisi\.pref\.gunma\.jp/event/\d+/$", 1),
+ "10g": ("群馬県立自然史博物館", ["https://www.gmnh.pref.gunma.jp/event/"], r"gmnh\.pref\.gunma\.jp/event/id\d+/$", 1),
+ "10h": ("ぐんまフラワーパーク", ["https://www.flower-park.jp/activity"], r"flower-park\.jp/activity/[^/?#]+/$", 1),
+ "09c": ("栃木県総合文化センター", ["https://www.sobun-tochigi.jp/event.html"], r"sobun-tochigi\.jp/\d+\.html$", 1),
+ "09d": ("栃木県立美術館", ["https://www.art.pref.tochigi.lg.jp/exhibition/index.html"], r"art\.pref\.tochigi\.lg\.jp/exhibition/t\d+/index\.html$", 1),
+ "09e": ("那須塩原市観光局", ["https://nasushiobara-kanko.jp/events/"], r"nasushiobara-kanko\.jp/events/\d+/$", 1),
+ "09f": ("佐野市観光協会", ["https://sano-kankokk.jp/"], r"sano-kankokk\.jp/\?p=\d+$", 1),
+ "09g": ("那須ハイランドパーク", ["https://www.nasuhai.co.jp/event/"], r"nasuhai\.co\.jp/hotnews/\d+/$", 1),
+ "43d": ("グランメッセ熊本", ["https://www.grandmesse.jp/dynamic/hpkiji/pub/calendar.aspx?c_id=3&class_id=3"], r"grandmesse\.jp/dynamic/hpkiji/pub/detail\.aspx\?c_id=3&id=\d+&class_set_id=1&class_id=\d+$", 1),
+ "43e": ("湯前まんが美術館", ["https://yunomae-manga.com/"], r"yunomae-manga\.com/kiji\d+/index\.html$", 1),
+ "26a": ("京都市京セラ美術館", ["https://kyotocity-kyocera.museum/exhibition"], r"kyotocity-kyocera\.museum/exhibition/\d+-\d+$", 1),
+ "26b": ("海の京都（海の京都DMO）", ["https://www.uminokyoto.jp/event/"], r"uminokyoto\.jp/event/detail\.php\?eid=\d+$", 1),
+ "26c": ("お茶の京都（お茶の京都DMO）", ["https://ochanokyoto.jp/event/"], r"ochanokyoto\.jp/event/detail\.php\?eid=\d+$", 1),
+ "26d": ("福田美術館", ["https://fukuda-art-museum.jp/category/event-info"], r"fukuda-art-museum\.jp/info/\d+$", 1),
+ "26e": ("細見美術館", ["http://www.emuseum.or.jp/exhibition/index.html"], r"emuseum\.or\.jp/exhibition/[^/?#]+$", 1),
+ "26f": ("京都芸術センター", ["https://www.kac.or.jp/"], r"kac\.or\.jp/events/\d+/$", 1),
+ "26g": ("京都水族館", ["https://www.kyoto-aquarium.com/"], r"kyoto-aquarium\.com/event/[^/?#]+/$", 1),
+ "26h": ("京都国際マンガミュージアム", ["https://kyotomm.jp/"], r"kyotomm\.jp/ee/[^/?#]+/$", 1),
+ "28a": ("兵庫県立美術館", ["https://www.artm.pref.hyogo.jp/"], r"artm\.pref\.hyogo\.jp/temp_news/\d+\.html$", 1),
+ "28e": ("兵庫県立芸術文化センター", ["https://www1.gcenter-hyogo.jp/contents_parts/ConcertCalendar.aspx", "https://www1.gcenter-hyogo.jp/contents_parts/ConcertCalendar.aspx?md=0&ge=&ho=0&y={Y}&m={M}&"], r"www1\.gcenter-hyogo\.jp/contents_parts/ConcertDetail\.aspx\?kid=\d+&sid=\d+$", 1),
+ "28f": ("神戸布引ハーブ園", ["https://www.kobeherb.com/"], r"kobeherb\.com/topics/\d+$", 1),
+ "27h": ("大阪市立美術館", ["https://www.osaka-art-museum.jp/planned_exhibition"], r"osaka-art-museum\.jp/planned_exhibition/[^/?#]+$", 1),
+ "27i": ("フェスティバルホール", ["https://www.festivalhall.jp/"], r"festivalhall\.jp/events/\d+/$", 1),
+ "27j": ("フェニーチェ堺", ["https://www.fenice-sacay.jp/event/"], r"fenice-sacay\.jp/event/\d+/$", 1),
+ "22f": ("はままつフラワーパーク", ["https://e-flowerpark.com/news/category/event/"], r"e-flowerpark\.com/news/event/\d+/$", 1),
+ "22g": ("ふじのくに地球環境史ミュージアム", ["https://www.fujimu100.jp/event/function/"], r"fujimu100\.jp/event/\d+/$", 1),
+ "22h": ("三島市観光協会", ["https://www.mishima-kankou.com/event/"], r"mishima-kankou\.com/event/\d+/$", 1),
+ "22j": ("エコパ（小笠山総合運動公園）", ["https://www.ecopa.jp/event_list/"], r"ecopa\.jp/event_list/detail/\d+$", 1),
+ "11f": ("所沢航空記念公園", ["https://www.parks.or.jp/tokorozawa-kokuu/event/"], r"parks\.or\.jp/tokorozawa-kokuu/event/\d+/\d+\.html$", 1),
+ "11g": ("所沢市民文化センターミューズ", ["https://www.muse-tokorozawa.or.jp/"], r"muse-tokorozawa\.or\.jp/event/detail/\d+/$", 1),
+ "11h": ("ウェスタ川越", ["https://www.westa-kawagoe.jp/"], r"westa-kawagoe\.jp/event/detail\.html\?id=\d+$", 1),
+ "11i": ("川越市立美術館", ["https://www.city.kawagoe.saitama.jp/artmuseum/a-event/index.html"], r"city\.kawagoe\.saitama\.jp/artmuseum/a-event/\d+/\d+\.html$", 1),
+ "11j": ("行田おもてなし観光局", ["https://www.gyoda-kankoukyoukai.jp/"], r"gyoda-kankoukyoukai\.jp/\d+$", 1),
+ "11k": ("川口総合文化センター リリア", ["https://www.lilia.or.jp/sponsor"], r"lilia\.or\.jp/event/\d+$", 1),
+ "11l": ("角川武蔵野ミュージアム", ["https://kadcul.com/"], r"kadcul\.com/event/\d+$", 1),
+ "11m": ("ソニックシティ", ["https://www.sonic-city.or.jp/event.html"], r"sonic-city\.or\.jp/media/\d+$", 1),
+ "34g": ("東広島芸術文化ホール くらら", ["https://kurara-hall.jp/event/"], r"kurara-hall\.jp/event/[^/?#]+/$", 1),
+ "34h": ("広島市こども文化科学館", ["https://www.pyonta.city.hiroshima.jp/starrysky/schedule/"], r"pyonta\.city\.hiroshima\.jp/event_guide/list/detail\?id=\d+$", 1),
+ "34i": ("広島市現代美術館", ["https://www.hiroshima-moca.jp/event_list/"], r"hiroshima-moca\.jp/event/\d+$", 1),
+ # 2026-12-23 つづき：北海道・宮城・滋賀・山梨・高知・長崎・鹿児島など（100万人あたり20〜25件だった県）
+ "01a": ("札幌市民交流プラザ（SCARTS）", ["https://www.sapporo-community-plaza.jp/event_scarts.php"], r"sapporo-community-plaza\.jp/event_scarts\.php\?num=\d+$", 1),
+ "01d": ("北海道博物館", ["https://www.hm.pref.hokkaido.lg.jp/event"], r"hm\.pref\.hokkaido\.lg\.jp/event/\d+/$", 1),
+ "01j": ("国営滝野すずらん丘陵公園", ["https://takinopark.com/event/"], r"takinopark\.com/event/[^/?#]+/$", 1),
+ "01n": ("札幌市円山動物園", ["https://www.city.sapporo.jp/cgi-bin/event_cal_multi/calendar.cgi?type=1&site_category=1&siteid=1"], r"city\.sapporo\.jp/zoo/s\d+/\d+\.html$", 1),
+ "03e": ("小岩井農場 まきば園", ["https://www.koiwaifarm.com/"], r"koiwaifarm\.com/event/[^/?#]+/$", 1),
+ "04b": ("宮城県美術館", ["https://www.pref.miyagi.jp/site/mmoa/"], r"pref\.miyagi\.jp/site/mmoa/[^/?#]+$", 1),
+ "04c": ("東京エレクトロンホール宮城", ["https://miyagi-hall.jp/event"], r"miyagi-hall\.jp/events/\d+/$", 1),
+ "04d": ("仙台市科学館", ["https://www.kagakukan.sendai-c.ed.jp/guide/sintenji/"], r"kagakukan\.sendai-c\.ed\.jp/event_/\d+/$", 1),
+ "04e": ("八木山動物公園", ["https://www.city.sendai.jp/zoo/event/index.html"], r"city\.sendai\.jp/zoo/event/day/\w+\.html$", 1),
+ "19g": ("YCC県民文化ホール", ["https://www.yamanashi-kbh.jp/visitors/event-calendar/"], r"yamanashi-kbh\.jp/visitors/event-calendar/\d+/$", 1),
+ "19h": ("萌木の村", ["https://www.moeginomura.co.jp/event/"], r"moeginomura\.co\.jp/event/detail/[^/?#]+/$", 1),
+ "25a": ("滋賀県立美術館", ["https://www.shigamuseum.jp/exhibitions/"], r"shigamuseum\.jp/exhibitions/\d+/$", 1),
+ "25b": ("長浜・米原を楽しむ観光情報サイト", ["https://kitabiwako.jp/"], r"kitabiwako\.jp/event/event_\d+$", 1),
+ "25c": ("近江八幡観光物産協会", ["https://www.omi8.com/event/index.html"], r"omi8\.com/event/detail_\d+\.html$", 1),
+ "25d": ("ブルーメの丘", ["https://www.blumenooka.jp/attraction/"], r"blumenooka\.jp/post-\d+/$", 1),
+ "37b": ("四国水族館", ["https://shikoku-aquarium.jp/"], r"shikoku-aquarium\.jp/news/archive/\d+/$", 1),
+ "38a": ("愛媛県立とべ動物園", ["https://www.tobezoo.com/event/"], r"tobezoo\.com/info/[^/?#]+$", 1),
+ "39b": ("高知県立牧野植物園", ["https://www.makino.or.jp/event/list.php?cat_id=1"], r"makino\.or\.jp/event/detail\.php\?id=\d+$", 1),
+ "39c": ("のいち動物公園", ["https://noichizoo.or.jp/event/"], r"noichizoo\.or\.jp/event/entry-\d+\.html$", 1),
+ "42a": ("長崎県美術館", ["https://www.nagasaki-museum.jp/event"], r"nagasaki-museum\.jp/archives/event_post/\d+$", 1),
+ "42b": ("佐世保観光情報センター", ["https://www.sasebo99.com/"], r"sasebo99\.com/event/\d+$", 1),
+ "42c": ("長崎スタジアムシティ", ["https://www.nagasakistadiumcity.com/event/"], r"nagasakistadiumcity\.com/event/\d+/$", 1),
+ "43f": ("熊本県立美術館", ["https://www.pref.kumamoto.jp/site/museum/"], r"pref\.kumamoto\.jp/site/museum/\d+\.html$", 1),
+ "46a": ("宝山ホール", ["https://www.houzanhall.com/event/"], r"houzanhall\.com/event/\d+/$", 1),
+ "46b": ("かごしま市観光ナビ", ["https://www.kagoshima-yokanavi.jp/event"], r"kagoshima-yokanavi\.jp/event/\d+$", 1),
+ "46c": ("黎明館", ["https://www.pref.kagoshima.jp/reimeikan/"], r"pref\.kagoshima\.jp/reimeikan/[^/?#]+$", 1),
 }
 
 # 市の観光協会など、その市町村の中のイベントだけを載せているサイト
-FAC = {"22e": "グランシップ", "27e": "天王寺動物園", "27f": "万博記念公園", "27g": "花博記念公園鶴見緑地", "01k": "札幌芸術の森", "01l": "サッポロファクトリー", "01m": "札幌市青少年科学館", "28d": "神戸須磨シーワールド", "10e": "前橋文学館", "10b": "群馬県立館林美術館", "11b": "埼玉県こども動物自然公園", "11d": "ムーミンバレーパーク", "11e": "東武動物公園", "08b": "つくばエキスポセンター", "08c": "茨城県近代美術館", "08d": "茨城県陶芸美術館"}
-HOME = {"22e": "静岡市", "27e": "大阪市", "27f": "吹田市", "27g": "大阪市", "01k": "札幌市", "01l": "札幌市", "01m": "札幌市", "28d": "神戸市", "10e": "前橋市", "10b": "館林市", "10d": "片品村", "11b": "東松山市", "11d": "飯能市", "11e": "宮代町", "08b": "つくば市", "08c": "水戸市", "08d": "笠間市", "27d": "大阪市", "24a": "伊勢市", "21a": "高山市", "17a": "金沢市", "34f": "廿日市市", "23a": "犬山市", "20e": "野沢温泉村", "14e": "箱根町", "20d": "軽井沢町", "01c": "江別市", "01e": "砂川市", "01f": "倶知安町", "01g": "稚内市", "01h": "北見市", "01i": "釧路市", "27b": "箕面市", "27c": "泉南市", "13d": "千代田区", "13e": "中央区", "13f": "新宿区", "13g": "文京区", "13h": "品川区", "13i": "大田区", "13j": "世田谷区", "13k": "板橋区", "13l": "練馬区", "13m": "立川市", "13n": "武蔵野市", "13o": "青梅市", "13a": "千代田区", "13b": "江東区", "13c": "八王子市", "11c": "さいたま市", "27a": "堺市", "28c": "西宮市", "14a": "横浜市", "14b": "鎌倉市", "14c": "川崎市", "01b": "函館市", "28b": "姫路市", "04a": "仙台市", "09a": "宇都宮市", "09b": "日光市", "10a": "前橋市", "03a": "花巻市", "05a": "秋田市", "07a": "会津若松市", "07b": "福島市", "07c": "いわき市", "19a": "甲府市", "19b": "富士吉田市", "20a": "松本市", "20b": "長野市", "20c": "上田市",
+HALL = {"46a", "19g", "11h", "11g", "27i", "28e", "27j", "04c", "11k", "34g", "09c", "11m"}      # 劇場・ホール。種類が決まらない催しは「ライブ」にする
+LIMIT = {"39c": 60}      # 何年も前の催しまで並ぶ一覧は、新しい順の先頭だけ
+FAC = {"01a": "札幌市民交流プラザ（SCARTS）", "01d": "北海道博物館", "01j": "国営滝野すずらん丘陵公園", "01n": "札幌市円山動物園", "03e": "小岩井農場 まきば園", "04b": "宮城県美術館", "04c": "東京エレクトロンホール宮城", "04d": "仙台市科学館", "04e": "八木山動物公園", "19g": "YCC県民文化ホール", "19h": "萌木の村", "25a": "滋賀県立美術館", "25d": "ブルーメの丘", "37b": "四国水族館", "38a": "愛媛県立とべ動物園", "39b": "高知県立牧野植物園", "39c": "のいち動物公園", "42a": "長崎県美術館", "42c": "長崎スタジアムシティ", "43f": "熊本県立美術館", "46a": "宝山ホール", "46c": "黎明館", "10c": "群馬県立近代美術館", "10f": "群馬県立歴史博物館", "10g": "群馬県立自然史博物館", "10h": "ぐんまフラワーパーク", "09c": "栃木県総合文化センター", "09d": "栃木県立美術館", "09g": "那須ハイランドパーク", "43d": "グランメッセ熊本", "43e": "湯前まんが美術館", "26a": "京都市京セラ美術館", "26d": "福田美術館", "26e": "細見美術館", "26f": "京都芸術センター", "26g": "京都水族館", "26h": "京都国際マンガミュージアム", "28a": "兵庫県立美術館", "28e": "兵庫県立芸術文化センター", "28f": "神戸布引ハーブ園", "27h": "大阪市立美術館", "27i": "フェスティバルホール", "27j": "フェニーチェ堺", "22f": "はままつフラワーパーク", "22g": "ふじのくに地球環境史ミュージアム", "11f": "所沢航空記念公園", "11g": "所沢市民文化センターミューズ", "11h": "ウェスタ川越", "11i": "川越市立美術館", "11k": "川口総合文化センター リリア", "11l": "角川武蔵野ミュージアム", "11m": "ソニックシティ", "34g": "東広島芸術文化ホール くらら", "34h": "広島市こども文化科学館", "34i": "広島市現代美術館", "22e": "グランシップ", "27e": "天王寺動物園", "27f": "万博記念公園", "27g": "花博記念公園鶴見緑地", "01k": "札幌芸術の森", "01l": "サッポロファクトリー", "01m": "札幌市青少年科学館", "28d": "神戸須磨シーワールド", "10e": "前橋文学館", "10b": "群馬県立館林美術館", "11b": "埼玉県こども動物自然公園", "11d": "ムーミンバレーパーク", "11e": "東武動物公園", "08b": "つくばエキスポセンター", "08c": "茨城県近代美術館", "08d": "茨城県陶芸美術館"}
+HOME = {"01a": "札幌市", "01d": "札幌市", "01j": "札幌市", "01n": "札幌市", "03e": "雫石町", "04b": "仙台市", "04c": "仙台市", "04d": "仙台市", "04e": "仙台市", "19g": "甲府市", "19h": "北杜市", "25a": "大津市", "25b": "長浜市", "25c": "近江八幡市", "25d": "日野町", "37b": "宇多津町", "38a": "砥部町", "39b": "高知市", "39c": "香南市", "42a": "長崎市", "42b": "佐世保市", "42c": "長崎市", "43f": "熊本市", "46a": "鹿児島市", "46b": "鹿児島市", "46c": "鹿児島市", "10c": "高崎市", "10f": "高崎市", "10g": "富岡市", "10h": "前橋市", "09c": "宇都宮市", "09d": "宇都宮市", "09e": "那須塩原市", "09f": "佐野市", "09g": "那須町", "43d": "益城町", "43e": "湯前町", "26a": "京都市", "26d": "京都市", "26e": "京都市", "26f": "京都市", "26g": "京都市", "26h": "京都市", "28a": "神戸市", "28e": "西宮市", "28f": "神戸市", "27h": "大阪市", "27i": "大阪市", "27j": "堺市", "22f": "浜松市", "22g": "静岡市", "22h": "三島市", "22j": "袋井市", "11f": "所沢市", "11g": "所沢市", "11h": "川越市", "11i": "川越市", "11j": "行田市", "11k": "川口市", "11l": "所沢市", "11m": "さいたま市", "34g": "東広島市", "34h": "広島市", "34i": "広島市", "22e": "静岡市", "27e": "大阪市", "27f": "吹田市", "27g": "大阪市", "01k": "札幌市", "01l": "札幌市", "01m": "札幌市", "28d": "神戸市", "10e": "前橋市", "10b": "館林市", "10d": "片品村", "11b": "東松山市", "11d": "飯能市", "11e": "宮代町", "08b": "つくば市", "08c": "水戸市", "08d": "笠間市", "27d": "大阪市", "24a": "伊勢市", "21a": "高山市", "17a": "金沢市", "34f": "廿日市市", "23a": "犬山市", "20e": "野沢温泉村", "14e": "箱根町", "20d": "軽井沢町", "01c": "江別市", "01e": "砂川市", "01f": "倶知安町", "01g": "稚内市", "01h": "北見市", "01i": "釧路市", "27b": "箕面市", "27c": "泉南市", "13d": "千代田区", "13e": "中央区", "13f": "新宿区", "13g": "文京区", "13h": "品川区", "13i": "大田区", "13j": "世田谷区", "13k": "板橋区", "13l": "練馬区", "13m": "立川市", "13n": "武蔵野市", "13o": "青梅市", "13a": "千代田区", "13b": "江東区", "13c": "八王子市", "11c": "さいたま市", "27a": "堺市", "28c": "西宮市", "14a": "横浜市", "14b": "鎌倉市", "14c": "川崎市", "01b": "函館市", "28b": "姫路市", "04a": "仙台市", "09a": "宇都宮市", "09b": "日光市", "10a": "前橋市", "03a": "花巻市", "05a": "秋田市", "07a": "会津若松市", "07b": "福島市", "07c": "いわき市", "19a": "甲府市", "19b": "富士吉田市", "20a": "松本市", "20b": "長野市", "20c": "上田市",
         "22b": "沼津市", "22c": "熱海市", "22d": "伊東市", "26": "京都市", "29a": "奈良市", "32a": "出雲市", "32b": "益田市", "32c": "安来市",
         "11a": "川越市", "12a": "銚子市", "34a": "尾道市", "34b": "三次市", "34c": "呉市", "34d": "庄原市", "34e": "竹原市", "05c": "由利本荘市", "32e": "津和野町", "32f": "益田市", "19f": "都留市", "31b": "鳥取市", "03b": "遠野市", "03c": "北上市", "03d": "宮古市", "05b": "仙北市",
         "19c": "北杜市", "19d": "山中湖村", "19e": "笛吹市", "32d": "大田市", "37a": "丸亀市", "39a": "四万十市", "43a": "熊本市", "43b": "阿蘇市", "43c": "天草市", "44a": "別府市", "44b": "大分市", "44c": "日田市"}
@@ -233,14 +303,15 @@ def dates(s, hint=None):
     """文字 → [(始まり, 終わり), …]。年がどこにも無いものは空"""
     s = nf(s)
     s = re.sub(r"令和\s*(\d+|元)\s*年", lambda m: str(2018 + (1 if m.group(1) == "元" else int(m.group(1)))) + "年", s)
+    s = re.sub(r"\[([月火水木金土日祝休・、\s]{1,6})\]", r"(\1)", s)      # 「1月23日[土]- 3月22日[月・祝]」（栃木県立美術館など）
     s = s.replace("〜", "~").replace("～", "~").replace("から", "~").replace("−", "~").replace("–", "~").replace("—", "~").replace("→", "~").replace("曜日", "")
     s = re.sub(r"(\d{1,2})\s*[-]\s*(?=(?:20\d\d/)?\d{1,2}/\d{1,2})", r"\1~", s)   # 2026/12/1-12/25
-    s = re.sub(r"\s-\s", "~", s)
+    s = re.sub(r"\s-\s|(?<=\))\s*-\s*(?=\d)", "~", s)
     T = r"(?:翌|午前|午後)?\s*\d{1,2}\s*(?::\s*\d\d|時(?:\s*\d{1,2}\s*分|半)?)"
     s = re.sub(T + r"(?:\s*~\s*" + T + r")?", " ", s)     # 時刻は消す
     s = re.split(r"※|応募締|締め?切|申込期間|申込期限|前売|点灯式|昨年|前回", s)[0] or ""
     out, y, mo = [], None, None
-    tok = re.compile(r"(?:(20\d\d)\s*[年./-]\s*)?(?:(\d{1,2})\s*[月./-]\s*)?(\d{1,2})\s*(日)?" + PAREN)
+    tok = re.compile(r"(?:(20\d\d)\s*[年./-]\s*)?(?:(\d{1,2})\s*[月./-]\s*)?(\d{1,2})(?!\d)\s*(日(?!間))?" + PAREN)
     pos, prev_end = 0, None
     for m in tok.finditer(s):
         yy, mm, dd, nichi = m.group(1), m.group(2), int(m.group(3)), m.group(4)
@@ -346,6 +417,7 @@ def detail(url):
         if re.fullmatch(r"\s*(?:イベント|イベント情報|イベント一覧)\s*", title):     # 茨城：og:title がどのページも「イベント情報」
             m = re.search(r"(?s)<title>(.*?)</title>", h)
             title = m.group(1) if m else ""
+    h1 = [x for x in (text(v).replace("¶", " ").strip() for v in re.findall(r"(?s)<h[1-4]\b[^>]*>(.*?)</h[1-4]>", b)) if 4 <= len(x) <= 90 and not re.fullmatch(r"(?i)(?:イベント|展覧会|企画展|特別展|展示|公演|催し物?|お知らせ|新着|開催日|会場|料金|問い合わせ先?|event|news|exhibition|information|情報|案内|一覧|詳細|カレンダー|これから|開催中|[の・/&\s])+", x)]
     loc = o.get("location") or {}
     if isinstance(loc, list):
         loc = loc[0] if loc else {}
@@ -376,7 +448,7 @@ def detail(url):
     m = re.search(r"[’'‘](\d\d)\.(\d.*)$", nf(html.unescape(title)).split("|")[0])
     if not ds and m:                                     # 宮城：名前のうしろに「'26.12.1(火)~'27.1.15(金)」
         ds = "20" + m.group(1) + "." + re.sub(r"[’'‘](?=\d\d\.)", "20", m.group(2))
-    return {"title": html.unescape(title), "date": ds[:400], "ld": [str(o.get("startDate") or "")[:10], str(o.get("endDate") or "")[:10]],
+    return {"title": html.unescape(title), "h1": h1[:3], "date": ds[:400], "ld": [str(o.get("startDate") or "")[:10], str(o.get("endDate") or "")[:10]],
             "venue": (pick(K_VENUE) or (str(loc.get("name") or "") if isinstance(loc, dict) else ""))[:200], "addr": (pick(K_ADDR) or str(ad or ""))[:200], "link": link, "area": pick(r"^エリア|^市町村|^地域")[:60]}
 
 # ---------- まとめる ----------
@@ -414,7 +486,7 @@ def by_venue(pref, venue):
 def tidy(t, site):
     t = nf(html.unescape(re.sub(r"<[^>]+>", "", t)))
     t = re.split(r"\s*(?:\||｜| - | – |/ )\s*(?=[^|｜]*(?:公式|観光|スポット・体験|旅|ナビ|イベント|ネット|Dive|Visit|ドットコム|アキタファン|おきなわ物語|Go NAGANO|HOKKAIDO))", t)[0]
-    t = re.sub(r"【(?:公式|終了|開催中|イベント|\d{4}年?|[^】]{1,8}[市町村])】", "", t)
+    t = re.sub(r"【(?:公式|終了|開催中|開催予告|イベント|\d{4}年?|[^】]{1,8}[市町村])】", "", t)
     t = re.sub(r"^(?:開催中|予告|終了)\s*[:：]\s*", "", t)   # 札幌芸術の森など
     t = re.sub(r"\s*['’‘′`]\s*\d\d\.\d{1,2}\.\d{1,2}.*$", "", t)      # 宮城：名前のうしろの日付
     t = re.sub(r"^【(?:\d{1,2}/\d{1,2}[^】]*|初詣|公式[^】]*)】|【(?:20\d\d年|\d{1,2}月\d{1,2}日)[^】]*】$|\|[^|]{2,14}【20\d\d年[^】]*】$", "", t)
@@ -535,7 +607,7 @@ def site(code, cache):
     name = SITES[code][0]
     if code == "27":
         return osaka()
-    links = listing(code)
+    links = listing(code)[:LIMIT.get(code, 9999)]
     seen_link = {}       # 同じリンクが何ページにも出てくるもの（サイトの飾りのリンク・一覧ページ）は公式ページとみなさない
     evs, st = [], {"link": len(links), "nodate": 0, "old": 0, "err": 0, "long": 0, "ng": 0}
     for u in links:
@@ -572,9 +644,24 @@ def site(code, cache):
                 d["skip"] = 1
             continue
         title = tidy(d["title"], name)
+        if code in FAC and key(re.split(r"[|｜]", title)[0]) in (key(FAC[code]), key(name), ""):      # 題名がどのページも施設名（リリア・大阪市立美術館など）→ ページの見出し
+            title = tidy(next((x for x in d.get("h1", []) if key(x) not in key(FAC[code]) and key(FAC[code]) != key(x)), ""), name)
+        if code in FAC:      # 「催しの名前 - 施設名」「名前 | 最新情報」の後ろの飾りを取る
+            fk = key(re.split(r"[ （(]", FAC[code])[0])
+            for _ in range(3):
+                m = re.search(r"\s*[|｜]\s*([^|｜]*)$|\s+[-–]\s+([^-–]*)$|/([^/]{2,8}[市県])$", title)
+                tl = m and (m.group(1) or m.group(2) or m.group(3) or "").strip()
+                if not m or not m.start() or not (re.fullmatch(r"(?i)最新情報|news|これからの展覧会|主催公演のご案内|トピックス|まきば園の楽しみ方|\S+[市県](?:ホームページ|公式サイト)?", tl) or (len(key(tl)) >= 3 and (key(tl) in key(FAC[code]) or fk in key(tl) or key(tl) in fk))):
+                    break
+                title = title[:m.start()].strip()
+            title = re.sub(r"^\[20\d\d年[^\]]*\]\s*|^20\d\d年\d+月\d+日\([^)]*\)(?:・\d+日\([^)]*\))?\s*[|｜]?\s*|^【予定枚数終了】\s*", "", title).strip()
+            if not title or re.search(r"イベントを探す|総合案内|研修|トレーニング|はたちの集い|成人式|^キッズスタジオ$|入園|卒園|幼稚園|保育園|イベントガイド|進級式|入学式|卒業式|オーディション|内覧会|校内", title):
+                st["ng"] += 1; continue
         title = re.split(r"\s+[|｜]\s+", title)[0].strip() if title else title     # 「題名 | えべつコレクション」の後ろの飾り
         if not title or NO.search(title):
             st["ng"] += 1; continue
+        if code == "10h" and "スタジオ" in d["venue"]:      # 「葉っぱ柄のコマ」だけでは分からないので
+            title += "（手作り体験）"
         live = [(a, z) for a, z in live if not odd(title, a, z)]
         if not live:
             st["ng"] += 1; continue
@@ -583,9 +670,11 @@ def site(code, cache):
             st["long"] += 1; continue
         venue = re.split(r"\s¶\s|※|〒|住所\s*:", nf(d["venue"]))[0].strip()
         venue = re.sub(r"^名称\s+|^未定.*|^各会場.*|^(?:%s).*[:：]\s*(?=未定)" % "会場", "", venue)
-        venue = re.sub(r"^定員.*|^集合.*|^【主催】.*|\s*グーグルマ.*$", "", venue)
+        venue = re.sub(r"^定\s*員.*|^集合.*|^【主催】.*|\s*グーグルマ.*$", "", venue)
         if code == "32f" and not venue.startswith("島根県"):
             venue = "グラントワ " + venue
+        if code in FAC and venue and FAC[code].endswith(venue.split(" ")[0]) and " " in venue:      # 「芸術文化センター 大ホール」→「大ホール」
+            venue = venue.split(" ", 1)[1]
         if code in FAC and FAC[code] not in venue:      # 施設の催しは「2階 多目的ホール」だけだと分からないので施設名を頭に
             venue = FAC[code] + (" " + venue if venue and venue != HOME.get(code) else "")
         venue = re.sub(r"^(?:会場|場所|開催場所)\s*[:：]?\s*", "", venue)[:60]
@@ -594,7 +683,7 @@ def site(code, cache):
         num = (re.sub(r"[^0-9a-z]", "", u.rstrip("/").split("/")[-1].replace("detail", "").replace("events", "").replace("html", "").replace("searchevent", "").replace("php", "")) or num[-1])[-24:]
         for a, z in live[:6]:
             evs.append({"id": f"pk{code}-{num}" + (f"-{a:%m%d}" if len(live) > 1 else ""), "title": title, "pref": code[:2], "area": area, "venue": venue or area or PREFS[int(code[:2]) - 1],
-                        "cat": cat(title, venue), "start": a.isoformat(), "end": z.isoformat(), "url": d["link"] or u, "src": name, "_u": u})
+                        "cat": "ライブ" if code in HALL and cat(title, venue) in ("フェス・祭り", "公園・庭園") and "ホール" in venue and not re.search(r"講演|フォーラム|講座|大会|セミナー|教室|ツアー", title) else cat(title, venue), "start": a.isoformat(), "end": z.isoformat(), "url": d["link"] or u, "src": name, "_u": u})
     evs = list({e["id"]: e for e in sorted(evs, key=lambda e: "/event" in e["_u"])}.values())     # 新潟：同じ番号の spot と event があれば event
     for e in evs:
         u = e.pop("_u")
@@ -655,7 +744,7 @@ def main():
     cache = {u: v for u, v in cache.items() if v[0] >= lim}
     json.dump(dict(sorted(cache.items())), open(CACHE, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
     if os.environ.get("DRY"):
-        json.dump(events, open("/tmp/pref_dry.json", "w"), ensure_ascii=False); return
+        json.dump(events, open(os.environ.get("DRY_OUT", "/tmp/pref_dry.json"), "w"), ensure_ascii=False); return
     try:   # 手で外すと決めたイベント（リンク切れ・イベントでないもの。tools/event_drop.json）。毎日の差分で戻ってきても外す
         drop = json.load(open(os.path.join(ROOT, "tools", "event_drop.json"), encoding="utf-8"))["drop"]
         events = [e for e in events if e["id"] not in drop]

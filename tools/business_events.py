@@ -235,6 +235,14 @@ CCI = [("sendai", "仙台商工会議所", "04", "仙台市", "https://www.senda
        ("sc11", "埼玉県産業振興公社", "11", "", "https://www.saitama-j.or.jp/"), ("kawaguchi", "川口商工会議所", "11", "川口市", "https://www.kawaguchicci.or.jp/"),
        ("koshigaya", "越谷商工会議所", "11", "越谷市", "https://www.koshigaya-cci.or.jp/"),
        ("sc25", "滋賀県産業支援プラザ", "25", "", "https://www.shigaplaza.or.jp/"), ("sc09", "栃木県産業振興センター", "09", "", "https://www.tochigi-iin.or.jp/"),
+       # 2026-12-23 ナギサ「薄いところを」：0件の青森と、1〜3件の県の商工会議所・支援機関
+       ("aomori", "青森商工会議所", "02", "青森市", "https://www.acci.or.jp/"), ("hachinohe", "八戸商工会議所", "02", "八戸市", "https://www.8cci.or.jp/"),
+       ("morioka", "盛岡商工会議所", "03", "盛岡市", "https://www.ccimorioka.or.jp/"), ("yonezawa", "米沢商工会議所", "06", "米沢市", "https://www.ycci.or.jp/"),
+       ("mito", "水戸商工会議所", "08", "水戸市", "https://mito.inetcci.or.jp/"), ("tci", "つくば研究支援センター", "08", "つくば市", "https://www.tsukuba-tci.co.jp/"),
+       ("hakodate", "函館商工会議所", "01", "函館市", "https://www.hakodate.cci.or.jp/"), ("yokosuka", "横須賀商工会議所", "14", "横須賀市", "https://www.yokosukacci.com/"),
+       ("nagaoka", "長岡商工会議所", "15", "長岡市", "https://www.nagaokacci.or.jp/"), ("tonio", "富山県新世紀産業機構", "16", "", "https://www.tonio.or.jp/"),
+       ("komatsu", "小松商工会議所", "17", "小松市", "https://www.komatsu-cci.or.jp/"), ("takamatsu", "高松商工会議所", "37", "高松市", "https://www.takacci.or.jp/"),
+       ("sc37", "かがわ産業支援財団", "37", "", "https://www.kagawa-isf.jp/"), ("sc45", "宮崎県産業振興機構", "45", "", "https://www.mepo.or.jp/"),
        # 国の中小企業の相談所「よろず支援拠点」（各県に1つ。一覧 https://yorozu.smrj.go.jp/base/）。2026-12-21 セミナーが取れた県だけ。秋田・広島・山口は robots で断っている
        ("yorozu06", "山形県よろず支援拠点", "06", "", "https://yorozu-yamagata.com/"),
        ("yorozu15", "新潟県よろず支援拠点", "15", "", "https://www.nico.or.jp/yorozu/"),
@@ -303,6 +311,10 @@ def cci(city):
                 continue
             t = re.sub(r"^(?:20\d\d\s*[年./]\s*\d{1,2}\s*[月./]\s*\d{1,2}\s*日?\s*)?(?:New!?\s*|NEW\s*|イベント・セミナー\s*|セミナー・講習会\s*|販路開拓\s*|募集中\s*|講演会・セミナー\s*|公開\s+|会員情報\s*|イベント\s+(?:20\d\d/\d+/\d+(?:\([^)]*\))?\s*)?)*", "", t).strip() or t   # 頭の「載せた日」「New!」などを外す
             t = re.sub(r"^(セミナー|イベント|お知らせ|その他お知らせ|その他|経営|創業|セミナー・イベント|会員限定)\s+|^開催日[:：]\S+\s*|\s*開催[:：].*$|\s+(?:個別相談会|セミナー)?\s*開催日(?:程)?[:：].*$|\s*掲載日[:：].*$|\s+20\d\d\.\d\d?\.\d\d?$", "", t)
+            for _ in range(4):      # 盛岡・高松・青森など：頭の「経営支援」「2026.12.14」「【1月27日開催】」と、後ろの「開催日 …」
+                t = re.sub(r"^(?:募集中|受付中|経営支援|取引支援|経営相談|他機関より|20\d\d\s*[./]\s*\d{1,2}\s*[./]\s*\d{1,2}|【\d{1,2}月\d{1,2}日開催】)\s*|\s+開催日\s+(?:令和|20\d\d).*$", "", t).strip()
+            if re.search(r"より】$|募集終了|受付終了|出展者募集|サプライヤー|各種講習会|^セミナー情報|^開催予定セミナー$", t) or re.match(r"\s*(?:募集|受付)終了", tt):
+                continue
             if t in seen or NOT.search(t) or len(t) < 8 or re.fullmatch(r"(?:他団体)?(?:セミナー|イベント)\s*(?:[&＆・]|&amp;)?\s*(?:イベント|情報)?\s*", t):   # 見出しだけの題名は入れない。同じ一覧に同じ講座が2回出るときは最初の1つ
                 continue
             on = bool(re.search(r"オンライン|Zoom|ウェビナー|Web配信|WEB", t, re.I))
