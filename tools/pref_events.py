@@ -626,18 +626,31 @@ def site(code, cache):
     if code == "27":
         return osaka()
     links = listing(code)[:LIMIT.get(code, 9999)]
+    # 何ページもある一覧は、たまに1ページ分（10件ほど）抜けて読める（福井・岐阜で確認）。前に読んだ催しがまだ終わっていなければ、
+    # そのページを開き直して、生きていれば残す（消えていれば外す）。一覧が1件も読めなかった日は何もしない
+    carry = set()
+    if links and len(SITES[code][1]) > 1 and code not in LIMIT:
+        have, hosts = set(links), {urllib.parse.urlparse(x).netloc for x in links}      # 形が同じほかの県のサイトを混ぜない
+        for u, c in cache.items():
+            if u not in have and urllib.parse.urlparse(u).netloc in hosts and not c[1].get("skip") and re.search(SITES[code][2], u) and any(z >= TODAY for _, z in dates(c[1]["date"])):
+                carry.add(u)
+        links += sorted(carry)
     seen_link = {}       # 同じリンクが何ページにも出てくるもの（サイトの飾りのリンク・一覧ページ）は公式ページとみなさない
     evs, st = [], {"link": len(links), "nodate": 0, "old": 0, "err": 0, "long": 0, "ng": 0}
     for u in links:
         c = cache.get(u)
         # 終わったもの・日付が読めなかったものは読み直しを遅らせる
         wait = REFRESH * 3 if c and c[1].get("skip") else REFRESH
-        if not c or (TODAY - datetime.date.fromisoformat(c[0])).days >= wait:
+        if not c or u in carry or (TODAY - datetime.date.fromisoformat(c[0])).days >= wait:
             try:
                 c = [TODAY.isoformat(), detail(u)]
                 time.sleep(0.3)
             except Exception as ex:
-                st["err"] += 1
+                if u in carry:      # ページが無くなっていれば外す。つながらないだけなら前の分のまま
+                    if getattr(ex, "code", 0) in (404, 410):
+                        cache.pop(u, None); continue
+                else:
+                    st["err"] += 1
                 if not c:
                     continue
         d = c[1]
