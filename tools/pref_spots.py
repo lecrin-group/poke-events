@@ -2,7 +2,9 @@
 # pref_spots.py — 県の公式観光サイトのスポット（tools/pref_spots.json）を spots/<県>.json に足す（2026-12-21。人口のわりに少ない県：埼玉・千葉・神奈川・愛知・福岡）
 # 毎日、official_spots.py のあとに動く。すでにある所（名前が同じで近い）は足さず、公式ページのリンクが無ければ付ける。
 # pref_spots.json はときどき手で作り直す（相手に負担をかけないため毎日は読まない）。ジャンル分けは pref_spots_classify.py
-import json, math, os, re, unicodedata
+import json, math, os, re, sys, unicodedata
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import spot_fix
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 norm = lambda t: re.sub(r"[\W_]+", "", unicodedata.normalize("NFKC", t).lower()).replace("ヶ", "が").replace("ケ", "が")
 core = lambda t: norm(re.sub(r"[（(].*?[)）]", "", t)) or norm(t)
@@ -33,7 +35,7 @@ def main():
         by.setdefault(r["pref"], []).append(r)
     for pref, rows in sorted(by.items()):
         p = os.path.join(ROOT, "spots", pref + ".json"); d = json.load(open(p, encoding="utf-8"))
-        lst = [s for s in d["spots"] if not s["id"].startswith("pk-") and (s["pref"] + "|" + s["name"]) not in DROP]   # DROP＝tools/spot_drop.json（公式の店も県のサイトの所も、ここで外す）
+        lst = [s for s in d["spots"] if not s["id"].startswith("pk-") and not spot_fix.dead(s)]   # DROP＝tools/spot_drop.json（公式の店も県のサイトの所も、ここで外す）
         for s in lst:
             if s.get("url") and s["id"] in NOURL:
                 s.pop("url")
