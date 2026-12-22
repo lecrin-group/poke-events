@@ -35,6 +35,21 @@ if rs != (open(rp, encoding="utf-8").read() if os.path.exists(rp) else ""):
     open(rp, "w", encoding="utf-8").write(rs)
 print("rare.json", len(rs.encode()) // 1024, "KB", len(cats), "ジャンル")
 
+# spots/cat/<ジャンル名>.json：RARE より多く CATMAX 件までのジャンルを、1ジャンル1ファイルで全国ぶん（2026-12-23）
+# サイトで「全国」のままジャンルを選んだときに読む（前は東京・大阪・京都の分しか出ず、スキー場が0件になっていた）
+CATMAX = 8000
+cd = os.path.join(ROOT, "spots", "cat")
+os.makedirs(cd, exist_ok=True)
+mid = {c for c, n in cnt.items() if RARE < n <= CATMAX and "/" not in c}
+for c in sorted(mid):
+    cj = json.dumps({"cat": c, "spots": [x for x in allsp if c == x["cat"] or c in x.get("also", [])]}, ensure_ascii=False, separators=(",", ":"))
+    cp = os.path.join(cd, c + ".json")
+    if cj != (open(cp, encoding="utf-8").read() if os.path.exists(cp) else ""):
+        open(cp, "w", encoding="utf-8").write(cj)
+for f in glob.glob(os.path.join(cd, "*.json")):
+    if os.path.basename(f)[:-5] not in mid: os.remove(f)
+print("cat/", len(mid), "ジャンル")
+
 # spots/fun.json：サイトの4つ目の入口「エンタメカフェ・学校」（#/fun）が読む、全国まとめ（2026-12-23 ナギサ「4つ目作ってカテゴリー」「両方まとめて一つ」）
 # 学校のイベントは events.json の id が sc- で始まるもの（サイト側でまぜる）
 FUN = ["エンタメレストラン", "テーマカフェ・キャラクターカフェ", "コンセプトカフェ・メイドカフェ", "イケメン・執事カフェ", "動物カフェ", "学食（一般OK）"]
