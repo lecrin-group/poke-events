@@ -663,7 +663,14 @@ def main():
     json.dump(store, open(store_p, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
 
     # spots/<県>.json に入れる
-    allo = [s for k, v in store.items() if k != "cpla_pages" for s in v]
+    # 閉店・リンク切れと決めた公式の店は、ここで外す（2026-12-23。pref_spots.py は県サイトのある県しか通らず、ほかの県では毎日戻ってきていた）
+    allo = [dict(s) for k, v in store.items() if k != "cpla_pages" for s in v if not spot_fix.dead(s)]
+    nou, seu = spot_fix.spot_drop().get("nourl") or {}, spot_fix.spot_drop().get("seturl") or {}
+    for s in allo:
+        if s["id"] in nou:
+            s.pop("url", None)
+        elif s["id"] in seu:
+            s["url"] = seu[s["id"]]
     global ALIAS
     ALIAS = {k: v for k, v in json.load(open(ALIAS_P, encoding="utf-8")).items() if not k.startswith("_")} if os.path.exists(ALIAS_P) else {}
     by = {}

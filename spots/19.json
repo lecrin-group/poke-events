@@ -206,7 +206,7 @@
 {"id":"wd-Q5421529","name":"清里フォトアートミュージアム","grp":"見る・学ぶ","cat":"美術館・ギャラリー","pref":"19","area":"北杜市","lat":35.88304,"lon":138.4321,"url":"https://www.kmopa.com/"},
 {"id":"w510355767","name":"清里ポーセリンミュージアム","grp":"見る・学ぶ","cat":"美術館・ギャラリー","pref":"19","area":"北杜市","lat":35.91718,"lon":138.43457,"en":"Kiyosato Porcelain Museum","url":"http://www.meissen-kpm.jp","wd":"Q11561407"},
 {"id":"w510377661","name":"萌木の村","grp":"展望・景色","cat":"観光名所","pref":"19","area":"北杜市","lat":35.91409,"lon":138.44316,"en":"Moeginomura","url":"https://www.moeginomura.co.jp/"},
-{"id":"w1563812208","name":"道の駅 こぶちさわ","grp":"カフェ・食べる","cat":"道の駅","pref":"19","area":"北杜市","lat":35.87879,"lon":138.31705,"url":"http://www.ktr.mlit.go.jp/road/chiiki/road_chiiki00000264.html"},
+{"id":"w1563812208","name":"道の駅 こぶちさわ","grp":"カフェ・食べる","cat":"道の駅","pref":"19","area":"北杜市","lat":35.87879,"lon":138.31705,"url":"https://www.michi-no-eki.jp/stations/views/19166"},
 {"id":"w435773623","name":"道の駅はくしゅう","grp":"カフェ・食べる","cat":"道の駅","pref":"19","area":"北杜市","lat":35.81045,"lon":138.33129,"wd":"Q11640889","url":"https://michinoeki-hakushu.com/"},
 {"id":"w435775733","name":"道の駅南きよさと","grp":"カフェ・食べる","cat":"道の駅","pref":"19","area":"北杜市","lat":35.86545,"lon":138.42832,"wd":"Q11641179","url":"https://www.minamikiyosato.com/"},
 {"id":"n10951723128","name":"Komaki Vinyard","grp":"カフェ・食べる","cat":"酒蔵・ワイナリー・ブルワリー","pref":"19","area":"北杜市","lat":35.8537,"lon":138.31392,"m":1},
@@ -261,7 +261,7 @@
 {"id":"n1420928253","name":"嘯月美術館","grp":"見る・学ぶ","cat":"美術館・ギャラリー","pref":"19","area":"南アルプス市","lat":35.60764,"lon":138.47697},
 {"id":"n6067903489","name":"中込農園","grp":"展望・景色","cat":"観光名所","pref":"19","area":"南アルプス市","lat":35.6449,"lon":138.4587,"en":"Nakagomi Orchards","hours":"Mo-Su 09:00-17:00","m":1},
 {"id":"n7095172118","name":"足湯","grp":"温泉・リラックス","cat":"足湯","pref":"19","area":"南アルプス市","lat":35.63255,"lon":138.36218},
-{"id":"n1805014425","name":"道の駅しらね","grp":"カフェ・食べる","cat":"道の駅","pref":"19","area":"南アルプス市","lat":35.63802,"lon":138.47118,"url":"http://www.ktr.mlit.go.jp/road/chiiki/road_chiiki00000263.html"},
+{"id":"n1805014425","name":"道の駅しらね","grp":"カフェ・食べる","cat":"道の駅","pref":"19","area":"南アルプス市","lat":35.63802,"lon":138.47118,"url":"https://www.michi-no-eki.jp/stations/views/19165"},
 {"id":"w778582572","name":"南アルプス ジット スタジアム","grp":"スポーツ・体を動かす","cat":"野球場・サッカー場","pref":"19","area":"南アルプス市","lat":35.61805,"lon":138.4554,"m":1},
 {"id":"w884098509","name":"なんぶ・村の駅","grp":"買う・街歩き","cat":"お土産・物産館","pref":"19","area":"南部町","lat":35.30646,"lon":138.44711,"m":1},
 {"id":"n12353287013","name":"ワイワイふるさと館","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"19","area":"南部町","lat":35.28882,"lon":138.4561,"m":1},
@@ -732,7 +732,7 @@
 {"id":"n5676981614","name":"西沢渓谷歩道","grp":"展望・景色","cat":"観光名所","pref":"19","area":"山梨市","lat":35.87013,"lon":138.74114,"en":"Nishizawa gorge walk","m":1},
 {"id":"n3077896547","name":"万葉温泉の足湯","grp":"温泉・リラックス","cat":"足湯","pref":"19","area":"山梨市","lat":35.70459,"lon":138.66303,"en":"foot bath"},
 {"id":"w168585624","name":"道の駅 花かげの郷まきおか","grp":"カフェ・食べる","cat":"道の駅","pref":"19","area":"山梨市","lat":35.75446,"lon":138.71842,"wd":"Q11641471","url":"https://michinoeki-hanakage.fruits.jp/"},
-{"id":"w468566277","name":"道の駅みとみ","grp":"カフェ・食べる","cat":"道の駅","pref":"19","area":"山梨市","lat":35.85934,"lon":138.75627,"en":"Road Station Mitomi","wd":"Q11640943","url":"http://www.ktr.mlit.go.jp/road/chiiki/road_chiiki00000253.html"},
+{"id":"w468566277","name":"道の駅みとみ","grp":"カフェ・食べる","cat":"道の駅","pref":"19","area":"山梨市","lat":35.85934,"lon":138.75627,"en":"Road Station Mitomi","wd":"Q11640943","url":"https://www.michi-no-eki.jp/stations/views/19155"},
 {"id":"n6634733503","name":"つるやワイナリー","grp":"カフェ・食べる","cat":"酒蔵・ワイナリー・ブルワリー","pref":"19","area":"山梨市","lat":35.66368,"lon":138.69191,"hours":"Mo off","m":1},
 {"id":"n14282539127","name":"二藍","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"19","area":"市川三郷町","lat":35.56127,"lon":138.49284,"m":1},
 {"id":"n5752109140","name":"四尾連湖 水明荘 キャンプ場","grp":"公園・自然","cat":"キャンプ・グランピング","pref":"19","area":"市川三郷町","lat":35.52919,"lon":138.51516,"url":"http://www17.plala.or.jp/suimeisoushibire/camp.html"},
@@ -1324,7 +1324,7 @@
 {"id":"n13691610224","name":"七合目","grp":"展望・景色","cat":"観光名所","pref":"19","area":"韮崎市","lat":35.72187,"lon":138.33481,"en":"7th Station","m":1},
 {"id":"n13508242390","name":"七里岩（屏風岩）","grp":"展望・景色","cat":"観光名所","pref":"19","area":"韮崎市","lat":35.73889,"lon":138.41708,"en":"Shichiri-iwo Rock","url":"https://www.nirasaki-kankou.jp/kankou_spot/shizen/shizen_dousyokubutsu/7612.html"},
 {"id":"n13691610219","name":"九合目","grp":"展望・景色","cat":"観光名所","pref":"19","area":"韮崎市","lat":35.72103,"lon":138.33358,"en":"9th Station","m":1},
-{"id":"w423385553","name":"道の駅にらさき","grp":"カフェ・食べる","cat":"道の駅","pref":"19","area":"韮崎市","lat":35.74837,"lon":138.43848,"url":"https://www.ktr.mlit.go.jp/road/chiiki/road_chiiki00000256.html"},
+{"id":"w423385553","name":"道の駅にらさき","grp":"カフェ・食べる","cat":"道の駅","pref":"19","area":"韮崎市","lat":35.74837,"lon":138.43848,"url":"https://www.michi-no-eki.jp/stations/views/19158"},
 {"id":"w823646153","name":"グリーンフィールド穂坂","grp":"スポーツ・体を動かす","cat":"野球場・サッカー場","pref":"19","area":"韮崎市","lat":35.72942,"lon":138.47084,"m":1},
 {"id":"n14115330329","name":"富士山の名産品","grp":"買う・街歩き","cat":"お土産・物産館","pref":"19","area":"鳴沢村","lat":35.3945,"lon":138.73317,"en":"Mt.Fuji Souvenir","m":1},
 {"id":"n1669540826","name":"フォレストアドベンチャー・フジ","grp":"スポーツ・体を動かす","cat":"アリーナ・体育館","pref":"19","area":"鳴沢村","lat":35.45711,"lon":138.72447,"m":1},
@@ -1349,5 +1349,5 @@
 {"id":"n5237266423","name":"ふじてんスノーリソーﾄ","grp":"展望・景色","cat":"観光名所","pref":"19","area":"鳴沢村","lat":35.44203,"lon":138.68776,"en":"Fujiten Snow Resort","url":"https://fujiten.net/","hours":"Mo-Su 08:30-17:00","wd":"Q17230084"},
 {"id":"n5661127721","name":"大室風穴","grp":"展望・景色","cat":"観光名所","pref":"19","area":"鳴沢村","lat":35.45204,"lon":138.65855,"en":"Omuro Cave","m":1},
 {"id":"n5928106217","name":"雷岩","grp":"展望・景色","cat":"観光名所","pref":"19","area":"鳴沢村","lat":35.3657,"lon":138.72771,"en":"Ikazuchigaiwa","m":1},
-{"id":"w168574418","name":"道の駅 なるさわ","grp":"カフェ・食べる","cat":"道の駅","pref":"19","area":"鳴沢村","lat":35.4782,"lon":138.69221,"wd":"Q11640869","url":"https://www.ja-narusawamura.or.jp/michinoeki/"}
+{"id":"w168574418","name":"道の駅 なるさわ","grp":"カフェ・食べる","cat":"道の駅","pref":"19","area":"鳴沢村","lat":35.4782,"lon":138.69221,"wd":"Q11640869","url":"https://www.michi-no-eki.jp/stations/views/19154"}
 ]}

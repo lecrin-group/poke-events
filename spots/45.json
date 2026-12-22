@@ -366,7 +366,7 @@
 {"id":"pk-45-2221","name":"JRA 宮崎育成牧場","grp":"生きもの","cat":"観光牧場","pref":"45","area":"宮崎市","lat":31.93722,"lon":131.43205,"url":"https://www.kanko-miyazaki.jp/spot/2221"},
 {"id":"w601909797","name":"たまゆらの湯 足湯","grp":"温泉・リラックス","cat":"足湯","pref":"45","area":"宮崎市","lat":31.90497,"lon":131.43199},
 {"id":"w405025199","name":"道の駅 田野","grp":"カフェ・食べる","cat":"道の駅","pref":"45","area":"宮崎市","lat":31.79665,"lon":131.30737,"en":"Tano","url":"https://www.pref.miyazaki.lg.jp/dorohozen/kurashi/shakaikiban/mitiek-tano.html"},
-{"id":"w436887076","name":"道の駅フェニックス","grp":"カフェ・食べる","cat":"道の駅","pref":"45","area":"宮崎市","lat":31.76891,"lon":131.47851,"wd":"Q11641059","url":"http://www.qsr.mlit.go.jp/n-michi/michi_no_eki/kobetu/phoenix/phoenix.html"},
+{"id":"w436887076","name":"道の駅フェニックス","grp":"カフェ・食べる","cat":"道の駅","pref":"45","area":"宮崎市","lat":31.76891,"lon":131.47851,"wd":"Q11641059","url":"https://www.michi-no-eki.jp/stations/views/19788"},
 {"id":"w287038662","name":"道の駅高岡","grp":"カフェ・食べる","cat":"道の駅","pref":"45","area":"宮崎市","lat":31.94581,"lon":131.34063,"wd":"Q11641573","url":"https://vitaminkan.miyazaki.jp/"},
 {"id":"w88515418","name":"KIRISHIMAひむかスタジアム","grp":"スポーツ・体を動かす","cat":"野球場・サッカー場","pref":"45","area":"宮崎市","lat":31.82293,"lon":131.44609,"m":1},
 {"id":"w530495336","name":"久峰球場","grp":"スポーツ・体を動かす","cat":"野球場・サッカー場","pref":"45","area":"宮崎市","lat":32.02301,"lon":131.46326,"m":1},

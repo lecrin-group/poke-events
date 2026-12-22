@@ -61,6 +61,7 @@ def fetch():
     print("michinoeki.json", len(out), "読めなかった", bad)
 
 def apply():
+    NOURL = json.load(open(os.path.join(HERE, "spot_drop.json"), encoding="utf-8")).get("nourl") or {}   # 駅のホームページが切れている所は、連絡会の公式の駅ページを付ける
     ip = os.path.join(ROOT, "spots", "index.json"); idx = json.load(open(ip, encoding="utf-8"))
     G = next(g for g, cs in idx["groups"].items() if "道の駅" in cs)
     by = {}
@@ -77,13 +78,13 @@ def apply():
             o = next((o for o in offi if o["id"] not in used and dist(o, s) < 2000 and k and (norm(o["name"]) in k or k in norm(o["name"]))), None)
             if not o or re.search(r"入口|入り口|駐車場|前$|バス停|トイレ|跡", s["name"]):
                 tot["外した"] += 1; continue
-            used.add(o["id"]); s["url"] = s.get("url") or o["hp"] or o["url"]; keep.append(s); tot["残した"] += 1
+            used.add(o["id"]); s["url"] = s.get("url") or (o["url"] if s["id"] in NOURL else o["hp"]) or o["url"]; keep.append(s); tot["残した"] += 1
         areas = sorted({s["area"] for s in d["spots"] if s.get("area")}, key=len, reverse=True)
         for o in offi:
             if o["id"] in used:
                 continue
             a = next((x for x in areas if x in o["addr"]), "") or min(others, key=lambda s: dist(o, s)).get("area", "")
-            keep.append({"id": f"me-{pref}-{o['id']}", "name": "道の駅 " + o["name"], "grp": G, "cat": "道の駅", "pref": pref, "area": a, "lat": o["lat"], "lon": o["lon"], "url": o["hp"] or o["url"]})
+            keep.append({"id": f"me-{pref}-{o['id']}", "name": "道の駅 " + o["name"], "grp": G, "cat": "道の駅", "pref": pref, "area": a, "lat": o["lat"], "lon": o["lon"], "url": (o["url"] if f"me-{pref}-{o['id']}" in NOURL else o["hp"]) or o["url"]})
             tot["足した"] += 1
         lst = sorted(others + keep, key=lambda s: (s.get("area", ""), s["cat"], s["name"]))
         with open(p, "w", encoding="utf-8") as fo:
