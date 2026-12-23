@@ -31,7 +31,8 @@ def main():
     ip = os.path.join(ROOT, "spots", "index.json"); idx = json.load(open(ip, encoding="utf-8"))
     G = {c: g for g, cs in idx["groups"].items() for c in cs}
     by = {}
-    for r in json.load(open(os.path.join(HERE, "pref_spots.json"), encoding="utf-8")):
+    # pref_extra.json＝手で選んだ市町村の観光サイトの所（2026-12-24 箱根ナビ。宿・食堂を外してある）。番号が県のサイトと重なるので id を持つ
+    for r in json.load(open(os.path.join(HERE, "pref_spots.json"), encoding="utf-8")) + json.load(open(os.path.join(HERE, "pref_extra.json"), encoding="utf-8")):
         by.setdefault(r["pref"], []).append(r)
     for pref, rows in sorted(by.items()):
         p = os.path.join(ROOT, "spots", pref + ".json"); d = json.load(open(p, encoding="utf-8"))
@@ -57,7 +58,7 @@ def main():
             if not cand:   # まわりに何も無い＝位置がおかしいかもしれない（県の外など）
                 continue
             a = next((x for x in areas if x in r["addr"]), None) or min(cand, key=lambda s: dist(r, s)).get("area", "")
-            s = {"id": f"pk-{pref}-{re.findall(r'[0-9]+', r['url'])[-1]}", "name": r["name"], "grp": G[r["cat"]], "cat": r["cat"], "pref": pref, "area": a, "lat": r["lat"], "lon": r["lon"], "url": r["url"]}
+            s = {"id": r.get("id") or f"pk-{pref}-{re.findall(r'[0-9]+', r['url'])[-1]}", "name": r["name"], "grp": G[r["cat"]], "cat": r["cat"], "pref": pref, "area": a, "lat": r["lat"], "lon": r["lon"], "url": r["url"]}
             lst.append(s); put(s); add += 1
         lst.sort(key=lambda s: (s.get("area", ""), s["cat"], s["name"]))
         with open(p, "w", encoding="utf-8") as fo:   # build_spots.py と同じ書き方

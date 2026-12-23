@@ -198,7 +198,8 @@ def sapporocci(city):
     return out
 
 # 各地の商工会議所（id, 名前, 県コード, 市, 一覧のページ）。一覧に並ぶリンクのうち、題名がセミナー・講座・交流会などで、日付が先のものを入れる
-CCI = [("sendai", "仙台商工会議所", "04", "仙台市", "https://www.sendaicci.or.jp/"), ("akita", "秋田商工会議所", "05", "秋田市", "https://www.akitacci.or.jp/"),
+CCI = [("noshiro", "能代商工会議所", "05", "能代市", "https://www.noshiro-cci.jp/"), ("tottori", "鳥取商工会議所", "31", "鳥取市", "https://tottori-cci.or.jp/"),   # 2026-12-24
+       ("sendai", "仙台商工会議所", "04", "仙台市", "https://www.sendaicci.or.jp/"), ("akita", "秋田商工会議所", "05", "秋田市", "https://www.akitacci.or.jp/"),
        ("yamagata", "山形商工会議所", "06", "山形市", "https://www.yamagata-cci.or.jp/seminar/"), ("utsunomiya", "宇都宮商工会議所", "09", "宇都宮市", "https://www.u-cci.or.jp/"),
        ("saitama", "さいたま商工会議所", "11", "さいたま市", "https://www.saitamacci.or.jp/"), ("chiba", "千葉商工会議所", "12", "千葉市", "https://chiba-cci.or.jp/"),
        ("yokohama", "横浜商工会議所", "14", "横浜市", "https://www.yokohama-cci.or.jp/event/"), ("kawasaki", "川崎商工会議所", "14", "川崎市", "https://www.kawasaki-cci.or.jp/"),

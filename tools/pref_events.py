@@ -11,7 +11,7 @@
 # - ほかのやり方で入れたもの（毎日のタスクなど）と同じイベントは入れない（same()）
 # 使い方: python3 tools/pref_events.py [県コード ...]   県コードを付けるとその県だけ
 #   DRY=1 を付けると events.json に書かない
-import json, re, os, sys, time, html, datetime, unicodedata, urllib.request, urllib.parse
+import json, re, os, sys, time, zlib, html, datetime, unicodedata, urllib.request, urllib.parse
 import concurrent.futures as cf
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -288,6 +288,43 @@ HOME = {"22i": "三島市", "22k": "浜松市", "22l": "静岡市", "22m": "静�
         "11a": "川越市", "12a": "銚子市", "34a": "尾道市", "34b": "三次市", "34c": "呉市", "34d": "庄原市", "34e": "竹原市", "05c": "由利本荘市", "32e": "津和野町", "32f": "益田市", "19f": "都留市", "31b": "鳥取市", "03b": "遠野市", "03c": "北上市", "03d": "宮古市", "05b": "仙北市",
         "19c": "北杜市", "19d": "山中湖村", "19e": "笛吹市", "32d": "大田市", "37a": "丸亀市", "39a": "四万十市", "43a": "熊本市", "43b": "阿蘇市", "43c": "天草市", "44a": "別府市", "44b": "大分市", "44c": "日田市"}
 
+# 2026-12-24 前に取れなかった施設。BOX の番号は、詳細ページを開かず一覧の中の「題名・日付・会場・リンク」を読む（詳細ページに日付の見出しが無い・一覧にしかない所）
+NEW = {
+ "01o": ("札幌コンサートホール Kitara", ["https://www.kitara-sapporo.or.jp/event/index.html", "https://www.kitara-sapporo.or.jp/event/index.html?month={Y}-{MM}"], r"kitara-sapporo\.or\.jp/event/event_detail\.php\?num=\d+$", 1, "札幌市"),
+ "03f": ("岩手県民会館", ["https://www.iwate-kenmin.jp/events/", "https://www.iwate-kenmin.jp/events/page/{n}/"], r"iwate-kenmin\.jp/events/\d+$", 4, "盛岡市"),
+ "03g": ("盛岡市民文化ホール", ["https://www.mfca.jp/"], r"mfca\.jp/shiminbunka/jigyo/[^/?#]+$", 1, "盛岡市"),
+ "05d": ("あきた芸術劇場ミルハス", ["https://akiat.jp/"], r"akiat\.jp/events/\d+$", 1, "秋田市"),
+ "10i": ("高崎芸術劇場", ["https://www.takasaki-foundation.or.jp/theatre/concert_calendar.php"], r"takasaki-foundation\.or\.jp/theatre/concert_detail\.php\?key=\d+$", 1, "高崎市"),
+ "25e": ("びわ湖ホール", ["https://www.biwako-hall.or.jp/performance"], r"biwako-hall\.or\.jp/performance/[^/?#]+$", 1, "大津市"),
+ "26q": ("ロームシアター京都", ["https://rohmtheatrekyoto.jp/program/"], r"rohmtheatrekyoto\.jp/event/\d+/$", 1, "京都市"),
+ "26r": ("京都コンサートホール", ["https://www.kyotoconcerthall.org/calendar/", "https://www.kyotoconcerthall.org/calendar/?y={Y}&m={M}"], r"kyotoconcerthall\.org/calendar/", 1, "京都市"),
+ "35c": ("ルネッサながと", ["https://www.renaissa-nagato.jp/events/"], r"renaissa-nagato\.jp/events/[^/?#]+$", 1, "長門市"),
+ "35d": ("山口情報芸術センター YCAM", ["https://www.ycam.jp/"], r"ycam\.jp/events/\d+/[^/?#]+/$", 1, "山口市"),
+ "35e": ("秋吉台国際芸術村", ["https://aiav.jp/"], r"aiav\.jp/\d+/$", 1, "美祢市"),
+ "37c": ("サンポートホール高松", ["https://www.sunport-hall.jp/hall/", "https://www.sunport-hall.jp/hall/next.html"], r"sunport-hall\.jp/(?:hall|event)/\d+/\d+\.html$", 2, "高松市"),
+ "37d": ("高松市美術館", ["https://www.city.takamatsu.kagawa.jp/museum/takamatsu/event/index.html"], r"museum/takamatsu/event/.+/[a-z]+_20\d{6}\.html$", 1, "高松市"),
+ "37e": ("レクザムホール（香川県県民ホール）", ["https://kenminhall.com/"], r"kenminhall\.com/visitors/event_detail/\?id=\d+$", 1, "高松市"),
+ "38d": ("愛媛県美術館", ["https://www.ehime-art.jp/exhibition"], r"ehime-art\.jp/(?:exhibition|event)/detail/[^/?#]+$", 1, "松山市"),
+ "39d": ("高知県立県民文化ホール", ["https://kkb-hall.jp/"], r"kkb-hall\.jp/event/event_detail\.cgi\?event_id=\d+$", 1, "高知市"),
+ "39e": ("高知県立美術館", ["https://moak.jp/event/exhibitions/"], r"moak\.jp/event/exhibitions/[^/?#]+\.html$", 1, "高知市"),
+ "43h": ("熊本県立劇場", ["https://www.kengeki.or.jp/main_event", "https://www.kengeki.or.jp/main_event?ev_y={Y}&ev_m={MM}"], r"kengeki\.or\.jp/audienceperform/[^/?#]+\?ev_date=\d+$", 1, "熊本市"),
+ "43i": ("熊本市現代美術館", ["https://www.camk.jp/exhibition/"], r"camk\.jp/exhibition/[^/?#]+$", 1, "熊本市"),
+ "43j": ("熊本城ホール", ["https://www.kumamoto-jo-hall.jp/event/", "https://www.kumamoto-jo-hall.jp/event/{Y}{MM}.html"], r"kumamoto-jo-hall\.jp/event/\d{6}\.html#", 1, "熊本市"),
+}
+SITES.update({k: v[:4] for k, v in NEW.items()}); FAC.update({k: v[0] for k, v in NEW.items()}); HOME.update({k: v[4] for k, v in NEW.items()})
+HALL |= {"01o", "03f", "03g", "05d", "10i", "25e", "26q", "26r", "37c", "37e", "39d", "43h", "43j"}
+LIMIT["38d"] = 25
+BOX = {      # 1件ぶんの形。u リンク・t 題名・d 日付・v 会場
+ "10i": r'<a href="(?P<u>concert_detail\.php\?key=\d+)"[^>]*>(?:(?!</a>).)*?<div class="cat[^>]*>(?P<v>.*?)</div>(?:(?!</a>).)*?class="date">(?P<d>.*?)</div>\s*<div class="title">(?P<t>.*?)</div>',
+ "26q": r'<a href="(?P<u>https://rohmtheatrekyoto\.jp/event/\d+/)">(?:(?!</a>).)*?<h3>(?P<t>.*?)</h3>\s*<p class="date">(?P<d>.*?)</p>',
+ "37c": r'<h4><a href="(?P<u>[^"]+)">(?P<t>.*?)</a></h4>\s*<div>(?:(?!</div>).)*?<p>(?P<d>20\d\d年\d+月\d+日[^<）]*）)(?P<v>[^\s\u3000<]*)',
+ "39e": r'class="archive__title">(?P<t>.*?)</h3>\s*<p class="archive__date">(?P<d>.*?)</p>.*?href="(?P<u>[^"]+)" class="link"',
+ "43i": r'<a href="(?P<u>[\w-]+)" class="exhi-anchor">.*?exhi-place">(?P<v>.*?)</p>\s*<h3 class="exhi-title">(?P<t>.*?)</h3>\s*<p class="exhi-date[^>]*>(?P<d>.*?)</p>',
+ "43j": r'<time class="date">(?P<d>.*?)</time>\s*<h4 class="ttl">(?P<t>(?:(?!</?h4|<p|<dl).)*)(?:</h4>)?\s*(?:<p class="sub-ttl">(?:(?!</p>).)*</p>\s*)?<p class="cate">(?P<v>.*?)</p>',
+ "26r": r'<a class="event" href="(?P<u>#key\d+)">(?P<t>.*?)</a>',
+ "37e": r"<span class='e_icon\d+'>(?P<v>[^<]*)</span><h3><a href='(?P<u>[^']+)'>(?P<t>.*?)</a></h3>",
+}
+
 def get(url, t=40):
     last = None
     for i in range(2):
@@ -456,6 +493,8 @@ def detail(url):
             break
     m = re.search(r"開催期間\s*Date\s*(20[^¶]{8,60})", text(b)) if "aham.jp/" in url else None
     ds = m.group(1) if m else pick(K_DATE)      # ハルカス美術館：関連講座の「日時」より展覧会の「開催期間」
+    if not ds:
+        ds = pick(r"会場/日時")      # Kitara
     if not re.search(r"\d\s*[月/.]\s*\d", nf(ds)):      # 表になっていないページは、文の中の「開催日：…」から
         t = text(b)
         m = re.search(r"(?:開催期間|開催日時|開催日程|開催日|会期|期間|日\s*時|日程)】?\s*[:：¶]*\s*(?=(?:令和|20\d\d|２０))(.{5,160})", t)
@@ -621,15 +660,59 @@ def osaka():
                     "start": a, "end": z, "url": x["url"], "src": SITES["27"][0]})
     return evs, st, len(d)
 
+def boxes(code):
+    """一覧の中だけで題名・日付・会場がそろう所 → {リンク: detail() と同じ形}。何日も続く催しは日ごとに並ぶので日付をつなげる"""
+    pages, out = SITES[code][1], {}
+    todo = [pages[0]]
+    for p in pages[1:]:
+        if "{Y}" in p:
+            for i in range(5):
+                y, m = divmod(TODAY.year * 12 + TODAY.month - 1 + i, 12)
+                todo.append(p.replace("{Y}", str(y)).replace("{MM}", f"{m + 1:02}").replace("{M}", str(m + 1)))
+        else:
+            todo.append(p)
+    one = {}      # 同じ題名・同じ会場は1件に（サンポートホールは日ごとに別のページ）
+    for k, p in enumerate(todo):
+        if code == "26r" and k == 0:      # 今月は月つきのアドレスで読む（リンクがいつも同じ月を開くように）
+            continue
+        try:
+            base, h = get(p)
+        except Exception as ex:
+            if k == 0:
+                raise
+            continue      # まだ載っていない月
+        part = re.findall(r'"(20\d\d/\d\d/\d\d)"\s*:\s*"((?:[^"\\]|\\.)*)"', h) if code == "37e" else [("", h)]
+        if code == "26r":
+            part = [(m.group(1), m.group(0)) for m in re.finditer(r'<td\b(?:(?!</td>).)*?aria-label="(20\d\d年\d+月\d+日)(?:(?!</td>).)*', h, re.S)]
+        for day, x in part:
+            for m in re.finditer(BOX[code], x.replace("\\/", "/").replace('\\"', '"') if day else x, re.S):
+                g = m.groupdict(); t = text(g["t"]).replace("¶", " ").strip(); d = day or text(g["d"]).replace("¶", " ")
+                if code == "43j":
+                    u = base.split("#")[0] + "#" + "".join(re.findall(r"\d+", nf(d))[:3]) + "-" + str(zlib.crc32(t.encode()) % 10000)
+                    if not re.search(r"/\d{6}\.html", u):
+                        continue
+                else:
+                    u = urllib.parse.urljoin(base, html.unescape(g["u"]))
+                if not t or "非公開" in t:
+                    continue
+                u = one.setdefault((t, text(g.get("v") or "")), u)
+                if u in out:
+                    if d not in out[u]["date"]:
+                        out[u]["date"] += "、" + d
+                    continue
+                out[u] = {"title": t, "h1": [], "date": d, "ld": ["", ""], "venue": text(g.get("v") or "")[:200], "addr": "", "link": "", "area": ""}
+    return out
+
 def site(code, cache):
     name = SITES[code][0]
     if code == "27":
         return osaka()
-    links = listing(code)[:LIMIT.get(code, 9999)]
+    pre = boxes(code) if code in BOX else {}
+    links = list(pre) or listing(code)[:LIMIT.get(code, 9999)] if code not in BOX else list(pre)
     # 何ページもある一覧は、たまに1ページ分（10件ほど）抜けて読める（福井・岐阜で確認）。前に読んだ催しがまだ終わっていなければ、
     # そのページを開き直して、生きていれば残す（消えていれば外す）。一覧が1件も読めなかった日は何もしない
     carry = set()
-    if links and len(SITES[code][1]) > 1 and code not in LIMIT:
+    if links and len(SITES[code][1]) > 1 and code not in LIMIT and code not in BOX:
         have, hosts = set(links), {urllib.parse.urlparse(x).netloc for x in links}      # 形が同じほかの県のサイトを混ぜない
         for u, c in cache.items():
             if u not in have and urllib.parse.urlparse(u).netloc in hosts and not c[1].get("skip") and re.search(SITES[code][2], u) and any(z >= TODAY for _, z in dates(c[1]["date"])):
@@ -638,7 +721,7 @@ def site(code, cache):
     seen_link = {}       # 同じリンクが何ページにも出てくるもの（サイトの飾りのリンク・一覧ページ）は公式ページとみなさない
     evs, st = [], {"link": len(links), "nodate": 0, "old": 0, "err": 0, "long": 0, "ng": 0}
     for u in links:
-        c = cache.get(u)
+        c = [TODAY.isoformat(), pre[u]] if u in pre else cache.get(u)
         # 終わったもの・日付が読めなかったものは読み直しを遅らせる
         wait = REFRESH * 3 if c and c[1].get("skip") else REFRESH
         if not c or u in carry or (TODAY - datetime.date.fromisoformat(c[0])).days >= wait:
@@ -676,18 +759,22 @@ def site(code, cache):
             continue
         title = tidy(d["title"], name)
         title = title.replace("│", "|")
-        if code in FAC and (key(re.split(r"[|｜]", title)[0]) in (key(FAC[code]), key(name), "") or re.match(r"(?:公演|イベント)?(?:スケジュール|情報|一覧|詳細)\s*(?:[|｜]|$)", title)):      # 題名がどのページも施設名（リリア・大阪市立美術館など）→ ページの見出し
-            title = tidy(next((x for x in d.get("h1", []) if key(x) not in key(FAC[code]) and key(FAC[code]) != key(x)), ""), name)
+        if code in FAC and (key(re.split(r"[|｜]", title)[0]) in (key(FAC[code]), key(name), "") or re.match(r"(?:公演|イベント)?(?:スケジュール|詳細情報|情報|一覧|詳細)\s*(?:[|｜]|$)", title)):      # 題名がどのページも施設名（リリア・大阪市立美術館など）→ ページの見出し
+            title = tidy(next((x for x in d.get("h1", []) if key(x) not in key(FAC[code]) and not x.startswith("現在位置") and key(FAC[code]) != key(x)), ""), name)
         if code in FAC:      # 「催しの名前 - 施設名」「名前 | 最新情報」の後ろの飾りを取る
             fk = key(re.split(r"[ （(]", FAC[code])[0])
             for _ in range(3):
                 m = re.search(r"\s*[|｜]\s*([^|｜]*)$|\s+[-–]\s+([^-–]*)$|/([^/]{2,8}[市県])$", title)
                 tl = m and (m.group(1) or m.group(2) or m.group(3) or "").strip()
-                if not m or not m.start() or not (re.fullmatch(r"(?i)最新情報|news|これからの展覧会|主催公演のご案内|トピックス|まきば園の楽しみ方|hobbysquare|公益財団法人.*|公演一覧|館主催[^|]*|\S+[市県](?:ホームページ|公式サイト)?", tl) or (len(key(tl)) >= 3 and (key(tl) in key(FAC[code]) or fk in key(tl) or key(tl) in fk))):
+                if not m or not m.start() or not (re.fullmatch(r"(?i)最新情報|news|これからの展覧会|主催公演のご案内|トピックス|まきば園の楽しみ方|hobbysquare|公益財団法人.*|公演一覧|公演情報|館主催[^|]*|\S+[市県](?:ホームページ|公式サイト)?", tl) or (len(key(tl)) >= 3 and (key(tl) in key(FAC[code]) or fk in key(tl) or key(tl) in fk))):
                     break
                 title = title[:m.start()].strip()
             title = re.sub(r"^\[20\d\d年[^\]]*\]\s*|^20\d\d年\d+月\d+日\([^)]*\)(?:・\d+日\([^)]*\))?\s*[|｜]?\s*|^【(?:予定枚数終了|完売)】\s*|【完売御礼】|\s*\(\d+/\d+掲載\)$", "", title).strip()
             if not title or re.search(r"イベントを探す|スマホ相談|年度 ロビーコンサート|総合案内|研修|トレーニング|はたちの集い|成人式|^キッズスタジオ$|入園|卒園|幼稚園|保育園|イベントガイド|進級式|入学式|卒業式|オーディション|内覧会|校内", title):
+                st["ng"] += 1; continue
+        if code in NEW:
+            title = re.sub(r"^【(?:主催|共催|貸館)】\s*|\s*-\s*" + re.escape(FAC[code]) + "$", "", title.replace("||", " ")).strip()
+            if re.search(r"採用|おゆうぎ会|入学試験|社員|総会|決起|就職|共催事業|休館|授与式|卒業|振袖|著作権講座|舞台技術|むらづくりフォーラム|依存症", title):
                 st["ng"] += 1; continue
         title = re.split(r"\s+[|｜]\s+", title)[0].strip() if title else title     # 「題名 | えべつコレクション」の後ろの飾り
         if not title or NO.search(title):
@@ -707,10 +794,16 @@ def site(code, cache):
             venue = "グラントワ " + venue
         if code in FAC and venue and FAC[code].endswith(venue.split(" ")[0]) and " " in venue:      # 「芸術文化センター 大ホール」→「大ホール」
             venue = venue.split(" ", 1)[1]
-        if code in FAC and FAC[code] not in venue:      # 施設の催しは「2階 多目的ホール」だけだと分からないので施設名を頭に
+        if code in NEW:
+            venue = re.sub(r"\s*20\d\d年.*$|^\d+月\d+日\([^)]*\)\s*", "", venue)
+        if code in NEW and re.search(r"\([^)]*[県市町村区]|^\S+市民(?:ホール|会館)", venue) or code == "43h" and not re.match(r"コンサートホール|演劇ホール|大会議室", venue):      # 出張公演（ほかの市のホール）は施設名を付けない
+            pass
+        elif code in FAC and FAC[code] not in venue:      # 施設の催しは「2階 多目的ホール」だけだと分からないので施設名を頭に
             venue = FAC[code] + (" " + venue if venue and venue != HOME.get(code) else "")
         venue = re.sub(r"^(?:会場|場所|開催場所)\s*[:：]?\s*", "", venue)[:60]
         area = city(code[:2], d["addr"], d["venue"], d["area"], title, d["title"]) or HOME.get(code) or by_venue(code[:2], venue)
+        if code == "43h":      # 県内のほかの市のホールでの公演が多い：「荒尾総合文化センター」→ 荒尾市
+            city(code[:2], ""); area = next((x for x in CITY.get(code[:2], []) if len(x) >= 3 and x[:-1] in venue), area)
         num = re.findall(r"[0-9a-z]+", urllib.parse.urlparse(u).path + "?" + urllib.parse.urlparse(u).query)
         num = (re.sub(r"[^0-9a-z]", "", u.rstrip("/").split("/")[-1].replace("detail", "").replace("events", "").replace("html", "").replace("searchevent", "").replace("php", "")) or num[-1])[-24:]
         for a, z in live[:6]:
