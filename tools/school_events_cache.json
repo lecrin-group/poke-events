@@ -10742,7 +10742,8 @@
 "venue": "附属図書館本館2階 ラーニング・コモンズ",
 "addr": "",
 "open": "ご来場",
-"shut": false
+"shut": false,
+"skip": 1
 }
 ],
 "https://www.u-ryukyu.ac.jp/event/99126/": [
@@ -10800,7 +10801,8 @@
 "venue": "中城村護佐丸歴史資料図書館 3階企画展示室",
 "addr": "",
 "open": "",
-"shut": false
+"shut": false,
+"skip": 1
 }
 ],
 "https://www.u-ryukyu.ac.jp/event/99297/": [
