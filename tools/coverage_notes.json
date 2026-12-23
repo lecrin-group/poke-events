@@ -212,27 +212,27 @@
   "カフェ・喫茶店": {
    "date": "2026-12-24",
    "src": "地図 全47県。閉店の確認：あやしい店のうち179件を検索と営業許可の一覧で確かめ、33件を外した＋店データで候補を探し公式サイトで確かめた425件（12/24。tools/site_spots.json）",
-   "left": "あやしい「中」が2383件残り（tools/suspect.json。先に tools/overture_low.json と tools/licenses_miss.json の店から） 12/24 に見たのは埼玉・千葉・神奈川・愛知だけ。ほかの県はまだ"
+   "left": "あやしい「中」が2212件残り（tools/suspect.json。先に tools/overture_low.json と tools/licenses_miss.json の店から） 12/24 に見たのは埼玉・千葉・神奈川・愛知だけ。ほかの県はまだ"
   },
   "スイーツ": {
    "date": "2026-12-24",
    "src": "地図 全47県。閉店の確認：あやしい店のうち71件を検索と営業許可の一覧で確かめ、9件を外した＋店データで候補を探し公式サイトで確かめた135件（12/24。tools/site_spots.json）",
-   "left": "あやしい「中」が1016件残り（tools/suspect.json。先に tools/overture_low.json と tools/licenses_miss.json の店から） 12/24 に見たのは埼玉・千葉・神奈川・愛知だけ。ほかの県はまだ"
+   "left": "あやしい「中」が941件残り（tools/suspect.json。先に tools/overture_low.json と tools/licenses_miss.json の店から） 12/24 に見たのは埼玉・千葉・神奈川・愛知だけ。ほかの県はまだ"
   },
   "博物館・記念館": {
    "date": "2026-12-24",
    "src": "地図 全47県。閉店の確認：あやしい店のうち96件を検索と営業許可の一覧で確かめ、31件を外した",
-   "left": "あやしい「中」が413件残り（tools/suspect.json。先に tools/overture_low.json と tools/licenses_miss.json の店から）"
+   "left": "あやしい「中」が392件残り（tools/suspect.json。先に tools/overture_low.json と tools/licenses_miss.json の店から）"
   },
   "美術館・ギャラリー": {
    "date": "2026-12-24",
    "src": "地図 全47県。閉店の確認：あやしい店のうち31件を検索と営業許可の一覧で確かめ、12件を外した＋店データで候補を探し公式サイトで確かめた428件（12/24。tools/site_spots.json）",
-   "left": "あやしい「中」が65件残り（tools/suspect.json。先に tools/overture_low.json と tools/licenses_miss.json の店から）"
+   "left": "あやしい「中」が67件残り（tools/suspect.json。先に tools/overture_low.json と tools/licenses_miss.json の店から）"
   },
   "お土産・物産館": {
    "date": "2026-12-24",
    "src": "地図 全47県。閉店の確認：あやしい店のうち26件を検索と営業許可の一覧で確かめ、6件を外した",
-   "left": "あやしい「中」が236件残り（tools/suspect.json。先に tools/overture_low.json と tools/licenses_miss.json の店から）"
+   "left": "あやしい「中」が211件残り（tools/suspect.json。先に tools/overture_low.json と tools/licenses_miss.json の店から）"
   },
   "パラグライダー": {
    "date": "2026-12-24",

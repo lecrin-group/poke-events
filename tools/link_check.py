@@ -50,6 +50,23 @@ def one(u):
         d.update(s=0, e=repr(e)[:150])
     return d
 
+def crawl(by, put, workers=60):
+    """by＝サイト → URLの並び。同じサイトは1つずつ、1秒あけて開く。robots.txt で断られた所は開かない"""
+    def host(h):
+        rp = None
+        try:
+            r, b = get(up.urlsplit(by[h][0]).scheme + "://" + h + "/robots.txt", 100000)
+            if "text/plain" in (r.headers.get("Content-Type") or ""):
+                rp = urllib.robotparser.RobotFileParser(); rp.parse(b.decode("utf-8", "replace").splitlines())
+        except Exception:
+            pass
+        for u in by[h]:
+            if rp and not (rp.can_fetch("linkcheck", u) and rp.can_fetch("ClaudeBot", u)):
+                put({"u": u, "s": -1}); continue
+            put(one(u)); time.sleep(1)
+    with cf.ThreadPoolExecutor(workers) as ex:
+        list(ex.map(host, sorted(by, key=lambda h: -len(by[h]))))
+
 def run(n, cat=None):
     log = load(); L = threading.Lock(); today = datetime.date.today().isoformat(); by, ids = collections.OrderedDict(), collections.defaultdict(list)
     os.makedirs(os.path.dirname(PAGES), exist_ok=True)
@@ -68,20 +85,7 @@ def run(n, cat=None):
                 log["links"][i] = f"{today} {d['s']}"
             if sum(cnt.values()) % 500 == 0:
                 save(log); print(sum(cnt.values()), dict(cnt), flush=True)
-    def host(h):   # 同じサイトは1つずつ、1秒あけて
-        rp = None
-        try:
-            r, b = get(up.urlsplit(by[h][0]).scheme + "://" + h + "/robots.txt", 100000)
-            if "text/plain" in (r.headers.get("Content-Type") or ""):
-                rp = urllib.robotparser.RobotFileParser(); rp.parse(b.decode("utf-8", "replace").splitlines())
-        except Exception:
-            pass
-        for u in by[h]:
-            if rp and not (rp.can_fetch("linkcheck", u) and rp.can_fetch("ClaudeBot", u)):
-                put({"u": u, "s": -1}); continue
-            put(one(u)); time.sleep(1)
-    with cf.ThreadPoolExecutor(60) as ex:
-        list(ex.map(host, sorted(by, key=lambda h: -len(by[h]))))
+    crawl(by, put)
     save(log); print("おわり", dict(cnt))
 
 def report():

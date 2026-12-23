@@ -78,6 +78,7 @@ def licenses():
 def main():
     S = K.spots(); log = K.load(); lic = licenses(); today = datetime.date.today()
     T = {x[0]: x for x in map(json.loads, open(OSMV, encoding="utf-8"))}
+    p = os.path.join(HERE, "close_watch.json"); gone = json.load(open(p, encoding="utf-8"))["gone"] if os.path.exists(p) else {}   # 毎週の close_watch.py が見つけた「サイトが消えた店」
     sus, ok = {}, {}
     for s in S:
         if s["cat"] not in CATS or s["id"] in log["searched"] or not s["id"][1:].isdigit():
@@ -108,6 +109,8 @@ def main():
                     continue
             elif not live and not any(len(p) >= 3 and p in L[1] for p in parts):
                 pt += 1; why.append(s["area"] + "の営業許可の一覧に無い")
+        if s["id"] in gone:
+            pt += 1; why.append("店のサイトが消えている")
         if pt:
             sus[s["id"]] = {"n": s["name"], "p": s["pref"], "c": s["cat"], "pt": pt, "why": why}
     with open(OUT, "w", encoding="utf-8") as f:

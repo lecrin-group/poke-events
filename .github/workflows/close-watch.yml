@@ -1,0 +1,28 @@
+name: close-watch
+# 週1回（水曜の朝3:40 日本時間）、店の公式サイトをまとめて開いて、「閉店しました」とある店を外す（tools/close_watch.py。2026-12-24）
+# 毎回、見ていない所 → 前に見たのが古い所から順に 6000 URL。外した分は、その日の sync.yml（17:15）でサイトから消える
+on:
+  schedule:
+    - cron: "40 18 * * 2"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: close-watch
+  cancel-in-progress: false
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python3 tools/close_watch.py 6000
+      - run: |
+          git config user.name "poke-events-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tools/checked.json tools/spot_drop.json tools/close_watch.json tools/suspect.json
+          git diff --cached --quiet && exit 0
+          git commit -m "close watch $(TZ=Asia/Tokyo date +%F)"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 10; done
