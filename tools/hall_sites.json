@@ -1,54 +1,524 @@
 [
-{"code": "14z1", "name": "関内ホール（横浜市市民文化会館）", "list": "http://kannaihall.jp", "rx": "www\\.kannaihall\\.jp/detals/\\d+\\.php$", "city": "横浜市中区", "hall": true},
-{"code": "13z1", "name": "調布市文化会館 たづくり", "list": "https://www.chofu-culture-community.org/", "rx": "www\\.chofu\\-culture\\-community\\.org/events/archives/\\d+$", "city": "調布市", "hall": true},
-{"code": "12z1", "name": "J:Com 浦安音楽ホール", "list": "http://www.urayasu-concerthall.jp/", "rx": "www\\.urayasu\\-concerthall\\.jp/ev_calendar/\\?mc_id=\\d+$", "city": "浦安市", "hall": true},
-{"code": "07z1", "name": "けんしん郡山文化センター（郡山市民文化センター）", "list": "https://bunka-manabi.or.jp/kc-center/", "rx": "bunka\\-manabi\\.or\\.jp/kc\\-center/event/\\d+/\\d+\\.html$", "city": "郡山市", "hall": true},
-{"code": "14z2", "name": "KAAT 神奈川芸術劇場", "list": "https://www.kaat.jp/event/search", "rx": "www\\.kaat\\.jp/d/[^/?#]+$", "city": "横浜市中区", "hall": true},
-{"code": "01z1", "name": "帯広市民文化ホール", "list": "https://www.obihiro-foundation.jp/shisetsu/bunkahall/", "rx": "www\\.obihiro\\-foundation\\.jp/bunka_event/\\d+/$", "city": "帯広市", "hall": true},
-{"code": "01z2", "name": "札幌市教育文化会館", "list": "https://www.kyobun.org/event.html", "rx": "www\\.kyobun\\.org/event_schedule\\.html\\?id=\\d+$", "city": "札幌市中央区", "hall": true},
-{"code": "13z2", "name": "武蔵野市民文化会館", "list": "https://www.musashino.or.jp/bunka/1002092/index.html", "rx": "www\\.musashino\\.or\\.jp/bunka/\\d+/\\d+\\.html$", "city": "武蔵野市", "hall": true, "cut": "\\s*\\|\\s*武蔵野.*$"},
-{"code": "45z1", "name": "宮崎市民文化ホール", "list": "https://www.miyazakibunkahall.jp/", "rx": "www\\.miyazakibunkahall\\.jp/event/\\d+\\.html$", "city": "宮崎市", "hall": true},
-{"code": "13z3", "name": "武蔵村山市民会館（さくらホール）", "list": "https://www.musashimurayama-sakurahall.jp/event/", "rx": "www\\.musashimurayama\\-sakurahall\\.jp/event/\\d+/$", "city": "武蔵村山市", "hall": true},
-{"code": "28z1", "name": "加古川市民会館", "list": "https://www.kakogawa-shimin.jp/event/", "rx": "www\\.kakogawa\\-shimin\\.jp/event/\\d+/$", "city": "加古川市", "hall": true},
-{"code": "23z1", "name": "豊田市コンサートホール", "list": "https://www.t-cn.gr.jp/", "rx": "www\\.t\\-cn\\.gr\\.jp/\\d+/$", "city": "豊田市", "hall": true},
-{"code": "33z1", "name": "倉敷市民会館", "list": "https://arsk.jp/shimin/", "rx": "arsk\\.jp/shimin/event/\\d+/$", "city": "倉敷市", "hall": true},
-{"code": "24z1", "name": "伊賀市文化会館", "list": "https://www.bunto.com/?cat=5", "rx": "www\\.bunto\\.com/\\?p=\\d+$", "city": "伊賀市", "hall": true, "cut": "\\s*[–-]\\s*伊賀市文.*$"},
-{"code": "13z4", "name": "東大和市民会館ハミングホール", "list": "https://www.humming-hall.jp/event-archive.php", "rx": "www\\.humming\\-hall\\.jp/event/\\d+\\.php$", "city": "東大和市", "hall": true},
-{"code": "23z2", "name": "碧南市芸術文化ホール", "list": "https://emerald-hall.jp/event", "rx": "emerald\\-hall\\.jp/event/\\d+$", "city": "碧南市", "hall": true},
-{"code": "23z3", "name": "幸田町民会館", "list": "https://www.happiness.kota.aichi.jp/hall/", "rx": "www\\.happiness\\.kota\\.aichi\\.jp/hall/event/entry\\-\\d+\\.html$", "city": "幸田町", "hall": true},
-{"code": "18z1", "name": "越前市文化センター", "list": "https://www.jigyodan-city-echizen.jp/", "rx": "www\\.jigyodan\\-city\\-echizen\\.jp/event/\\d+\\.html$", "city": "越前市", "hall": true},
-{"code": "13z5", "name": "新宿文化センター", "list": "https://www.regasu-shinjuku.or.jp/bunka-center/", "rx": "www\\.regasu\\-shinjuku\\.or\\.jp/bunka\\-center/shusai/\\d+/$", "city": "新宿区", "hall": true, "cut": "\\s*-\\s*新宿区立.*$"},
-{"code": "04z1", "name": "多賀城市民会館", "list": "https://tagajo-bunka.jp/", "rx": "tagajo\\-bunka\\.jp/event/\\d+/$", "city": "多賀城市", "hall": true},
-{"code": "04z2", "name": "タイハクホール名取（名取市文化会館）", "list": "http://bunka.natori.or.jp/", "rx": "bunka\\.natori\\.or\\.jp/event/\\d+/$", "city": "名取市", "hall": true},
-{"code": "13z6", "name": "豊洲文化センター", "list": "https://www.kcf.or.jp/toyosu/", "rx": "www\\.kcf\\.or\\.jp/toyosu/event/detail/\\?id=\\d+$", "city": "江東区", "hall": true},
-{"code": "02z1", "name": "青森県立三沢航空科学館", "list": "https://kokukagaku.jp/event", "rx": "kokukagaku\\.jp/event/\\d+/$", "city": "三沢市", "hall": false},
-{"code": "46z1", "name": "姶良市文化会館加音ホール", "list": "https://kanonhall.jp/", "rx": "kanonhall\\.jp/events/\\d+$", "city": "姶良市", "hall": true},
-{"code": "37z2", "name": "讃岐おもちゃ美術館", "list": "https://npo-wahaha.net/stm/event/", "rx": "npo\\-wahaha\\.net/stm/event/paid\\-workshop/entry\\-\\d+\\.html$", "city": "高松市", "hall": false},
-{"code": "23z4", "name": "日進市民会館", "list": "https://www.nissin-assist.co.jp/events", "rx": "www\\.nissin\\-assist\\.co\\.jp/events/[^/?#]+$", "city": "日進市", "hall": true, "cut": "\\s*::.*$"},
-{"code": "20z1", "name": "松本市音楽文化ホール", "list": "https://www.harmonyhall.jp/", "rx": "www\\.harmonyhall\\.jp/event/\\d+/$", "city": "松本市", "hall": true},
-{"code": "14z3", "name": "茅ヶ崎市民文化会館", "list": "https://www.chigasaki-hall.jp/", "rx": "www\\.chigasaki\\-hall\\.jp/events/\\d+\\.html$", "city": "茅ヶ崎市", "hall": true},
-{"code": "14z4", "name": "相模原市民会館", "list": "https://sagamiharashimin-k.jp/", "rx": "sagamiharashimin\\-k\\.jp/event/\\d+$", "city": "相模原市中央区", "hall": true},
-{"code": "11z1", "name": "響の森 桶川市民ホール", "list": "https://www.okegawa-hall.jp/event/", "rx": "www\\.okegawa\\-hall\\.jp/event/\\d+/$", "city": "桶川市", "hall": true},
-{"code": "03z1", "name": "釜石市民ホール TETTO", "list": "https://tetto-kamaishi.jp/", "rx": "tetto\\-kamaishi\\.jp/event/\\d+$", "city": "釜石市", "hall": true},
-{"code": "25z1", "name": "大津市民会館", "list": "https://www.otsu-kaikan.jp/event/", "rx": "www\\.otsu\\-kaikan\\.jp/event/\\d+/$", "city": "大津市", "hall": true},
-{"code": "15z1", "name": "魚沼市響きの森文化会館", "list": "https://www.uonumahall.jp/event/", "rx": "www\\.uonumahall\\.jp/event/\\d+/$", "city": "魚沼市", "hall": true},
-{"code": "14z5", "name": "海老名市文化会館", "list": "https://www.ebina-bunka.jp/event/", "rx": "www\\.ebina\\-bunka\\.jp/event/\\d+/$", "city": "海老名市", "hall": true},
-{"code": "13z7", "name": "福生市民会館", "list": "https://fussa-shiminkaikan.jp", "rx": "fussa\\-shiminkaikan\\.jp/event/\\d+\\.php$", "city": "福生市", "hall": true},
-{"code": "12z2", "name": "行徳文化ホールI&I", "list": "https://www.tekona.net/event", "rx": "www\\.tekona\\.net/bunkakaikan/event/\\d+/$", "city": "市川市", "hall": true},
-{"code": "10z1", "name": "太田市民会館", "list": "https://www.otacivichall.net/", "rx": "www\\.otacivichall\\.net/events/event/\\d+\\.html$", "city": "太田市", "hall": true},
-{"code": "38z1", "name": "愛媛県県民文化会館", "list": "https://www.kenbun.jp/event/", "rx": "www\\.kenbun\\.jp/event/\\d+/$", "city": "松山市", "hall": true},
-{"code": "23z5", "name": "西尾市文化会館", "list": "https://nishiobunka.jp/", "rx": "nishiobunka\\.jp/event/entry\\-\\d+\\.html$", "city": "西尾市", "hall": true},
-{"code": "23z6", "name": "尾張旭市文化会館", "list": "https://www.owariasahi-bunkakaikan.jp/", "rx": "www\\.owariasahi\\-bunkakaikan\\.jp/event/\\d+$", "city": "尾張旭市", "hall": true},
-{"code": "22z1", "name": "磐田市民文化会館 かたりあ", "list": "https://www.kataria.jp/event", "rx": "www\\.kataria\\.jp/event/\\d+$", "city": "磐田市", "hall": true},
-{"code": "14z6", "name": "港南区民文化センター ひまわりの郷", "list": "https://himawari-sato.com/", "rx": "himawari\\-sato\\.com/info/\\d+$", "city": "横浜市港南区", "hall": true, "cut": "^【20[\\d/]+】"},
-{"code": "13z8", "name": "町屋文化センター", "list": "https://machiya.acc-arakawa.jp/event", "rx": "machiya\\.acc\\-arakawa\\.jp/event/\\d+/$", "city": "荒川区", "hall": true},
-{"code": "11z2", "name": "秩父市秩父宮記念市民会館", "list": "https://ccbhall.saitama.jp/", "rx": "ccbhall\\.saitama\\.jp/events/event/\\d+/$", "city": "秩父市", "hall": true},
-{"code": "01z3", "name": "札幌市豊平川さけ科学館", "list": "https://salmon-museum.jp/", "rx": "salmon\\-museum\\.jp/\\d+/\\d+/\\d+/\\d+$", "city": "札幌市南区", "hall": false},
-{"code": "43z1", "name": "熊本市健軍文化ホール", "list": "https://kengunbunka.jp/", "rx": "kengunbunka\\.jp/watch/[^/?#]+/$", "city": "熊本市東区", "hall": true},
-{"code": "41z1", "name": "佐賀大学美術館", "list": "https://museum.saga-u.ac.jp/", "rx": "museum\\.saga\\-u\\.ac\\.jp/proposal/\\d+$", "city": "佐賀市", "hall": false},
-{"code": "40z1", "name": "大牟田文化会館", "list": "https://omuta-bunka-kaikan.or.jp/", "rx": "omuta\\-bunka\\-kaikan\\.or\\.jp/archives/news/\\d+\\-1$", "city": "大牟田市", "hall": true},
-{"code": "22z2", "name": "時之栖アリーナ", "list": "https://www.tokinosumika.com/event", "rx": "www\\.tokinosumika\\.com/\\d+/$", "city": "御殿場市", "hall": false},
-{"code": "15z2", "name": "新潟県民会館", "list": "https://www.niigata-kenminkaikan.jp/event/calender/", "rx": "www\\.niigata\\-kenminkaikan\\.jp/event/\\d+/$", "city": "新潟市中央区", "hall": true},
-{"code": "14z7", "name": "やまと芸術文化ホール", "list": "https://www.yamato-bunka.jp/hall/", "rx": "yamato\\-bunka\\.jp/hall/\\d+/\\d+\\.html$", "city": "大和市", "hall": true},
-{"code": "06z1", "name": "荘銀タクト鶴岡（鶴岡市文化会館）", "list": "https://tact-tsuruoka.jp/", "rx": "tact\\-tsuruoka\\.jp/events/\\d+$", "city": "鶴岡市", "hall": true}
+ {
+  "code": "14z1",
+  "name": "関内ホール（横浜市市民文化会館）",
+  "list": "http://kannaihall.jp",
+  "rx": "www\\.kannaihall\\.jp/detals/\\d+\\.php$",
+  "city": "横浜市中区",
+  "hall": true
+ },
+ {
+  "code": "13z1",
+  "name": "調布市文化会館 たづくり",
+  "list": "https://www.chofu-culture-community.org/",
+  "rx": "www\\.chofu\\-culture\\-community\\.org/events/archives/\\d+$",
+  "city": "調布市",
+  "hall": true
+ },
+ {
+  "code": "12z1",
+  "name": "J:Com 浦安音楽ホール",
+  "list": "http://www.urayasu-concerthall.jp/",
+  "rx": "www\\.urayasu\\-concerthall\\.jp/ev_calendar/\\?mc_id=\\d+$",
+  "city": "浦安市",
+  "hall": true
+ },
+ {
+  "code": "07z1",
+  "name": "けんしん郡山文化センター（郡山市民文化センター）",
+  "list": "https://bunka-manabi.or.jp/kc-center/",
+  "rx": "bunka\\-manabi\\.or\\.jp/kc\\-center/event/\\d+/\\d+\\.html$",
+  "city": "郡山市",
+  "hall": true
+ },
+ {
+  "code": "14z2",
+  "name": "KAAT 神奈川芸術劇場",
+  "list": "https://www.kaat.jp/event/search",
+  "rx": "www\\.kaat\\.jp/d/[^/?#]+$",
+  "city": "横浜市中区",
+  "hall": true
+ },
+ {
+  "code": "01z1",
+  "name": "帯広市民文化ホール",
+  "list": "https://www.obihiro-foundation.jp/shisetsu/bunkahall/",
+  "rx": "www\\.obihiro\\-foundation\\.jp/bunka_event/\\d+/$",
+  "city": "帯広市",
+  "hall": true
+ },
+ {
+  "code": "01z2",
+  "name": "札幌市教育文化会館",
+  "list": "https://www.kyobun.org/event.html",
+  "rx": "www\\.kyobun\\.org/event_schedule\\.html\\?id=\\d+$",
+  "city": "札幌市中央区",
+  "hall": true
+ },
+ {
+  "code": "13z2",
+  "name": "武蔵野市民文化会館",
+  "list": "https://www.musashino.or.jp/bunka/1002092/index.html",
+  "rx": "www\\.musashino\\.or\\.jp/bunka/\\d+/\\d+\\.html$",
+  "city": "武蔵野市",
+  "hall": true,
+  "cut": "\\s*\\|\\s*武蔵野.*$"
+ },
+ {
+  "code": "45z1",
+  "name": "宮崎市民文化ホール",
+  "list": "https://www.miyazakibunkahall.jp/",
+  "rx": "www\\.miyazakibunkahall\\.jp/event/\\d+\\.html$",
+  "city": "宮崎市",
+  "hall": true
+ },
+ {
+  "code": "13z3",
+  "name": "武蔵村山市民会館（さくらホール）",
+  "list": "https://www.musashimurayama-sakurahall.jp/event/",
+  "rx": "www\\.musashimurayama\\-sakurahall\\.jp/event/\\d+/$",
+  "city": "武蔵村山市",
+  "hall": true
+ },
+ {
+  "code": "28z1",
+  "name": "加古川市民会館",
+  "list": "https://www.kakogawa-shimin.jp/event/",
+  "rx": "www\\.kakogawa\\-shimin\\.jp/event/\\d+/$",
+  "city": "加古川市",
+  "hall": true
+ },
+ {
+  "code": "23z1",
+  "name": "豊田市コンサートホール",
+  "list": "https://www.t-cn.gr.jp/",
+  "rx": "www\\.t\\-cn\\.gr\\.jp/\\d+/$",
+  "city": "豊田市",
+  "hall": true
+ },
+ {
+  "code": "33z1",
+  "name": "倉敷市民会館",
+  "list": "https://arsk.jp/shimin/",
+  "rx": "arsk\\.jp/shimin/event/\\d+/$",
+  "city": "倉敷市",
+  "hall": true
+ },
+ {
+  "code": "24z1",
+  "name": "伊賀市文化会館",
+  "list": "https://www.bunto.com/?cat=5",
+  "rx": "www\\.bunto\\.com/\\?p=\\d+$",
+  "city": "伊賀市",
+  "hall": true,
+  "cut": "\\s*[–-]\\s*伊賀市文.*$"
+ },
+ {
+  "code": "13z4",
+  "name": "東大和市民会館ハミングホール",
+  "list": "https://www.humming-hall.jp/event-archive.php",
+  "rx": "www\\.humming\\-hall\\.jp/event/\\d+\\.php$",
+  "city": "東大和市",
+  "hall": true
+ },
+ {
+  "code": "23z2",
+  "name": "碧南市芸術文化ホール",
+  "list": "https://emerald-hall.jp/event",
+  "rx": "emerald\\-hall\\.jp/event/\\d+$",
+  "city": "碧南市",
+  "hall": true
+ },
+ {
+  "code": "23z3",
+  "name": "幸田町民会館",
+  "list": "https://www.happiness.kota.aichi.jp/hall/",
+  "rx": "www\\.happiness\\.kota\\.aichi\\.jp/hall/event/entry\\-\\d+\\.html$",
+  "city": "幸田町",
+  "hall": true
+ },
+ {
+  "code": "18z1",
+  "name": "越前市文化センター",
+  "list": "https://www.jigyodan-city-echizen.jp/",
+  "rx": "www\\.jigyodan\\-city\\-echizen\\.jp/event/\\d+\\.html$",
+  "city": "越前市",
+  "hall": true
+ },
+ {
+  "code": "13z5",
+  "name": "新宿文化センター",
+  "list": "https://www.regasu-shinjuku.or.jp/bunka-center/",
+  "rx": "www\\.regasu\\-shinjuku\\.or\\.jp/bunka\\-center/shusai/\\d+/$",
+  "city": "新宿区",
+  "hall": true,
+  "cut": "\\s*-\\s*新宿区立.*$"
+ },
+ {
+  "code": "04z1",
+  "name": "多賀城市民会館",
+  "list": "https://tagajo-bunka.jp/",
+  "rx": "tagajo\\-bunka\\.jp/event/\\d+/$",
+  "city": "多賀城市",
+  "hall": true
+ },
+ {
+  "code": "04z2",
+  "name": "タイハクホール名取（名取市文化会館）",
+  "list": "http://bunka.natori.or.jp/",
+  "rx": "bunka\\.natori\\.or\\.jp/event/\\d+/$",
+  "city": "名取市",
+  "hall": true
+ },
+ {
+  "code": "13z6",
+  "name": "豊洲文化センター",
+  "list": "https://www.kcf.or.jp/toyosu/",
+  "rx": "www\\.kcf\\.or\\.jp/toyosu/event/detail/\\?id=\\d+$",
+  "city": "江東区",
+  "hall": true
+ },
+ {
+  "code": "02z1",
+  "name": "青森県立三沢航空科学館",
+  "list": "https://kokukagaku.jp/event",
+  "rx": "kokukagaku\\.jp/event/\\d+/$",
+  "city": "三沢市",
+  "hall": false
+ },
+ {
+  "code": "46z1",
+  "name": "姶良市文化会館加音ホール",
+  "list": "https://kanonhall.jp/",
+  "rx": "kanonhall\\.jp/events/\\d+$",
+  "city": "姶良市",
+  "hall": true
+ },
+ {
+  "code": "37z2",
+  "name": "讃岐おもちゃ美術館",
+  "list": "https://npo-wahaha.net/stm/event/",
+  "rx": "npo\\-wahaha\\.net/stm/event/paid\\-workshop/entry\\-\\d+\\.html$",
+  "city": "高松市",
+  "hall": false
+ },
+ {
+  "code": "23z4",
+  "name": "日進市民会館",
+  "list": "https://www.nissin-assist.co.jp/events",
+  "rx": "www\\.nissin\\-assist\\.co\\.jp/events/[^/?#]+$",
+  "city": "日進市",
+  "hall": true,
+  "cut": "\\s*::.*$"
+ },
+ {
+  "code": "20z1",
+  "name": "松本市音楽文化ホール",
+  "list": "https://www.harmonyhall.jp/",
+  "rx": "www\\.harmonyhall\\.jp/event/\\d+/$",
+  "city": "松本市",
+  "hall": true
+ },
+ {
+  "code": "14z3",
+  "name": "茅ヶ崎市民文化会館",
+  "list": "https://www.chigasaki-hall.jp/",
+  "rx": "www\\.chigasaki\\-hall\\.jp/events/\\d+\\.html$",
+  "city": "茅ヶ崎市",
+  "hall": true
+ },
+ {
+  "code": "14z4",
+  "name": "相模原市民会館",
+  "list": "https://sagamiharashimin-k.jp/",
+  "rx": "sagamiharashimin\\-k\\.jp/event/\\d+$",
+  "city": "相模原市中央区",
+  "hall": true
+ },
+ {
+  "code": "11z1",
+  "name": "響の森 桶川市民ホール",
+  "list": "https://www.okegawa-hall.jp/event/",
+  "rx": "www\\.okegawa\\-hall\\.jp/event/\\d+/$",
+  "city": "桶川市",
+  "hall": true
+ },
+ {
+  "code": "03z1",
+  "name": "釜石市民ホール TETTO",
+  "list": "https://tetto-kamaishi.jp/",
+  "rx": "tetto\\-kamaishi\\.jp/event/\\d+$",
+  "city": "釜石市",
+  "hall": true
+ },
+ {
+  "code": "25z1",
+  "name": "大津市民会館",
+  "list": "https://www.otsu-kaikan.jp/event/",
+  "rx": "www\\.otsu\\-kaikan\\.jp/event/\\d+/$",
+  "city": "大津市",
+  "hall": true
+ },
+ {
+  "code": "15z1",
+  "name": "魚沼市響きの森文化会館",
+  "list": "https://www.uonumahall.jp/event/",
+  "rx": "www\\.uonumahall\\.jp/event/\\d+/$",
+  "city": "魚沼市",
+  "hall": true
+ },
+ {
+  "code": "14z5",
+  "name": "海老名市文化会館",
+  "list": "https://www.ebina-bunka.jp/event/",
+  "rx": "www\\.ebina\\-bunka\\.jp/event/\\d+/$",
+  "city": "海老名市",
+  "hall": true
+ },
+ {
+  "code": "13z7",
+  "name": "福生市民会館",
+  "list": "https://fussa-shiminkaikan.jp",
+  "rx": "fussa\\-shiminkaikan\\.jp/event/\\d+\\.php$",
+  "city": "福生市",
+  "hall": true
+ },
+ {
+  "code": "12z2",
+  "name": "行徳文化ホールI&I",
+  "list": "https://www.tekona.net/event",
+  "rx": "www\\.tekona\\.net/bunkakaikan/event/\\d+/$",
+  "city": "市川市",
+  "hall": true
+ },
+ {
+  "code": "10z1",
+  "name": "太田市民会館",
+  "list": "https://www.otacivichall.net/",
+  "rx": "www\\.otacivichall\\.net/events/event/\\d+\\.html$",
+  "city": "太田市",
+  "hall": true
+ },
+ {
+  "code": "38z1",
+  "name": "愛媛県県民文化会館",
+  "list": "https://www.kenbun.jp/event/",
+  "rx": "www\\.kenbun\\.jp/event/\\d+/$",
+  "city": "松山市",
+  "hall": true
+ },
+ {
+  "code": "23z5",
+  "name": "西尾市文化会館",
+  "list": "https://nishiobunka.jp/",
+  "rx": "nishiobunka\\.jp/event/entry\\-\\d+\\.html$",
+  "city": "西尾市",
+  "hall": true
+ },
+ {
+  "code": "23z6",
+  "name": "尾張旭市文化会館",
+  "list": "https://www.owariasahi-bunkakaikan.jp/",
+  "rx": "www\\.owariasahi\\-bunkakaikan\\.jp/event/\\d+$",
+  "city": "尾張旭市",
+  "hall": true
+ },
+ {
+  "code": "22z1",
+  "name": "磐田市民文化会館 かたりあ",
+  "list": "https://www.kataria.jp/event",
+  "rx": "www\\.kataria\\.jp/event/\\d+$",
+  "city": "磐田市",
+  "hall": true
+ },
+ {
+  "code": "14z6",
+  "name": "港南区民文化センター ひまわりの郷",
+  "list": "https://himawari-sato.com/",
+  "rx": "himawari\\-sato\\.com/info/\\d+$",
+  "city": "横浜市港南区",
+  "hall": true,
+  "cut": "^【20[\\d/]+】"
+ },
+ {
+  "code": "13z8",
+  "name": "町屋文化センター",
+  "list": "https://machiya.acc-arakawa.jp/event",
+  "rx": "machiya\\.acc\\-arakawa\\.jp/event/\\d+/$",
+  "city": "荒川区",
+  "hall": true
+ },
+ {
+  "code": "11z2",
+  "name": "秩父市秩父宮記念市民会館",
+  "list": "https://ccbhall.saitama.jp/",
+  "rx": "ccbhall\\.saitama\\.jp/events/event/\\d+/$",
+  "city": "秩父市",
+  "hall": true
+ },
+ {
+  "code": "01z3",
+  "name": "札幌市豊平川さけ科学館",
+  "list": "https://salmon-museum.jp/",
+  "rx": "salmon\\-museum\\.jp/\\d+/\\d+/\\d+/\\d+$",
+  "city": "札幌市南区",
+  "hall": false
+ },
+ {
+  "code": "43z1",
+  "name": "熊本市健軍文化ホール",
+  "list": "https://kengunbunka.jp/",
+  "rx": "kengunbunka\\.jp/watch/[^/?#]+/$",
+  "city": "熊本市東区",
+  "hall": true
+ },
+ {
+  "code": "41z1",
+  "name": "佐賀大学美術館",
+  "list": "https://museum.saga-u.ac.jp/",
+  "rx": "museum\\.saga\\-u\\.ac\\.jp/proposal/\\d+$",
+  "city": "佐賀市",
+  "hall": false
+ },
+ {
+  "code": "40z1",
+  "name": "大牟田文化会館",
+  "list": "https://omuta-bunka-kaikan.or.jp/",
+  "rx": "omuta\\-bunka\\-kaikan\\.or\\.jp/archives/news/\\d+\\-1$",
+  "city": "大牟田市",
+  "hall": true
+ },
+ {
+  "code": "22z2",
+  "name": "時之栖アリーナ",
+  "list": "https://www.tokinosumika.com/event",
+  "rx": "www\\.tokinosumika\\.com/\\d+/$",
+  "city": "御殿場市",
+  "hall": false
+ },
+ {
+  "code": "15z2",
+  "name": "新潟県民会館",
+  "list": "https://www.niigata-kenminkaikan.jp/event/calender/",
+  "rx": "www\\.niigata\\-kenminkaikan\\.jp/event/\\d+/$",
+  "city": "新潟市中央区",
+  "hall": true
+ },
+ {
+  "code": "14z7",
+  "name": "やまと芸術文化ホール",
+  "list": "https://www.yamato-bunka.jp/hall/",
+  "rx": "yamato\\-bunka\\.jp/hall/\\d+/\\d+\\.html$",
+  "city": "大和市",
+  "hall": true
+ },
+ {
+  "code": "06z1",
+  "name": "荘銀タクト鶴岡（鶴岡市文化会館）",
+  "list": "https://tact-tsuruoka.jp/",
+  "rx": "tact\\-tsuruoka\\.jp/events/\\d+$",
+  "city": "鶴岡市",
+  "hall": true
+ },
+ {
+  "code": "13z9",
+  "name": "港区立みなと科学館",
+  "list": "https://minato-kagaku.tokyo/events",
+  "rx": "minato\\-kagaku\\.tokyo/event/[^/?#]+/$",
+  "city": "港区"
+ },
+ {
+  "code": "34z1",
+  "name": "広島市交通科学館（ヌマジ交通ミュージアム）",
+  "list": "http://www.vehicle.city.hiroshima.jp/event/",
+  "rx": "www\\.vehicle\\.city\\.hiroshima\\.jp/event/detail\\?id=\\d+$",
+  "city": "広島市安佐南区"
+ },
+ {
+  "code": "40z2",
+  "name": "福岡県青少年科学館",
+  "list": "https://science.pref.fukuoka.jp/events/",
+  "rx": "science\\.pref\\.fukuoka\\.jp/events/fsm\\-\\d+/$",
+  "city": "久留米市"
+ },
+ {
+  "code": "06z2",
+  "name": "山形市民会館",
+  "list": "https://www.shanshanshan.jp/",
+  "rx": "www\\.shanshanshan\\.jp/event/event\\-\\d+/$",
+  "city": "山形市",
+  "hall": true,
+  "cut": "\\s*取り扱い終了$"
+ },
+ {
+  "code": "16z1",
+  "name": "富山県美術館",
+  "list": "https://tad-toyama.jp/exhibition-event/category/event",
+  "rx": "tad\\-toyama\\.jp/exhibition\\-event/\\d+$",
+  "city": "富山市"
+ },
+ {
+  "code": "28z2",
+  "name": "明石市立市民会館",
+  "list": "https://akashi.hall-info.jp/event/",
+  "rx": "akashi\\.hall\\-info\\.jp/event/akashi/\\d+\\.html$",
+  "city": "明石市",
+  "hall": true
+ },
+ {
+  "code": "45z2",
+  "name": "延岡総合文化センター",
+  "list": "https://www.nobeoka-bunka.com/event/owner/",
+  "rx": "www\\.nobeoka\\-bunka\\.com/event/\\d+/$",
+  "city": "延岡市",
+  "hall": true
+ },
+ {
+  "code": "13z10",
+  "name": "静嘉堂文庫美術館",
+  "list": "https://www.seikado.or.jp",
+  "rx": "www\\.seikado\\.or\\.jp/event\\d+/$",
+  "city": "千代田区"
+ },
+ {
+  "code": "13z11",
+  "name": "松岡美術館",
+  "list": "https://www.matsuoka-museum.jp/",
+  "rx": "www\\.matsuoka\\-museum\\.jp/contents/\\d+/$",
+  "city": "港区",
+  "cut": "\\s*>\\s*松岡美術館$"
+ },
+ {
+  "code": "17z1",
+  "name": "石川県能登島ガラス美術館",
+  "list": "https://nanao-af.jp/glass/",
+  "rx": "nanao\\-af\\.jp/glass/[^/?#]+/$",
+  "city": "七尾市"
+ },
+ {
+  "code": "28z3",
+  "name": "赤とんぼ文化ホール",
+  "list": "http://www.tatsuno-cityhall.jp/abh/",
+  "rx": "www\\.tatsuno\\-cityhall\\.jp/abh/abhevent/\\d+/e\\d+\\.html$",
+  "city": "たつの市",
+  "hall": true,
+  "cut": "^令和\\d+年\\d+月\\d+日[(（][^)）]*[)）]|\\s*たつの市総合文化会館.*$"
+ },
+ {
+  "code": "36z1",
+  "name": "阿南市文化会館 夢ホール",
+  "list": "https://www.yumecosmo.jp/",
+  "rx": "www\\.yumecosmo\\.jp/entry_event\\d+\\.php\\?eid=\\d+$",
+  "city": "阿南市",
+  "hall": true,
+  "cut": "^【貸館イベント】|\\d{4}年\\d+月\\d+日[(（][^)）]*[)）]\\s*|^\\d{4}\\.\\d+\\.\\d+[(（].[)）]"
+ },
+ {
+  "code": "13z12",
+  "name": "ちひろ美術館・東京",
+  "list": "https://chihiro.jp/tokyo/events/",
+  "rx": "chihiro\\.jp/tokyo/events/\\d+/$",
+  "city": "練馬区",
+  "cut": "\\s*[|｜]\\s*世界初の.*$"
+ }
 ]
