@@ -325,6 +325,16 @@ BOX = {      # 1件ぶんの形。u リンク・t 題名・d 日付・v 会場
  "37e": r"<span class='e_icon\d+'>(?P<v>[^<]*)</span><h3><a href='(?P<u>[^']+)'>(?P<t>.*?)</a></h3>",
 }
 
+# 2026-12-24 店データ（Overture Maps）から公式アドレスを拾い、find_event_sites.py で試し読みして取れたホール・施設（tools/hall_sites.json。足すときはこのファイルに1行）
+CUT = {}
+for _h in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "hall_sites.json"), encoding="utf-8")):
+    _c = _h["code"]
+    SITES[_c] = (_h["name"], _h["list"] if isinstance(_h["list"], list) else [_h["list"]], _h["rx"], 1); FAC[_c] = _h["name"]; HOME[_c] = _h["city"]; LIMIT[_c] = 60; NEW[_c] = SITES[_c]
+    if _h.get("cut"):      # 題名の後ろ（前）の飾り
+        CUT[_c] = _h["cut"]
+    if _h.get("hall"):
+        HALL.add(_c)
+
 def get(url, t=40):
     last = None
     for i in range(2):
@@ -776,6 +786,10 @@ def site(code, cache):
             title = re.sub(r"^【(?:主催|共催|貸館)】\s*|\s*-\s*" + re.escape(FAC[code]) + "$", "", title.replace("||", " ")).strip()
             if re.search(r"採用|おゆうぎ会|入学試験|社員|総会|決起|就職|共催事業|休館|授与式|卒業|振袖|著作権講座|舞台技術|むらづくりフォーラム|依存症", title):
                 st["ng"] += 1; continue
+        if code in CUT:
+            title = re.sub(CUT[code], "", title).strip()
+        if code in FAC and re.search(r"自習室|保守点検|防災講演会|20歳の集い|ミュージアムショップ", title):
+            st["ng"] += 1; continue
         title = re.split(r"\s+[|｜]\s+", title)[0].strip() if title else title     # 「題名 | えべつコレクション」の後ろの飾り
         if not title or NO.search(title):
             st["ng"] += 1; continue
@@ -801,6 +815,8 @@ def site(code, cache):
         elif code in FAC and FAC[code] not in venue:      # 施設の催しは「2階 多目的ホール」だけだと分からないので施設名を頭に
             venue = FAC[code] + (" " + venue if venue and venue != HOME.get(code) else "")
         venue = re.sub(r"^(?:会場|場所|開催場所)\s*[:：]?\s*", "", venue)[:60]
+        if "z" in code:
+            venue = re.sub(r"\s*(?:【料金】|演目).*$", "", venue)
         area = city(code[:2], d["addr"], d["venue"], d["area"], title, d["title"]) or HOME.get(code) or by_venue(code[:2], venue)
         if code == "43h":      # 県内のほかの市のホールでの公演が多い：「荒尾総合文化センター」→ 荒尾市
             city(code[:2], ""); area = next((x for x in CITY.get(code[:2], []) if len(x) >= 3 and x[:-1] in venue), area)

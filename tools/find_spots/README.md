@@ -1,0 +1,14 @@
+# 弱いジャンルのスポットをまとめて足す道具（2026-12-24）
+
+無料の店データ（Overture Maps Places、日本 約440万件）で候補を探し、**1か所ずつ公式サイトを開いて確かめた所だけ**を `tools/site_spots.json` に入れる。毎日は動かさない。`official_spots.py` の src_hand が site_spots.json を読む。
+
+作業用のフォルダに poke-events を clone し、この中のファイルを（番号を取った名前 cand.py・ver.py・judge.py・fin.py・fresh.py・build.py にして）置いて、順に動かす。DuckDB は `python3 -m venv v && v/bin/pip install duckdb`。
+
+1. `1_overture.py`：店データを日本の範囲だけ ov.db に取る（約4分。リリースの日付を最新に直す）
+2. `2_cand.py`：ジャンルごとの候補。もう載っている所・閉店で外した所（spot_drop.json）・まとめサイトやSNSだけの所をのぞく。ジャンルを足すときは R に1行。`2_cand_b.py` はカフェなど（県をしぼる。P4）
+3. `3_ver.py 番号 5`：公式サイトを読む（5つに分けて同時に。約4分で1.5万か所）。robots.txt で断っている所は読まない
+4. `4_judge.py`：ジャンルの言葉・同じ市の住所・名前があり、電話か番地が店データと合う所だけ残す。閉店の案内・乗っ取られたサイトは外す
+5. `5_fin.py` → `6_fresh.py`：重なりを外し、2025年以降の更新の印がある所だけ残す
+6. `7_build.py`：`drops.py`（目で見て決めた外す名前）を当てて site_spots.json を作る。**名前の一覧を必ず目で見る**
+
+`halls.py`：文化ホール・科学館などの公式アドレスを拾う → `tools/find_event_sites.py` で試し読み → 題名と日付を見て `tools/hall_sites.json` に1行足す。

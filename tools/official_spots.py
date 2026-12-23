@@ -500,7 +500,10 @@ def src_hand():
          "パラグライダー": "スポーツ・体を動かす",   # 2026-12-24 日本ハング・パラグライディング連盟（JHF）と日本パラグライダー協会（JPA）の登録・公認スクール一覧
          "茶道・書道・和菓子体験": "体験・インバウンド",   # 2026-12-24 1か所ずつ公式で体験と住所を確かめた所
          "サーフィン": "スポーツ・体を動かす"}   # サーフィンは日本サーフィン連盟の公認スクール一覧 https://www.nsa-surf.org/school/list/（住所はスクールを開く海岸）   # アニメイトは公式の店舗一覧 https://www.animate.co.jp/shop/search/area:N/（2026-12-22）   # ボウリングは日本ボウリング場協会「全国加盟ボウリング場」の地域別PDF（2026-12-22 ナギサ「読んでいいよ」。読み取りは tools/bowl_parse.py）
-    return [dict(r, grp=G[r["cat"]]) for r in json.load(open(os.path.join(HERE, "hand_spots.json"), encoding="utf-8"))]
+    out = [dict(r, grp=G[r["cat"]]) for r in json.load(open(os.path.join(HERE, "hand_spots.json"), encoding="utf-8"))]
+    # 2026-12-24 弱いジャンルをまとめて足した分（tools/site_spots.json）。店データ（Overture Maps）で候補を探し、公式サイトで営業内容・名前・電話か番地を確かめた所だけ。作り方は tools/find_spots/README.md
+    p = os.path.join(HERE, "site_spots.json")
+    return out + (json.load(open(p, encoding="utf-8")) if os.path.exists(p) else [])
 
 def src_chain(k):
     """店の多い全国チェーン（2026-12-21）。tools/chain_spots.py が公式の店舗一覧から作った tools/chain_spots.json を読むだけ"""
