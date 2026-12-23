@@ -3443,6 +3443,30 @@
    "src": "おいでませ山口へ（山口県観光連盟）"
   },
   {
+   "id": "pk35d-improvisation",
+   "title": "即興!",
+   "pref": "35",
+   "area": "山口市",
+   "venue": "山口情報芸術センター YCAM スタジオA",
+   "cat": "フェス・祭り",
+   "start": "2026-10-17",
+   "end": "2027-03-01",
+   "url": "https://special.ycam.jp/otomo-sokkyo/",
+   "src": "山口情報芸術センター YCAM"
+  },
+  {
+   "id": "pk35d-playwithdance",
+   "title": "Play with《Dance》",
+   "pref": "35",
+   "area": "山口市",
+   "venue": "山口情報芸術センター YCAM スタジオA",
+   "cat": "フェス・祭り",
+   "start": "2026-10-17",
+   "end": "2027-02-27",
+   "url": "https://www.ycam.jp/events/2026/play-with-dance/",
+   "src": "山口情報芸術センター YCAM"
+  },
+  {
    "id": "pk42-102249",
    "title": "Hello Kitty展 -わたしが変わるとキティも変わる",
    "pref": "42",
@@ -3525,6 +3549,18 @@
    "end": "2027-01-17",
    "url": "https://www.pyonta.city.hiroshima.jp/event_guide/list/detail?id=39737",
    "src": "広島市こども文化科学館"
+  },
+  {
+   "id": "pk35d-gallerytourwithcurator",
+   "title": "キュレーターと巡るツアー",
+   "pref": "35",
+   "area": "山口市",
+   "venue": "山口情報芸術センター YCAM",
+   "cat": "フェス・祭り",
+   "start": "2026-10-18",
+   "end": "2027-02-27",
+   "url": "https://www.ycam.jp/events/2026/gallery-tour-with-curator/",
+   "src": "山口情報芸術センター YCAM"
   },
   {
    "id": "pk10-354",
@@ -6857,6 +6893,18 @@
    "src": "はこぶら（函館市公式観光情報）"
   },
   {
+   "id": "pk03g-r8tatsuyatanaka",
+   "title": "田中達也展 みたてのくみたて",
+   "pref": "03",
+   "area": "盛岡市",
+   "venue": "盛岡市民文化ホール 展示ホール",
+   "cat": "展示会",
+   "start": "2026-11-14",
+   "end": "2027-01-17",
+   "url": "https://www.mfca.jp/shiminbunka/jigyo/r8tatsuya-tanaka",
+   "src": "盛岡市民文化ホール"
+  },
+  {
    "id": "pk04a-215",
    "title": "宮城県美術館 いま、私は現代アートと出会う -草間彌生、奈良美智、村上隆、アンディ・ウォーホル、バンクシー ...",
    "pref": "04",
@@ -8606,6 +8654,30 @@
    "src": "岡山観光WEB"
   },
   {
+   "id": "pk35d-ruplayfuldepartmentstore",
+   "title": "コロガルあそびのひゃっかてん2026",
+   "pref": "35",
+   "area": "山口市",
+   "venue": "山口井筒屋(山口県山口市中市町3-3)2階",
+   "cat": "フェス・祭り",
+   "start": "2026-11-21",
+   "end": "2027-01-11",
+   "url": "https://www.ycam.jp/events/2026/korogaru-playful-department-store/",
+   "src": "山口情報芸術センター YCAM"
+  },
+  {
+   "id": "pk35d-workshopofsokkyo",
+   "title": "即興!のための準備運動",
+   "pref": "35",
+   "area": "山口市",
+   "venue": "山口情報芸術センター YCAM",
+   "cat": "フェス・祭り",
+   "start": "2026-11-21",
+   "end": "2027-02-13",
+   "url": "https://www.ycam.jp/events/2026/workshop-of-sokkyo/",
+   "src": "山口情報芸術センター YCAM"
+  },
+  {
    "id": "pk36-69105",
    "title": "大塚国際美術館 ロマンチック クリスマス",
    "pref": "36",
@@ -8813,6 +8885,18 @@
    "end": "2027-01-30",
    "url": "https://www.ibarakankou.jp/event/11november/DB007event6.html",
    "src": "岡山観光WEB"
+  },
+  {
+   "id": "pk35d-gallerytourwithengineer",
+   "title": "エンジニアと巡るツアー",
+   "pref": "35",
+   "area": "山口市",
+   "venue": "山口情報芸術センター YCAM",
+   "cat": "フェス・祭り",
+   "start": "2026-11-22",
+   "end": "2027-02-21",
+   "url": "https://www.ycam.jp/events/2026/gallery-tour-with-engineer/",
+   "src": "山口情報芸術センター YCAM"
   },
   {
    "id": "pk38-5285",
@@ -14919,18 +15003,6 @@
    "src": "遠野時間（遠野市観光協会）"
   },
   {
-   "id": "pk03f-p20261223092115",
-   "title": "て 令和8年度第3回企画展示『災害時にもわたしと、わが子の命と健康を守る -防災に「女性と子ども」の視点を-』<陸前高田市>",
-   "pref": "03",
-   "area": "陸前高田市",
-   "venue": "展示場所 :東日本大震災津波伝承館ゾーン4(道の駅側・地域情報スペース) 所在地:",
-   "cat": "展示会",
-   "start": "2026-12-19",
-   "end": "2027-02-14",
-   "url": "https://sanriku-travel.jp/archive/p20261223092115",
-   "src": "さんりく旅しるべ（三陸ＤＭＯセンター）"
-  },
-  {
    "id": "pk04-id1327",
    "title": "樹氷めぐりツアー",
    "pref": "04",
@@ -15964,6 +16036,18 @@
    "src": "京都観光Navi（京都市観光協会）"
   },
   {
+   "id": "pk26q-159939",
+   "title": "京都両洋高等学校吹奏楽部 第15回定期演奏会",
+   "pref": "26",
+   "area": "京都市",
+   "venue": "ロームシアター京都",
+   "cat": "ライブ",
+   "start": "2026-12-23",
+   "end": "2026-12-24",
+   "url": "https://rohmtheatrekyoto.jp/event/159939/",
+   "src": "ロームシアター京都"
+  },
+  {
    "id": "pk27-11483",
    "title": "サンタマリア Xmas Twilight Cruise",
    "pref": "27",
@@ -16098,6 +16182,18 @@
    "end": "2026-12-26",
    "url": "https://www.ssc.slp.or.jp/event/single/126",
    "src": "札幌市青少年科学館"
+  },
+  {
+   "id": "pk01o-eventnum7522",
+   "title": "2026みんなのクリスマスコンサート in Kitara",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 大ホール",
+   "cat": "ライブ",
+   "start": "2026-12-24",
+   "end": "2026-12-24",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7522",
+   "src": "札幌コンサートホール Kitara"
   },
   {
    "id": "pk02-10181",
@@ -16887,6 +16983,18 @@
    "src": "サッポロファクトリー"
   },
   {
+   "id": "pk01o-eventnum7396",
+   "title": "八田智大ピアノ・リサイタル2026 ~聖夜に贈る最高の音~",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 小ホール",
+   "cat": "ライブ",
+   "start": "2026-12-25",
+   "end": "2026-12-25",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7396",
+   "src": "札幌コンサートホール Kitara"
+  },
+  {
    "id": "pk02-8990",
    "title": "プライベートで楽しむ冬の奥入瀬ナイトツアー",
    "pref": "02",
@@ -16921,6 +17029,18 @@
    "end": "2026-12-25",
    "url": "https://www.city.tono.lg.jp/kanko-bunka/kanko-pr/505.html",
    "src": "遠野時間（遠野市観光協会）"
+  },
+  {
+   "id": "pk03f-11453",
+   "title": "第42回伊藤音楽教室ピアノ発表会",
+   "pref": "03",
+   "area": "盛岡市",
+   "venue": "岩手県民会館 中ホール",
+   "cat": "フェス・祭り",
+   "start": "2026-12-25",
+   "end": "2026-12-25",
+   "url": "https://www.iwate-kenmin.jp/events/11453",
+   "src": "岩手県民会館"
   },
   {
    "id": "pk04e-20261225saruyamatakibi",
@@ -17161,6 +17281,30 @@
    "end": "2026-12-25",
    "url": "https://ja.kyoto.travel/event/single.php?event_id=2338",
    "src": "京都観光Navi（京都市観光協会）"
+  },
+  {
+   "id": "pk26q-148465",
+   "title": "ロームシアター京都×京都芸術センター U35 創造支援プログラム “KIPPU” うさぎの喘ギ『なみだ、となり』",
+   "pref": "26",
+   "area": "京都市",
+   "venue": "ロームシアター京都",
+   "cat": "フェス・祭り",
+   "start": "2026-12-25",
+   "end": "2026-12-27",
+   "url": "https://rohmtheatrekyoto.jp/event/148465/",
+   "src": "ロームシアター京都"
+  },
+  {
+   "id": "pk26r-y2026m12key480",
+   "title": "京都市交響楽団 特別演奏会「第九コンサート」",
+   "pref": "26",
+   "area": "京都市",
+   "venue": "京都コンサートホール",
+   "cat": "ライブ",
+   "start": "2026-12-25",
+   "end": "2026-12-26",
+   "url": "https://www.kyotoconcerthall.org/calendar/?y=2026&m=12#key480",
+   "src": "京都コンサートホール"
   },
   {
    "id": "pk27i-6954",
@@ -17581,6 +17725,18 @@
    "src": "札幌市円山動物園"
   },
   {
+   "id": "pk01o-eventnum7510",
+   "title": "札響の第9(17時公演)",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 大ホール",
+   "cat": "ライブ",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7510",
+   "src": "札幌コンサートホール Kitara"
+  },
+  {
    "id": "pk02-10178",
    "title": "青森夜市",
    "pref": "02",
@@ -17627,6 +17783,18 @@
    "end": "2026-12-26",
    "url": "https://www.kanko-hanamaki.ne.jp/event/event_detail.php?id=1276&m=",
    "src": "花巻観光協会"
+  },
+  {
+   "id": "pk03f-11455",
+   "title": "第60回カワイ音楽コンクール",
+   "pref": "03",
+   "area": "盛岡市",
+   "venue": "岩手県民会館 中ホール",
+   "cat": "ライブ",
+   "start": "2026-12-26",
+   "end": "2026-12-27",
+   "url": "https://www.iwate-kenmin.jp/events/11455",
+   "src": "岩手県民会館"
   },
   {
    "id": "pk04-id19899",
@@ -18181,6 +18349,30 @@
    "src": "滋賀・びわ湖観光情報"
   },
   {
+   "id": "pk26q-157459",
+   "title": "京都橘大学吹奏楽部第25回定期演奏会",
+   "pref": "26",
+   "area": "京都市",
+   "venue": "ロームシアター京都",
+   "cat": "ライブ",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "url": "https://rohmtheatrekyoto.jp/event/157459/",
+   "src": "ロームシアター京都"
+  },
+  {
+   "id": "pk26q-158545",
+   "title": "第16回Team Kaida RG新体操発表会",
+   "pref": "26",
+   "area": "京都市",
+   "venue": "ロームシアター京都",
+   "cat": "フェス・祭り",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "url": "https://rohmtheatrekyoto.jp/event/158545/",
+   "src": "ロームシアター京都"
+  },
+  {
    "id": "pk27e-50452-1226",
    "title": "出張レゴ®ブロックイベント",
    "pref": "27",
@@ -18325,6 +18517,18 @@
    "src": "くれトリップ（呉観光協会）"
   },
   {
+   "id": "pk35c-bstr81226",
+   "title": "バックステージツアー",
+   "pref": "35",
+   "area": "長門市",
+   "venue": "ルネッサながと 劇場",
+   "cat": "フェス・祭り",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "url": "https://www.renaissa-nagato.jp/events/bstr81226",
+   "src": "ルネッサながと"
+  },
+  {
    "id": "pk36-75757",
    "title": "阿波おどり会館 冬の特別公演",
    "pref": "36",
@@ -18335,6 +18539,54 @@
    "end": "2026-12-26",
    "url": "https://www.awanavi.jp/archives/event/75757",
    "src": "阿波ナビ（徳島県観光情報サイト）"
+  },
+  {
+   "id": "pk37c-003598",
+   "title": "第21回 児島・宮崎門下生によるピアノコンサート",
+   "pref": "37",
+   "area": "高松市",
+   "venue": "サンポートホール高松 第1小ホール",
+   "cat": "ライブ",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "url": "https://www.sunport-hall.jp/hall/2026/003598.html",
+   "src": "サンポートホール高松"
+  },
+  {
+   "id": "pk37c-003599",
+   "title": "第17回 日本バッハコンクール 高松地区大会",
+   "pref": "37",
+   "area": "高松市",
+   "venue": "サンポートホール高松 第2小ホール",
+   "cat": "フェス・祭り",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "url": "https://www.sunport-hall.jp/hall/2026/003599.html",
+   "src": "サンポートホール高松"
+  },
+  {
+   "id": "pk37e-id11940",
+   "title": "キーウ・クラシック・バレエ ロミオとジュリエット-全幕",
+   "pref": "37",
+   "area": "高松市",
+   "venue": "レクザムホール（香川県県民ホール） 大ホール",
+   "cat": "ライブ",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "url": "https://kenminhall.com/visitors/event_detail/?id=11940",
+   "src": "レクザムホール（香川県県民ホール）"
+  },
+  {
+   "id": "pk37e-id11941",
+   "title": "第51回四国地区高等学校演劇研究大会",
+   "pref": "37",
+   "area": "高松市",
+   "venue": "レクザムホール（香川県県民ホール） 小ホール",
+   "cat": "フェス・祭り",
+   "start": "2026-12-26",
+   "end": "2026-12-27",
+   "url": "https://kenminhall.com/visitors/event_detail/?id=11941",
+   "src": "レクザムホール（香川県県民ホール）"
   },
   {
    "id": "pk38b-mec16230",
@@ -18419,6 +18671,18 @@
    "end": "2026-12-27",
    "url": "https://wellness-arao.com/news/1070/",
    "src": "もっと、もーっと！くまもっと。（熊本県観光連盟）"
+  },
+  {
+   "id": "pk43j-202612202612268893",
+   "title": "ASKA CONCERT TOUR 2026-2027",
+   "pref": "43",
+   "area": "熊本市",
+   "venue": "熊本城ホール メインホール",
+   "cat": "ライブ",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "url": "https://www.kumamoto-jo-hall.jp/event/202612.html#20261226-8893",
+   "src": "熊本城ホール"
   },
   {
    "id": "pk46a-17137",
@@ -18705,6 +18969,30 @@
    "src": "札幌市円山動物園"
   },
   {
+   "id": "pk01o-eventnum7446",
+   "title": "第37回 ブリランテ コンサート",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 小ホール",
+   "cat": "ライブ",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7446",
+   "src": "札幌コンサートホール Kitara"
+  },
+  {
+   "id": "pk01o-eventnum7511",
+   "title": "札響の第9(13時公演)",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 大ホール",
+   "cat": "ライブ",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7511",
+   "src": "札幌コンサートホール Kitara"
+  },
+  {
    "id": "pk03a-eventid1295m",
    "title": "行く食 来る食",
    "pref": "03",
@@ -18969,6 +19257,42 @@
    "src": "滋賀・びわ湖観光情報"
   },
   {
+   "id": "pk25e-ninorotalecture2026",
+   "title": "オペラ講座『フィレンツェの麦わら帽子』",
+   "pref": "25",
+   "area": "大津市",
+   "venue": "びわ湖ホール コラボしが21 大会議室(3階)",
+   "cat": "ライブ",
+   "start": "2026-12-27",
+   "end": "2027-02-07",
+   "url": "https://www.biwako-hall.or.jp/performance/nino_rota_lecture2026",
+   "src": "びわ湖ホール"
+  },
+  {
+   "id": "pk26r-y2026m12key855",
+   "title": "ラピスドリームオーケストラ 第15回定期演奏会",
+   "pref": "26",
+   "area": "京都市",
+   "venue": "京都コンサートホール",
+   "cat": "ライブ",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "url": "https://www.kyotoconcerthall.org/calendar/?y=2026&m=12#key855",
+   "src": "京都コンサートホール"
+  },
+  {
+   "id": "pk26r-y2026m12key866",
+   "title": "同立ブラスソロイスツ 第10回記念演奏会",
+   "pref": "26",
+   "area": "京都市",
+   "venue": "京都コンサートホール",
+   "cat": "ライブ",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "url": "https://www.kyotoconcerthall.org/calendar/?y=2026&m=12#key866",
+   "src": "京都コンサートホール"
+  },
+  {
    "id": "pk27g-28931",
    "title": "フリマ大陸主催 花博鶴見緑地フリーマーケット【2026.12.27】",
    "pref": "27",
@@ -19197,6 +19521,30 @@
    "src": "阿波ナビ（徳島県観光情報サイト）"
   },
   {
+   "id": "pk37c-003600",
+   "title": "Kagawa Brass Rings 第22回定期演奏会",
+   "pref": "37",
+   "area": "高松市",
+   "venue": "サンポートホール高松 大ホール",
+   "cat": "ライブ",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "url": "https://www.sunport-hall.jp/hall/2026/003600.html",
+   "src": "サンポートホール高松"
+  },
+  {
+   "id": "pk37c-003601",
+   "title": "ウィンターファミリーコンサート2026",
+   "pref": "37",
+   "area": "高松市",
+   "venue": "サンポートホール高松 第2小ホール",
+   "cat": "ライブ",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "url": "https://www.sunport-hall.jp/hall/2026/003601.html",
+   "src": "サンポートホール高松"
+  },
+  {
    "id": "pk42-61348",
    "title": "えぼし冬まつり",
    "pref": "42",
@@ -19207,6 +19555,18 @@
    "end": "2027-01-17",
    "url": "https://www.nagasaki-tabinet.com/event/61348",
    "src": "ながさき旅ネット（長崎県観光連盟）"
+  },
+  {
+   "id": "pk43j-202612202612276070",
+   "title": "佐野元春 & THE COYOTE BAND MOTOHARU SANO & THE COYOTE BAND “IN & OUT TOUR 2026”",
+   "pref": "43",
+   "area": "熊本市",
+   "venue": "熊本城ホール メインホール",
+   "cat": "ライブ",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "url": "https://www.kumamoto-jo-hall.jp/event/202612.html#20261227-6070",
+   "src": "熊本城ホール"
   },
   {
    "id": "pk44a-16248",
@@ -19492,6 +19852,18 @@
    "src": "札幌市民交流プラザ（SCARTS）"
   },
   {
+   "id": "pk01o-eventnum7521",
+   "title": "北海道ディレクターズバンド 第32回定期演奏会",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 大ホール",
+   "cat": "ライブ",
+   "start": "2026-12-28",
+   "end": "2026-12-28",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7521",
+   "src": "札幌コンサートホール Kitara"
+  },
+  {
    "id": "pk09c-7306",
    "title": "イヴァーム音楽教室 ウィンターコンサート",
    "pref": "09",
@@ -19598,6 +19970,30 @@
    "end": "2026-12-28",
    "url": "https://nankikumanogeo.jp/magutorugo/",
    "src": "和歌山県公式観光サイト"
+  },
+  {
+   "id": "pk37e-id11943",
+   "title": "第14回ピティナ・ピアノコンペティション 入賞者記念コンサート",
+   "pref": "37",
+   "area": "高松市",
+   "venue": "レクザムホール（香川県県民ホール） 小ホール",
+   "cat": "ライブ",
+   "start": "2026-12-28",
+   "end": "2026-12-28",
+   "url": "https://kenminhall.com/visitors/event_detail/?id=11943",
+   "src": "レクザムホール（香川県県民ホール）"
+  },
+  {
+   "id": "pk43j-20261220261228550",
+   "title": "THE ORAL CIGARETTES Home Sweet Home TOUR 2026",
+   "pref": "43",
+   "area": "熊本市",
+   "venue": "熊本城ホール メインホール",
+   "cat": "ライブ",
+   "start": "2026-12-28",
+   "end": "2026-12-28",
+   "url": "https://www.kumamoto-jo-hall.jp/event/202612.html#20261228-550",
+   "src": "熊本城ホール"
   },
   {
    "id": "pk47-600023722",
@@ -20738,6 +21134,18 @@
    "end": "2026-12-31",
    "url": "https://takashima-kanko.jp/2026/11/post_1273.html",
    "src": "滋賀・びわ湖観光情報"
+  },
+  {
+   "id": "pk25e-silvestermoriyama2026",
+   "title": "守山市民ホール開館40周年記念公演びわ湖ホール ジルヴェスター・コンサート 2026",
+   "pref": "25",
+   "area": "守山市",
+   "venue": "守山市民ホール (滋賀県守山市) 大ホール",
+   "cat": "ライブ",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "url": "https://www.biwako-hall.or.jp/performance/silvester_moriyama2026",
+   "src": "びわ湖ホール"
   },
   {
    "id": "pk26-singleeventid7062",
@@ -26381,6 +26789,18 @@
    "src": "クロスロードふくおか（福岡県観光連盟）"
   },
   {
+   "id": "pk43i-umedatetsuya",
+   "title": "梅田哲也「入り口/Still Open」",
+   "pref": "43",
+   "area": "熊本市",
+   "venue": "熊本市現代美術館 館内各所",
+   "cat": "展示会",
+   "start": "2027-01-04",
+   "end": "2027-03-26",
+   "url": "https://www.camk.jp/exhibition/umedatetsuya",
+   "src": "熊本市現代美術館"
+  },
+  {
    "id": "sumiyoshi-touka-2027",
    "title": "住吉大社 踏歌神事",
    "pref": "27",
@@ -26728,6 +27148,18 @@
    "src": "観光三重"
   },
   {
+   "id": "pk26r-y2027m1key968",
+   "title": "京都未来芸術祭 New Year's Concert 2027",
+   "pref": "26",
+   "area": "京都市",
+   "venue": "京都コンサートホール",
+   "cat": "ライブ",
+   "start": "2027-01-05",
+   "end": "2027-01-06",
+   "url": "https://www.kyotoconcerthall.org/calendar/?y=2027&m=1#key968",
+   "src": "京都コンサートホール"
+  },
+  {
    "id": "pk27g-29063",
    "title": "フリマジャパン主催フリーマーケット【2027.1.5】",
    "pref": "27",
@@ -26886,6 +27318,18 @@
    "url": "https://oizumi.osaka-park.or.jp/event/3440/",
    "src": "https://oizumi.osaka-park.or.jp/event/3440/",
    "en": "Wild Birds of Oizumi Exhibition at Oizumi Ryokuchi Park"
+  },
+  {
+   "id": "pk01o-eventnum7447",
+   "title": "ハリウッド・フェスティバル・オーケストラ ニューイヤーコンサート!",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 大ホール",
+   "cat": "ライブ",
+   "start": "2027-01-06",
+   "end": "2027-01-06",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7447",
+   "src": "札幌コンサートホール Kitara"
   },
   {
    "id": "pk06-13662",
@@ -27199,6 +27643,18 @@
    "end": "2027-01-07",
    "url": "https://www.kankomie.or.jp/event/8190",
    "src": "観光三重"
+  },
+  {
+   "id": "pk26r-y2027m1key962",
+   "title": "トリオ・ジャパン 2027ニューイヤーコンサート",
+   "pref": "26",
+   "area": "京都市",
+   "venue": "京都コンサートホール",
+   "cat": "ライブ",
+   "start": "2027-01-07",
+   "end": "2027-01-07",
+   "url": "https://www.kyotoconcerthall.org/calendar/?y=2027&m=1#key962",
+   "src": "京都コンサートホール"
   },
   {
    "id": "pk27l-event51171",
@@ -27660,6 +28116,18 @@
    "end": "2027-01-11",
    "url": "https://dive-hiroshima.com/events/events-144117/",
    "src": "Dive! Hiroshima（広島県公式観光サイト）"
+  },
+  {
+   "id": "pk37c-003639",
+   "title": "絵画展 口と足で表現する世界の芸術家たち",
+   "pref": "37",
+   "area": "高松市",
+   "venue": "サンポートホール高松 市民ギャラリー・コミュニケーションプラザ",
+   "cat": "展示会",
+   "start": "2027-01-08",
+   "end": "2027-01-10",
+   "url": "https://www.sunport-hall.jp/hall/2027/003639.html",
+   "src": "サンポートホール高松"
   },
   {
    "id": "pk40-13560",
@@ -28264,16 +28732,28 @@
    "src": "札幌市青少年科学館"
   },
   {
-   "id": "pk03f-p20261211095119",
-   "title": "【釡石物産センター30周年記念】かまいし冬あそび<釜石市>",
-   "pref": "03",
-   "area": "釜石市",
-   "venue": "シープラザ釜石、サン・フィッシュ釜石",
+   "id": "pk01o-eventnum7351",
+   "title": "心はずむ Kitaraのニューイヤー ~幸せがいっぱい~",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 大ホール",
+   "cat": "ライブ",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7351",
+   "src": "札幌コンサートホール Kitara"
+  },
+  {
+   "id": "pk01o-eventnum7489",
+   "title": "第58回 北海道アンサンブルコンテスト札幌地区大会 (1日目前半 小学生)",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 小ホール",
    "cat": "フェス・祭り",
    "start": "2027-01-09",
-   "end": "2027-01-10",
-   "url": "https://sanriku-travel.jp/archive/p20261211095119",
-   "src": "さんりく旅しるべ（三陸ＤＭＯセンター）"
+   "end": "2027-01-09",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7489",
+   "src": "札幌コンサートホール Kitara"
   },
   {
    "id": "pk04a-12",
@@ -29200,6 +29680,18 @@
    "src": "阿波ナビ（徳島県観光情報サイト）"
   },
   {
+   "id": "pk37c-003619-0109",
+   "title": "Fever Candlelight コンサート",
+   "pref": "37",
+   "area": "高松市",
+   "venue": "サンポートホール高松 第1小ホール",
+   "cat": "ライブ",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "url": "https://www.sunport-hall.jp/hall/2027/003619.html",
+   "src": "サンポートホール高松"
+  },
+  {
    "id": "pk38-6009-0109",
    "title": "愛媛県総合科学博物館 お正月イベント「木の葉化石発掘」",
    "pref": "38",
@@ -30003,6 +30495,18 @@
    "end": "2027-01-10",
    "url": "https://www.ssc.slp.or.jp/event/single/337",
    "src": "札幌市青少年科学館"
+  },
+  {
+   "id": "pk01o-eventnum7490",
+   "title": "第63回 北海道管楽器個人コンテスト札幌地区大会",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 小ホール",
+   "cat": "フェス・祭り",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7490",
+   "src": "札幌コンサートホール Kitara"
   },
   {
    "id": "pk02-9005",
@@ -30821,6 +31325,42 @@
    "src": "広島市現代美術館"
   },
   {
+   "id": "pk37c-003620",
+   "title": "ヴォラーレ ピアノコンサート",
+   "pref": "37",
+   "area": "高松市",
+   "venue": "サンポートホール高松 第1小ホール",
+   "cat": "ライブ",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "url": "https://www.sunport-hall.jp/hall/2027/003620.html",
+   "src": "サンポートホール高松"
+  },
+  {
+   "id": "pk37e-id11999",
+   "title": "森高千里 2026-27 今夜もWe feel fine♪",
+   "pref": "37",
+   "area": "高松市",
+   "venue": "レクザムホール（香川県県民ホール） 大ホール",
+   "cat": "ライブ",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "url": "https://kenminhall.com/visitors/event_detail/?id=11999",
+   "src": "レクザムホール（香川県県民ホール）"
+  },
+  {
+   "id": "pk37e-id12000",
+   "title": "かがわ・F・チェンバーオーケストラ2026",
+   "pref": "37",
+   "area": "高松市",
+   "venue": "レクザムホール（香川県県民ホール） 小ホール",
+   "cat": "ライブ",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "url": "https://kenminhall.com/visitors/event_detail/?id=12000",
+   "src": "レクザムホール（香川県県民ホール）"
+  },
+  {
    "id": "pk40-11298",
    "title": "【櫻井神社】初春祭(餅押し裸祭)",
    "pref": "40",
@@ -31173,6 +31713,30 @@
    "src": "札幌市青少年科学館"
   },
   {
+   "id": "pk01o-eventnum7468",
+   "title": "毎日こどもピアノコンクール45回記念 特別コンサート(1日目)",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 大ホール",
+   "cat": "ライブ",
+   "start": "2027-01-11",
+   "end": "2027-01-11",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7468",
+   "src": "札幌コンサートホール Kitara"
+  },
+  {
+   "id": "pk01o-eventnum7491",
+   "title": "第58回 北海道アンサンブルコンテスト札幌地区大会 (2日目 中学生前半)",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 小ホール",
+   "cat": "フェス・祭り",
+   "start": "2027-01-11",
+   "end": "2027-01-11",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7491",
+   "src": "札幌コンサートホール Kitara"
+  },
+  {
    "id": "pk09a-20011",
    "title": "2027年 初市(だるま市)",
    "pref": "09",
@@ -31485,6 +32049,30 @@
    "src": "観光三重"
   },
   {
+   "id": "pk26r-y2027m1key1021",
+   "title": "京都市少年合唱団 第135回定期演奏会",
+   "pref": "26",
+   "area": "京都市",
+   "venue": "京都コンサートホール",
+   "cat": "ライブ",
+   "start": "2027-01-11",
+   "end": "2027-01-11",
+   "url": "https://www.kyotoconcerthall.org/calendar/?y=2027&m=1#key1021",
+   "src": "京都コンサートホール"
+  },
+  {
+   "id": "pk26r-y2027m1key965",
+   "title": "東 亮汰&髙木竜馬 デュオ・リサイタル",
+   "pref": "26",
+   "area": "京都市",
+   "venue": "京都コンサートホール",
+   "cat": "ライブ",
+   "start": "2027-01-11",
+   "end": "2027-01-11",
+   "url": "https://www.kyotoconcerthall.org/calendar/?y=2027&m=1#key965",
+   "src": "京都コンサートホール"
+  },
+  {
    "id": "pk27f-78943",
    "title": "プラネタリウムドームで星空観察<要事前申込>",
    "pref": "27",
@@ -31665,6 +32253,30 @@
    "src": "おいでませ山口へ（山口県観光連盟）"
   },
   {
+   "id": "pk37c-003621",
+   "title": "Setona Quartet vol.2",
+   "pref": "37",
+   "area": "高松市",
+   "venue": "サンポートホール高松 第1小ホール",
+   "cat": "ライブ",
+   "start": "2027-01-11",
+   "end": "2027-01-11",
+   "url": "https://www.sunport-hall.jp/hall/2027/003621.html",
+   "src": "サンポートホール高松"
+  },
+  {
+   "id": "pk37e-id12001",
+   "title": "上野通明(チェロ)&北村朋幹(ピアノ) Duoリサイタル",
+   "pref": "37",
+   "area": "高松市",
+   "venue": "レクザムホール（香川県県民ホール） 小ホール",
+   "cat": "ライブ",
+   "start": "2027-01-11",
+   "end": "2027-01-11",
+   "url": "https://kenminhall.com/visitors/event_detail/?id=12001",
+   "src": "レクザムホール（香川県県民ホール）"
+  },
+  {
    "id": "pk39-searcheventid18896",
    "title": "【弁天座】土佐のお笑い 話芸の会",
    "pref": "39",
@@ -31823,6 +32435,18 @@
    "src": "幕張メッセ"
   },
   {
+   "id": "pk01o-eventnum7469",
+   "title": "毎日こどもピアノコンクール45回記念 特別コンサート(2日目)",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 大ホール",
+   "cat": "ライブ",
+   "start": "2027-01-12",
+   "end": "2027-01-12",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7469",
+   "src": "札幌コンサートホール Kitara"
+  },
+  {
    "id": "pk06-7878",
    "title": "天童冬の陣 天童織田藩将軍家献上 寒中挽き抜きそばまつり 奉納奉告祭",
    "pref": "06",
@@ -31882,6 +32506,30 @@
    "end": "2027-01-15",
    "url": "https://www.town.kikonai.hokkaido.jp/kanko/event/kantyu.html",
    "src": "北海道観光機構 HOKKAIDO LOVE!"
+  },
+  {
+   "id": "pk01o-eventnum7470",
+   "title": "新進演奏家育成プロジェクト リサイタル・シリーズ SAPPORO 33 月下 愛実 ソプラノ・リサイタル",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 小ホール",
+   "cat": "ライブ",
+   "start": "2027-01-13",
+   "end": "2027-01-13",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7470",
+   "src": "札幌コンサートホール Kitara"
+  },
+  {
+   "id": "pk03f-11694",
+   "title": "第55回新春女性の書展 併催 第58回岩手の書家展・中堅作家展",
+   "pref": "03",
+   "area": "盛岡市",
+   "venue": "岩手県民会館 展示室",
+   "cat": "展示会",
+   "start": "2027-01-13",
+   "end": "2027-01-17",
+   "url": "https://www.iwate-kenmin.jp/events/11694",
+   "src": "岩手県民会館"
   },
   {
    "id": "pk06-3101",
@@ -32016,6 +32664,30 @@
    "src": "東広島芸術文化ホール くらら"
   },
   {
+   "id": "pk37e-id10189",
+   "title": "香川短期大学「こども劇場」",
+   "pref": "37",
+   "area": "高松市",
+   "venue": "レクザムホール（香川県県民ホール） 大ホール",
+   "cat": "ライブ",
+   "start": "2027-01-13",
+   "end": "2027-01-13",
+   "url": "https://kenminhall.com/visitors/event_detail/?id=10189",
+   "src": "レクザムホール（香川県県民ホール）"
+  },
+  {
+   "id": "pk37e-id12003",
+   "title": "新春フェスタ映画祭 てっぺんの向こうにあなたがいる",
+   "pref": "37",
+   "area": "高松市",
+   "venue": "レクザムホール（香川県県民ホール） 小ホール",
+   "cat": "ライブ",
+   "start": "2027-01-13",
+   "end": "2027-01-13",
+   "url": "https://kenminhall.com/visitors/event_detail/?id=12003",
+   "src": "レクザムホール（香川県県民ホール）"
+  },
+  {
    "id": "pk43f-263532",
    "title": "細川コレクション",
    "pref": "43",
@@ -32087,6 +32759,18 @@
    "url": "https://www.pref.saitama.lg.jp/b0201/library-info/20270114.html",
    "src": "https://www.pref.saitama.lg.jp/b0201/library-info/20270114.html",
    "en": "Omiya Keirin Kuramochi Memorial Cup (G3)"
+  },
+  {
+   "id": "pk01o-eventnum7563",
+   "title": "札幌コンサートホール第16回演奏会付き防災訓練 Kitaraの防災訓練コンサート",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 大ホール",
+   "cat": "ライブ",
+   "start": "2027-01-14",
+   "end": "2027-01-14",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7563",
+   "src": "札幌コンサートホール Kitara"
   },
   {
    "id": "pk07a-1113",
@@ -32207,6 +32891,18 @@
    "end": "2027-01-15",
    "url": "https://www.wakayama-kanko.or.jp/events/detail_3084.html",
    "src": "和歌山県公式観光サイト"
+  },
+  {
+   "id": "pk37e-id12005",
+   "title": "香川市民劇場1月例会 「ローズのジレンマ」(劇団民藝公演)",
+   "pref": "37",
+   "area": "高松市",
+   "venue": "レクザムホール（香川県県民ホール） 小ホール",
+   "cat": "ライブ",
+   "start": "2027-01-14",
+   "end": "2027-01-14",
+   "url": "https://kenminhall.com/visitors/event_detail/?id=12005",
+   "src": "レクザムホール（香川県県民ホール）"
   },
   {
    "id": "pk46a-17200",
@@ -32914,6 +33610,18 @@
    "src": "砂川観光協会"
   },
   {
+   "id": "pk01o-eventnum7434",
+   "title": "〈Kitaraアフタヌーンコンサート〉 ハンサム四兄弟",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 小ホール",
+   "cat": "ライブ",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7434",
+   "src": "札幌コンサートホール Kitara"
+  },
+  {
    "id": "pk02-9382-0116",
    "title": "ナイトミュージアム",
    "pref": "02",
@@ -33490,6 +34198,18 @@
    "src": "京都水族館"
   },
   {
+   "id": "pk26r-y2027m1key1011",
+   "title": "メアクラング演奏会 vol.3 響きあう音の煌めき",
+   "pref": "26",
+   "area": "京都市",
+   "venue": "京都コンサートホール",
+   "cat": "ライブ",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "url": "https://www.kyotoconcerthall.org/calendar/?y=2027&m=1#key1011",
+   "src": "京都コンサートホール"
+  },
+  {
    "id": "pk27c-0328sennanoysterfestival",
    "title": "第4回泉南牡蠣祭り 年1月16日〜3月28日",
    "pref": "27",
@@ -33766,6 +34486,66 @@
    "src": "阿波ナビ（徳島県観光情報サイト）"
   },
   {
+   "id": "pk37c-003622",
+   "title": "音楽の絵本「con tenerezza(コンテネレッツァ)」",
+   "pref": "37",
+   "area": "高松市",
+   "venue": "サンポートホール高松 大ホール",
+   "cat": "ライブ",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "url": "https://www.sunport-hall.jp/hall/2027/003622.html",
+   "src": "サンポートホール高松"
+  },
+  {
+   "id": "pk37c-003623",
+   "title": "第52回全日本ジュニアクラシック音楽コンクール 香川予選",
+   "pref": "37",
+   "area": "高松市",
+   "venue": "サンポートホール高松 第2小ホール",
+   "cat": "ライブ",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "url": "https://www.sunport-hall.jp/hall/2027/003623.html",
+   "src": "サンポートホール高松"
+  },
+  {
+   "id": "pk37e-id12006",
+   "title": "最強!ものまねフェスin香川",
+   "pref": "37",
+   "area": "高松市",
+   "venue": "レクザムホール（香川県県民ホール） 大ホール",
+   "cat": "ライブ",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "url": "https://kenminhall.com/visitors/event_detail/?id=12006",
+   "src": "レクザムホール（香川県県民ホール）"
+  },
+  {
+   "id": "pk37e-id12066",
+   "title": "川井郁子 PREMIUM NEW YEAR CONCERT 2027",
+   "pref": "37",
+   "area": "高松市",
+   "venue": "レクザムホール（香川県県民ホール） 小ホール",
+   "cat": "ライブ",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "url": "https://kenminhall.com/visitors/event_detail/?id=12066",
+   "src": "レクザムホール（香川県県民ホール）"
+  },
+  {
+   "id": "pk39d-eventcgieventid3069",
+   "title": "劇団四季『コーラスライン』",
+   "pref": "39",
+   "area": "高知市",
+   "venue": "高知県立県民文化ホール オレンジホール",
+   "cat": "ライブ",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "url": "https://kkb-hall.jp/event/event_detail.cgi?event_id=3069",
+   "src": "高知県立県民文化ホール"
+  },
+  {
    "id": "pk40-10779",
    "title": "石釜のトビトビ",
    "pref": "40",
@@ -33848,6 +34628,18 @@
    "end": "2027-03-07",
    "url": "https://kumamoto-city-museum.jp/exhibition/245/2154",
    "src": "熊本市観光ガイド"
+  },
+  {
+   "id": "pk43h-innadedrumevdate20270116",
+   "title": "みんなで叩こう ~雨をよぶたいこものがたり~",
+   "pref": "43",
+   "area": "宇土市",
+   "venue": "宇土市民会館 大会議室(熊本県宇土市123)",
+   "cat": "フェス・祭り",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "url": "https://www.kengeki.or.jp/audienceperform/2026-minnadedrum?ev_date=20270116",
+   "src": "熊本県立劇場"
   },
   {
    "id": "pk45-2760",
@@ -34230,6 +35022,30 @@
    "end": "2027-01-17",
    "url": "https://www.ssc.slp.or.jp/event/single/333",
    "src": "札幌市青少年科学館"
+  },
+  {
+   "id": "pk01o-eventnum7492",
+   "title": "プラハ交響楽団 ニューイヤー名曲コンサート",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 大ホール",
+   "cat": "ライブ",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7492",
+   "src": "札幌コンサートホール Kitara"
+  },
+  {
+   "id": "pk01o-eventnum7493",
+   "title": "東海大学札幌校舎吹奏楽部 第26回定期演奏会",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 小ホール",
+   "cat": "ライブ",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7493",
+   "src": "札幌コンサートホール Kitara"
   },
   {
    "id": "pk02-9847",
@@ -34940,6 +35756,30 @@
    "src": "おいでませ山口へ（山口県観光連盟）"
   },
   {
+   "id": "pk37c-003624",
+   "title": "柴咲コウ KO SHIBASAKI LIVE TOUR 2026 ACTOR'S THE BEST~泡沫~presented by「アサヒゴールド」",
+   "pref": "37",
+   "area": "高松市",
+   "venue": "サンポートホール高松 大ホール",
+   "cat": "ライブ",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "url": "https://www.sunport-hall.jp/hall/2027/003624.html",
+   "src": "サンポートホール高松"
+  },
+  {
+   "id": "pk37c-003625",
+   "title": "Dolphin コンサート",
+   "pref": "37",
+   "area": "高松市",
+   "venue": "サンポートホール高松 第1小ホール",
+   "cat": "ライブ",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "url": "https://www.sunport-hall.jp/hall/2027/003625.html",
+   "src": "サンポートホール高松"
+  },
+  {
    "id": "pk40-11303",
    "title": "志賀海神社 歩射祭",
    "pref": "40",
@@ -35304,6 +36144,18 @@
    "src": "新宿観光振興協会"
   },
   {
+   "id": "pk26r-y2027m1key1019",
+   "title": "新進演奏家育成プロジェクト リサイタル・シリーズKYOTO17 生駒由奈 ピアノ・リサイタル",
+   "pref": "26",
+   "area": "京都市",
+   "venue": "京都コンサートホール",
+   "cat": "ライブ",
+   "start": "2027-01-19",
+   "end": "2027-01-19",
+   "url": "https://www.kyotoconcerthall.org/calendar/?y=2027&m=1#key1019",
+   "src": "京都コンサートホール"
+  },
+  {
    "id": "pk27l-event51547",
    "title": "林のぞみヴィオラリサイタル",
    "pref": "27",
@@ -35350,6 +36202,18 @@
    "end": "2027-01-19",
    "url": "https://www1.gcenter-hyogo.jp/contents_parts/ConcertDetail.aspx?kid=5066110103&sid=0000000001",
    "src": "兵庫県立芸術文化センター"
+  },
+  {
+   "id": "pk37c-003626",
+   "title": "四国の防災拠点としての香川の取組",
+   "pref": "37",
+   "area": "高松市",
+   "venue": "サンポートホール高松 第1小ホール",
+   "cat": "ライブ",
+   "start": "2027-01-19",
+   "end": "2027-01-19",
+   "url": "https://www.sunport-hall.jp/hall/2027/003626.html",
+   "src": "サンポートホール高松"
   },
   {
    "id": "pk41-a62545939af3d1098b9928cf",
@@ -35570,6 +36434,18 @@
    "src": "おいでませ山口へ（山口県観光連盟）"
   },
   {
+   "id": "pk37e-id12007",
+   "title": "劇団四季ミュージカル『コーラスライン』高松公演",
+   "pref": "37",
+   "area": "高松市",
+   "venue": "レクザムホール（香川県県民ホール） 大ホール",
+   "cat": "ライブ",
+   "start": "2027-01-20",
+   "end": "2027-01-20",
+   "url": "https://kenminhall.com/visitors/event_detail/?id=12007",
+   "src": "レクザムホール（香川県県民ホール）"
+  },
+  {
    "id": "pk40-11924",
    "title": "三池港「光の航路」",
    "pref": "40",
@@ -35676,6 +36552,42 @@
    "end": "2027-01-21",
    "url": "https://www1.gcenter-hyogo.jp/contents_parts/ConcertDetail.aspx?kid=5063513323&sid=0000000001",
    "src": "兵庫県立芸術文化センター"
+  },
+  {
+   "id": "pk37c-003644",
+   "title": "大学・短期大学・専門学校 進学ガイダンス",
+   "pref": "37",
+   "area": "高松市",
+   "venue": "サンポートホール高松 市民ギャラリー・コミュニケーションプラザ",
+   "cat": "展示会",
+   "start": "2027-01-21",
+   "end": "2027-01-21",
+   "url": "https://www.sunport-hall.jp/hall/2027/003644.html",
+   "src": "サンポートホール高松"
+  },
+  {
+   "id": "pk37e-id12008",
+   "title": "夢スター「春・秋」",
+   "pref": "37",
+   "area": "高松市",
+   "venue": "レクザムホール（香川県県民ホール） 大ホール",
+   "cat": "ライブ",
+   "start": "2027-01-21",
+   "end": "2027-01-21",
+   "url": "https://kenminhall.com/visitors/event_detail/?id=12008",
+   "src": "レクザムホール（香川県県民ホール）"
+  },
+  {
+   "id": "pk37e-id12009",
+   "title": "石田社長「私のおススメ」夢コンサート",
+   "pref": "37",
+   "area": "高松市",
+   "venue": "レクザムホール（香川県県民ホール） 大ホール",
+   "cat": "ライブ",
+   "start": "2027-01-21",
+   "end": "2027-01-21",
+   "url": "https://kenminhall.com/visitors/event_detail/?id=12009",
+   "src": "レクザムホール（香川県県民ホール）"
   },
   {
    "id": "pk40-17421",
@@ -35931,6 +36843,18 @@
    "src": "岡山観光WEB"
   },
   {
+   "id": "pk37c-003646",
+   "title": "第34回愛媛真珠展",
+   "pref": "37",
+   "area": "高松市",
+   "venue": "サンポートホール高松 市民ギャラリー",
+   "cat": "展示会",
+   "start": "2027-01-22",
+   "end": "2027-01-24",
+   "url": "https://www.sunport-hall.jp/hall/2027/003646.html",
+   "src": "サンポートホール高松"
+  },
+  {
    "id": "pk45-2756",
    "title": "ART MIYAZAKI",
    "pref": "45",
@@ -36150,6 +37074,30 @@
    "src": "札幌芸術の森"
   },
   {
+   "id": "pk01o-eventnum7494",
+   "title": "W&S Orchestra IDEA 第5回演奏会「祭り」",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 大ホール",
+   "cat": "ライブ",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7494",
+   "src": "札幌コンサートホール Kitara"
+  },
+  {
+   "id": "pk01o-eventnum7531",
+   "title": "響の会 〜Winter Concert 2027〜",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 小ホール",
+   "cat": "ライブ",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7531",
+   "src": "札幌コンサートホール Kitara"
+  },
+  {
    "id": "pk02-9380",
    "title": "酒のあで雪見列車",
    "pref": "02",
@@ -36160,6 +37108,42 @@
    "end": "2027-02-14",
    "url": "https://hoshinoresorts.com/jp/cards/zg4fusx46c3/",
    "src": "青森県観光情報サイト Amazing AOMORI"
+  },
+  {
+   "id": "pk03f-11651",
+   "title": "「木梨憲武展-TOUCH」SERENDIPITY-意味ある偶然",
+   "pref": "03",
+   "area": "盛岡市",
+   "venue": "岩手県民会館 展示室",
+   "cat": "展示会",
+   "start": "2027-01-23",
+   "end": "2027-03-28",
+   "url": "https://www.iwate-kenmin.jp/events/11651",
+   "src": "岩手県民会館"
+  },
+  {
+   "id": "pk03f-11672",
+   "title": "第23回「岩手の民謡をたずねて」",
+   "pref": "03",
+   "area": "盛岡市",
+   "venue": "岩手県民会館 中ホール",
+   "cat": "ライブ",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "url": "https://www.iwate-kenmin.jp/events/11672",
+   "src": "岩手県民会館"
+  },
+  {
+   "id": "pk03g-r8naruhikokawaguchi",
+   "title": "川口成彦 フォルテピアノ・リサイタル",
+   "pref": "03",
+   "area": "盛岡市",
+   "venue": "盛岡市民文化ホール 小ホール",
+   "cat": "ライブ",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "url": "https://www.mfca.jp/shiminbunka/jigyo/r8naruhiko-kawaguchi",
+   "src": "盛岡市民文化ホール"
   },
   {
    "id": "pk05-1540-0123",
@@ -36690,6 +37674,18 @@
    "src": "観光三重"
   },
   {
+   "id": "pk26r-y2027m1key1024",
+   "title": "大阪大学交響楽団 第128回定期演奏会",
+   "pref": "26",
+   "area": "京都市",
+   "venue": "京都コンサートホール",
+   "cat": "ライブ",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "url": "https://www.kyotoconcerthall.org/calendar/?y=2027&m=1#key1024",
+   "src": "京都コンサートホール"
+  },
+  {
    "id": "pk27d-0000693231",
    "title": "「大阪市なにわの伝統野菜を使った粋な八寸料理作り」",
    "pref": "27",
@@ -36882,6 +37878,30 @@
    "src": "東広島芸術文化ホール くらら"
   },
   {
+   "id": "pk35d-provisationwithdancevol3",
+   "title": "Improvisation with Dance vol.3",
+   "pref": "35",
+   "area": "山口市",
+   "venue": "山口情報芸術センター YCAM スタジオA",
+   "cat": "フェス・祭り",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "url": "https://www.ycam.jp/events/2027/improvisation-with-dance-vol3/",
+   "src": "山口情報芸術センター YCAM"
+  },
+  {
+   "id": "pk37c-003627",
+   "title": "第70回記念むさしの会 合同演奏会",
+   "pref": "37",
+   "area": "高松市",
+   "venue": "サンポートホール高松 第1小ホール",
+   "cat": "ライブ",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "url": "https://www.sunport-hall.jp/hall/2027/003627.html",
+   "src": "サンポートホール高松"
+  },
+  {
    "id": "pk39-searcheventid18897",
    "title": "家族でけんこうまつり2027inこうなん",
    "pref": "39",
@@ -36976,6 +37996,18 @@
    "end": "2027-01-23",
    "url": "https://www.grandmesse.jp/dynamic/hpkiji/pub/detail.aspx?c_id=3&id=934&class_set_id=1&class_id=19",
    "src": "グランメッセ熊本"
+  },
+  {
+   "id": "pk43h-nnadedanceevdate20270123",
+   "title": "みんなで踊ろう!~障がいのある人もない人も、一緒に踊るワークショップ~",
+   "pref": "43",
+   "area": "宇城市",
+   "venue": "宇城市立豊川小学校 体育館",
+   "cat": "フェス・祭り",
+   "start": "2027-01-23",
+   "end": "2027-01-24",
+   "url": "https://www.kengeki.or.jp/audienceperform/2026-minnadedance?ev_date=20270123",
+   "src": "熊本県立劇場"
   },
   {
    "id": "pk46-20030",
@@ -37207,6 +38239,30 @@
    "end": "2027-01-24",
    "url": "https://www.ssc.slp.or.jp/event/single/333",
    "src": "札幌市青少年科学館"
+  },
+  {
+   "id": "pk01o-eventnum7524",
+   "title": "新進演奏家育成プロジェクト オーケストラ・シリーズ 第92回札幌",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 大ホール",
+   "cat": "ライブ",
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7524",
+   "src": "札幌コンサートホール Kitara"
+  },
+  {
+   "id": "pk01o-eventnum7532",
+   "title": "廣中 睦美 55年の軌跡",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 小ホール",
+   "cat": "ライブ",
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7532",
+   "src": "札幌コンサートホール Kitara"
   },
   {
    "id": "pk02-9009",
@@ -37713,6 +38769,66 @@
    "src": "おいでませ山口へ（山口県観光連盟）"
   },
   {
+   "id": "pk35c-r8yamadenmaturi",
+   "title": "第8回やまぐち伝統芸能まつり in 光市民ホール",
+   "pref": "35",
+   "area": "光市",
+   "venue": "光市民ホール",
+   "cat": "フェス・祭り",
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "url": "https://www.renaissa-nagato.jp/events/r8yamaden-maturi",
+   "src": "ルネッサながと"
+  },
+  {
+   "id": "pk35e-29785",
+   "title": "芸術村シアター",
+   "pref": "35",
+   "area": "美祢市",
+   "venue": "秋吉台国際芸術村",
+   "cat": "フェス・祭り",
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "url": "https://aiav.jp/29785/",
+   "src": "秋吉台国際芸術村"
+  },
+  {
+   "id": "pk37c-003628",
+   "title": "スマイルフェスティバル in たかまつ 2026~広げよう!つなげよう!人権の輪!~",
+   "pref": "37",
+   "area": "高松市",
+   "venue": "サンポートホール高松 第1小ホール",
+   "cat": "ライブ",
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "url": "https://www.sunport-hall.jp/hall/2027/003628.html",
+   "src": "サンポートホール高松"
+  },
+  {
+   "id": "pk37c-003629",
+   "title": "踊り場2027ワークショップ&ショーイング",
+   "pref": "37",
+   "area": "高松市",
+   "venue": "サンポートホール高松 第2小ホール",
+   "cat": "ライブ",
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "url": "https://www.sunport-hall.jp/hall/2027/003629.html",
+   "src": "サンポートホール高松"
+  },
+  {
+   "id": "pk37e-id12010",
+   "title": "第十回全国高校生花いけバトル全国大会",
+   "pref": "37",
+   "area": "高松市",
+   "venue": "レクザムホール（香川県県民ホール） 大ホール",
+   "cat": "フェス・祭り",
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "url": "https://kenminhall.com/visitors/event_detail/?id=12010",
+   "src": "レクザムホール（香川県県民ホール）"
+  },
+  {
    "id": "pk38-7295",
    "title": "四国鉄道文化館 フリーゲージトレイン車内特別公開",
    "pref": "38",
@@ -37771,6 +38887,18 @@
    "end": "2027-01-24",
    "url": "https://forms.cloud.microsoft/r/WXf4PrRk2H",
    "src": "長崎県美術館"
+  },
+  {
+   "id": "pk43h-rakurakugoevdate20270124",
+   "title": "三遊亭好楽 落語会",
+   "pref": "43",
+   "area": "荒尾市",
+   "venue": "荒尾総合文化センター",
+   "cat": "ライブ",
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "url": "https://www.kengeki.or.jp/audienceperform/2026-kourakurakugo?ev_date=20270124",
+   "src": "熊本県立劇場"
   },
   {
    "id": "pk47-600022268",
@@ -37905,6 +39033,18 @@
    "src": "出雲観光ガイド（出雲観光協会）"
   },
   {
+   "id": "pk37c-003650",
+   "title": "ネイル祭in香川2027POP UP MARKET",
+   "pref": "37",
+   "area": "高松市",
+   "venue": "サンポートホール高松 コミュニケーションプラザ",
+   "cat": "ライブ",
+   "start": "2027-01-25",
+   "end": "2027-01-26",
+   "url": "https://www.sunport-hall.jp/hall/2027/003650.html",
+   "src": "サンポートホール高松"
+  },
+  {
    "id": "pk47-600023557",
    "title": "【Naha / Tokyo】 “Music Lane Festival Okinawa 2027” Extra Showcase、那覇・東京で開催! “Musi",
    "pref": "47",
@@ -38013,6 +39153,18 @@
    "url": "https://www.ijt.jp/",
    "src": "https://www.ijt.jp/",
    "en": "International Jewellery Tokyo (IJT) 2027 (Makuhari Messe)"
+  },
+  {
+   "id": "pk01o-eventnum7449",
+   "title": "〈Kitaraアーティスト・サポートプログラムI〉 木管五重奏×ピアノ -時代を巡る音楽×衣装×伝統芸能-",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 小ホール",
+   "cat": "ライブ",
+   "start": "2027-01-27",
+   "end": "2027-01-27",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7449",
+   "src": "札幌コンサートホール Kitara"
   },
   {
    "id": "pk10h-pansyefbdb02027",
@@ -38185,6 +39337,18 @@
    "src": "北海道観光機構 HOKKAIDO LOVE!"
   },
   {
+   "id": "pk01o-eventnum7471",
+   "title": "陸上自衛隊第11旅団 第51回定期演奏会",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 大ホール",
+   "cat": "ライブ",
+   "start": "2027-01-28",
+   "end": "2027-01-28",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7471",
+   "src": "札幌コンサートホール Kitara"
+  },
+  {
    "id": "pk05a-5000044201-0128",
    "title": "秋田弁の昔っこ",
    "pref": "05",
@@ -38219,6 +39383,18 @@
    "end": "2027-01-28",
    "url": "https://www.trip-kamakura.com/event/detail.php?id=109",
    "src": "鎌倉市観光協会"
+  },
+  {
+   "id": "pk26r-y2027m1key689",
+   "title": "北山クラシック倶楽部2026 セバスチャン・ジャコー(フルート)&吉野直子(ハープ)",
+   "pref": "26",
+   "area": "京都市",
+   "venue": "京都コンサートホール",
+   "cat": "ライブ",
+   "start": "2027-01-28",
+   "end": "2027-01-28",
+   "url": "https://www.kyotoconcerthall.org/calendar/?y=2027&m=1#key689",
+   "src": "京都コンサートホール"
   },
   {
    "id": "pk28e-d5066110107sid0000000001",
@@ -38292,6 +39468,30 @@
    "end": "2027-01-31",
    "url": "https://www.ssc.slp.or.jp/event/single/126",
    "src": "札幌市青少年科学館"
+  },
+  {
+   "id": "pk01o-eventnum7474",
+   "title": "Candlelight: 時代を超えて愛されるクラシック名曲集",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 小ホール",
+   "cat": "ライブ",
+   "start": "2027-01-29",
+   "end": "2027-01-29",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7474",
+   "src": "札幌コンサートホール Kitara"
+  },
+  {
+   "id": "pk01o-eventnum7475",
+   "title": "Candlelight: 久石 譲の音楽の世界",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 小ホール",
+   "cat": "ライブ",
+   "start": "2027-01-29",
+   "end": "2027-01-29",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7475",
+   "src": "札幌コンサートホール Kitara"
   },
   {
    "id": "pk07b-44611",
@@ -38388,6 +39588,42 @@
    "end": "2027-01-30",
    "url": "https://izumo-kankou.gr.jp/event/15176",
    "src": "出雲観光ガイド（出雲観光協会）"
+  },
+  {
+   "id": "pk35c-chikamatsuyomukai4",
+   "title": "近松作品を読む会No.4",
+   "pref": "35",
+   "area": "長門市",
+   "venue": "ルネッサながと 会議室",
+   "cat": "フェス・祭り",
+   "start": "2027-01-29",
+   "end": "2027-01-29",
+   "url": "https://www.renaissa-nagato.jp/events/chikamatsu-yomukai-4",
+   "src": "ルネッサながと"
+  },
+  {
+   "id": "pk37c-003619-0129",
+   "title": "Fever Candlelight コンサート",
+   "pref": "37",
+   "area": "高松市",
+   "venue": "サンポートホール高松 第1小ホール",
+   "cat": "ライブ",
+   "start": "2027-01-29",
+   "end": "2027-01-29",
+   "url": "https://www.sunport-hall.jp/hall/2027/003619.html",
+   "src": "サンポートホール高松"
+  },
+  {
+   "id": "pk37e-id12012",
+   "title": "MANKAI STAGE『A3!』ACT3! 〜AUTUMN & WINTER 2027〜",
+   "pref": "37",
+   "area": "高松市",
+   "venue": "レクザムホール（香川県県民ホール） 大ホール",
+   "cat": "ライブ",
+   "start": "2027-01-29",
+   "end": "2027-01-31",
+   "url": "https://kenminhall.com/visitors/event_detail/?id=12012",
+   "src": "レクザムホール（香川県県民ホール）"
   },
   {
    "id": "pk47-600023725",
@@ -38585,6 +39821,30 @@
    "src": "札幌市青少年科学館"
   },
   {
+   "id": "pk01o-eventnum7466",
+   "title": "札幌交響楽団 第683回 定期演奏会(17時公演)",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 大ホール",
+   "cat": "ライブ",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7466",
+   "src": "札幌コンサートホール Kitara"
+  },
+  {
+   "id": "pk01o-eventnum7507",
+   "title": "パザパ弦楽合奏団 5th Concert",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 小ホール",
+   "cat": "ライブ",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7507",
+   "src": "札幌コンサートホール Kitara"
+  },
+  {
    "id": "pk02-9006",
    "title": "農家蔵ライトアップ",
    "pref": "02",
@@ -38595,6 +39855,18 @@
    "end": "2027-01-30",
    "url": "https://hirakawa-kankou.com/2026/01/08/noukagura-2026/",
    "src": "青森県観光情報サイト Amazing AOMORI"
+  },
+  {
+   "id": "pk03g-r8musicfestival",
+   "title": "岩手朝日テレビ開局30周年 いわて希望音楽祭2027~吹奏楽フェスティバル~",
+   "pref": "03",
+   "area": "盛岡市",
+   "venue": "盛岡市民文化ホール 大ホール",
+   "cat": "ライブ",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "url": "https://www.mfca.jp/shiminbunka/jigyo/r8music-festival",
+   "src": "盛岡市民文化ホール"
   },
   {
    "id": "pk06-13072",
@@ -39077,6 +40349,42 @@
    "src": "東広島芸術文化ホール くらら"
   },
   {
+   "id": "pk37c-003632",
+   "title": "宮崎世利子門下生ピアノ発表会",
+   "pref": "37",
+   "area": "高松市",
+   "venue": "サンポートホール高松 第1小ホール",
+   "cat": "ライブ",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "url": "https://www.sunport-hall.jp/hall/2027/003632.html",
+   "src": "サンポートホール高松"
+  },
+  {
+   "id": "pk37c-003633",
+   "title": "第119回日本泌尿器科学会四国地方会",
+   "pref": "37",
+   "area": "高松市",
+   "venue": "サンポートホール高松 第2小ホール",
+   "cat": "ライブ",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "url": "https://www.sunport-hall.jp/hall/2027/003633.html",
+   "src": "サンポートホール高松"
+  },
+  {
+   "id": "pk37c-003645",
+   "title": "被災地から学び、地域でつながる 防災・減災フェス~知る・体験する・つながることから始める防災~",
+   "pref": "37",
+   "area": "高松市",
+   "venue": "サンポートホール高松 市民ギャラリー・コミュニケーションプラザ",
+   "cat": "展示会",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "url": "https://www.sunport-hall.jp/hall/2027/003645.html",
+   "src": "サンポートホール高松"
+  },
+  {
    "id": "pk38c-46897",
    "title": "佐佐木頼綱先生 冬季子規塾 開催",
    "pref": "38",
@@ -39099,6 +40407,18 @@
    "end": "2027-01-30",
    "url": "https://www.makino.or.jp/event/detail.php?id=1252",
    "src": "高知県立牧野植物園"
+  },
+  {
+   "id": "pk39d-eventcgieventid2868",
+   "title": "県文シネマ日和Vol.88 ゲキ×シネ「髑髏城の七人」Season鳥",
+   "pref": "39",
+   "area": "高知市",
+   "venue": "高知県立県民文化ホール グリーンホール",
+   "cat": "ライブ",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "url": "https://kkb-hall.jp/event/event_detail.cgi?event_id=2868",
+   "src": "高知県立県民文化ホール"
   },
   {
    "id": "pk42-51283",
@@ -39384,6 +40704,30 @@
    "src": "札幌市青少年科学館"
   },
   {
+   "id": "pk01o-eventnum7467",
+   "title": "札幌交響楽団 第683回 定期演奏会(13時公演)",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 大ホール",
+   "cat": "ライブ",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7467",
+   "src": "札幌コンサートホール Kitara"
+  },
+  {
+   "id": "pk01o-eventnum7495",
+   "title": "第20回 ほっかいどうミュージックフェスティバル",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 小ホール",
+   "cat": "ライブ",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7495",
+   "src": "札幌コンサートホール Kitara"
+  },
+  {
    "id": "pk03c-e7af80e58886e4bc9ae3808d",
    "title": "福はうち!鬼もうち!「福豆鬼節分会」",
    "pref": "03",
@@ -39394,6 +40738,18 @@
    "end": "2027-01-31",
    "url": "https://kitakami-kanko.jp/event/%e7%a6%8f%e3%81%af%e3%81%86%e3%81%a1%ef%bc%81%e9%ac%bc%e3%82%82%e3%81%86%e3%81%a1%ef%bc%81%e3%80%8c%e7%a6%8f%e8%b1%86%e9%ac%bc%e7%af%80%e5%88%86%e4%bc%9a%e3%80%8d/",
    "src": "きたかみ観光コンベンション協会"
+  },
+  {
+   "id": "pk03g-r8alice",
+   "title": "APPI presents ミュージカル ALICE~不思議の国のアリスより~",
+   "pref": "03",
+   "area": "盛岡市",
+   "venue": "盛岡市民文化ホール 大ホール",
+   "cat": "ライブ",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "url": "https://www.mfca.jp/shiminbunka/jigyo/r8alice",
+   "src": "盛岡市民文化ホール"
   },
   {
    "id": "pk04a-221",
@@ -39624,6 +40980,18 @@
    "src": "京都国際マンガミュージアム"
   },
   {
+   "id": "pk26r-y2027m1key1027",
+   "title": "第51回京都ビッグ・バンド・フェスティバル",
+   "pref": "26",
+   "area": "京都市",
+   "venue": "京都コンサートホール",
+   "cat": "ライブ",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "url": "https://www.kyotoconcerthall.org/calendar/?y=2027&m=1#key1027",
+   "src": "京都コンサートホール"
+  },
+  {
    "id": "pk27l-event51579",
    "title": "みんなのわくわく「世界の楽器」コンサート!",
    "pref": "27",
@@ -39768,6 +41136,18 @@
    "src": "おいでませ山口へ（山口県観光連盟）"
   },
   {
+   "id": "pk35c-18wadaikows",
+   "title": "ながと近松文化講座 第18回 和太鼓ワークショップ",
+   "pref": "35",
+   "area": "長門市",
+   "venue": "ルネッサながと 劇場",
+   "cat": "フェス・祭り",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "url": "https://www.renaissa-nagato.jp/events/18wadaikows",
+   "src": "ルネッサながと"
+  },
+  {
    "id": "pk36-64881",
    "title": "とくしまエシカルday2027",
    "pref": "36",
@@ -39778,6 +41158,30 @@
    "end": "2027-01-31",
    "url": "https://www.awanavi.jp/archives/event/64881",
    "src": "阿波ナビ（徳島県観光情報サイト）"
+  },
+  {
+   "id": "pk37c-003634",
+   "title": "ASIAN KUNG-FU GENERATION 30th Anniversary Tour 2027 \"Take The World Back Again\"",
+   "pref": "37",
+   "area": "高松市",
+   "venue": "サンポートホール高松 大ホール",
+   "cat": "ライブ",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "url": "https://www.sunport-hall.jp/hall/2027/003634.html",
+   "src": "サンポートホール高松"
+  },
+  {
+   "id": "pk37c-003635",
+   "title": "ふみ いろんなところでライブやります2027",
+   "pref": "37",
+   "area": "高松市",
+   "venue": "サンポートホール高松 第1小ホール",
+   "cat": "ライブ",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "url": "https://www.sunport-hall.jp/hall/2027/003635.html",
+   "src": "サンポートホール高松"
   },
   {
    "id": "pk42-50196",
@@ -40659,6 +42063,18 @@
    "src": "北海道観光機構 HOKKAIDO LOVE!"
   },
   {
+   "id": "pk03f-11576",
+   "title": "盛岡演劇鑑賞会 第429回例会 プリエールプロデュース「あぶくの流儀」",
+   "pref": "03",
+   "area": "盛岡市",
+   "venue": "岩手県民会館 中ホール",
+   "cat": "ライブ",
+   "start": "2027-02-04",
+   "end": "2027-02-04",
+   "url": "https://www.iwate-kenmin.jp/events/11576",
+   "src": "岩手県民会館"
+  },
+  {
    "id": "pk13a-id202702041116",
    "title": "ライフ・ワーク・バランスEXPO東京2027",
    "pref": "13",
@@ -41006,6 +42422,18 @@
    "end": "2027-02-06",
    "url": "https://niseko.co.jp/events/lunar-new-year-celebration-2027/",
    "src": "倶知安観光協会"
+  },
+  {
+   "id": "pk01o-eventnum7461",
+   "title": "〈株式会社クリーンコーポレーション presents〉 オルガンウィンターコンサート",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 大ホール",
+   "cat": "ライブ",
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7461",
+   "src": "札幌コンサートホール Kitara"
   },
   {
    "id": "pk02-8175",
@@ -41428,6 +42856,18 @@
    "src": "京都水族館"
   },
   {
+   "id": "pk26r-y2027m2key747",
+   "title": "第22回 京都市ジュニアオーケストラコンサート",
+   "pref": "26",
+   "area": "京都市",
+   "venue": "京都コンサートホール",
+   "cat": "ライブ",
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "url": "https://www.kyotoconcerthall.org/calendar/?y=2027&m=2#key747",
+   "src": "京都コンサートホール"
+  },
+  {
    "id": "pk27f-78952",
    "title": "冬の野鳥観察講座<要事前申込>",
    "pref": "27",
@@ -41546,6 +42986,18 @@
    "end": "2027-02-06",
    "url": "https://www.hiroshima-moca.jp/event/18029",
    "src": "広島市現代美術館"
+  },
+  {
+   "id": "pk35c-nihonbuyouws",
+   "title": "日本舞踊体験ワークショップ",
+   "pref": "35",
+   "area": "長門市",
+   "venue": "ルネッサながと",
+   "cat": "フェス・祭り",
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "url": "https://www.renaissa-nagato.jp/events/nihonbuyouws",
+   "src": "ルネッサながと"
   },
   {
    "id": "pk37-4821-0206",
@@ -41693,6 +43145,18 @@
    "src": "https://www.fmfm-king.com/ohigashi2-7/"
   },
   {
+   "id": "pk01o-eventnum7458",
+   "title": "ピティナ ピアノフェスティバル 次世代育成コンチェルトプロジェクト 2027",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 小ホール",
+   "cat": "ライブ",
+   "start": "2027-02-07",
+   "end": "2027-02-07",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7458",
+   "src": "札幌コンサートホール Kitara"
+  },
+  {
    "id": "pk02-9789",
    "title": "雪とろフェス",
    "pref": "02",
@@ -41715,6 +43179,18 @@
    "end": "2027-02-07",
    "url": "https://kitakami-kanko.jp/event/%e9%ac%bc%e3%82%88%e7%87%83%e3%81%88%e3%82%8d%ef%bc%81%e5%86%ac%e3%81%ae%e3%81%bf%e3%81%a1%e3%81%ae%e3%81%8f%e8%8a%b8%e8%83%bd%e3%81%be%e3%81%a4%e3%82%8a-part17/",
    "src": "きたかみ観光コンベンション協会"
+  },
+  {
+   "id": "pk03f-11591",
+   "title": "第66回 岩手県知事杯争奪民謡王座決定戦",
+   "pref": "03",
+   "area": "盛岡市",
+   "venue": "岩手県民会館 中ホール",
+   "cat": "ライブ",
+   "start": "2027-02-07",
+   "end": "2027-02-07",
+   "url": "https://www.iwate-kenmin.jp/events/11591",
+   "src": "岩手県民会館"
   },
   {
    "id": "pk07c-52059",
@@ -42053,6 +43529,30 @@
    "src": "おいでませ山口へ（山口県観光連盟）"
   },
   {
+   "id": "pk35c-nagatonihonbuyou",
+   "title": "長門日本舞踊公演",
+   "pref": "35",
+   "area": "長門市",
+   "venue": "ルネッサながと 劇場",
+   "cat": "ライブ",
+   "start": "2027-02-07",
+   "end": "2027-02-07",
+   "url": "https://www.renaissa-nagato.jp/events/nagatonihonbuyou",
+   "src": "ルネッサながと"
+  },
+  {
+   "id": "pk39d-eventcgieventid3068",
+   "title": "ゼロコのパフォーマンスワークショップ in 高知学園短期大学",
+   "pref": "39",
+   "area": "高知市",
+   "venue": "高知学園大学・高知学園短期大学 7号館2階 大講義室(高知市旭天神町292-26)",
+   "cat": "フェス・祭り",
+   "start": "2027-02-07",
+   "end": "2027-02-07",
+   "url": "https://kkb-hall.jp/event/event_detail.cgi?event_id=3068",
+   "src": "高知県立県民文化ホール"
+  },
+  {
    "id": "pk41-47494412b08bb54981dedb71",
    "title": "第33回 吉野ヶ里ロードレースin神埼市",
    "pref": "41",
@@ -42231,6 +43731,18 @@
    "end": "2027-02-09",
    "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20270209_1106",
    "src": "東京国際フォーラム"
+  },
+  {
+   "id": "pk26r-y2027m2key916",
+   "title": "京都北山マチネ・シリーズVol.28「チェロの音に魅せられて」",
+   "pref": "26",
+   "area": "京都市",
+   "venue": "京都コンサートホール",
+   "cat": "ライブ",
+   "start": "2027-02-09",
+   "end": "2027-02-09",
+   "url": "https://www.kyotoconcerthall.org/calendar/?y=2027&m=2#key916",
+   "src": "京都コンサートホール"
   },
   {
    "id": "pk27m-event17527-0209",
@@ -43037,6 +44549,18 @@
    "src": "おいでませ山口へ（山口県観光連盟）"
   },
   {
+   "id": "pk39d-eventcgieventid3035",
+   "title": "ベートーヴェン没後200周年/横山幸雄デビュー35周年/高知県立県民文化ホール開館50周年 横山幸雄 ピアノ・リサイタル~楽聖ベートーヴェン 不朽の「7大ピアノ",
+   "pref": "39",
+   "area": "高知市",
+   "venue": "高知県立県民文化ホール グリーンホール",
+   "cat": "ライブ",
+   "start": "2027-02-12",
+   "end": "2027-02-12",
+   "url": "https://kkb-hall.jp/event/event_detail.cgi?event_id=3035",
+   "src": "高知県立県民文化ホール"
+  },
+  {
    "title": "神戸芸術工科大学 卒展 カオス2027",
    "pref": "28",
    "area": "神戸市",
@@ -43096,6 +44620,30 @@
    "end": "2027-02-13",
    "url": "https://www.ssc.slp.or.jp/event/single/328",
    "src": "札幌市青少年科学館"
+  },
+  {
+   "id": "pk01o-eventnum7496",
+   "title": "森の響フレンド札響名曲コンサート ~私の3大B:高関健篇~",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 大ホール",
+   "cat": "ライブ",
+   "start": "2027-02-13",
+   "end": "2027-02-13",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7496",
+   "src": "札幌コンサートホール Kitara"
+  },
+  {
+   "id": "pk03f-11582",
+   "title": "希楽会・民踊の集い",
+   "pref": "03",
+   "area": "盛岡市",
+   "venue": "岩手県民会館 中ホール",
+   "cat": "ライブ",
+   "start": "2027-02-13",
+   "end": "2027-02-13",
+   "url": "https://www.iwate-kenmin.jp/events/11582",
+   "src": "岩手県民会館"
   },
   {
    "id": "pk04e-20270213ohanashiyama",
@@ -43578,6 +45126,30 @@
    "src": "いよ観ネット（愛媛県観光物産協会）"
   },
   {
+   "id": "pk38d-427141c2b19661a4c76f8f41",
+   "title": "コレクション・ハイライト",
+   "pref": "38",
+   "area": "松山市",
+   "venue": "愛媛県美術館",
+   "cat": "展示会",
+   "start": "2027-02-13",
+   "end": "2027-04-18",
+   "url": "https://www.ehime-art.jp/exhibition/detail/2f83dcb2-4271-41c2-b196-61a4c76f8f41",
+   "src": "愛媛県美術館"
+  },
+  {
+   "id": "pk38d-d41a4f5687e1c5cee36b26a5",
+   "title": "みる冒険 くらべてみる",
+   "pref": "38",
+   "area": "松山市",
+   "venue": "愛媛県美術館",
+   "cat": "展示会",
+   "start": "2027-02-13",
+   "end": "2027-04-18",
+   "url": "https://www.ehime-art.jp/exhibition/detail/4046fefb-d41a-4f56-87e1-c5cee36b26a5",
+   "src": "愛媛県美術館"
+  },
+  {
    "id": "pk40-11879",
    "title": "宮地嶽自然歩道トレッキング",
    "pref": "40",
@@ -43624,6 +45196,18 @@
    "end": "2027-02-13",
    "url": "https://www.nagasaki-museum.jp/archives/event_post/34709",
    "src": "長崎県美術館"
+  },
+  {
+   "id": "pk43j-2027022027213395",
+   "title": "第7回むしゃんよかバンド決定戦",
+   "pref": "43",
+   "area": "熊本市",
+   "venue": "熊本城ホール シビックホール",
+   "cat": "ライブ",
+   "start": "2027-02-13",
+   "end": "2027-02-13",
+   "url": "https://www.kumamoto-jo-hall.jp/event/202702.html#2027213-395",
+   "src": "熊本城ホール"
   },
   {
    "id": "pk45-2584",
@@ -43746,6 +45330,30 @@
    "end": "2027-02-14",
    "url": "https://sunagawa-kankou.com/event/18292/",
    "src": "砂川観光協会"
+  },
+  {
+   "id": "pk01o-eventnum7525",
+   "title": "〈ハンガリーの俊英たちVII〉 マジャール・ヴァレンティン ピアノリサイタル",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 小ホール",
+   "cat": "ライブ",
+   "start": "2027-02-14",
+   "end": "2027-02-14",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7525",
+   "src": "札幌コンサートホール Kitara"
+  },
+  {
+   "id": "pk01o-eventnum7579",
+   "title": "ウインドアンサンブル ノイア 第28回定期演奏会",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 大ホール",
+   "cat": "ライブ",
+   "start": "2027-02-14",
+   "end": "2027-02-14",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7579",
+   "src": "札幌コンサートホール Kitara"
   },
   {
    "id": "pk09c-7130",
@@ -44686,6 +46294,18 @@
    "src": "きたかみ観光コンベンション協会"
   },
   {
+   "id": "pk03g-r8ozone",
+   "title": "小曽根真 Solo & Duo(ゲスト:壷阪健登)",
+   "pref": "03",
+   "area": "盛岡市",
+   "venue": "盛岡市民文化ホール 大ホール",
+   "cat": "ライブ",
+   "start": "2027-02-20",
+   "end": "2027-02-20",
+   "url": "https://www.mfca.jp/shiminbunka/jigyo/r8ozone",
+   "src": "盛岡市民文化ホール"
+  },
+  {
    "id": "pk05-1540-0220",
    "title": "かんじき歩き・雪中鍋体験",
    "pref": "05",
@@ -45334,6 +46954,30 @@
    "src": "長崎県美術館"
   },
   {
+   "id": "pk43h-026gekijouevdate20270220",
+   "title": "劇場って楽しい!!",
+   "pref": "43",
+   "area": "宇土市",
+   "venue": "宇土公演 宇土市民会館 大会議室(定員90名)",
+   "cat": "フェス・祭り",
+   "start": "2027-02-20",
+   "end": "2027-02-21",
+   "url": "https://www.kengeki.or.jp/audienceperform/2026-gekijou?ev_date=20270220",
+   "src": "熊本県立劇場"
+  },
+  {
+   "id": "pk43j-20270220272207947",
+   "title": "CRAZY KEN BAND TOUR ? 2026-2027 Presented by NISHIHARA SHOKAI",
+   "pref": "43",
+   "area": "熊本市",
+   "venue": "熊本城ホール シビックホール",
+   "cat": "ライブ",
+   "start": "2027-02-20",
+   "end": "2027-02-20",
+   "url": "https://www.kumamoto-jo-hall.jp/event/202702.html#2027220-7947",
+   "src": "熊本城ホール"
+  },
+  {
    "id": "pk45-2057",
    "title": "高千穂トゥギャザーウォーク",
    "pref": "45",
@@ -45441,6 +47085,18 @@
    "end": "2027-02-21",
    "url": "https://takinopark.com/event/takinomorifes_winter/",
    "src": "国営滝野すずらん丘陵公園"
+  },
+  {
+   "id": "pk01o-eventnum7564",
+   "title": "第1652回 札幌市民劇場 クレシェンテ・ウインド・オーケストラ 第10回定期演奏会 祝典~クレシェンテの軌跡~",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 大ホール",
+   "cat": "ライブ",
+   "start": "2027-02-21",
+   "end": "2027-02-21",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7564",
+   "src": "札幌コンサートホール Kitara"
   },
   {
    "id": "pk06-11739",
@@ -45935,6 +47591,18 @@
    "src": "北海道博物館"
   },
   {
+   "id": "pk01o-eventnum7504",
+   "title": "【Web限定】 FJネクストpresents ~結成20周年記念~ 高嶋ちさ子 12人のヴァイオリニスト コンサートツアー 2026~2027| 公演情報 |",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 大ホール",
+   "cat": "ライブ",
+   "start": "2027-02-23",
+   "end": "2027-02-23",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7504",
+   "src": "札幌コンサートホール Kitara"
+  },
+  {
    "id": "pk11g-20270223",
    "title": "小曽根 真 ピアノソロ 2027",
    "pref": "11",
@@ -46149,6 +47817,18 @@
    "end": "2027-02-23",
    "url": "https://www.my-kagawa.jp/event/4613",
    "src": "うどん県旅ネット（香川県観光協会）"
+  },
+  {
+   "id": "pk01o-eventnum7417",
+   "title": "道銀文化財団ARTIST BANK2027 Kitaraシリーズ オーボエと弦楽四重奏 新たなる挑戦",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 小ホール",
+   "cat": "ライブ",
+   "start": "2027-02-24",
+   "end": "2027-02-24",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7417",
+   "src": "札幌コンサートホール Kitara"
   },
   {
    "id": "pk08c-infoid619",
@@ -46451,6 +48131,18 @@
    "src": "札幌市青少年科学館"
   },
   {
+   "id": "pk01o-eventnum7448",
+   "title": "宮の森アルテ・ムジクス 第36回定期演奏会",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 小ホール",
+   "cat": "ライブ",
+   "start": "2027-02-27",
+   "end": "2027-02-27",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7448",
+   "src": "札幌コンサートホール Kitara"
+  },
+  {
    "id": "pk02-8572",
    "title": "たっこにんにくまつり",
    "pref": "02",
@@ -46679,6 +48371,18 @@
    "src": "Aichi Now（愛知県公式観光サイト）"
   },
   {
+   "id": "pk26r-y2027m2key709",
+   "title": "オムロン パイプオルガン コンサートシリーズVol.79 「オルガニスト・エトワール “鈴木優人 ~シャコンヌとパッサカリア~”」",
+   "pref": "26",
+   "area": "京都市",
+   "venue": "京都コンサートホール",
+   "cat": "ライブ",
+   "start": "2027-02-27",
+   "end": "2027-02-27",
+   "url": "https://www.kyotoconcerthall.org/calendar/?y=2027&m=2#key709",
+   "src": "京都コンサートホール"
+  },
+  {
    "id": "pk27l-event50509",
    "title": "【主催】TRANCE 2027打楽器奏者7人による創作パフォーマンス moment",
    "pref": "27",
@@ -46775,6 +48479,30 @@
    "src": "おいでませ山口へ（山口県観光連盟）"
   },
   {
+   "id": "pk35d-ilizerwithwithoutrecords",
+   "title": "DJトランキライザー with《without records》",
+   "pref": "35",
+   "area": "山口市",
+   "venue": "山口情報芸術センター YCAM ホワイエ",
+   "cat": "フェス・祭り",
+   "start": "2027-02-27",
+   "end": "2027-02-27",
+   "url": "https://www.ycam.jp/events/2027/dj-tranquilizer-with-without-records/",
+   "src": "山口情報芸術センター YCAM"
+  },
+  {
+   "id": "pk35d-mentwithfilamentsoutside",
+   "title": "Filament with《Filaments Outside》",
+   "pref": "35",
+   "area": "山口市",
+   "venue": "山口情報芸術センター YCAM 山口市中央公園",
+   "cat": "公園・庭園",
+   "start": "2027-02-27",
+   "end": "2027-02-27",
+   "url": "https://www.ycam.jp/events/2027/filament-with-filaments-outside/",
+   "src": "山口情報芸術センター YCAM"
+  },
+  {
    "id": "pk38-5921",
    "title": "愛媛県歴史文化博物館 「おひなさまイベント」",
    "pref": "38",
@@ -46821,6 +48549,18 @@
    "end": "2027-02-27",
    "url": "https://www.nagasaki-museum.jp/archives/event_post/34760",
    "src": "長崎県美術館"
+  },
+  {
+   "id": "pk43j-20270220272272619",
+   "title": "ASIAN KUNG-FU GENERATION 30th Anniversary Tour 2027",
+   "pref": "43",
+   "area": "熊本市",
+   "venue": "熊本城ホール メインホール",
+   "cat": "ライブ",
+   "start": "2027-02-27",
+   "end": "2027-02-27",
+   "url": "https://www.kumamoto-jo-hall.jp/event/202702.html#2027227-2619",
+   "src": "熊本城ホール"
   },
   {
    "id": "pk46c-r8kouenkaic",
@@ -46871,6 +48611,18 @@
    "src": "国営滝野すずらん丘陵公園"
   },
   {
+   "id": "pk01o-eventnum7523",
+   "title": "札幌ブラスバンド第39回定期演奏会",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 大ホール",
+   "cat": "ライブ",
+   "start": "2027-02-28",
+   "end": "2027-02-28",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7523",
+   "src": "札幌コンサートホール Kitara"
+  },
+  {
    "id": "pk02-9792",
    "title": "じゃわめぎWinterJAM2027",
    "pref": "02",
@@ -46881,6 +48633,18 @@
    "end": "2027-02-28",
    "url": "https://aomori-tourism.com/event/detail_9792.html",
    "src": "青森県観光情報サイト Amazing AOMORI"
+  },
+  {
+   "id": "pk03f-11589",
+   "title": "小野リサ LISA ONO DUO TOUR SUE ANN",
+   "pref": "03",
+   "area": "盛岡市",
+   "venue": "岩手県民会館 中ホール",
+   "cat": "ライブ",
+   "start": "2027-02-28",
+   "end": "2027-02-28",
+   "url": "https://www.iwate-kenmin.jp/events/11589",
+   "src": "岩手県民会館"
   },
   {
    "id": "pk08c-infoid625",
@@ -47171,6 +48935,42 @@
    "src": "東広島芸術文化ホール くらら"
   },
   {
+   "id": "pk35d-certoftheotoasobiproject",
+   "title": "音遊びの会LIVE",
+   "pref": "35",
+   "area": "山口市",
+   "venue": "山口情報芸術センター YCAM ホワイエ",
+   "cat": "ライブ",
+   "start": "2027-02-28",
+   "end": "2027-02-28",
+   "url": "https://www.ycam.jp/events/2027/live-concert-of-the-otoasobi-project/",
+   "src": "山口情報芸術センター YCAM"
+  },
+  {
+   "id": "pk35d-lastdance",
+   "title": "Last《Dance》",
+   "pref": "35",
+   "area": "山口市",
+   "venue": "山口情報芸術センター YCAM スタジオA",
+   "cat": "フェス・祭り",
+   "start": "2027-02-28",
+   "end": "2027-02-28",
+   "url": "https://www.ycam.jp/events/2027/last-dance/",
+   "src": "山口情報芸術センター YCAM"
+  },
+  {
+   "id": "pk35d-otoasobiworkshop",
+   "title": "音遊びの会 即興ワークショップ",
+   "pref": "35",
+   "area": "山口市",
+   "venue": "山口情報芸術センター YCAM 楽屋7・8",
+   "cat": "フェス・祭り",
+   "start": "2027-02-28",
+   "end": "2027-02-28",
+   "url": "https://www.ycam.jp/events/2027/otoasobi-workshop/",
+   "src": "山口情報芸術センター YCAM"
+  },
+  {
    "id": "pk42-102011",
    "title": "原城マラソン大会",
    "pref": "42",
@@ -47181,6 +48981,18 @@
    "end": "2027-02-28",
    "url": "https://www.nagasaki-tabinet.com/event/102011",
    "src": "ながさき旅ネット（長崎県観光連盟）"
+  },
+  {
+   "id": "pk43h-iheirakugoevdate20270228",
+   "title": "林家たい平 落語会",
+   "pref": "43",
+   "area": "あさぎり町",
+   "venue": "あさぎり町須恵文化ホール",
+   "cat": "ライブ",
+   "start": "2027-02-28",
+   "end": "2027-02-28",
+   "url": "https://www.kengeki.or.jp/audienceperform/2026-taiheirakugo?ev_date=20270228",
+   "src": "熊本県立劇場"
   },
   {
    "id": "pk46-20052",
@@ -47253,6 +49065,18 @@
    "end": "2027-03-01",
    "url": "https://narashikanko.or.jp/event/detail_10278.html",
    "src": "奈良市観光協会"
+  },
+  {
+   "id": "pk35d-lksessionofimprovisation",
+   "title": "クロージングトーク",
+   "pref": "35",
+   "area": "山口市",
+   "venue": "山口情報芸術センター YCAM ホワイエ",
+   "cat": "フェス・祭り",
+   "start": "2027-03-01",
+   "end": "2027-03-01",
+   "url": "https://www.ycam.jp/events/2027/closing-talk-session-of-improvisation/",
+   "src": "山口情報芸術センター YCAM"
   },
   {
    "id": "pk45-1195",
@@ -47568,6 +49392,42 @@
    "src": "草津温泉観光協会"
   },
   {
+   "id": "pk01o-eventnum7506",
+   "title": "牛田智大(うしだともはる)ピアノ・リサイタル",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 大ホール",
+   "cat": "ライブ",
+   "start": "2027-03-06",
+   "end": "2027-03-06",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7506",
+   "src": "札幌コンサートホール Kitara"
+  },
+  {
+   "id": "pk03f-11698",
+   "title": "岩手朝日テレビ開局30周年 上妻宏光(三味線) × LEO(箏) デュオ・リサイタル",
+   "pref": "03",
+   "area": "盛岡市",
+   "venue": "岩手県民会館 中ホール",
+   "cat": "ライブ",
+   "start": "2027-03-06",
+   "end": "2027-03-06",
+   "url": "https://www.iwate-kenmin.jp/events/11698",
+   "src": "岩手県民会館"
+  },
+  {
+   "id": "pk03g-r8familyconcert",
+   "title": "0歳から大人までみんなで楽しめる!パイプオルガン・ファミリーコンサート",
+   "pref": "03",
+   "area": "盛岡市",
+   "venue": "盛岡市民文化ホール 小ホール",
+   "cat": "ライブ",
+   "start": "2027-03-06",
+   "end": "2027-03-06",
+   "url": "https://www.mfca.jp/shiminbunka/jigyo/r8family-concert",
+   "src": "盛岡市民文化ホール"
+  },
+  {
    "id": "pk08c-infoid621",
    "title": "3/6(土)開催 美術館アカデミー 講演会 「1960年代アメリカ/カウンターカルチャーの時代とポップ・アート―反戦・ヒッピー・映画・ロック そしてビートルズも",
    "pref": "08",
@@ -47808,6 +49668,18 @@
    "src": "細見美術館"
   },
   {
+   "id": "pk26r-y2027m3key717",
+   "title": "Join us(ジョイ・ナス)!~キョウト・ミュージック・アウトリーチ~ 京都コンサートホール登録アーティストたちによる「ジョイント・コンサート」",
+   "pref": "26",
+   "area": "京都市",
+   "venue": "京都コンサートホール",
+   "cat": "ライブ",
+   "start": "2027-03-06",
+   "end": "2027-03-06",
+   "url": "https://www.kyotoconcerthall.org/calendar/?y=2027&m=3#key717",
+   "src": "京都コンサートホール"
+  },
+  {
    "id": "pk27f-79265-0306",
    "title": "日本庭園ボランティアガイド(2027年3月)",
    "pref": "27",
@@ -47916,6 +49788,18 @@
    "src": "おいでませ山口へ（山口県観光連盟）"
   },
   {
+   "id": "pk35c-amr2027",
+   "title": "アートマーケットまつり",
+   "pref": "35",
+   "area": "長門市",
+   "venue": "ルネッサながと 全館",
+   "cat": "フェス・祭り",
+   "start": "2027-03-06",
+   "end": "2027-03-07",
+   "url": "https://www.renaissa-nagato.jp/events/amr2027",
+   "src": "ルネッサながと"
+  },
+  {
    "id": "pk37-4614",
    "title": "桜開花目前!樹木医と歩く史跡高松城跡玉藻公園",
    "pref": "37",
@@ -47998,6 +49882,30 @@
    "end": "2027-03-07",
    "url": "https://www.okinawastory.jp/event/600023648",
    "src": "おきなわ物語（沖縄観光コンベンションビューロー）"
+  },
+  {
+   "id": "pk01o-eventnum7513",
+   "title": "紀平凱成ピアノコンサート2027 Special Guest:バンドネオン奏者 三浦一馬",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 大ホール",
+   "cat": "ライブ",
+   "start": "2027-03-07",
+   "end": "2027-03-07",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7513",
+   "src": "札幌コンサートホール Kitara"
+  },
+  {
+   "id": "pk03f-11703",
+   "title": "むさしの会ミニコンサート",
+   "pref": "03",
+   "area": "盛岡市",
+   "venue": "岩手県民会館 中ホール",
+   "cat": "ライブ",
+   "start": "2027-03-07",
+   "end": "2027-03-07",
+   "url": "https://www.iwate-kenmin.jp/events/11703",
+   "src": "岩手県民会館"
   },
   {
    "id": "pk07b-44809",
@@ -48168,6 +50076,18 @@
    "src": "観光三重"
   },
   {
+   "id": "pk26r-y2027m3key722",
+   "title": "京都市交響楽団メンバーによるアンサンブル・コンサート 京都しんふぉにえった ~笑いあり! 涙あり! 感動あり! アレンジ de ガラ!~",
+   "pref": "26",
+   "area": "京都市",
+   "venue": "京都コンサートホール",
+   "cat": "ライブ",
+   "start": "2027-03-07",
+   "end": "2027-03-07",
+   "url": "https://www.kyotoconcerthall.org/calendar/?y=2027&m=3#key722",
+   "src": "京都コンサートホール"
+  },
+  {
    "id": "pk27l-event51933",
    "title": "【共催】MBSアナウンサー コトノハ ものがたりの世界2027",
    "pref": "27",
@@ -48264,6 +50184,18 @@
    "src": "おいでませ山口へ（山口県観光連盟）"
   },
   {
+   "id": "pk35e-29674",
+   "title": "出﨑裕子 ソプラノリサイタル 生きてきたすべてを、歌に―",
+   "pref": "35",
+   "area": "美祢市",
+   "venue": "秋吉台国際芸術村",
+   "cat": "ライブ",
+   "start": "2027-03-07",
+   "end": "2027-03-07",
+   "url": "https://aiav.jp/29674/",
+   "src": "秋吉台国際芸術村"
+  },
+  {
    "id": "pk37-4153",
    "title": "ジオで巡る「満濃池」",
    "pref": "37",
@@ -48274,6 +50206,18 @@
    "end": "2027-03-07",
    "url": "https://www.my-kagawa.jp/event/4153",
    "src": "うどん県旅ネット（香川県観光協会）"
+  },
+  {
+   "id": "pk39d-eventcgieventid3042",
+   "title": "2027年 海老名香葉子追善公演―平和への願いを込めて― 「東京の空」高知公演",
+   "pref": "39",
+   "area": "高知市",
+   "venue": "高知県立県民文化ホール オレンジホール",
+   "cat": "ライブ",
+   "start": "2027-03-07",
+   "end": "2027-03-07",
+   "url": "https://kkb-hall.jp/event/event_detail.cgi?event_id=3042",
+   "src": "高知県立県民文化ホール"
   },
   {
    "id": "pk41-92594c84a7a8a2c0cc9598db",
@@ -48336,6 +50280,18 @@
    "src": "東京ビッグサイト"
   },
   {
+   "id": "pk01o-eventnum7463",
+   "title": "駒ヶ嶺ゆかり 春待ちコンサート シベリウスと間宮芳生で春を待つ ~骨髄バンクチャリティー第25回記念~",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 小ホール",
+   "cat": "ライブ",
+   "start": "2027-03-09",
+   "end": "2027-03-09",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7463",
+   "src": "札幌コンサートホール Kitara"
+  },
+  {
    "id": "pk27m-event17527-0309",
    "title": "懐かしい歌で健康に♪",
    "pref": "27",
@@ -48370,6 +50326,18 @@
    "end": "2027-03-09",
    "url": "https://narashikanko.or.jp/event/detail_10177.html",
    "src": "奈良市観光協会"
+  },
+  {
+   "id": "pk01o-eventnum7530",
+   "title": "〈Kitaraアーティスト・サポートプログラムII〉 クラリネット四重奏で奏でる今昔 ~時を紡ぐ~",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 小ホール",
+   "cat": "ライブ",
+   "start": "2027-03-10",
+   "end": "2027-03-10",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7530",
+   "src": "札幌コンサートホール Kitara"
   },
   {
    "id": "pk10c-event8156-0310",
@@ -48468,6 +50436,18 @@
    "src": "大阪城ホール"
   },
   {
+   "id": "pk03f-11705",
+   "title": "芸歴20周年記念落語会 立川小春志・蝶花楼桃花 二人会",
+   "pref": "03",
+   "area": "盛岡市",
+   "venue": "岩手県民会館 中ホール",
+   "cat": "ライブ",
+   "start": "2027-03-12",
+   "end": "2027-03-12",
+   "url": "https://www.iwate-kenmin.jp/events/11705",
+   "src": "岩手県民会館"
+  },
+  {
    "id": "pk23-2186",
    "title": "マラソンEXPO 2027",
    "pref": "23",
@@ -48563,6 +50543,30 @@
    "end": "2027-03-14",
    "url": "https://takinopark.com/event/lifesportsxcfestival/",
    "src": "国営滝野すずらん丘陵公園"
+  },
+  {
+   "id": "pk01o-eventnum7545",
+   "title": "工藤静香 PREMIUM SYMPHONIC CONCERT 2027",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 大ホール",
+   "cat": "ライブ",
+   "start": "2027-03-13",
+   "end": "2027-03-13",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7545",
+   "src": "札幌コンサートホール Kitara"
+  },
+  {
+   "id": "pk03f-11708",
+   "title": "C&K TOUR 2026-2027 「日本全国地元化計画〜 引き続きシンプルにライブします!でも3パターンあります!」",
+   "pref": "03",
+   "area": "盛岡市",
+   "venue": "岩手県民会館 中ホール",
+   "cat": "ライブ",
+   "start": "2027-03-13",
+   "end": "2027-03-13",
+   "url": "https://www.iwate-kenmin.jp/events/11708",
+   "src": "岩手県民会館"
   },
   {
    "id": "pk04e-20270313ohanashiyama",
@@ -48877,6 +50881,18 @@
    "src": "うどん県旅ネット（香川県観光協会）"
   },
   {
+   "id": "pk39d-eventcgieventid3040",
+   "title": "ゼロコ舞台公演 「Silent Scenes」",
+   "pref": "39",
+   "area": "高知市",
+   "venue": "高知県立県民文化ホール グリーンホール",
+   "cat": "ライブ",
+   "start": "2027-03-13",
+   "end": "2027-03-13",
+   "url": "https://kkb-hall.jp/event/event_detail.cgi?event_id=3040",
+   "src": "高知県立県民文化ホール"
+  },
+  {
    "id": "pk42a-34710",
    "title": "学芸員によるギャラリートーク",
    "pref": "42",
@@ -48961,6 +50977,18 @@
    "src": "大阪城ホール"
   },
   {
+   "id": "pk03f-11711",
+   "title": "一般社団法人 岩手県ピアノ音楽協会 創立60周年記念事業 galaコンサートinいわて ~県出身者 在住者 ピアニストによる饗宴~",
+   "pref": "03",
+   "area": "盛岡市",
+   "venue": "岩手県民会館 中ホール",
+   "cat": "ライブ",
+   "start": "2027-03-14",
+   "end": "2027-03-14",
+   "url": "https://www.iwate-kenmin.jp/events/11711",
+   "src": "岩手県民会館"
+  },
+  {
    "id": "pk09c-7122",
    "title": "ヒビキpiano オール ジャンル コンサート 2027",
    "pref": "09",
@@ -49031,6 +51059,18 @@
    "end": "2027-03-14",
    "url": "https://aichinow.pref.aichi.jp/events/detail/57/",
    "src": "Aichi Now（愛知県公式観光サイト）"
+  },
+  {
+   "id": "pk26r-y2027m3key934",
+   "title": "京都コンサートホール・ロビーコンサートVol.24「合唱コンサート」",
+   "pref": "26",
+   "area": "京都市",
+   "venue": "京都コンサートホール",
+   "cat": "ライブ",
+   "start": "2027-03-14",
+   "end": "2027-03-14",
+   "url": "https://www.kyotoconcerthall.org/calendar/?y=2027&m=3#key934",
+   "src": "京都コンサートホール"
   },
   {
    "id": "pk27f-79265-0314",
@@ -49271,6 +51311,18 @@
    "end": "2027-03-22",
    "url": "https://kurara-hall.jp/event/%e3%82%84%e3%81%95%e3%81%97%e3%81%84%e3%81%9b%e3%81%8b%e3%81%842027%e3%80%80%e5%85%89%ef%bc%88%e3%82%8f%ef%bc%89/",
    "src": "東広島芸術文化ホール くらら"
+  },
+  {
+   "id": "pk01o-eventnum7580",
+   "title": "三輪主恭×新海節 ジョイントリサイタル",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 小ホール",
+   "cat": "ライブ",
+   "start": "2027-03-18",
+   "end": "2027-03-18",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7580",
+   "src": "札幌コンサートホール Kitara"
   },
   {
    "id": "pk24-5205",
@@ -49693,6 +51745,18 @@
    "src": "おいでませ山口へ（山口県観光連盟）"
   },
   {
+   "id": "pk35e-29986",
+   "title": "Bach Artists Japan 匠 秋吉台トランペットキャンプ 特別演奏会",
+   "pref": "35",
+   "area": "美祢市",
+   "venue": "秋吉台国際芸術村",
+   "cat": "ライブ",
+   "start": "2027-03-20",
+   "end": "2027-03-20",
+   "url": "https://aiav.jp/29986/",
+   "src": "秋吉台国際芸術村"
+  },
+  {
    "id": "pk37-4821-0320",
    "title": "駅ちか歴史探訪",
    "pref": "37",
@@ -49763,6 +51827,30 @@
    "end": "2027-03-21",
    "url": "https://sakurazaka46.com/s/s46/page/arenatour2027",
    "src": "大阪城ホール"
+  },
+  {
+   "id": "pk01o-eventnum7573",
+   "title": "札幌交響楽団演奏会 みんなでたのしむオーケストラ~ユニバーサルコンサート~",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 大ホール",
+   "cat": "ライブ",
+   "start": "2027-03-21",
+   "end": "2027-03-21",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7573",
+   "src": "札幌コンサートホール Kitara"
+  },
+  {
+   "id": "pk03f-11714",
+   "title": "中村勘九郎 中村七之助 春暁歌舞伎特別公演 2027",
+   "pref": "03",
+   "area": "盛岡市",
+   "venue": "岩手県民会館 大ホール",
+   "cat": "ライブ",
+   "start": "2027-03-21",
+   "end": "2027-03-21",
+   "url": "https://www.iwate-kenmin.jp/events/11714",
+   "src": "岩手県民会館"
   },
   {
    "id": "pk08c-infoid626",
@@ -49957,6 +52045,18 @@
    "src": "東京ビッグサイト"
   },
   {
+   "id": "pk01o-eventnum7597",
+   "title": "ライオンズ・インターナショナル・ミュージックフェスタ 第3回札幌地区吹奏楽選抜演奏会",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 大ホール",
+   "cat": "ライブ",
+   "start": "2027-03-22",
+   "end": "2027-03-22",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7597",
+   "src": "札幌コンサートホール Kitara"
+  },
+  {
    "id": "pk09a-30061",
    "title": "第7回 大道芸オスピタパーティーin宇都宮",
    "pref": "09",
@@ -50017,6 +52117,18 @@
    "src": "沼津観光ポータル"
   },
   {
+   "id": "pk26r-y2027m3key738",
+   "title": "反田恭平&ザルツブルク・モーツァルテウム管弦楽団 日本ツアー2027 京都公演",
+   "pref": "26",
+   "area": "京都市",
+   "venue": "京都コンサートホール",
+   "cat": "ライブ",
+   "start": "2027-03-22",
+   "end": "2027-03-22",
+   "url": "https://www.kyotoconcerthall.org/calendar/?y=2027&m=3#key738",
+   "src": "京都コンサートホール"
+  },
+  {
    "id": "pk28e-d5066110302sid0000000001",
    "title": "クランクレーデ演奏会 2027",
    "pref": "28",
@@ -50051,6 +52163,18 @@
    "end": "2027-03-22",
    "url": "https://www.wakayama-kanko.or.jp/events/detail_3098.html",
    "src": "和歌山県公式観光サイト"
+  },
+  {
+   "id": "pk35c-naniwashishesirs",
+   "title": "漫才ミュージカル「なにわシーサー’s」",
+   "pref": "35",
+   "area": "長門市",
+   "venue": "ルネッサながと 劇場",
+   "cat": "ライブ",
+   "start": "2027-03-22",
+   "end": "2027-03-22",
+   "url": "https://www.renaissa-nagato.jp/events/naniwashishesirs",
+   "src": "ルネッサながと"
   },
   {
    "id": "pk43a-1252",
@@ -50111,6 +52235,18 @@
    "end": "2027-04-05",
    "url": "https://kurara-hall.jp/event/%e7%ac%ac44%e5%9b%9e%e6%9d%b1%e5%ba%83%e5%b3%b6%e6%9b%b8%e9%81%93%e5%8d%94%e4%bc%9a/",
    "src": "東広島芸術文化ホール くらら"
+  },
+  {
+   "id": "pk01o-eventnum7612",
+   "title": "北海道札幌北高等学校合唱部 第46回定期演奏会",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 大ホール",
+   "cat": "ライブ",
+   "start": "2027-03-25",
+   "end": "2027-03-25",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7612",
+   "src": "札幌コンサートホール Kitara"
   },
   {
    "id": "pk14a-evbidyw12467-0325",
@@ -50183,6 +52319,42 @@
    "end": "2027-03-31",
    "url": "https://narashikanko.or.jp/event/detail_10179.html",
    "src": "奈良市観光協会"
+  },
+  {
+   "id": "pk01o-eventnum7485",
+   "title": "トヨタ・マスター・プレイヤーズ,ウィーン",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 大ホール",
+   "cat": "ライブ",
+   "start": "2027-03-26",
+   "end": "2027-03-26",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7485",
+   "src": "札幌コンサートホール Kitara"
+  },
+  {
+   "id": "pk01o-eventnum7566",
+   "title": "札幌第一高等学校合唱部 第11回定期演奏会",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 小ホール",
+   "cat": "ライブ",
+   "start": "2027-03-26",
+   "end": "2027-03-26",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7566",
+   "src": "札幌コンサートホール Kitara"
+  },
+  {
+   "id": "pk03g-r8ichikawadanjuurou",
+   "title": "市川團十郎特別公演",
+   "pref": "03",
+   "area": "盛岡市",
+   "venue": "盛岡市民文化ホール 大ホール",
+   "cat": "ライブ",
+   "start": "2027-03-26",
+   "end": "2027-03-26",
+   "url": "https://www.mfca.jp/shiminbunka/jigyo/r8ichikawa-danjuurou",
+   "src": "盛岡市民文化ホール"
   },
   {
    "id": "pk09c-7328",
@@ -50269,6 +52441,42 @@
    "src": "あそぼーさが（佐賀県観光連盟）"
   },
   {
+   "id": "pk01o-eventnum7548",
+   "title": "UHB北海道文化放送開局55周年記念事業 反田恭平&ザルツブルク・モーツァルテウム管弦楽団 日本ツアー2027 札幌公演",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 大ホール",
+   "cat": "ライブ",
+   "start": "2027-03-27",
+   "end": "2027-03-27",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7548",
+   "src": "札幌コンサートホール Kitara"
+  },
+  {
+   "id": "pk01o-eventnum7574",
+   "title": "札幌北野少年少女合唱団 スプリングコンサート2027",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 小ホール",
+   "cat": "ライブ",
+   "start": "2027-03-27",
+   "end": "2027-03-27",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7574",
+   "src": "札幌コンサートホール Kitara"
+  },
+  {
+   "id": "pk03f-11720",
+   "title": "松井秀太郎 CONCERT HALL LIVE 2027 ❝ANCHOR❞",
+   "pref": "03",
+   "area": "盛岡市",
+   "venue": "岩手県民会館 中ホール",
+   "cat": "ライブ",
+   "start": "2027-03-27",
+   "end": "2027-03-27",
+   "url": "https://www.iwate-kenmin.jp/events/11720",
+   "src": "岩手県民会館"
+  },
+  {
    "id": "pk09c-7163",
    "title": "栃木県総合文化センター開館35周年記念事業矢野顕子 リサイタル2027 〜ピアノ弾き語り〜",
    "pref": "09",
@@ -50351,6 +52559,18 @@
    "end": "2027-03-27",
    "url": "https://www.burari-konan.jp/asobu/hiking/2022326jr/",
    "src": "滋賀・びわ湖観光情報"
+  },
+  {
+   "id": "pk26r-y2027m3key730",
+   "title": "京都市交響楽団メンバーによるアンサンブル・コンサート 京都ストリングス",
+   "pref": "26",
+   "area": "京都市",
+   "venue": "京都コンサートホール",
+   "cat": "ライブ",
+   "start": "2027-03-27",
+   "end": "2027-03-27",
+   "url": "https://www.kyotoconcerthall.org/calendar/?y=2027&m=3#key730",
+   "src": "京都コンサートホール"
   },
   {
    "id": "pk28e-d5060311510sid0000000003",
@@ -50533,6 +52753,30 @@
    "src": "大阪城ホール"
   },
   {
+   "id": "pk01o-eventnum7505",
+   "title": "大和証券グループpresents 辻井伸行 日本ツアー2027≪展覧会の絵≫",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 大ホール",
+   "cat": "ライブ",
+   "start": "2027-03-28",
+   "end": "2027-03-28",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7505",
+   "src": "札幌コンサートホール Kitara"
+  },
+  {
+   "id": "pk03f-11722",
+   "title": "寛平GMプロデュース公演  新喜劇出前ツアー2026【岩手公演】 ~コテコテのお笑い お届けします~",
+   "pref": "03",
+   "area": "盛岡市",
+   "venue": "岩手県民会館 大ホール",
+   "cat": "ライブ",
+   "start": "2027-03-28",
+   "end": "2027-03-28",
+   "url": "https://www.iwate-kenmin.jp/events/11722",
+   "src": "岩手県民会館"
+  },
+  {
    "id": "pk06-11911",
    "title": "瀬見町内会ひなまつり",
    "pref": "06",
@@ -50603,6 +52847,18 @@
    "end": "2027-03-28",
    "url": "https://www.kankomie.or.jp/event/32358",
    "src": "観光三重"
+  },
+  {
+   "id": "pk26r-y2027m3key736",
+   "title": "音楽でつながる♪リレーコンサート",
+   "pref": "26",
+   "area": "京都市",
+   "venue": "京都コンサートホール",
+   "cat": "ライブ",
+   "start": "2027-03-28",
+   "end": "2027-03-28",
+   "url": "https://www.kyotoconcerthall.org/calendar/?y=2027&m=3#key736",
+   "src": "京都コンサートホール"
   },
   {
    "id": "pk27f-79265-0328",
@@ -50701,6 +52957,30 @@
    "src": "うどん県旅ネット（香川県観光協会）"
   },
   {
+   "id": "pk39d-eventcgieventid3036",
+   "title": "四国フィルハーモニー管弦楽団 創立40周年記念演奏会",
+   "pref": "39",
+   "area": "高知市",
+   "venue": "高知県立県民文化ホール オレンジホール",
+   "cat": "ライブ",
+   "start": "2027-03-28",
+   "end": "2027-03-28",
+   "url": "https://kkb-hall.jp/event/event_detail.cgi?event_id=3036",
+   "src": "高知県立県民文化ホール"
+  },
+  {
+   "id": "pk01o-eventnum7607",
+   "title": "北海道札幌南高等学校合唱部 第13回定期演奏会",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 小ホール",
+   "cat": "ライブ",
+   "start": "2027-03-29",
+   "end": "2027-03-29",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7607",
+   "src": "札幌コンサートホール Kitara"
+  },
+  {
    "id": "pk28e-d5066110313sid0000000001",
    "title": "第20回こうべ洋舞トライアルステージ",
    "pref": "28",
@@ -50771,6 +53051,18 @@
    "end": "2027-03-31",
    "url": "https://www1.gcenter-hyogo.jp/contents_parts/ConcertDetail.aspx?kid=5066110313&sid=0000000002",
    "src": "兵庫県立芸術文化センター"
+  },
+  {
+   "id": "pk43j-20270320273318570",
+   "title": "キングコング全国漫才ライブツアー2027",
+   "pref": "43",
+   "area": "熊本市",
+   "venue": "熊本城ホール シビックホール",
+   "cat": "ライブ",
+   "start": "2027-03-31",
+   "end": "2027-03-31",
+   "url": "https://www.kumamoto-jo-hall.jp/event/202703.html#2027331-8570",
+   "src": "熊本城ホール"
   },
   {
    "id": "vn-johall-bdddd904",
@@ -51037,6 +53329,18 @@
    "src": "大阪城ホール"
   },
   {
+   "id": "pk01o-eventnum7459",
+   "title": "手嶌葵 20th Anniversary Concert 2027",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 大ホール",
+   "cat": "ライブ",
+   "start": "2027-04-04",
+   "end": "2027-04-04",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7459",
+   "src": "札幌コンサートホール Kitara"
+  },
+  {
    "id": "pk11j-28207",
    "title": "【2027年4月4日開催】第41回 行田市鉄剣マラソン大会🏃‍♂️",
    "pref": "11",
@@ -51229,6 +53533,18 @@
    "src": "奈良市観光協会"
   },
   {
+   "id": "pk01o-eventnum7512",
+   "title": "吉田兄弟 47都道府県ツアー -極生-",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 大ホール",
+   "cat": "フェス・祭り",
+   "start": "2027-04-09",
+   "end": "2027-04-09",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7512",
+   "src": "札幌コンサートホール Kitara"
+  },
+  {
    "id": "pk11c-14fromindex",
    "title": "第46回大宮薪能",
    "pref": "11",
@@ -51287,6 +53603,18 @@
    "end": "2027-04-09",
    "url": "https://www.torican.jp/festival/detail_1077.html",
    "src": "とっとり市観光コンベンション協会"
+  },
+  {
+   "id": "pk01o-eventnum7606",
+   "title": "松井秀太郎 CONCERT HALL LIVE 2027 “ANCHOR”",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 小ホール",
+   "cat": "ライブ",
+   "start": "2027-04-10",
+   "end": "2027-04-10",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7606",
+   "src": "札幌コンサートホール Kitara"
   },
   {
    "id": "pk09c-7258",
@@ -51577,6 +53905,18 @@
    "src": "奈良市観光協会"
   },
   {
+   "id": "pk01o-eventnum7605",
+   "title": "姜 建華(ジャン・ジェンホァ)アフタヌーン・コンサート 「ツィゴイネルワイゼン」",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌コンサートホール Kitara 小ホール",
+   "cat": "ライブ",
+   "start": "2027-04-16",
+   "end": "2027-04-16",
+   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7605",
+   "src": "札幌コンサートホール Kitara"
+  },
+  {
    "id": "pk28e-d5070811501sid0000000001",
    "title": "ミュージカル『ラグタイム』",
    "pref": "28",
@@ -51791,6 +54131,18 @@
    "end": "2027-04-18",
    "url": "https://yamaguchi-tourism.jp/event/detail_15053.html",
    "src": "おいでませ山口へ（山口県観光連盟）"
+  },
+  {
+   "id": "pk43h-2027kyukyoevdate20270418",
+   "title": "九州交響楽団 熊本特別演奏会",
+   "pref": "43",
+   "area": "熊本市",
+   "venue": "市民会館シアーズホーム夢ホール 大ホール",
+   "cat": "ライブ",
+   "start": "2027-04-18",
+   "end": "2027-04-18",
+   "url": "https://www.kengeki.or.jp/audienceperform/2027-kyukyo?ev_date=20270418",
+   "src": "熊本県立劇場"
   },
   {
    "id": "pk45-2061",
