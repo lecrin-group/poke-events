@@ -1294,18 +1294,6 @@
    "src": "兵庫県公式観光サイト 兵庫観光ナビ"
   },
   {
-   "id": "pk27b-2574",
-   "title": "大阪国際空港周辺デジタルスタンプラリー",
-   "pref": "27",
-   "area": "箕面市",
-   "venue": "7市(箕面市、池田市、伊丹市、川西市、吹田市、宝塚市、豊中市)合計29スポット",
-   "cat": "フェス・祭り",
-   "start": "2026-09-14",
-   "end": "2027-01-12",
-   "url": "https://minohkankou.net/seasonalinfo/2574/",
-   "src": "箕面市観光協会"
-  },
-  {
    "id": "pk19h-contest2026",
    "title": "《開館40周年記念》未来に響け!リモネールぬりえコンテスト",
    "pref": "19",
@@ -2605,6 +2593,18 @@
    "end": "2027-02-15",
    "url": "https://htma.rtg.jp/event/detail/?event=00043",
    "src": "飛騨高山観光コンベンション協会"
+  },
+  {
+   "id": "pk27b-2524",
+   "title": "箕面公園昆虫館 企画展「じゅえき太郎のすべて」",
+   "pref": "27",
+   "area": "箕面市",
+   "venue": "館内企画展示コーナー",
+   "cat": "展示会",
+   "start": "2026-10-06",
+   "end": "2027-01-11",
+   "url": "https://minohkankou.net/seasonalinfo/2524/",
+   "src": "箕面市観光協会"
   },
   {
    "id": "pk10h-capsulecharm",
@@ -10889,18 +10889,6 @@
    "src": "海の京都（海の京都DMO）"
   },
   {
-   "id": "pk27b-2694",
-   "title": "第23回 箕面の山大掃除大作戦",
-   "pref": "27",
-   "area": "箕面市",
-   "venue": "基本的に箕面駅前発着ですが、勝尾寺川沿いなどを清掃する際は一部現地に近い場所で集合・発着のコースがあります。",
-   "cat": "フェス・祭り",
-   "start": "2026-12-01",
-   "end": "2026-12-26",
-   "url": "https://minohkankou.net/seasonalinfo/2694/",
-   "src": "箕面市観光協会"
-  },
-  {
    "id": "pk28-6846",
    "title": "「うずしおクリスマス2026」12月1日より開催",
    "pref": "28",
@@ -14449,6 +14437,18 @@
    "src": "横浜市観光情報 Yokohama Official Visitors' Guide"
   },
   {
+   "id": "pk14a-evbidyw13588",
+   "title": "横浜赤レンガ倉庫 「POP IN SAND」 ポップアップストア",
+   "pref": "14",
+   "area": "横浜市",
+   "venue": "横浜赤レンガ倉庫 2号館1階 Google map",
+   "cat": "フェス・祭り",
+   "start": "2026-12-14",
+   "end": "2027-01-11",
+   "url": "https://www.yokohama-akarenga.jp/company/news/info-261210/",
+   "src": "横浜市観光情報 Yokohama Official Visitors' Guide"
+  },
+  {
    "id": "pk25-31220",
    "title": "幸先詣",
    "pref": "25",
@@ -16509,18 +16509,6 @@
    "src": "ちょこたび埼玉（埼玉県公式観光サイト）"
   },
   {
-   "id": "pk11e-13827",
-   "title": "45周年企画「あなたの夢、叶えます!」Rie&Rumi クリスマスゴスペルコンサート",
-   "pref": "11",
-   "area": "宮代町",
-   "venue": "東武動物公園 イベントステージHOLA!",
-   "cat": "ライブ",
-   "start": "2026-12-24",
-   "end": "2026-12-24",
-   "url": "https://www.tobuzoo.com/event/13827.html",
-   "src": "東武動物公園"
-  },
-  {
    "id": "pk11e-13864",
    "title": "どうぶつたちのクリスマスフォト2026年",
    "pref": "11",
@@ -16638,18 +16626,6 @@
    "start": "2026-12-24",
    "end": "2026-12-24",
    "url": "https://www.kannaihall.jp/detals/000898.php",
-   "src": "関内ホール（横浜市市民文化会館）"
-  },
-  {
-   "id": "pk14z1-002911",
-   "title": "関内ホール40周年記念 小山実稚恵 ピアノリサイタル",
-   "pref": "14",
-   "area": "横浜市中区",
-   "venue": "関内ホール（横浜市市民文化会館） 大ホール",
-   "cat": "ライブ",
-   "start": "2026-12-24",
-   "end": "2026-12-24",
-   "url": "https://www.kannaihall.jp/detals/002911.php",
    "src": "関内ホール（横浜市市民文化会館）"
   },
   {
@@ -18757,6 +18733,18 @@
    "start": "2026-12-26",
    "end": "2026-12-26",
    "url": "https://www.kannaihall.jp/detals/002944.php",
+   "src": "関内ホール（横浜市市民文化会館）"
+  },
+  {
+   "id": "pk14z1-003013",
+   "title": "KanNainfo 2027年1月号",
+   "pref": "14",
+   "area": "横浜市中区",
+   "venue": "関内ホール（横浜市市民文化会館）",
+   "cat": "ライブ",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "url": "https://www.kannaihall.jp/detals/003013.php",
    "src": "関内ホール（横浜市市民文化会館）"
   },
   {
@@ -22148,6 +22136,18 @@
    "src": "観光三重"
   },
   {
+   "id": "pk24-44105",
+   "title": "大晦日の夜から乗れる「みちくさきっぷ」を販売します!",
+   "pref": "24",
+   "area": "伊勢市",
+   "venue": "三重交通",
+   "cat": "フェス・祭り",
+   "start": "2026-12-31",
+   "end": "2027-01-02",
+   "url": "https://www.kankomie.or.jp/event/44105",
+   "src": "観光三重"
+  },
+  {
    "id": "pk24-7030",
    "title": "菅原神社(上野天神宮)初詣",
    "pref": "24",
@@ -22268,15 +22268,15 @@
    "src": "OSAKA-INFO（大阪観光局）"
   },
   {
-   "id": "pk27b-2757",
-   "title": "【帝釈寺】 初詣・新春行事のご案内",
+   "id": "pk27b-2756",
+   "title": "【勝尾寺】 初詣・新春行事のご案内",
    "pref": "27",
    "area": "箕面市",
-   "venue": "帝釈寺",
+   "venue": "勝尾寺",
    "cat": "フェス・祭り",
    "start": "2026-12-31",
-   "end": "2027-01-03",
-   "url": "https://minohkankou.net/seasonalinfo/2757/",
+   "end": "2027-01-05",
+   "url": "https://minohkankou.net/seasonalinfo/2756/",
    "src": "箕面市観光協会"
   },
   {
@@ -30903,6 +30903,18 @@
    "src": "神奈川県観光協会 観光かながわNOW"
   },
   {
+   "id": "pk14a-evbidyw13584",
+   "title": "YOKOHAMA STATION CITY 新春イベント「和の奏」",
+   "pref": "14",
+   "area": "横浜市",
+   "venue": "JR横浜タワー アトリウム2階(JR横浜駅西口) Google map",
+   "cat": "フェス・祭り",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "url": "https://yokohamastationcity.com/event/detail.php?id=157",
+   "src": "横浜市観光情報 Yokohama Official Visitors' Guide"
+  },
+  {
    "id": "pk14z2-omotenashistage2027dl",
    "title": "『18TRIP』 -Day2&L4mps",
    "pref": "14",
@@ -31285,6 +31297,18 @@
    "end": "2027-01-10",
    "url": "https://www.kac.or.jp/events/2027010910/",
    "src": "京都芸術センター"
+  },
+  {
+   "id": "pk26r-y2027m1key1033",
+   "title": "京都市交響楽団 特別演奏会「ニューイヤーコンサート」",
+   "pref": "26",
+   "area": "京都市",
+   "venue": "京都コンサートホール",
+   "cat": "ライブ",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "url": "https://www.kyotoconcerthall.org/calendar/?y=2027&m=1#key1033",
+   "src": "京都コンサートホール"
   },
   {
    "id": "pk27-11520",
@@ -33088,6 +33112,18 @@
    "end": "2027-01-10",
    "url": "https://www.ayabe-kankou.net/2026/12/22/noodle-gyozafes-2026/?utm_source=rss&utm_medium=rss&utm_campaign=noodle-gyozafes-2026",
    "src": "海の京都（海の京都DMO）"
+  },
+  {
+   "id": "pk27b-2643",
+   "title": "【オープンハイキング】2027年1月10日(日):新年の足慣らし",
+   "pref": "27",
+   "area": "箕面市",
+   "venue": "阪急箕面駅(集合) 一目千本解散[箕面大滝まで徒歩3分・阪急箕面駅まで徒歩40分]",
+   "cat": "フェス・祭り",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "url": "https://minohkankou.net/seasonalinfo/2643/",
+   "src": "箕面市観光協会"
   },
   {
    "id": "pk27f-78937",
@@ -35668,6 +35704,18 @@
    "src": "京都市京セラ美術館"
   },
   {
+   "id": "pk26r-y2027m1key1108",
+   "title": "京都市交響楽団 第718回定期演奏会",
+   "pref": "26",
+   "area": "京都市",
+   "venue": "京都コンサートホール",
+   "cat": "ライブ",
+   "start": "2027-01-15",
+   "end": "2027-01-16",
+   "url": "https://www.kyotoconcerthall.org/calendar/?y=2027&m=1#key1108",
+   "src": "京都コンサートホール"
+  },
+  {
    "id": "pk27f-78715",
    "title": "フレイル予防教室ボランティア養成講座<要事前申込>",
    "pref": "27",
@@ -37360,7 +37408,7 @@
    "id": "pk43h-innadedrumevdate20270116",
    "title": "みんなで叩こう ~雨をよぶたいこものがたり~",
    "pref": "43",
-   "area": "熊本市",
+   "area": "宇土市",
    "venue": "宇土市民会館 大会議室(熊本県宇土市123)",
    "cat": "フェス・祭り",
    "start": "2027-01-16",
@@ -38325,6 +38373,30 @@
    "end": "2027-01-17",
    "url": "https://www.kyotango.gr.jp/events/event/56008/",
    "src": "海の京都（海の京都DMO）"
+  },
+  {
+   "id": "pk26r-y2027m1key1043",
+   "title": "日本センチュリー交響楽団 京都公演",
+   "pref": "26",
+   "area": "京都市",
+   "venue": "京都コンサートホール",
+   "cat": "ライブ",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "url": "https://www.kyotoconcerthall.org/calendar/?y=2027&m=1#key1043",
+   "src": "京都コンサートホール"
+  },
+  {
+   "id": "pk26r-y2027m1key1048",
+   "title": "クァルテット・インテグラ 弦楽四重奏の未来を紡ぐ、至高のアンサンブル",
+   "pref": "26",
+   "area": "京都市",
+   "venue": "京都コンサートホール",
+   "cat": "ライブ",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "url": "https://www.kyotoconcerthall.org/calendar/?y=2027&m=1#key1048",
+   "src": "京都コンサートホール"
   },
   {
    "id": "pk27-11226",
@@ -41133,6 +41205,18 @@
    "src": "京都コンサートホール"
   },
   {
+   "id": "pk26r-y2027m1key1055",
+   "title": "大江千里トリオ・プレミアムジャズコンサート 2027 日本公演 『HOMEWORK』",
+   "pref": "26",
+   "area": "京都市",
+   "venue": "京都コンサートホール",
+   "cat": "ライブ",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "url": "https://www.kyotoconcerthall.org/calendar/?y=2027&m=1#key1055",
+   "src": "京都コンサートホール"
+  },
+  {
    "id": "pk27d-0000693231",
    "title": "「大阪市なにわの伝統野菜を使った粋な八寸料理作り」",
    "pref": "27",
@@ -43360,6 +43444,18 @@
    "src": "鎌倉市観光協会"
   },
   {
+   "id": "pk26r-y2027m1key1124",
+   "title": "2026年度京都市中学生のためのオーケストラ入門教室",
+   "pref": "26",
+   "area": "京都市",
+   "venue": "京都コンサートホール",
+   "cat": "ライブ",
+   "start": "2027-01-28",
+   "end": "2027-01-29",
+   "url": "https://www.kyotoconcerthall.org/calendar/?y=2027&m=1#key1124",
+   "src": "京都コンサートホール"
+  },
+  {
    "id": "pk26r-y2027m1key689",
    "title": "北山クラシック倶楽部2026 セバスチャン・ジャコー(フルート)&吉野直子(ハープ)",
    "pref": "26",
@@ -44418,6 +44514,18 @@
    "end": "2027-01-30",
    "url": "https://kyotomm.jp/ee/yoshimura-publication-event/",
    "src": "京都国際マンガミュージアム"
+  },
+  {
+   "id": "pk26r-y2027m1key1139",
+   "title": "FJネクストPresents~結成20周年記念~ 高嶋ちさ子 12人のヴァイオリニスト コンサートツアー2026~2027",
+   "pref": "26",
+   "area": "京都市",
+   "venue": "京都コンサートホール",
+   "cat": "ライブ",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "url": "https://www.kyotoconcerthall.org/calendar/?y=2027&m=1#key1139",
+   "src": "京都コンサートホール"
   },
   {
    "id": "pk27d-0000584727",
@@ -58541,6 +58649,18 @@
    "src": "観光三重"
   },
   {
+   "id": "pk26r-y2027m3key1138",
+   "title": "京都市交響楽団 第720回定期演奏会",
+   "pref": "26",
+   "area": "京都市",
+   "venue": "京都コンサートホール",
+   "cat": "ライブ",
+   "start": "2027-03-19",
+   "end": "2027-03-20",
+   "url": "https://www.kyotoconcerthall.org/calendar/?y=2027&m=3#key1138",
+   "src": "京都コンサートホール"
+  },
+  {
    "id": "pk27l-event50803-0319",
    "title": "【主催】アートマネジメント講座 2026(実践編)",
    "pref": "27",
@@ -59499,6 +59619,18 @@
    "end": "2027-03-22",
    "url": "https://www.yamanashi-kbh.jp/visitors/event-calendar/11205/",
    "src": "YCC県民文化ホール"
+  },
+  {
+   "id": "pk20z1-6708",
+   "title": "信州チェロ協会 第3回 チェロアンサンブルコンサート",
+   "pref": "20",
+   "area": "松本市",
+   "venue": "松本市音楽文化ホール 小ホール",
+   "cat": "ライブ",
+   "start": "2027-03-22",
+   "end": "2027-03-22",
+   "url": "https://www.harmonyhall.jp/event/6708/",
+   "src": "松本市音楽文化ホール"
   },
   {
    "id": "pk22b-50110",
@@ -62354,6 +62486,18 @@
    "start": "2027-04-24",
    "end": "2027-04-25",
    "url": "https://kyodo-osaka.co.jp/search/detail/14172",
+   "src": "大阪城ホール"
+  },
+  {
+   "id": "vn-johall-66f5a71e",
+   "title": "ASOBIEXPO OSAKA 2027",
+   "pref": "27",
+   "area": "大阪市中央区",
+   "venue": "大阪城ホール",
+   "cat": "展示会",
+   "start": "2027-04-27",
+   "end": "2027-04-27",
+   "url": "https://www.osaka-johall.com/event/?ym=202704",
    "src": "大阪城ホール"
   },
   {
