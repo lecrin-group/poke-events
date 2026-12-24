@@ -2570,7 +2570,8 @@
 "venue": "金沢大学 角間キャンパス 自然科学本館 アカデミックプロムナード",
 "addr": "",
 "open": "一般参加",
-"shut": false
+"shut": false,
+"skip": 1
 }
 ],
 "https://www.kitakyu-u.ac.jp/news/2026/08/006793.html": [
@@ -4912,7 +4913,8 @@
 "venue": "三重大学 地域イノベーション研究開発拠点D棟3階 アクティブラーニングスタジオ 受講料 15,000",
 "addr": "〒514-8507 三重県津市栗真町屋町1577",
 "open": "地域の方",
-"shut": false
+"shut": false,
+"skip": 1
 }
 ],
 "https://www.mie-u.ac.jp/news/event/2026/08/post-798.html": [
@@ -7116,6 +7118,25 @@
 "shut": false
 }
 ],
+"https://www.shizuoka.ac.jp/event/detail.html?CN=12387": [
+"2026-12-25",
+{
+"title": "静岡大学『ウェルビーイング経営人材育成講座』を開講します！｜イベント情報｜静岡大学",
+"h1": [
+"静岡大学『ウェルビーイング経営人材育成講座』を開講します！",
+"お問い合わせ先："
+],
+"date": "2027年01月27日( 水 ) ¶ 2027年02月26日( 金 ) ¶ 開講方法：対面・オンライン・ハイブリッド（全回オンラインで参加が可能です）",
+"ld": [
+"",
+""
+],
+"venue": "",
+"addr": "",
+"open": "",
+"shut": false
+}
+],
 "https://www.shizuoka.ac.jp/event/detail.html?CN=12412": [
 "2026-12-23",
 {
@@ -7913,7 +7934,8 @@
 "venue": "",
 "addr": "",
 "open": "入場料",
-"shut": false
+"shut": false,
+"skip": 1
 }
 ],
 "https://www.shoin.ac.jp/event/2026/12/004591.html": [
