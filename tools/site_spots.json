@@ -62728,5 +62728,3675 @@
 "lat": 35.8704,
 "lon": 139.24155,
 "key": "ovd77f024c6"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "Cafe and Space TOIRO",
+"addr": "茨城県ひたちなか市",
+"url": "https://mitokoumon.com/gourmet-shops/cafe/cafeandspace-toiro/",
+"lat": 36.38321,
+"lon": 140.56393,
+"key": "ovc0cebeeda"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "プロカフェ",
+"addr": "茨城県水戸市",
+"url": "https://mitokoumon.com/gourmet-shops/cafe/procafe/",
+"lat": 36.37296,
+"lon": 140.47514,
+"key": "ovc39f9b13e"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "Cafe Diner Kei",
+"addr": "茨城県水戸市",
+"url": "https://mitokoumon.com/gourmet-shops/izakaya/cafe-diner-kei/",
+"lat": 36.38024,
+"lon": 140.45965,
+"key": "ovda8be8515"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "Cafe Rin",
+"addr": "大分県佐伯市",
+"url": "https://visit-saiki.jp/spots/detail/7cd59dfc-928f-439a-9fd1-1f5deec64d2b",
+"lat": 32.96482,
+"lon": 131.83869,
+"key": "ov715634c14"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "Coffee5",
+"addr": "大分県佐伯市",
+"url": "https://visit-saiki.jp/spots/detail/819776cc-9ca0-4946-8788-c012f568529f",
+"lat": 32.9445,
+"lon": 131.8894,
+"key": "ov05f8a0413"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "喫茶ポポラス",
+"addr": "大分県佐伯市",
+"url": "https://visit-saiki.jp/spots/detail/b7d8fa81-d712-4e09-99a2-e32786165352",
+"lat": 32.9547,
+"lon": 131.89159,
+"key": "ov2a6f9bac7"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "泉屋",
+"addr": "広島県三次市",
+"url": "https://www.miyoshi-dmo.jp/shopping/izumiya/",
+"lat": 34.76368,
+"lon": 132.96727,
+"key": "ov5a365d1e7"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "参彩堂",
+"addr": "広島県三次市",
+"url": "https://www.miyoshi-dmo.jp/shopping/misaido/",
+"lat": 34.7499,
+"lon": 132.96642,
+"key": "ov7bab374dc"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "花笑カフェ",
+"addr": "広島県三次市",
+"url": "https://www.miyoshi-dmo.jp/hanaemu/",
+"lat": 34.73336,
+"lon": 133.03093,
+"key": "ov1db56de9e"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "mugimugi cafe",
+"addr": "広島県三次市",
+"url": "https://www.miyoshi-dmo.jp/mugimugi/",
+"lat": 34.81238,
+"lon": 132.84745,
+"key": "ovd00a181a3"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "カフェ クラスメイト",
+"addr": "広島県三次市",
+"url": "https://www.miyoshi-dmo.jp/classmate/",
+"lat": 34.81525,
+"lon": 132.84667,
+"key": "ovaeb77f1f2"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "kissa",
+"addr": "広島県三次市",
+"url": "https://www.miyoshi-dmo.jp/kissa-2/",
+"lat": 34.71714,
+"lon": 132.9908,
+"key": "ov465f8b17e"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "琴野音(コトノネ)",
+"addr": "広島県三次市",
+"url": "https://www.miyoshi-dmo.jp/kotonone/",
+"lat": 34.79828,
+"lon": 132.9771,
+"key": "ov37a654ac2"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "万mann茶房",
+"addr": "広島県三次市",
+"url": "https://www.miyoshi-dmo.jp/mansabo-2/",
+"lat": 34.8169,
+"lon": 132.84624,
+"key": "ov22cad68c1"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "喫茶マキ",
+"addr": "広島県三次市",
+"url": "https://www.miyoshi-dmo.jp/maki-2/",
+"lat": 34.81515,
+"lon": 132.84412,
+"key": "ova6eae2bdc"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "ZAXFOX菓子研究所/ZAXFOXカウンター",
+"addr": "富山県魚津市",
+"url": "https://www.info-toyama.com/attractions/103597",
+"lat": 36.82452,
+"lon": 137.42013,
+"key": "ov1ea9a21e8"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "アルペンチーズケーキ",
+"addr": "富山県黒部市",
+"url": "https://www.info-toyama.com/attractions/103251",
+"lat": 36.81736,
+"lon": 137.58036,
+"key": "ove59109c72"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "くろねこ焙煎研究所",
+"addr": "富山県小矢部市",
+"url": "https://www.info-toyama.com/attractions/103692",
+"lat": 36.67435,
+"lon": 136.86465,
+"key": "ovb9bd684fd"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "喫茶 グラスムーン",
+"addr": "福岡県飯塚市",
+"url": "https://kankou-iizuka.jp/topic_67/",
+"lat": 33.63928,
+"lon": 130.68504,
+"key": "ovfe3438b56"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "台湾ダイニングカフェ 行天",
+"addr": "広島県竹原市",
+"url": "https://www.takeharakankou.jp/spot/6874/",
+"lat": 34.34019,
+"lon": 132.90984,
+"key": "ova72bc7bb9"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "Cafe Like a trip",
+"addr": "広島県竹原市",
+"url": "https://www.takeharakankou.jp/spot/23300/",
+"lat": 34.34732,
+"lon": 132.90931,
+"key": "ov2962da406"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "珈琲専門店 巴里",
+"addr": "広島県竹原市",
+"url": "https://www.takeharakankou.jp/spot/23121/",
+"lat": 34.34348,
+"lon": 132.90794,
+"key": "ov1fd274a12"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "caféダブル・ウインドー",
+"addr": "広島県竹原市",
+"url": "https://www.takeharakankou.jp/spot/23886/",
+"lat": 34.34007,
+"lon": 132.99001,
+"key": "ove851f26b2"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "CAFE MOMOKICHI庵",
+"addr": "広島県竹原市",
+"url": "https://www.takeharakankou.jp/spot/7708/",
+"lat": 34.32634,
+"lon": 132.92402,
+"key": "ovb8f945515"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "御菓子処 末広堂",
+"addr": "広島県竹原市",
+"url": "https://www.takeharakankou.jp/spot/6847/",
+"lat": 34.34021,
+"lon": 132.9103,
+"key": "ovd9b82d589"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "VMG CAFE",
+"addr": "広島県竹原市",
+"url": "https://www.takeharakankou.jp/spot/22235/",
+"lat": 34.34467,
+"lon": 132.91058,
+"key": "ov52f62a903"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "CAFE‐BY‐THE‐SEA",
+"addr": "広島県竹原市",
+"url": "https://www.takeharakankou.jp/spot/22044/",
+"lat": 34.33266,
+"lon": 132.91685,
+"key": "ov94ab43946"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "モンシェリ",
+"addr": "広島県竹原市",
+"url": "https://www.takeharakankou.jp/spot/6926/",
+"lat": 34.34089,
+"lon": 132.90861,
+"key": "ovf94ad85a5"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "フレシュール",
+"addr": "広島県竹原市",
+"url": "https://www.takeharakankou.jp/spot/7055/",
+"lat": 34.33934,
+"lon": 132.90789,
+"key": "oved59b998f"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "あさひチョコレート",
+"addr": "広島県竹原市",
+"url": "https://www.takeharakankou.jp/spot/7304/",
+"lat": 34.40831,
+"lon": 132.83925,
+"key": "ova594bfe9b"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "菊寿堂",
+"addr": "広島県竹原市",
+"url": "https://www.takeharakankou.jp/spot/7482/",
+"lat": 34.34564,
+"lon": 132.91021,
+"key": "ov91d8e4def"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "花みづき",
+"addr": "広島県竹原市",
+"url": "https://www.takeharakankou.jp/spot/7508/",
+"lat": 34.34654,
+"lon": 132.91076,
+"key": "ov9f9cda37c"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "Curry&Sweets Dolce(ドルチェ)",
+"addr": "福岡県北九州市門司区",
+"url": "https://kitakyushucity.guide/gourmets/detail/a42ce489-0d64-457d-8e07-56d1f3484895",
+"lat": 33.94572,
+"lon": 130.96315,
+"key": "ov30dfd14bd"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "アンティーク喫茶・茶茶",
+"addr": "福岡県北九州市小倉南区",
+"url": "https://kitakyushucity.guide/gourmets/detail/1829fc78-208b-41c6-9e86-a6fbe82cd760",
+"lat": 33.81368,
+"lon": 130.86459,
+"key": "ov7316b08b3"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "カフェブリック CAFE BRICK 黒崎店",
+"addr": "福岡県北九州市八幡西区",
+"url": "https://kitakyushucity.guide/gourmets/detail/8e057d4a-5bbe-4e68-9499-c20ce3faa955",
+"lat": 33.86481,
+"lon": 130.76785,
+"key": "ovcc726abfd"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "coffee&Hackers",
+"addr": "福岡県北九州市小倉北区",
+"url": "https://kitakyushucity.guide/gourmets/detail/3c958e27-c109-4db3-8d99-d4b12af847ff",
+"lat": 33.87114,
+"lon": 130.86448,
+"key": "ov0971e8f3a"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "レストラン喫茶 琥珀",
+"addr": "福岡県北九州市八幡東区",
+"url": "https://kitakyushucity.guide/gourmets/detail/42c86298-1406-4f35-98f5-1c121fa1c99a",
+"lat": 33.86694,
+"lon": 130.79455,
+"key": "ov8b74b6018"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "カフェドブリック Cafe de Brique",
+"addr": "福岡県北九州市門司区",
+"url": "https://kitakyushucity.guide/gourmets/detail/715d7c5d-6bc3-4c40-8cf7-e7405fa94aaa",
+"lat": 33.9061,
+"lon": 130.93154,
+"key": "ov60c0d0044"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "もり珈琲店 幸神店",
+"addr": "福岡県北九州市八幡西区",
+"url": "https://kitakyushucity.guide/gourmets/detail/9fbda420-2324-4c36-8809-74d38597c2e0",
+"lat": 33.84925,
+"lon": 130.76241,
+"key": "ovebaf484d3"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "COCO Cafe ALOHA ココカフェアロハ",
+"addr": "福岡県北九州市若松区",
+"url": "https://kitakyushucity.guide/gourmets/detail/c9a35561-a533-434c-90e5-1edee01341b8",
+"lat": 33.8902,
+"lon": 130.75814,
+"key": "ov3bd0cfffa"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "Yucafe +Zakka",
+"addr": "福岡県北九州市八幡西区",
+"url": "https://kitakyushucity.guide/gourmets/detail/d1752342-aab2-4eaa-ad0f-4eb73284afad",
+"lat": 33.81828,
+"lon": 130.7447,
+"key": "ov042f819aa"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "bagel cafe sonnet",
+"addr": "鹿児島県姶良市",
+"url": "https://aira-kankou.jp/company/buy/",
+"lat": 31.76625,
+"lon": 130.56981,
+"key": "ov673364b7a"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "otowaya cafe",
+"addr": "群馬県利根郡みなかみ町",
+"url": "https://www.enjoy-minakami.jp/spot/8147/",
+"lat": 36.70112,
+"lon": 138.89261,
+"key": "ov164703aca"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "GARBA cafe(旧Bossa Nova)",
+"addr": "群馬県利根郡みなかみ町",
+"url": "https://www.enjoy-minakami.jp/spot/8998/",
+"lat": 36.79941,
+"lon": 138.97627,
+"key": "ovebaa9c7e7"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "サンデー・カフェ（Sumika Living）",
+"addr": "群馬県利根郡みなかみ町",
+"url": "https://www.enjoy-minakami.jp/spot/8084/",
+"lat": 36.78129,
+"lon": 138.96863,
+"key": "ov88a6acf88"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "ときのまかふぇ",
+"addr": "大分県由布市",
+"url": "https://yufuin.gr.jp/spot/spot-1238/",
+"lat": 33.18074,
+"lon": 131.47726,
+"key": "ov919ae44a6"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "珈琲 木馬",
+"addr": "大分県由布市",
+"url": "https://yufuin.gr.jp/spot/spot-2436/",
+"lat": 33.30193,
+"lon": 131.38294,
+"key": "ov0f45b28fd"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "抹茶ジェラートtelato",
+"addr": "大分県由布市",
+"url": "https://yufuin.gr.jp/spot/spot-1218/",
+"lat": 33.26383,
+"lon": 131.3574,
+"key": "ov0bf0e531a"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "SOLE Bar 太陽のカフェ",
+"addr": "千葉県銚子市",
+"url": "https://www.choshikanko.com/kankoDB/0288/",
+"lat": 35.72998,
+"lon": 140.82774,
+"key": "ovc175b541f"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "山口製菓舗 ベーカリー&カフェ 赤毛のアン",
+"addr": "千葉県銚子市",
+"url": "https://www.choshikanko.com/kankoDB/%e5%90%88%e5%90%8d%e4%bc%9a%e7%a4%be%e3%80%80%e5%b1%b1%e5%8f%a3%e8%a3%bd%e8%8f%93%e8%88%97/",
+"lat": 35.7272,
+"lon": 140.82314,
+"key": "ovd67c50e08"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "和パティスリーいのうえ",
+"addr": "千葉県銚子市",
+"url": "https://www.choshikanko.com/kankoDB/0082/",
+"lat": 35.73181,
+"lon": 140.83465,
+"key": "ov4d7be7b65"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "池川茶園 工房Cafe",
+"addr": "高知県吾川郡仁淀川町",
+"url": "https://niyodoblue.jp/gourmet/detail.php?id=18",
+"lat": 33.60591,
+"lon": 133.16584,
+"key": "ov97811150c"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "喫茶 梅花黄蓮(バイカオウレン)",
+"addr": "高知県高岡郡佐川町",
+"url": "https://niyodoblue.jp/gourmet/detail.php?id=150",
+"lat": 33.49965,
+"lon": 133.28784,
+"key": "ov48e142739"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "喫茶 木星",
+"addr": "高知県高岡郡佐川町",
+"url": "https://niyodoblue.jp/gourmet/detail.php?id=144",
+"lat": 33.46508,
+"lon": 133.2833,
+"key": "ov407f3852e"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "お山の喫茶店 のかな",
+"addr": "高知県高岡郡越知町",
+"url": "https://niyodoblue.jp/gourmet/detail.php?id=135",
+"lat": 33.56607,
+"lon": 133.22785,
+"key": "ove62f07079"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "cafe clef",
+"addr": "高知県吾川郡いの町",
+"url": "https://niyodoblue.jp/gourmet/detail.php?id=115",
+"lat": 33.53048,
+"lon": 133.44765,
+"key": "ov0f445bd41"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "えちごやカフェ",
+"addr": "高知県吾川郡仁淀川町",
+"url": "https://niyodoblue.jp/gourmet/detail.php?id=112",
+"lat": 33.55982,
+"lon": 133.13374,
+"key": "ov7f082c794"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "喫茶七彩館",
+"addr": "高知県吾川郡いの町",
+"url": "https://niyodoblue.jp/gourmet/detail.php?id=67",
+"lat": 33.54725,
+"lon": 133.42303,
+"key": "ov9f5f4d9eb"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "CAFEスイートコーン",
+"addr": "高知県吾川郡いの町",
+"url": "https://niyodoblue.jp/gourmet/detail.php?id=28",
+"lat": 33.55121,
+"lon": 133.46276,
+"key": "ov9582b729d"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "喫茶わのわ",
+"addr": "高知県高岡郡日高村",
+"url": "https://niyodoblue.jp/gourmet/detail.php?id=27",
+"lat": 33.53338,
+"lon": 133.36895,
+"key": "ov3caa70eab"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "ムラカフェひだか",
+"addr": "高知県高岡郡日高村",
+"url": "https://niyodoblue.jp/gourmet/detail.php?id=22",
+"lat": 33.53139,
+"lon": 133.3549,
+"key": "oved42e5e86"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "CHEESECAKE NICO",
+"addr": "鹿児島県奄美市",
+"url": "https://www.amami-tourism.org/gourmet/23404/",
+"lat": 28.37849,
+"lon": 129.49509,
+"key": "ov62d2a2ee0"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "和風茶屋こっち",
+"addr": "鹿児島県大島郡龍郷町",
+"url": "https://www.amami-tourism.org/magazine/2345/",
+"lat": 28.42179,
+"lon": 129.58317,
+"key": "ov24661276a"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "喫茶店四季",
+"addr": "茨城県石岡市",
+"url": "https://www.ishioka-kankou.com/cafe-shiki/",
+"lat": 36.18998,
+"lon": 140.2748,
+"key": "ovc7fcdf285"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "るんご(カフェ)",
+"addr": "群馬県渋川市",
+"url": "https://www.ikaho-kankou.com/eat/ikaho/",
+"lat": 36.49724,
+"lon": 138.9166,
+"key": "ov08cf1b863"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "竹内製菓",
+"addr": "群馬県渋川市",
+"url": "https://www.ikaho-kankou.com/eat/ikaho/",
+"lat": 36.50049,
+"lon": 138.92229,
+"key": "ov80c445c9f"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "帆足本家 富春館 cafe 桃花流水",
+"addr": "大分県大分市",
+"url": "https://www.oishiimati-oita.jp/eat/3947",
+"lat": 33.15337,
+"lon": 131.65788,
+"key": "ov7b03d99da"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "カフェフランセ ユキ",
+"addr": "大分県大分市",
+"url": "https://www.oishiimati-oita.jp/eat/3734",
+"lat": 33.23728,
+"lon": 131.61098,
+"key": "ovc5ce812e4"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "菓匠 しら石",
+"addr": "福島県いわき市",
+"url": "https://kankou-iwaki.or.jp/souvenir/30057",
+"lat": 37.01067,
+"lon": 140.84531,
+"key": "ov8043b7050"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "温菓子屋(湯本本店)",
+"addr": "福島県いわき市",
+"url": "https://kankou-iwaki.or.jp/souvenir/51244",
+"lat": 37.00829,
+"lon": 140.855,
+"key": "ov301edbecc"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "Cream house アトリエ nobuya",
+"addr": "福島県いわき市",
+"url": "https://kankou-iwaki.or.jp/souvenir/51293",
+"lat": 37.00905,
+"lon": 140.92739,
+"key": "ovcf09bb226"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "まち屋Café あさ井",
+"addr": "広島県庄原市",
+"url": "https://www.shobara-info.com/spot/2598",
+"lat": 34.85934,
+"lon": 133.01351,
+"key": "ov04684e053"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "御菓子処 延城堂",
+"addr": "広島県庄原市",
+"url": "https://www.shobara-info.com/spot/3724",
+"lat": 34.9002,
+"lon": 133.27207,
+"key": "ov59d6e3bcf"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "カフェ 風の里",
+"addr": "広島県庄原市",
+"url": "https://www.shobara-info.com/spot/2656",
+"lat": 35.02452,
+"lon": 132.88801,
+"key": "ov4c9529cdb"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "zakka & cafe YABUKI TATEGU TEN",
+"addr": "広島県庄原市",
+"url": "https://www.shobara-info.com/spot/2597",
+"lat": 34.89515,
+"lon": 133.27232,
+"key": "ov7d0f176b1"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "zakka & cafe 生活や(いきいきや)",
+"addr": "広島県庄原市",
+"url": "https://www.shobara-info.com/spot/2645",
+"lat": 34.86004,
+"lon": 133.03783,
+"key": "ov93c41b718"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "CAFE CLöüD",
+"addr": "広島県庄原市",
+"url": "https://www.shobara-info.com/spot/3899",
+"lat": 34.85825,
+"lon": 133.01465,
+"key": "ovf3ce5f51e"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "アポニー",
+"addr": "愛媛県今治市",
+"url": "https://www.oideya.gr.jp/sweets-cafe/",
+"lat": 34.06792,
+"lon": 133.00024,
+"key": "ovbd00bc64c"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "Ondata Coffee",
+"addr": "愛媛県今治市",
+"url": "https://www.oideya.gr.jp/sweets-cafe/",
+"lat": 34.08478,
+"lon": 132.9936,
+"key": "ovd5c3d58c1"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "カントリーパパ with you",
+"addr": "愛媛県今治市",
+"url": "https://www.oideya.gr.jp/sweets-cafe/",
+"lat": 34.08544,
+"lon": 132.98569,
+"key": "ov328d24078"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "ダイニングカフェOBANYA",
+"addr": "愛媛県今治市",
+"url": "https://www.oideya.gr.jp/gourmet/",
+"lat": 34.04893,
+"lon": 133.01348,
+"key": "ovc9dee23c7"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "Ruelle caferest フルカワ",
+"addr": "愛媛県今治市",
+"url": "https://www.oideya.gr.jp/western-food/",
+"lat": 34.05159,
+"lon": 133.01402,
+"key": "ovdbb08d6ea"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "こりおり舎",
+"addr": "愛媛県今治市",
+"url": "https://www.oideya.gr.jp/gourmet-c/coriorisha/",
+"lat": 34.14799,
+"lon": 133.0575,
+"key": "ove477ade43"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "Country Time",
+"addr": "愛媛県今治市",
+"url": "https://www.oideya.gr.jp/gourmet-c/countrytime/",
+"lat": 34.26374,
+"lon": 133.03429,
+"key": "ov42b6b525d"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "玉屋サントノーレ",
+"addr": "愛媛県今治市",
+"url": "https://www.oideya.gr.jp/gourmet-c/tamaya/",
+"lat": 34.068,
+"lon": 133.00013,
+"key": "ovfbe94bdff"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "シィル ブー プレ",
+"addr": "愛媛県今治市",
+"url": "https://www.oideya.gr.jp/gourmet-c/silvousplait/",
+"lat": 34.03235,
+"lon": 133.02897,
+"key": "ov3eeda3059"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "ケーキ工房エス",
+"addr": "愛媛県今治市",
+"url": "https://www.oideya.gr.jp/gourmet-c/s/",
+"lat": 34.04806,
+"lon": 132.99084,
+"key": "ov88d5f8de0"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "cafe vibo",
+"addr": "愛媛県今治市",
+"url": "https://www.oideya.gr.jp/cafe/imabari/vibo.html",
+"lat": 34.01634,
+"lon": 133.04163,
+"key": "ovbeeb93e2c"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "COFFEE STAND TERMINAL 01",
+"addr": "愛媛県今治市",
+"url": "https://www.oideya.gr.jp/cafe/imabari/terminal01.html",
+"lat": 34.06991,
+"lon": 133.00529,
+"key": "ov2f1424600"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "Barrel coffee & roosters",
+"addr": "愛媛県今治市",
+"url": "https://www.oideya.gr.jp/cafe/imabari/barrelcoffee.html",
+"lat": 34.05354,
+"lon": 133.01545,
+"key": "ov531d3f5ce"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "小川製菓",
+"addr": "茨城県取手市",
+"url": "https://www.toride-kankou.net/page/page000019.html",
+"lat": 35.92806,
+"lon": 140.00901,
+"key": "ov7b9ce02a1"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "Cloud Nine Cafe Salon Art gallery",
+"addr": "茨城県つくば市",
+"url": "https://ttca.jp/tourisminfo/%e3%82%b0%e3%83%ab%e3%83%a1/%e5%8f%a4%e6%b0%91%e5%ae%b6%e3%82%b0%e3%83%ab%e3%83%a1%e3%82%b9%e3%83%9d%e3%83%83%e3%83%88/",
+"lat": 36.06689,
+"lon": 140.15055,
+"key": "ov4978e1ef2"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "デリ&カフェ グラニーズ",
+"addr": "福岡県大川市",
+"url": "https://okawa-kk.com/members/members-1421/",
+"lat": 33.20768,
+"lon": 130.37371,
+"key": "ov8f299b392"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "life café cattle",
+"addr": "富山県南砺市",
+"url": "https://www.tabi-nanto.jp/archives/938",
+"lat": 36.57202,
+"lon": 136.97359,
+"key": "ov9aa96af74"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "茶房 掌",
+"addr": "富山県南砺市",
+"url": "https://www.tabi-nanto.jp/archives/4768",
+"lat": 36.40406,
+"lon": 136.88641,
+"key": "ov5fc00d99d"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "洋菓子工房イワキ",
+"addr": "富山県南砺市",
+"url": "https://www.tabi-nanto.jp/archives/1397",
+"lat": 36.50585,
+"lon": 136.90228,
+"key": "ov8808968b1"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "丸米製菓",
+"addr": "富山県南砺市",
+"url": "https://www.tabi-nanto.jp/archives/1361",
+"lat": 36.52147,
+"lon": 136.90156,
+"key": "ov9bbe6ec15"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "喫茶 ウオッチ",
+"addr": "高知県四万十市",
+"url": "https://www.shimanto-kankou.com/food",
+"lat": 32.99413,
+"lon": 132.93493,
+"key": "ovda23dd989"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "カフェ温泉閣",
+"addr": "大分県別府市",
+"url": "https://beppu-tourism.com/gourmet/cafe-onsenkaku/",
+"lat": 33.31544,
+"lon": 131.47688,
+"key": "ovb443e96f9"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "Cafe&Sweet 桃たろう",
+"addr": "大分県別府市",
+"url": "https://beppu-tourism.com/gourmet/cafesweet-momotaro/",
+"lat": 33.31733,
+"lon": 131.45324,
+"key": "ov1dd889d05"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "entrance cafe FIKA",
+"addr": "大分県別府市",
+"url": "https://beppu-tourism.com/gourmet/entrance-cafe-fika/",
+"lat": 33.27717,
+"lon": 131.49824,
+"key": "ov61395a7e4"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "10 coffee brewers",
+"addr": "大分県別府市",
+"url": "https://beppu-tourism.com/gourmet/10coffee-brewers/",
+"lat": 33.27618,
+"lon": 131.50784,
+"key": "ov4e0dbb4b1"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "喫茶アップル",
+"addr": "大分県別府市",
+"url": "https://beppu-tourism.com/gourmet/cafe-apple/",
+"lat": 33.3105,
+"lon": 131.46389,
+"key": "ov605f14ec5"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "オニパンカフェ",
+"addr": "大分県別府市",
+"url": "https://beppu-tourism.com/gourmet/oni-pan-cafe/",
+"lat": 33.2818,
+"lon": 131.50141,
+"key": "ov40fe3a956"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "cocolate (ココラート)",
+"addr": "大分県別府市",
+"url": "https://beppu-tourism.com/gourmet/cocolate/",
+"lat": 33.28507,
+"lon": 131.49686,
+"key": "ov0180d8314"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "荘園小町",
+"addr": "大分県別府市",
+"url": "https://beppu-tourism.com/gourmet/souenkomachi/",
+"lat": 33.29228,
+"lon": 131.48521,
+"key": "ovcc79247db"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "YOUMECA",
+"addr": "大分県別府市",
+"url": "https://beppu-tourism.com/gourmet/youmeca/",
+"lat": 33.28614,
+"lon": 131.50101,
+"key": "ov4fdd4b941"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "Cafe雲の峰",
+"addr": "大分県別府市",
+"url": "https://beppu-tourism.com/gourmet/cafe-kumonomine/",
+"lat": 33.27489,
+"lon": 131.49566,
+"key": "ov52f77e83e"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "TUMUGU COFFEE ROASTERY",
+"addr": "大分県別府市",
+"url": "https://beppu-tourism.com/gourmet/tumugu-coffee-roastery/",
+"lat": 33.28502,
+"lon": 131.50194,
+"key": "ov06e31e010"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "Café Kanon der Musik(カフェ カノン デル ムジーク)",
+"addr": "大分県別府市",
+"url": "https://beppu-tourism.com/gourmet/cafe_kanon_dermusik/",
+"lat": 33.32292,
+"lon": 131.49528,
+"key": "ovc10cd1cd2"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "地獄蒸し珈琲",
+"addr": "大分県別府市",
+"url": "https://beppu-tourism.com/souvenir/jigokumushi-coffe/",
+"lat": 33.30183,
+"lon": 131.48515,
+"key": "ov2cdffd42f"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "茶房 信濃屋",
+"addr": "大分県別府市",
+"url": "https://beppu-tourism.com/gourmet/sabou-shinanoya/",
+"lat": 33.28139,
+"lon": 131.49696,
+"key": "ov1acc741ce"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "別府甘味茶屋",
+"addr": "大分県別府市",
+"url": "https://beppu-tourism.com/gourmet/beppuamamichaya/",
+"lat": 33.31054,
+"lon": 131.48652,
+"key": "ovc98d95e5d"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "TUMUGU COFFEE STAND",
+"addr": "大分県別府市",
+"url": "https://beppu-tourism.com/gourmet/tumugu-coffee-stand/",
+"lat": 33.27608,
+"lon": 131.50774,
+"key": "ova82d94223"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "ドッグカフェKURU・SAN",
+"addr": "大分県別府市",
+"url": "https://beppu-tourism.com/gourmet/dog-cafe-kurusan/",
+"lat": 33.31063,
+"lon": 131.472,
+"key": "ov62f8276a6"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "BYCA",
+"addr": "大分県別府市",
+"url": "https://beppu-tourism.com/gourmet/byca/",
+"lat": 33.28248,
+"lon": 131.50022,
+"key": "ov99f0c5e4b"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "茶房たかさき",
+"addr": "大分県別府市",
+"url": "https://beppu-tourism.com/gourmet/sabou-takasaki/",
+"lat": 33.27157,
+"lon": 131.49999,
+"key": "ovd9e8b2fc9"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "喫茶KEI",
+"addr": "大分県別府市",
+"url": "https://beppu-tourism.com/gourmet/kissa-kei/",
+"lat": 33.28155,
+"lon": 131.50144,
+"key": "ov97eb40f3a"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "Sempervivum センペルビウム",
+"addr": "大分県別府市",
+"url": "https://beppu-tourism.com/gourmet/sempervivum/",
+"lat": 33.28157,
+"lon": 131.5013,
+"key": "ove796b0c65"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "日曜日の昼さがり",
+"addr": "大分県別府市",
+"url": "https://beppu-tourism.com/gourmet/nichiyobinohirusagari/",
+"lat": 33.28559,
+"lon": 131.49961,
+"key": "ovdc7ff8250"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "Phew. Coffee Stand",
+"addr": "大分県別府市",
+"url": "https://beppu-tourism.com/gourmet/phew-coffee-stand/",
+"lat": 33.31242,
+"lon": 131.49831,
+"key": "ov5c2b3840c"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "青山珈琲舎",
+"addr": "大分県別府市",
+"url": "https://beppu-tourism.com/gourmet/aoyama-coffee/",
+"lat": 33.28009,
+"lon": 131.49331,
+"key": "ovac48d37b3"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "与八郎Cafe&Sweets",
+"addr": "大分県別府市",
+"url": "https://beppu-tourism.com/gourmet/yohachiro_cafesweets/",
+"lat": 33.3159,
+"lon": 131.47781,
+"key": "ovcbeda26c1"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "SHIYA COFFEE",
+"addr": "大分県別府市",
+"url": "https://beppu-tourism.com/gourmet/shiya-coffee/",
+"lat": 33.31503,
+"lon": 131.49377,
+"key": "ovdd43b189a"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "海の見える丘のアトリエ",
+"addr": "大分県別府市",
+"url": "https://beppu-tourism.com/gourmet/uminomieruokanoatorie/",
+"lat": 33.32601,
+"lon": 131.49319,
+"key": "ov9a28c2a0f"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "CREOLE CAFE",
+"addr": "大分県別府市",
+"url": "https://beppu-tourism.com/gourmet/creole-cafe/",
+"lat": 33.28176,
+"lon": 131.50578,
+"key": "ov7002f6625"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "N.CAFE ISHIGAKI",
+"addr": "大分県別府市",
+"url": "https://beppu-tourism.com/gourmet/n-cafe-ishigaki/",
+"lat": 33.2935,
+"lon": 131.49921,
+"key": "ov5342ea3d0"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "お茶の館 茶華本",
+"addr": "大分県別府市",
+"url": "https://beppu-tourism.com/gourmet/otyanoyakata-chakapon/",
+"lat": 33.27774,
+"lon": 131.49964,
+"key": "ovf25054833"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "松川茶屋",
+"addr": "富山県富山市",
+"url": "https://www.toyamashi-kankoukyoukai.jp/gourmet/matsukawa-chaya/",
+"lat": 36.69443,
+"lon": 137.2125,
+"key": "ov0b44617e2"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "喫茶 ばろっく",
+"addr": "富山県富山市",
+"url": "https://www.toyamashi-kankoukyoukai.jp/gourmet/baroque/",
+"lat": 36.68738,
+"lon": 137.21703,
+"key": "ov13c0e8543"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "立山堂餅店",
+"addr": "富山県富山市",
+"url": "https://www.toyamashi-kankoukyoukai.jp/gourmet/tateyamado-mochiten/",
+"lat": 36.67134,
+"lon": 137.22095,
+"key": "oveb53a0e9f"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "甘味処わかば 富山店",
+"addr": "富山県富山市",
+"url": "https://www.toyamashi-kankoukyoukai.jp/gourmet/wakaba/",
+"lat": 36.6884,
+"lon": 137.23129,
+"key": "ov8380d5796"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "泉町 やまかわ 本店",
+"addr": "富山県富山市",
+"url": "https://www.toyamashi-kankoukyoukai.jp/gourmet/yamakawa-honten/",
+"lat": 36.6906,
+"lon": 137.22329,
+"key": "ov0c4df856f"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "旬菓処・菓 KONOMI",
+"addr": "富山県富山市",
+"url": "https://www.toyamashi-kankoukyoukai.jp/gourmet/konomi/",
+"lat": 36.65202,
+"lon": 137.19704,
+"key": "ovbba97f19c"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "フルーツパーラーむらはた 富山大和店",
+"addr": "富山県富山市",
+"url": "https://www.toyamashi-kankoukyoukai.jp/gourmet/murahata/",
+"lat": 36.68933,
+"lon": 137.21322,
+"key": "ovc06e968ed"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "Humming Bird Bean to Bar Chocolate TOYAMA",
+"addr": "富山県富山市",
+"url": "https://www.toyamashi-kankoukyoukai.jp/gourmet/humming-bird-bean-to-bar-chocolate-toyama/",
+"lat": 36.68956,
+"lon": 137.21433,
+"key": "ov29e891369"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "19HITOYASUMI COFFEE 総曲輪店",
+"addr": "富山県富山市",
+"url": "https://www.toyamashi-kankoukyoukai.jp/gourmet/19hitoyasumi-coffee-sogawa/",
+"lat": 36.69083,
+"lon": 137.21278,
+"key": "ov9d492d87b"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "一番町珈琲",
+"addr": "富山県富山市",
+"url": "https://www.toyamashi-kankoukyoukai.jp/gourmet/ichibanmachi-coffee/",
+"lat": 36.68878,
+"lon": 137.21194,
+"key": "ov4184721ec"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "hazeru coffee BAKE STAND",
+"addr": "富山県富山市",
+"url": "https://www.toyamashi-kankoukyoukai.jp/gourmet/hazeru-coffee-bake-stand/",
+"lat": 36.70169,
+"lon": 137.20794,
+"key": "ov0aa1cbc04"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "月世界本舗",
+"addr": "富山県富山市",
+"url": "https://www.toyamashi-kankoukyoukai.jp/souvenir/tsukisekai/",
+"lat": 36.68787,
+"lon": 137.21545,
+"key": "ov6ecd1b4b7"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "竹林堂本舗",
+"addr": "富山県富山市",
+"url": "https://www.toyamashi-kankoukyoukai.jp/souvenir/chikurindo/",
+"lat": 36.68941,
+"lon": 137.21734,
+"key": "ov6620ef372"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "石谷もちや本店",
+"addr": "富山県富山市",
+"url": "https://www.toyamashi-kankoukyoukai.jp/souvenir/ayame-dango-ishitani-mochiya/",
+"lat": 36.68935,
+"lon": 137.21284,
+"key": "ov9da5b7dd9"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "林盛堂本店",
+"addr": "富山県富山市",
+"url": "https://www.toyamashi-kankoukyoukai.jp/souvenir/owaratamaten/",
+"lat": 36.59135,
+"lon": 137.14156,
+"key": "ovabed11abc"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "自家焙煎・水出し珈琲「水の時計」 富山店",
+"addr": "富山県富山市",
+"url": "https://www.toyamashi-kankoukyoukai.jp/gourmet/mizu-no-tokei/",
+"lat": 36.69857,
+"lon": 137.19638,
+"key": "ov45c1d08c7"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "Cafe 小馬 キラリ店",
+"addr": "富山県富山市",
+"url": "https://www.toyamashi-kankoukyoukai.jp/gourmet/cafe-kouma-kirari-branch/",
+"lat": 36.68855,
+"lon": 137.21545,
+"key": "ov1a9f9fa87"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "紅茶の店 アナザホリデー",
+"addr": "富山県富山市",
+"url": "https://www.toyamashi-kankoukyoukai.jp/gourmet/%e3%82%a2%e3%83%8a%e3%82%b6%e3%83%9b%e3%83%aa%e3%83%87%e3%83%bc/",
+"lat": 36.75838,
+"lon": 137.23005,
+"key": "ov1127bb09f"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "あぷりこっと",
+"addr": "富山県富山市",
+"url": "https://www.toyamashi-kankoukyoukai.jp/gourmet/%e3%81%82%e3%81%b6%e3%82%8a%e3%81%93%e3%81%a3%e3%81%a8/",
+"lat": 36.75415,
+"lon": 137.22861,
+"key": "ova67793b7e"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "テルミニ(Pasta&Cafe Termini)",
+"addr": "富山県富山市",
+"url": "https://www.toyamashi-kankoukyoukai.jp/gourmet/%e3%83%86%e3%83%ab%e3%83%9f%e3%83%8b%ef%bc%88pastacafe-termini%ef%bc%89/",
+"lat": 36.68225,
+"lon": 137.25001,
+"key": "ove187dc465"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "Kitchen&cafe GARE GARE",
+"addr": "富山県富山市",
+"url": "https://www.toyamashi-kankoukyoukai.jp/gourmet/kitchen%ef%bc%86cafe-gare-gare%e3%80%80/",
+"lat": 36.76081,
+"lon": 137.23288,
+"key": "ov95616b205"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "コーヒー&食事 おりーぶ",
+"addr": "富山県富山市",
+"url": "https://www.toyamashi-kankoukyoukai.jp/gourmet/olive/",
+"lat": 36.69699,
+"lon": 137.21226,
+"key": "ov27d53b9d8"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "紅茶・カリー シットロト 喫茶&食事処",
+"addr": "高知県室戸市",
+"url": "https://www.muroto-kankou.com/search_spot/g_15",
+"lat": 33.30236,
+"lon": 134.10986,
+"key": "ov76fa58f96"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "カフェビヨリ",
+"addr": "大分県日田市",
+"url": "https://oidehita.com/archives/51430",
+"lat": 33.31724,
+"lon": 130.93822,
+"key": "ov6955af5b7"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "ビストロカフェ リヒト",
+"addr": "大分県日田市",
+"url": "https://oidehita.com/archives/49082",
+"lat": 33.31724,
+"lon": 130.93822,
+"key": "ove92aaab81"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "SLOW cafe",
+"addr": "大分県日田市",
+"url": "https://oidehita.com/archives/48197",
+"lat": 33.31724,
+"lon": 130.93822,
+"key": "ovade8ea995"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "Cafe&Bar 琴音庵",
+"addr": "大分県日田市",
+"url": "https://oidehita.com/archives/9839",
+"lat": 33.32235,
+"lon": 130.93452,
+"key": "ov4428d2490"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "麦屋CAFE",
+"addr": "大分県日田市",
+"url": "https://oidehita.com/archives/1844",
+"lat": 33.31724,
+"lon": 130.93822,
+"key": "ov2bc012842"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "喫茶エルモア",
+"addr": "大分県日田市",
+"url": "https://oidehita.com/archives/1832",
+"lat": 33.31724,
+"lon": 130.93822,
+"key": "ov3ec749a9c"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "アラスカンカフェ",
+"addr": "大分県日田市",
+"url": "https://oidehita.com/archives/818",
+"lat": 33.31724,
+"lon": 130.93822,
+"key": "ove43c6d044"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "西洋菓子処 MOMO",
+"addr": "大分県日田市",
+"url": "https://oidehita.com/archives/1255",
+"lat": 33.31724,
+"lon": 130.93822,
+"key": "ovbb8766060"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "旭饅頭",
+"addr": "大分県日田市",
+"url": "https://oidehita.com/archives/1118",
+"lat": 33.31724,
+"lon": 130.93822,
+"key": "ov563a5ec12"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "赤司日田羊羹本舗",
+"addr": "大分県日田市",
+"url": "https://oidehita.com/archives/1114",
+"lat": 33.31724,
+"lon": 130.93822,
+"key": "ov3e920ba26"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "あまみらカフェ",
+"addr": "大分県日田市",
+"url": "https://oidehita.com/archives/55948",
+"lat": 33.31724,
+"lon": 130.93822,
+"key": "ov36cc56036"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "水郷ひたのコミュニティカフェ まめろし",
+"addr": "大分県日田市",
+"url": "https://oidehita.com/archives/9819",
+"lat": 33.31724,
+"lon": 130.93822,
+"key": "ove3385de38"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "中居菓子店",
+"addr": "鹿児島県熊毛郡中種子町",
+"url": "https://tanekan.jp/category/omiyage/",
+"lat": 30.53454,
+"lon": 130.95943,
+"key": "ovb090aa3c6"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "南海堂製菓",
+"addr": "鹿児島県西之表市",
+"url": "https://tanekan.jp/category/omiyage/",
+"lat": 30.7276,
+"lon": 130.99621,
+"key": "ov9d478c4d9"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "菓子処 渡辺",
+"addr": "鹿児島県熊毛郡中種子町",
+"url": "https://tanekan.jp/category/omiyage/page/3/",
+"lat": 30.5354,
+"lon": 130.96102,
+"key": "ov96525667e"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "Café The Beach Club Sandalwood",
+"addr": "鹿児島県西之表市",
+"url": "https://tanekan.jp/cafe-the-beach-club-sandalwood/",
+"lat": 30.73133,
+"lon": 130.98986,
+"key": "ovffbcbc09c"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "(有)菓子処 酒井屋",
+"addr": "鹿児島県西之表市",
+"url": "https://tanekan.jp/%e8%8f%93%e5%ad%90%e5%87%a6%e3%80%80%e9%85%92%e4%ba%95%e5%b1%8b/",
+"lat": 30.72266,
+"lon": 130.99837,
+"key": "ov12eb3237c"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "ショコラドエークラ",
+"addr": "鹿児島県熊毛郡中種子町",
+"url": "https://tanekan.jp/chocolat_de_eclat/",
+"lat": 30.53333,
+"lon": 130.96179,
+"key": "ov8dd949bc8"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "福多屋菓子舗",
+"addr": "富山県黒部市",
+"url": "https://www.kurobe-unazuki.jp/tourism/1004/",
+"lat": 36.81653,
+"lon": 137.58214,
+"key": "ovfa8d4bdd3"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "つぼや菓子舗",
+"addr": "富山県黒部市",
+"url": "https://www.kurobe-unazuki.jp/tourism/1006/",
+"lat": 36.81612,
+"lon": 137.58254,
+"key": "ov75a5d794c"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "酒井菓子舗",
+"addr": "富山県黒部市",
+"url": "https://www.kurobe-unazuki.jp/tourism/1011/",
+"lat": 36.81619,
+"lon": 137.5825,
+"key": "ov9306c00cf"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "まつや菓子舗",
+"addr": "富山県黒部市",
+"url": "https://www.kurobe-unazuki.jp/tourism/1022/",
+"lat": 36.89558,
+"lon": 137.41274,
+"key": "ov320a42a22"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "ケーキハウス ミユク",
+"addr": "富山県黒部市",
+"url": "https://www.kurobe-unazuki.jp/tourism/1036/",
+"lat": 36.87694,
+"lon": 137.44831,
+"key": "ov3d0596903"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "菓子処しお",
+"addr": "福島県南相馬市",
+"url": "https://www.kashima-kankou.jp/gallery/%e8%8f%93%e5%ad%90%e5%87%a6%e3%81%97%e3%81%8a/",
+"lat": 37.70032,
+"lon": 140.96867,
+"key": "ov9263df1f8"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "喫茶8.30",
+"addr": "福島県南相馬市",
+"url": "https://www.kashima-kankou.jp/gallery/%e5%96%ab%e8%8c%b68-30/",
+"lat": 37.7005,
+"lon": 140.97237,
+"key": "ova2bff932a"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "なるカフェ",
+"addr": "愛媛県喜多郡内子町",
+"url": "https://www.we-love-uchiko.jp/gourmet/narucafe/",
+"lat": 33.55627,
+"lon": 132.6533,
+"key": "ovebb7e72de"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "みそぎの里カフェ",
+"addr": "愛媛県喜多郡内子町",
+"url": "https://www.we-love-uchiko.jp/gourmet/misoginosato/",
+"lat": 33.53249,
+"lon": 132.70908,
+"key": "ov31278980a"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "Cafe & Bar 奏 KANADE",
+"addr": "愛媛県喜多郡内子町",
+"url": "https://www.we-love-uchiko.jp/gourmet/kanade/",
+"lat": 33.55093,
+"lon": 132.65105,
+"key": "ov44a1d0c00"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "アグリ cafe 川楽里",
+"addr": "愛媛県喜多郡内子町",
+"url": "https://www.we-love-uchiko.jp/gourmet/cafekarari/",
+"lat": 33.55469,
+"lon": 132.65792,
+"key": "ov74dd317b6"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "Tea room wisteria",
+"addr": "茨城県東茨城郡大洗町",
+"url": "https://www.oarai-info.jp/spot/postid_3161/",
+"lat": 36.31304,
+"lon": 140.58479,
+"key": "ov2023346de"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "鹿の子餅本舗 不破福寿堂",
+"addr": "富山県高岡市",
+"url": "https://www.takaoka.or.jp/food/detail_2150.html",
+"lat": 36.73236,
+"lon": 137.01504,
+"key": "ove820f3130"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "菓子処 万賀",
+"addr": "千葉県南房総市",
+"url": "https://www.mboso-etoko.jp/mboso_map/detail.php?poi=169",
+"lat": 35.04381,
+"lon": 139.83475,
+"key": "ov76b9ffa28"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "海の見えるカフェ ストロベリーポット",
+"addr": "千葉県南房総市",
+"url": "https://www.mboso-etoko.jp/mboso_map/detail.php?poi=183",
+"lat": 34.94808,
+"lon": 139.96325,
+"key": "ovb297de9b7"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "南房総いとを菓子 盛栄堂",
+"addr": "千葉県南房総市",
+"url": "https://www.mboso-etoko.jp/mboso_map/detail.php?poi=453",
+"lat": 35.01385,
+"lon": 139.95959,
+"key": "ovdd2bf6d7b"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "Horne cafe",
+"addr": "千葉県南房総市",
+"url": "https://www.mboso-etoko.jp/mboso_map/detail.php?poi=471",
+"lat": 34.96354,
+"lon": 139.95544,
+"key": "ov8cd44e5c1"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "なぎさカフェ",
+"addr": "千葉県南房総市",
+"url": "https://www.mboso-etoko.jp/mboso_map/detail.php?poi=523",
+"lat": 34.97466,
+"lon": 139.96253,
+"key": "ovc4fc3e704"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "BLUTO'S CAFE",
+"addr": "千葉県南房総市",
+"url": "https://www.mboso-etoko.jp/mboso_map/detail.php?poi=577",
+"lat": 34.91021,
+"lon": 139.87167,
+"key": "ov7cf707f18"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "くまカフェ",
+"addr": "千葉県南房総市",
+"url": "https://www.mboso-etoko.jp/mboso_map/detail.php?poi=784",
+"lat": 35.01134,
+"lon": 139.8931,
+"key": "ova570ca028"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "Ichinoyato coffee",
+"addr": "千葉県南房総市",
+"url": "https://www.mboso-etoko.jp/mboso_map/detail.php?poi=790",
+"lat": 34.96403,
+"lon": 139.95762,
+"key": "ov062a3fe7c"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "CB COFFEE",
+"addr": "千葉県南房総市",
+"url": "https://www.mboso-etoko.jp/mboso_map/detail.php?poi=1076",
+"lat": 34.96837,
+"lon": 139.95075,
+"key": "ov19c12945f"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "nagomicoffee",
+"addr": "大分県豊後大野市",
+"url": "https://sato-no-tabi.jp/introduce/nagomicoffee/",
+"lat": 33.04753,
+"lon": 131.6441,
+"key": "ov842090044"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "ヒバリコーヒー&ブレッド",
+"addr": "大分県豊後大野市",
+"url": "https://sato-no-tabi.jp/introduce/%e3%83%92%e3%83%90%e3%83%aa%e3%82%b3%e3%83%bc%e3%83%92%e3%83%bc%ef%bc%86%e3%83%96%e3%83%ac%e3%83%83%e3%83%89/",
+"lat": 32.9834,
+"lon": 131.58428,
+"key": "ov68cb3fb19"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "森のカフェゆるり",
+"addr": "大分県豊後大野市",
+"url": "https://sato-no-tabi.jp/introduce/%e6%a3%ae%e3%81%ae%e3%82%ab%e3%83%95%e3%82%a7%e3%82%86%e3%82%8b%e3%82%8a/",
+"lat": 32.97142,
+"lon": 131.57459,
+"key": "ov0fbf9f29c"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "ジェラート屋ミルクファームフルショウ",
+"addr": "大分県豊後大野市",
+"url": "https://sato-no-tabi.jp/introduce/%e3%82%b8%e3%82%a7%e3%83%a9%e3%83%bc%e3%83%88%e5%b1%8b%e3%83%9f%e3%83%ab%e3%82%af%e3%83%95%e3%82%a1%e3%83%bc%e3%83%a0%e3%83%95%e3%83%ab%e3%82%b7%e3%83%a7%e3%82%a6/",
+"lat": 32.96633,
+"lon": 131.45271,
+"key": "ovccb9063e5"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "洋菓子工房アンティーク",
+"addr": "大分県豊後大野市",
+"url": "https://sato-no-tabi.jp/introduce/%e6%b4%8b%e8%8f%93%e5%ad%90%e5%b7%a5%e6%88%bf%e3%82%a2%e3%83%b3%e3%83%86%e3%82%a3%e3%83%bc%e3%82%af/",
+"lat": 32.95291,
+"lon": 131.48663,
+"key": "ov58b4364c9"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "お菓子工房 紺や",
+"addr": "大分県豊後大野市",
+"url": "https://sato-no-tabi.jp/introduce/%e3%81%8a%e8%8f%93%e5%ad%90%e5%b7%a5%e6%88%bf%e7%b4%ba%e3%82%84/",
+"lat": 32.98102,
+"lon": 131.58369,
+"key": "ov7b646ed45"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "cafe&花雑貨 朝のバラ",
+"addr": "福島県相馬市",
+"url": "https://soma-kanko.jp/trip/cafehanazakka-asanobara/",
+"lat": 37.7953,
+"lon": 140.92984,
+"key": "ovb23f097ad"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "Cafe smile (カフェ スマイル)",
+"addr": "福島県相馬市",
+"url": "https://soma-kanko.jp/trip/cafe-smile-%ef%bc%88%e3%82%ab%e3%83%95%e3%82%a7-%e3%82%b9%e3%83%9e%e3%82%a4%e3%83%ab%ef%bc%89/",
+"lat": 37.80708,
+"lon": 140.96832,
+"key": "ov327928488"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "Café Sachieda(カフェ・サチエダ)",
+"addr": "福島県相馬市",
+"url": "https://soma-kanko.jp/trip/%e3%82%ab%e3%83%95%e3%82%a7%e3%83%bb%e3%82%b5%e3%83%81%e3%82%a8%e3%83%80/",
+"lat": 37.78978,
+"lon": 140.93378,
+"key": "ov35af12c9d"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "菓舗 蛭子堂",
+"addr": "愛媛県新居浜市",
+"url": "https://niihama.info/member?page=3",
+"lat": 33.921,
+"lon": 133.24917,
+"key": "ov04d81f0db"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "たるみ製菓",
+"addr": "愛媛県新居浜市",
+"url": "https://niihama.info/member?page=7",
+"lat": 33.96664,
+"lon": 133.31128,
+"key": "ov167f4abf1"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "SWEETS CAFE D&3",
+"addr": "愛媛県新居浜市",
+"url": "https://niihama.info/spot/175",
+"lat": 33.96356,
+"lon": 133.29852,
+"key": "ove7e7b2874"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "COOK'S Cafe &Deli",
+"addr": "愛媛県新居浜市",
+"url": "https://niihama.info/spot/176",
+"lat": 33.95463,
+"lon": 133.28786,
+"key": "ovdb0bdcdad"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "BLISS MARKERS CAFE",
+"addr": "愛媛県新居浜市",
+"url": "https://niihama.info/spot/177",
+"lat": 33.96179,
+"lon": 133.28248,
+"key": "ov719a78f28"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "母屋カフェ ときの屋",
+"addr": "愛媛県新居浜市",
+"url": "https://niihama.info/spot/187",
+"lat": 33.93484,
+"lon": 133.27613,
+"key": "ov1f0114b02"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "CAFE BULLD",
+"addr": "愛媛県新居浜市",
+"url": "https://niihama.info/spot/189",
+"lat": 33.9554,
+"lon": 133.28575,
+"key": "ov35b369e81"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "Caféたねの隣り（ぶどうのたね）",
+"addr": "福岡県うきは市",
+"url": "https://www.crossroadfukuoka.jp/course/oita_plan",
+"lat": 33.32573,
+"lon": 130.783,
+"key": "ov322e53759"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "cafe restaurant 人と木",
+"addr": "福岡県太宰府市",
+"url": "https://dazaifu.org/introduce/shop648/",
+"lat": 33.52772,
+"lon": 130.54928,
+"key": "ov824792b25"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "カレー&カフェ茶話(SAWA)",
+"addr": "福岡県太宰府市",
+"url": "https://dazaifu.org/introduce/shop1571/",
+"lat": 33.52202,
+"lon": 130.5342,
+"key": "ovdd54f129a"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "チーズケーキ研究所",
+"addr": "福岡県太宰府市",
+"url": "https://dazaifu.org/introduce/shop3029/",
+"lat": 33.51763,
+"lon": 130.53283,
+"key": "ov68e621ec7"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "AMARILLO(アマリージョ)",
+"addr": "福岡県太宰府市",
+"url": "https://dazaifu.org/introduce/shop3131/",
+"lat": 33.51915,
+"lon": 130.53211,
+"key": "ov2584ccaf7"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "&Myuu. chocolaterie",
+"addr": "福岡県太宰府市",
+"url": "https://dazaifu.org/introduce/shop3425/",
+"lat": 33.51864,
+"lon": 130.53191,
+"key": "ovcdd29c7d6"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "連歌屋珈琲",
+"addr": "福岡県太宰府市",
+"url": "https://dazaifu.org/introduce/shop530/",
+"lat": 33.52092,
+"lon": 130.53309,
+"key": "ovd6ed22d31"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "cafe Si/SiNG STOCK&SERVICE",
+"addr": "福岡県太宰府市",
+"url": "https://dazaifu.org/introduce/shop545/",
+"lat": 33.52583,
+"lon": 130.54792,
+"key": "ov4310188f0"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "太宰府sofuto",
+"addr": "福岡県太宰府市",
+"url": "https://dazaifu.org/introduce/shop4325/",
+"lat": 33.51919,
+"lon": 130.53101,
+"key": "ov3b0ccca88"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "アートスペースカフェ大蔵清水湯",
+"addr": "大分県竹田市",
+"url": "https://taketa.guide/spots/detail/8fb638ba-5689-49c8-8976-ff15b824cfc6",
+"lat": 32.96799,
+"lon": 131.39202,
+"key": "ovb5e862b55"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "三日月珈琲焙煎所 月鐘楼",
+"addr": "大分県竹田市",
+"url": "https://taketa.guide/spots/detail/130504bc-7ac0-41c8-b577-45e354c2a15a",
+"lat": 32.96782,
+"lon": 131.39199,
+"key": "ov32363b9d5"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "花とカフェ RAICHIKU",
+"addr": "大分県竹田市",
+"url": "https://taketa.guide/spots/detail/83dedf2c-3ca7-4898-ac4f-34d4c8c4c650",
+"lat": 32.95983,
+"lon": 131.38241,
+"key": "ov8926f2399"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "Café La Pause(カフェ ラ ポーズ)",
+"addr": "大分県竹田市",
+"url": "https://taketa.guide/spots/detail/a9029cf5-6e3c-40b9-a30f-4b4ca6eb5fe4",
+"lat": 32.96608,
+"lon": 131.39355,
+"key": "oveef2fb49a"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "Cafe Procione(プロチオーネ)",
+"addr": "大分県竹田市",
+"url": "https://taketa.guide/spots/detail/a2daf88c-2277-4e2c-96f7-cb1e940f1fcf",
+"lat": 33.02929,
+"lon": 131.23016,
+"key": "ov16ef2b661"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "西出開花堂・ファッションケーキ クローネ",
+"addr": "大分県竹田市",
+"url": "https://taketa.guide/spots/detail/de8ac2c8-e54d-486a-b8af-0a33904f25dd",
+"lat": 32.96708,
+"lon": 131.39252,
+"key": "ov858a9c8a3"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "茶房ひめ野",
+"addr": "大分県竹田市",
+"url": "https://taketa.guide/spots/detail/205fdf55-0cb8-44f9-84ba-adfd57a5a0fa",
+"lat": 32.9667,
+"lon": 131.39394,
+"key": "ovfbfddd589"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "SHOZO SHIRAKAWA 水辺のコーヒー",
+"addr": "福島県白河市",
+"url": "https://shirakawa315.com/recommendcp/shozo-shirakawa-%e6%b0%b4%e8%be%ba%e3%81%ae%e3%82%b3%e3%83%bc%e3%83%92%e3%83%bc/",
+"lat": 37.11055,
+"lon": 140.21944,
+"key": "ov5364fae52"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "菓子舗玉家",
+"addr": "福島県白河市",
+"url": "https://shirakawa315.com/recommendcp/%e8%8f%93%e5%ad%90%e8%88%97%e7%8e%89%e5%ae%b6/",
+"lat": 37.12625,
+"lon": 140.21766,
+"key": "ovd6709f5b6"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "大谷菓子店",
+"addr": "福島県白河市",
+"url": "https://shirakawa315.com/recommendcp/%e5%a4%a7%e8%b0%b7%e8%8f%93%e5%ad%90%e5%ba%97/",
+"lat": 37.12174,
+"lon": 140.22503,
+"key": "ovaa312f183"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "御菓子司 山木屋",
+"addr": "福島県白河市",
+"url": "https://shirakawa315.com/recommendcp/%e5%be%a1%e8%8f%93%e5%ad%90%e5%8f%b8%e3%80%80%e5%b1%b1%e6%9c%a8%e5%b1%8b/",
+"lat": 37.128,
+"lon": 140.20502,
+"key": "ov68c3bc712"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "富久栄珈琲",
+"addr": "福島県郡山市",
+"url": "https://www.kanko-koriyama.gr.jp/tourism/index5-4.html",
+"lat": 37.39658,
+"lon": 140.3844,
+"key": "ove275ac2b0"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "古民家カフェ140 Decorico",
+"addr": "福島県郡山市",
+"url": "https://www.kanko-koriyama.gr.jp/tourism/detail5-4-534.html",
+"lat": 37.46039,
+"lon": 140.45675,
+"key": "ov4b9eab8be"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "カフェ カルトーラ",
+"addr": "千葉県鴨川市",
+"url": "https://www.kamonavi.jp/member/%e3%82%ab%e3%83%95%e3%82%a7%e3%80%80%e3%82%ab%e3%83%ab%e3%83%88%e3%83%bc%e3%83%a9/",
+"lat": 35.1063,
+"lon": 140.09749,
+"key": "ov9ff831d9e"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "柳生",
+"addr": "千葉県鴨川市",
+"url": "https://www.kamonavi.jp/member/%e6%9f%b3%e7%94%9f/",
+"lat": 35.08114,
+"lon": 140.09693,
+"key": "ovcb56a626e"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "カフェ フレンズ",
+"addr": "千葉県鴨川市",
+"url": "https://www.kamonavi.jp/member/%e3%82%ab%e3%83%95%e3%82%a7%e3%80%80%e3%83%95%e3%83%ac%e3%83%b3%e3%82%ba/",
+"lat": 35.11813,
+"lon": 140.11965,
+"key": "ovd02e8d721"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "コーヒーハウス英國亭",
+"addr": "千葉県鴨川市",
+"url": "https://www.kamonavi.jp/member/%e3%82%b3%e3%83%bc%e3%83%92%e3%83%bc%e3%83%8f%e3%82%a6%e3%82%b9%e8%8b%b1%e5%9c%8b%e4%ba%ad/",
+"lat": 35.10867,
+"lon": 140.10277,
+"key": "ov5b545d38d"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "カフェランプ",
+"addr": "千葉県鴨川市",
+"url": "https://www.kamonavi.jp/member/%e3%82%ab%e3%83%95%e3%82%a7%e3%83%a9%e3%83%b3%e3%83%97/",
+"lat": 35.14622,
+"lon": 140.01491,
+"key": "ov4ef995abd"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "ティーハウス れりっしゅ",
+"addr": "千葉県鴨川市",
+"url": "https://www.kamonavi.jp/member/%e3%83%86%e3%82%a3%e3%83%bc%e3%83%8f%e3%82%a6%e3%82%b9-%e3%82%8c%e3%82%8a%e3%81%a3%e3%81%97%e3%82%85%e3%80%80/",
+"lat": 35.11385,
+"lon": 140.08073,
+"key": "ov60a155757"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "里山と棚田の一軒家カフェ 具琥 (グコウ)",
+"addr": "千葉県鴨川市",
+"url": "https://www.kamonavi.jp/member/%e9%87%8c%e5%b1%b1%e3%81%a8%e6%a3%9a%e7%94%b0%e3%81%ae%e4%b8%80%e8%bb%92%e5%ae%b6%e3%82%ab%e3%83%95%e3%82%a7%e3%80%80%e5%85%b7%e7%90%a5-%e3%82%b0%e3%82%b3%e3%82%a6/",
+"lat": 35.12004,
+"lon": 140.05262,
+"key": "ov458cd04c4"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "KOZUKA513",
+"addr": "千葉県鴨川市",
+"url": "https://www.kamonavi.jp/member/kozuka513/",
+"lat": 35.14159,
+"lon": 139.95705,
+"key": "ov38c324850"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "カモガワ珈琲",
+"addr": "千葉県鴨川市",
+"url": "https://www.kamonavi.jp/member/%e3%82%ab%e3%83%a2%e3%82%ac%e3%83%af%e7%8f%88%e7%90%b2/",
+"lat": 35.11196,
+"lon": 140.10548,
+"key": "ov3400b397f"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "コーヒー専科れんらく船",
+"addr": "千葉県鴨川市",
+"url": "https://www.kamonavi.jp/member/%e3%82%b3%e3%83%bc%e3%83%92%e3%83%bc%e5%b0%82%e7%a7%91%e3%82%8c%e3%82%93%e3%82%89%e3%81%8f%e8%88%b9/",
+"lat": 35.07742,
+"lon": 140.09832,
+"key": "ov1df8bff33"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "カハナ カフェ",
+"addr": "千葉県鴨川市",
+"url": "https://www.kamonavi.jp/member/%e3%82%ab%e3%83%8f%e3%83%8a%e3%80%80%e3%82%ab%e3%83%95%e3%82%a7/",
+"lat": 35.12058,
+"lon": 140.12722,
+"key": "ova1ad9c5f2"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "TEALAN 薩摩英国館",
+"addr": "鹿児島県南九州市",
+"url": "https://www.kagoshima-kankou.com/guide/11056",
+"lat": 31.38053,
+"lon": 130.44732,
+"key": "ov9469cf083"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "cocoNotsu",
+"addr": "鹿児島県日置市",
+"url": "https://www.kagoshima-kankou.com/guide/70823",
+"lat": 31.64432,
+"lon": 130.35896,
+"key": "ov15652cc15"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "しんしろ珈琲",
+"addr": "鹿児島県曽於市",
+"url": "https://www.kagoshima-kankou.com/guide/71110",
+"lat": 31.59825,
+"lon": 130.98366,
+"key": "ov7fdefc0c0"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "カフェらびゅう",
+"addr": "鹿児島県姶良市",
+"url": "https://www.kagoshima-kankou.com/guide/53533",
+"lat": 31.76334,
+"lon": 130.56882,
+"key": "ov3e63af8da"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "お菓子の上野",
+"addr": "鹿児島県曽於市",
+"url": "https://www.kagoshima-kankou.com/guide/70977",
+"lat": 31.59437,
+"lon": 130.99714,
+"key": "ovd9cbff772"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "蒲生茶廊zenzai",
+"addr": "鹿児島県姶良市",
+"url": "https://www.kagoshima-kankou.com/guide/60197",
+"lat": 31.76395,
+"lon": 130.57124,
+"key": "ov09ac713dc"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "CAFE510",
+"addr": "鹿児島県霧島市",
+"url": "https://www.kagoshima-kankou.com/guide/70088",
+"lat": 31.76731,
+"lon": 130.75217,
+"key": "ov9f8cd1607"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "Fun BAKERY&CAFÉ",
+"addr": "鹿児島県曽於市",
+"url": "https://www.kagoshima-kankou.com/guide/60050",
+"lat": 31.58186,
+"lon": 131.00645,
+"key": "ovfd0c9418e"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "アメリ館",
+"addr": "鹿児島県曽於市",
+"url": "https://www.kagoshima-kankou.com/guide/71082",
+"lat": 31.64714,
+"lon": 131.01554,
+"key": "ov767f29a09"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "CHIN JUKAN POTTERY 喫茶室",
+"addr": "鹿児島県鹿児島市",
+"url": "https://www.kagoshima-kankou.com/guide/70125",
+"lat": 31.59859,
+"lon": 130.55465,
+"key": "ovdafbaa6e6"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "マンゴーの森",
+"addr": "鹿児島県指宿市",
+"url": "https://www.kagoshima-kankou.com/guide/70442",
+"lat": 31.17093,
+"lon": 130.58381,
+"key": "ova54706c69"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "ベーカリー&カフェReeNo",
+"addr": "鹿児島県霧島市",
+"url": "https://www.kagoshima-kankou.com/guide/70731",
+"lat": 31.73237,
+"lon": 130.76734,
+"key": "ov6ab3f88d8"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "mojo-cafe357",
+"addr": "鹿児島県南さつま市",
+"url": "https://www.kagoshima-kankou.com/guide/53600",
+"lat": 31.4426,
+"lon": 130.29523,
+"key": "ov955c6d9b8"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "Aqua Base Cafe",
+"addr": "鹿児島県肝属郡南大隅町",
+"url": "https://www.kagoshima-kankou.com/guide/53249",
+"lat": 31.20328,
+"lon": 130.79593,
+"key": "ove98cdd234"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "イワシビル",
+"addr": "鹿児島県阿久根市",
+"url": "https://www.kagoshima-kankou.com/guide/53244",
+"lat": 32.01399,
+"lon": 130.19736,
+"key": "ov6dee5ad74"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "レストランカフェ CARO",
+"addr": "群馬県高崎市",
+"url": "https://www.takasaki-kankoukyoukai.or.jp/?p=3763",
+"lat": 36.32455,
+"lon": 139.00753,
+"key": "ovec77286e1"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "フルーツ&ケーキ room's",
+"addr": "群馬県高崎市",
+"url": "https://www.takasaki-kankoukyoukai.or.jp/?p=3739",
+"lat": 36.32471,
+"lon": 139.0057,
+"key": "ov2488164a4"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "Café & Bar ESSENCE",
+"addr": "群馬県高崎市",
+"url": "https://www.takasaki-kankoukyoukai.or.jp/?p=3890",
+"lat": 36.32377,
+"lon": 139.01017,
+"key": "ov53656b5ed"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "雑貨と喫茶 キリン館",
+"addr": "高知県高岡郡佐川町",
+"url": "https://kochi-tabi.jp/search_spot_food.html?id=13933",
+"lat": 33.49912,
+"lon": 133.28959,
+"key": "ov1476b7b4f"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "やまびこカフェ",
+"addr": "高知県幡多郡三原村",
+"url": "https://kochi-tabi.jp/search_spot_food.html?id=14942",
+"lat": 32.92438,
+"lon": 132.83926,
+"key": "ov01433ba1d"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "おやつマルシェ&ZakkaOwl(雑貨オウル)",
+"addr": "千葉県館山市",
+"url": "https://tateyamacity.com/archives/category/taberu/cafe",
+"lat": 34.99118,
+"lon": 139.88156,
+"key": "ovfb5dc76f3"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "海辺の小さなプリン屋さん MARUHEI",
+"addr": "千葉県館山市",
+"url": "https://tateyamacity.com/archives/category/kau/okashi",
+"lat": 34.98459,
+"lon": 139.84238,
+"key": "ov571ef4d4a"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "ピース製菓",
+"addr": "千葉県館山市",
+"url": "https://tateyamacity.com/archives/category/kau/okashi",
+"lat": 34.99539,
+"lon": 139.86329,
+"key": "ov16419c9d0"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "なかぱんカフェ",
+"addr": "千葉県館山市",
+"url": "https://tateyamacity.com/archives/9379",
+"lat": 34.99295,
+"lon": 139.8744,
+"key": "ov7b70fc54a"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "nobii nobee coffee",
+"addr": "千葉県館山市",
+"url": "https://tateyamacity.com/archives/category/taberu",
+"lat": 35.00203,
+"lon": 139.86409,
+"key": "ovec3dbcd4c"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "喫茶 コスモス",
+"addr": "千葉県山武郡九十九里町",
+"url": "https://99kankou.com/spot/108/",
+"lat": 35.50387,
+"lon": 140.43102,
+"key": "ov85adaf8e9"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "cagom",
+"addr": "高知県安芸市",
+"url": "https://higashi-kochi.jp/gourmet/detail.php?id=216",
+"lat": 33.50384,
+"lon": 133.90487,
+"key": "ovcc72a8ded"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "洋菓子倶楽部",
+"addr": "高知県安芸市",
+"url": "https://higashi-kochi.jp/gourmet/detail.php?id=215",
+"lat": 33.50369,
+"lon": 133.90736,
+"key": "ov3b6e678ff"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "ジオカフェ ジオショップ",
+"addr": "高知県室戸市",
+"url": "https://higashi-kochi.jp/gourmet/detail.php?id=211",
+"lat": 33.24571,
+"lon": 134.17564,
+"key": "ove6fa0ce36"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "カフェ「モネの家」(北川村「モネの庭」マルモッタン内)",
+"addr": "高知県安芸郡北川村",
+"url": "https://higashi-kochi.jp/yuzu/detail.php?id=7",
+"lat": 33.44849,
+"lon": 134.03856,
+"key": "ov75a6f091f"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "のきした豆腐カフェ",
+"addr": "高知県安芸郡東洋町",
+"url": "https://higashi-kochi.jp/gourmet/detail.php?id=134",
+"lat": 33.54277,
+"lon": 134.28825,
+"key": "ova7c33e733"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "マツノブデリ + COFFEE COUNTY",
+"addr": "福岡県久留米市",
+"url": "https://welcome-kurume.com/spots/detail/c0de0f38-d92e-41ab-a1c4-bc711b02c34f",
+"lat": 33.31659,
+"lon": 130.51681,
+"key": "ov5a3322230"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "KURUMÉ・ジェラート",
+"addr": "福岡県久留米市",
+"url": "https://welcome-kurume.com/spots/detail/ecde345e-9a21-4652-963e-7ac39deaa28e",
+"lat": 33.31659,
+"lon": 130.51733,
+"key": "ova03161f7b"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "Lus cafe(ルスカフェ)",
+"addr": "福岡県久留米市",
+"url": "https://welcome-kurume.com/spots/detail/e17bf7e4-f29a-4fb4-ae8d-d94693286c2a",
+"lat": 33.31505,
+"lon": 130.5214,
+"key": "ov700c473f1"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "しのはら珈琲",
+"addr": "福岡県久留米市",
+"url": "https://welcome-kurume.com/spots/detail/0b1cbc52-1f70-4838-8b9a-bdf9ddb31bc7",
+"lat": 33.31281,
+"lon": 130.51212,
+"key": "ovf48ccc1a9"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "むた珈琲",
+"addr": "福岡県久留米市",
+"url": "https://welcome-kurume.com/spots/detail/d8b96c07-0d05-4b94-8c57-810683470097",
+"lat": 33.31305,
+"lon": 130.5183,
+"key": "ovcfbf3016e"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "茶房 古蓮(これん)",
+"addr": "福岡県久留米市",
+"url": "https://welcome-kurume.com/spots/detail/832e3e0b-f3ec-4f0e-a68d-b84a12c96c26",
+"lat": 33.3129,
+"lon": 130.52135,
+"key": "ova7c5a834a"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "黒棒茶寮 D o c h(ドッホ)",
+"addr": "福岡県久留米市",
+"url": "https://welcome-kurume.com/spots/detail/fe2b783b-2fd3-4042-bf69-ffc90e20aada",
+"lat": 33.28587,
+"lon": 130.50388,
+"key": "ovba37b38fb"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "cafe' PEACE倉庫(カフェ ピース倉庫)",
+"addr": "福岡県久留米市",
+"url": "https://welcome-kurume.com/spots/detail/d33d4054-1b8b-4be6-893d-175d1a68bab2",
+"lat": 33.29415,
+"lon": 130.5066,
+"key": "ov5baf77668"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "SANTA cafe Bakery(サンタカフェベーカリー) グランママ",
+"addr": "福岡県久留米市",
+"url": "https://welcome-kurume.com/spots/detail/5212b827-b718-4b10-a503-b085eab238d9",
+"lat": 33.32505,
+"lon": 130.50816,
+"key": "ov88b0c5fc8"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "UNI(ユニ)",
+"addr": "福岡県久留米市",
+"url": "https://welcome-kurume.com/spots/detail/4ef80b70-0182-406b-a3c3-7a30435c16e7",
+"lat": 33.25064,
+"lon": 130.40086,
+"key": "ovc3173b296"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "CAFE JURAN~フルーツパイの店 樹蘭~",
+"addr": "福岡県久留米市",
+"url": "https://welcome-kurume.com/spots/detail/61cc5130-b81b-4363-8f7e-4a3cc809ce3d",
+"lat": 33.32468,
+"lon": 130.69186,
+"key": "ov3f1be7a50"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "Aihana Cafe(あいはなカフェ)",
+"addr": "福岡県久留米市",
+"url": "https://welcome-kurume.com/spots/detail/85137601-71e1-4de1-85df-4f7a27ee55cb",
+"lat": 33.31928,
+"lon": 130.67342,
+"key": "ov888d8125f"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "洋菓子工房 ラ・ぺ",
+"addr": "福岡県久留米市",
+"url": "https://welcome-kurume.com/spots/detail/6bde2fc9-3490-47b4-a2cd-f0d6d6153ae2",
+"lat": 33.25739,
+"lon": 130.43162,
+"key": "ovc30313be9"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "カフェ&ギャラリーショップ楽水亭",
+"addr": "福岡県久留米市",
+"url": "https://welcome-kurume.com/enjoys/gourmet/detail/3a24ecf7-25fa-4b80-8b86-e1f5389f1027",
+"lat": 33.31206,
+"lon": 130.53037,
+"key": "ov9d579d659"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "喫茶舎ある",
+"addr": "福岡県久留米市",
+"url": "https://welcome-kurume.com/enjoys/gourmet/detail/d29a5826-ae1d-4e4c-ad88-bf6a3853a74b",
+"lat": 33.31467,
+"lon": 130.52129,
+"key": "ovadc664f22"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "Bar & Cafe LAMP SQUARE",
+"addr": "福岡県久留米市",
+"url": "https://welcome-kurume.com/enjoys/gourmet/detail/8a1c27a9-637f-4957-b3a2-38e00801e2b2",
+"lat": 33.31292,
+"lon": 130.51769,
+"key": "ov32110a073"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "将軍珈琲",
+"addr": "千葉県松戸市",
+"url": "https://www.matsudo-kankou.jp/recommendation/017/",
+"lat": 35.78479,
+"lon": 139.89805,
+"key": "ovc31674af9"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "松戸ジェラート(チーズケーキ)",
+"addr": "千葉県松戸市",
+"url": "https://www.matsudo-kankou.jp/recommendation/028/",
+"lat": 35.79057,
+"lon": 139.93869,
+"key": "ovb17e9c653"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "和洋菓子 ながお",
+"addr": "広島県廿日市市",
+"url": "https://hatsu-navi.jp/restaurants-shopping/wayougashi_nagao/",
+"lat": 34.35509,
+"lon": 132.33596,
+"key": "ov9435960b1"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "Elephant Sweets(エレファントスイーツ)",
+"addr": "広島県廿日市市",
+"url": "https://hatsu-navi.jp/restaurants-shopping/elephant-sweets/",
+"lat": 34.35142,
+"lon": 132.33345,
+"key": "ov1f6f85719"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "妹背製菓",
+"addr": "広島県廿日市市",
+"url": "https://hatsu-navi.jp/restaurants-shopping/imoseseika/",
+"lat": 34.28906,
+"lon": 132.27099,
+"key": "ov7314cd52a"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "QUO CAFE(クオ カフェ)",
+"addr": "福島県福島市",
+"url": "https://www.f-kankou.jp/gourmet/41468",
+"lat": 37.74536,
+"lon": 140.47523,
+"key": "ovcbb989e04"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "ふくのしま珈琲",
+"addr": "福島県福島市",
+"url": "https://www.f-kankou.jp/gourmet/41465",
+"lat": 37.75426,
+"lon": 140.45821,
+"key": "ovea104f165"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "unit COFFEE STAND(ユニットコーヒースタンド)",
+"addr": "福島県福島市",
+"url": "https://www.f-kankou.jp/gourmet/39916",
+"lat": 37.76868,
+"lon": 140.45381,
+"key": "ov240f044a8"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "café120(カフェイチニーマル)",
+"addr": "福島県福島市",
+"url": "https://www.f-kankou.jp/gourmet/39915",
+"lat": 37.75378,
+"lon": 140.46431,
+"key": "ov30941faa3"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "ROY CAFE(ロイカフェ )",
+"addr": "福島県福島市",
+"url": "https://www.f-kankou.jp/gourmet/39914",
+"lat": 37.78563,
+"lon": 140.46445,
+"key": "ov96a64807f"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "Atelier cafe&restaurant(アトリエ カフェアンドレストラン)",
+"addr": "福島県福島市",
+"url": "https://www.f-kankou.jp/gourmet/39913",
+"lat": 37.78726,
+"lon": 140.47045,
+"key": "ov03adec7e9"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "café pawrel(カフェポーレル)",
+"addr": "福島県福島市",
+"url": "https://www.f-kankou.jp/gourmet/38597",
+"lat": 37.83099,
+"lon": 140.45439,
+"key": "ovc854369df"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "Catman cafe(キャットマンカフェ)",
+"addr": "福島県福島市",
+"url": "https://www.f-kankou.jp/gourmet/33681",
+"lat": 37.7635,
+"lon": 140.45766,
+"key": "ovbb1059f56"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "おみやげ喫茶 土論堂",
+"addr": "福島県福島市",
+"url": "https://www.f-kankou.jp/gourmet/33679",
+"lat": 37.83125,
+"lon": 140.4538,
+"key": "ovf51afd69a"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "なかや菓子店",
+"addr": "福島県福島市",
+"url": "https://www.f-kankou.jp/gourmet/32913",
+"lat": 37.68262,
+"lon": 140.324,
+"key": "ov0f8785fc6"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "中野屋菓子舗",
+"addr": "福島県福島市",
+"url": "https://www.f-kankou.jp/gourmet/30942",
+"lat": 37.75603,
+"lon": 140.46364,
+"key": "ovbe8ff27d6"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "御菓子司 一味庵(いちみあん)",
+"addr": "福島県福島市",
+"url": "https://www.f-kankou.jp/gourmet/10676",
+"lat": 37.83138,
+"lon": 140.45023,
+"key": "ov39fe93192"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "コーヒー&グリル エスポアール",
+"addr": "福島県福島市",
+"url": "https://www.f-kankou.jp/gourmet/27883",
+"lat": 37.6532,
+"lon": 140.45957,
+"key": "ovdd27f7306"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "福島・郷土ノ菓子処 福々和本舗(ふくふくわほんぽ)",
+"addr": "福島県福島市",
+"url": "https://www.f-kankou.jp/gourmet/14759",
+"lat": 37.76746,
+"lon": 140.47967,
+"key": "ov5a2e87814"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "ケーキ家 Piggy(ピギー)",
+"addr": "福島県福島市",
+"url": "https://www.f-kankou.jp/gourmet/11507",
+"lat": 37.78914,
+"lon": 140.44576,
+"key": "ov94778564b"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "パン・洋菓子・喫茶 オジマ",
+"addr": "福島県福島市",
+"url": "https://www.f-kankou.jp/gourmet/14317",
+"lat": 37.7537,
+"lon": 140.46807,
+"key": "ove331624e2"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "Chocotto CAFE momon(ちょこっとカフェももん)",
+"addr": "福島県福島市",
+"url": "https://www.f-kankou.jp/gourmet/14063",
+"lat": 37.75574,
+"lon": 140.46729,
+"key": "ov76659ef40"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "BLTカフェ",
+"addr": "福島県福島市",
+"url": "https://www.f-kankou.jp/gourmet/14043",
+"lat": 37.77257,
+"lon": 140.45084,
+"key": "ov438223ec7"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "Cafe de Fleur(カフェドフルール)",
+"addr": "福島県福島市",
+"url": "https://www.f-kankou.jp/gourmet/13944",
+"lat": 37.75267,
+"lon": 140.46162,
+"key": "ov94d819abf"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "伏見珈琲店",
+"addr": "福島県福島市",
+"url": "https://www.f-kankou.jp/gourmet/12246",
+"lat": 37.75367,
+"lon": 140.46261,
+"key": "ov859b3b43d"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "PEACHMAN CAFE (ピーチマンカフェ)",
+"addr": "福島県福島市",
+"url": "https://www.f-kankou.jp/gourmet/10944",
+"lat": 37.7992,
+"lon": 140.40882,
+"key": "ov4848d6d8b"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "納屋カフェ椿(つばき)",
+"addr": "福島県福島市",
+"url": "https://www.f-kankou.jp/gourmet/8597",
+"lat": 37.72414,
+"lon": 140.39892,
+"key": "ov9e6dd1d59"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "MINAMO CAFE(ミナモカフェ)",
+"addr": "福島県福島市",
+"url": "https://www.f-kankou.jp/gourmet/8640",
+"lat": 37.75609,
+"lon": 140.46494,
+"key": "ov67f3d81a9"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "ささき牧場カフェ",
+"addr": "福島県福島市",
+"url": "https://www.f-kankou.jp/gourmet/8532",
+"lat": 37.71969,
+"lon": 140.35545,
+"key": "ov26f524a66"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "cafe YAMATO(ヤマト)",
+"addr": "福島県福島市",
+"url": "https://www.f-kankou.jp/gourmet/6884",
+"lat": 37.70387,
+"lon": 140.37318,
+"key": "ov15a6dd295"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "Cafe 桑の実",
+"addr": "福島県福島市",
+"url": "https://www.f-kankou.jp/gourmet/6769",
+"lat": 37.78757,
+"lon": 140.4376,
+"key": "ov22835a984"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "手づくり小物と小さなカフェ モモノキ",
+"addr": "福島県福島市",
+"url": "https://www.f-kankou.jp/gourmet/1428",
+"lat": 37.73048,
+"lon": 140.4051,
+"key": "ov58df378a0"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "art&cafe Petit Peche(プティペシェ)",
+"addr": "福島県福島市",
+"url": "https://www.f-kankou.jp/gourmet/1422",
+"lat": 37.77154,
+"lon": 140.42513,
+"key": "ov60c6cc461"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "CAFE&BAKERY KERIKERI(ケリケリ)",
+"addr": "福島県福島市",
+"url": "https://www.f-kankou.jp/gourmet/1404",
+"lat": 37.75826,
+"lon": 140.46045,
+"key": "ovf9f612633"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "Tsuchi-Pain cafe(つちぱんカフェ)",
+"addr": "福島県福島市",
+"url": "https://www.f-kankou.jp/gourmet/1400",
+"lat": 37.79351,
+"lon": 140.445,
+"key": "ove90cfad8f"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "ハニーカフェ ビードル",
+"addr": "福島県福島市",
+"url": "https://www.f-kankou.jp/gourmet/1207",
+"lat": 37.7571,
+"lon": 140.46693,
+"key": "ov75ea6f9de"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "Curryria&Cafe 笑夢(えむ)",
+"addr": "福島県福島市",
+"url": "https://www.f-kankou.jp/gourmet/1061",
+"lat": 37.7718,
+"lon": 140.44247,
+"key": "ov9159fb1a0"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "kawaberry Cafe(カワベリーカフェ)",
+"addr": "福島県福島市",
+"url": "https://www.f-kankou.jp/gourmet/1418",
+"lat": 37.7687,
+"lon": 140.49352,
+"key": "ov5ab192840"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "本カフェ信夫山文庫(しのぶやまぶんこ)",
+"addr": "福島県福島市",
+"url": "https://www.f-kankou.jp/gourmet/1491",
+"lat": 37.81704,
+"lon": 140.35259,
+"key": "ove3b88ba45"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "cafe&bar EL SOL 87",
+"addr": "鹿児島県指宿市",
+"url": "https://www.ibusuki.or.jp/retropical-gourmet/",
+"lat": 31.24418,
+"lon": 130.63982,
+"key": "ov10582a4c5"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "cafe mooi",
+"addr": "鹿児島県指宿市",
+"url": "https://www.ibusuki.or.jp/retropical-gourmet/",
+"lat": 31.25068,
+"lon": 130.63564,
+"key": "ov2180890bd"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "お豆富sweets emifull",
+"addr": "鹿児島県指宿市",
+"url": "https://www.ibusuki.or.jp/retropical-gourmet/",
+"lat": 31.21022,
+"lon": 130.62019,
+"key": "ov6f2387373"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "ものがたり カフェ COCO",
+"addr": "鹿児島県指宿市",
+"url": "https://www.ibusuki.or.jp/retropical-gourmet/",
+"lat": 31.16785,
+"lon": 130.5825,
+"key": "ov5f34fa290"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "コーヒーの店 かいもん",
+"addr": "鹿児島県指宿市",
+"url": "https://www.ibusuki.or.jp/eat/cafe/post-81/",
+"lat": 31.17118,
+"lon": 130.58547,
+"key": "ov25a3cf830"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "kimama na cafe LaLa",
+"addr": "鹿児島県指宿市",
+"url": "https://www.ibusuki.or.jp/eat/cafe/kimama-na-cafe-lala/",
+"lat": 31.23782,
+"lon": 130.64304,
+"key": "ov748724b9e"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "自家焙煎いぶすき珈琲 豆屋十六",
+"addr": "鹿児島県指宿市",
+"url": "https://www.ibusuki.or.jp/eat/cafe/post-112/",
+"lat": 31.22912,
+"lon": 130.64359,
+"key": "ov32440166e"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "ケーキハウス アンデルセン",
+"addr": "鹿児島県指宿市",
+"url": "https://www.ibusuki.or.jp/buy/pastry/post-66/",
+"lat": 31.25034,
+"lon": 130.63624,
+"key": "ov1e2228bbf"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "お菓子の小田屋 プラッセだいわ店",
+"addr": "鹿児島県指宿市",
+"url": "https://www.ibusuki.or.jp/buy/pastry/post-70/",
+"lat": 31.25668,
+"lon": 130.63481,
+"key": "ov9778cd4fa"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "菓子工房 fiore ~フィオーレ~",
+"addr": "鹿児島県指宿市",
+"url": "https://www.ibusuki.or.jp/buy/pastry/fiore/",
+"lat": 31.24789,
+"lon": 130.63758,
+"key": "ov7abd83093"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "パティスリー レミュー",
+"addr": "鹿児島県指宿市",
+"url": "https://www.ibusuki.or.jp/buy/pastry/post-71/",
+"lat": 31.25848,
+"lon": 130.63293,
+"key": "ov3b7aa79b7"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "danken COFFEE",
+"addr": "鹿児島県指宿市",
+"url": "https://www.ibusuki.or.jp/eat/cafe/post-122/",
+"lat": 31.24791,
+"lon": 130.56271,
+"key": "ov7bf936895"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "Café Shogetsu",
+"addr": "鹿児島県指宿市",
+"url": "https://www.ibusuki.or.jp/eat/cafe/cafe-shogetsu/",
+"lat": 31.28536,
+"lon": 130.55567,
+"key": "ov8fd9035d0"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "小さなお茶café La Sant'e(ラサンテ)",
+"addr": "鹿児島県指宿市",
+"url": "https://www.ibusuki.or.jp/eat/cafe/la-sante/",
+"lat": 31.24438,
+"lon": 130.63309,
+"key": "ov278c35a7d"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "たいやき 絲や",
+"addr": "鹿児島県指宿市",
+"url": "https://www.ibusuki.or.jp/buy/pastry/post-87/",
+"lat": 31.24204,
+"lon": 130.641,
+"key": "ovc6cb3eb31"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "庄司菓子店",
+"addr": "福島県須賀川市",
+"url": "https://sukagawa-kankoukyoukai.jp/Info/20200208.html",
+"lat": 37.30084,
+"lon": 140.37325,
+"key": "ov743e42571"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "しのぶ菓子店",
+"addr": "福島県須賀川市",
+"url": "https://sukagawa-kankoukyoukai.jp/Info/20191110.html",
+"lat": 37.28428,
+"lon": 140.38813,
+"key": "ov9d297c73b"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "喫茶ふうしゃ",
+"addr": "富山県小矢部市",
+"url": "https://oyabe.info/576/",
+"lat": 36.67488,
+"lon": 136.87771,
+"key": "ov5341de93f"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "cafe bushwarbler(カフェ バッシュワーバリー)",
+"addr": "富山県小矢部市",
+"url": "https://oyabe.info/551/",
+"lat": 36.67467,
+"lon": 136.84221,
+"key": "ovb3ebfb432"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "カフェ×ピッツァBar Lily",
+"addr": "富山県小矢部市",
+"url": "https://oyabe.info/536/",
+"lat": 36.67394,
+"lon": 136.86465,
+"key": "ov37051674a"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "フランス菓子 果摘 糸島店",
+"addr": "福岡県糸島市",
+"url": "https://kanko-itoshima.jp/spot/katsumi/",
+"lat": 33.56213,
+"lon": 130.15569,
+"key": "ovc9976839c"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "レストラン&カフェ アンローザ",
+"addr": "福岡県糸島市",
+"url": "https://kanko-itoshima.jp/spot/unerose/",
+"lat": 33.56003,
+"lon": 130.20461,
+"key": "ov0ed8e8f6d"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "Orion Radio CAFE",
+"addr": "福岡県糸島市",
+"url": "https://kanko-itoshima.jp/spot/orion-radio-cafe/",
+"lat": 33.55949,
+"lon": 130.20237,
+"key": "ovefae7e9d7"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "LONDON BUS CAFE(ロンドンバスカフェ)",
+"addr": "福岡県糸島市",
+"url": "https://kanko-itoshima.jp/spot/londonbuscafe/",
+"lat": 33.60903,
+"lon": 130.16151,
+"key": "ov30c3e2d53"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "御菓子司 亀屋",
+"addr": "福岡県朝倉市",
+"url": "https://amagiasakura.net/gourmet/",
+"lat": 33.42131,
+"lon": 130.6581,
+"key": "ov9e60b1278"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "rganic café 小さな菜園",
+"addr": "福岡県朝倉郡筑前町",
+"url": "https://amagiasakura.net/gourmet/page/2/",
+"lat": 33.41313,
+"lon": 130.6166,
+"key": "ov66102afc5"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "和菓子処 興膳屋",
+"addr": "福岡県朝倉市",
+"url": "https://amagiasakura.net/gourmet/page/4/",
+"lat": 33.4227,
+"lon": 130.65655,
+"key": "ov687647536"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "喫茶・ギャラリー中町池田屋",
+"addr": "愛媛県西予市",
+"url": "https://www.iyokannet.jp/spot/1896",
+"lat": 33.36283,
+"lon": 132.51508,
+"key": "ov223f809b5"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "こけむしろ",
+"addr": "愛媛県西予市",
+"url": "https://www.iyokannet.jp/spot/7387",
+"lat": 33.43202,
+"lon": 132.52091,
+"key": "ov8693f57d6"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "庄助製菓本舗",
+"addr": "福島県会津若松市",
+"url": "https://www.aizukanko.com/spot/1289",
+"lat": 37.49834,
+"lon": 139.92109,
+"key": "ovae2571606"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "小池菓子舗",
+"addr": "福島県会津若松市",
+"url": "https://www.aizukanko.com/spot/1235",
+"lat": 37.51035,
+"lon": 139.94354,
+"key": "ov246c0e12d"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "Cafe&Dining cocoromo",
+"addr": "群馬県前橋市",
+"url": "https://www.maebashi-cvb.com/spot/3058",
+"lat": 36.41078,
+"lon": 139.14625,
+"key": "ovf8aa38af1"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "手創りケーキ工房ラムール",
+"addr": "群馬県前橋市",
+"url": "https://www.maebashi-cvb.com/spot/8740",
+"lat": 36.41556,
+"lon": 139.0655,
+"key": "ovbb3c29dd9"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "Cafe Le Cocon",
+"addr": "群馬県前橋市",
+"url": "https://www.maebashi-cvb.com/spot/8878",
+"lat": 36.39516,
+"lon": 139.06826,
+"key": "ovec4d3dd4c"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "カフェテリア プランタン",
+"addr": "群馬県前橋市",
+"url": "https://www.maebashi-cvb.com/spot/3059",
+"lat": 36.4085,
+"lon": 139.06289,
+"key": "ove5ea29f2a"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "SWEETS SHOP YOSHIDA",
+"addr": "群馬県前橋市",
+"url": "https://www.maebashi-cvb.com/spot/3160",
+"lat": 36.37111,
+"lon": 139.09361,
+"key": "ov07cb0c524"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "元総社 えんにち茶屋",
+"addr": "群馬県前橋市",
+"url": "https://www.maebashi-cvb.com/spot/8364",
+"lat": 36.38729,
+"lon": 139.03742,
+"key": "ovae3c6f020"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "Festivalo16",
+"addr": "鹿児島県鹿児島市",
+"url": "https://www.kagoshima-yokanavi.jp/gourmet/20083",
+"lat": 31.58218,
+"lon": 130.54453,
+"key": "ovd33b9aa4b"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "カフェみなみ風",
+"addr": "鹿児島県鹿児島市",
+"url": "https://www.kagoshima-yokanavi.jp/gourmet/10251",
+"lat": 31.59095,
+"lon": 130.55566,
+"key": "ovdc012d566"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "スイーツ",
+"name": "天文館果実堂",
+"addr": "鹿児島県鹿児島市",
+"url": "https://www.kagoshima-yokanavi.jp/gourmet/20116",
+"lat": 31.59179,
+"lon": 130.55523,
+"key": "ov2beb5c36b"
+},
+{
+"grp": "カフェ・食べる",
+"cat": "カフェ・喫茶店",
+"name": "cafe Indigo",
+"addr": "鹿児島県鹿児島市",
+"url": "https://www.kagoshima-yokanavi.jp/gourmet/20208",
+"lat": 31.59494,
+"lon": 130.55936,
+"key": "ov6fddae3c2"
 }
 ]
