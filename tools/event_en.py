@@ -6,9 +6,10 @@
 - 入れたものには "enT": 1（こちらで訳した印）を付ける。サイトの特集・季節のページは、印のある英語名では振り分けない
   （付けないと「ニューイヤー」のコンサートやマラソンが約190件、年越し・初詣特集に混ざる）。印があるので、event_en.json を直すと次の日から新しい英語名に変わる
 - 毎日の作業（.github/workflows/sync.yml）で、イベントを全部入れ終えたあとに動かす
+- ビジネスは `python3 tools/event_en.py business`（表は tools/business_en.json）。business_events.py のあとに動かす
 英語名は日本語以外の全言語のページに出る（その下に元の日本語名も出る）。直すときは event_en.json を直す。
 """
-import json, re, unicodedata
+import json, re, sys, unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -33,6 +34,18 @@ def apply(events, table):
     return add, drop, flag
 
 
+def business():
+    """ビジネス：tools/business_en.json を business.json に。書き方は business_events.py と同じ（1行1件）"""
+    p = ROOT / "business.json"
+    d = json.loads(p.read_text(encoding="utf-8"))
+    add, drop, flag = apply(d["events"], json.loads((ROOT / "tools/business_en.json").read_text(encoding="utf-8")))
+    if add or drop or flag:
+        J = lambda o: json.dumps(o, ensure_ascii=False, separators=(",", ":"))
+        p.write_text('{"schema":%s,"updated":"%s","cats":%s,"events":[\n' % (d["schema"], d["updated"], json.dumps(d["cats"], ensure_ascii=False)) + ",\n".join(map(J, d["events"])) + "\n]}\n", encoding="utf-8")
+    n = sum(1 for e in d["events"] if e.get("en"))
+    print(f"ビジネスの英語名：入れた {add}・外した {drop}／英語名あり {n}・まだ {len(d['events']) - n}")
+
+
 def main():
     p = ROOT / "events.json"
     raw = p.read_text(encoding="utf-8")
@@ -51,4 +64,4 @@ def FMT(raw):   # events.json の今の書き方（字下げ・区切り）に�
 
 
 if __name__ == "__main__":
-    main()
+    business() if "business" in sys.argv[1:] else main()
