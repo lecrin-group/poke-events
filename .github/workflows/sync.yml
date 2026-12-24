@@ -7,7 +7,7 @@ on:
   push:
     # 毎日のタスクが deltas/ に差分を置いたら、すぐ取り込む
     branches: [main]
-    paths: ["deltas/**", "tools/flea.py", "tools/pref_events.py", "tools/venue_events.py", "tools/school_events.py", "tools/school_hand.json", "tools/hatsumode.py", "tools/hatsumode_hand.json", "tools/hand_spots.json", "tools/site_spots.json", "tools/hall_sites.json", "tools/business_events.py", "tools/business_hand.json", "tools/official_spots.py", "tools/pref_spots.json", "tools/pref_spots.py", "tools/michinoeki.py", "tools/michinoeki.json", "tools/famous_spots.json", "tools/aliases.json", "tools/build_search.py"]
+    paths: ["deltas/**", "tools/flea.py", "tools/pref_events.py", "tools/venue_events.py", "tools/school_events.py", "tools/school_hand.json", "tools/hatsumode.py", "tools/hatsumode_hand.json", "tools/event_en.py", "tools/event_en.json", "tools/hand_spots.json", "tools/site_spots.json", "tools/hall_sites.json", "tools/business_events.py", "tools/business_hand.json", "tools/official_spots.py", "tools/pref_spots.json", "tools/pref_spots.py", "tools/michinoeki.py", "tools/michinoeki.json", "tools/famous_spots.json", "tools/aliases.json", "tools/build_search.py"]
 permissions:
   contents: write
 # 2026-12-21 続けて push したとき何本も同時に走り、生成ファイル（search.json など）がぶつかって失敗していた → 1本ずつ順番に（待っている分は最新の1本だけ残る）
@@ -39,6 +39,9 @@ jobs:
         timeout-minutes: 15
       - name: 初詣（公式で確かめた手書きの一覧 tools/hatsumode_hand.json）を入れる
         run: python3 tools/hatsumode.py
+        continue-on-error: true
+      - name: イベントの英語名（tools/event_en.json）を当てはめる。イベントを入れ終えたあとに動かす
+        run: python3 tools/event_en.py
         continue-on-error: true
       - name: ビジネスのイベント（セミナー・展示会/商談会など）を公式の一覧から business.json に作る
         run: python3 tools/business_events.py

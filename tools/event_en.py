@@ -1,0 +1,54 @@
+#!/usr/bin/env python3
+"""イベントの英語名を入れる：tools/event_en.json（日本語名 → 英語名）を events.json に当てはめる。
+
+- 英語名がまだ無いイベントだけに入れる（公式・ほかの道具が入れた英語名はそのまま）
+- この表から入れた英語名なのに、日本語名が変わって合わなくなったもの（回数・年が変わったなど）は外す
+- 入れたものには "enT": 1（こちらで訳した印）を付ける。サイトの特集・季節のページは、印のある英語名では振り分けない
+  （付けないと「ニューイヤー」のコンサートやマラソンが約190件、年越し・初詣特集に混ざる）。sync.py は印を消すので毎日付け直す
+- 毎日の作業（.github/workflows/sync.yml）で、イベントを全部入れ終えたあとに動かす
+英語名は日本語以外の全言語のページに出る（その下に元の日本語名も出る）。直すときは event_en.json を直す。
+"""
+import json, re, unicodedata
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+key = lambda t: re.sub(r"\s+", "", unicodedata.normalize("NFKC", t)).replace("〜", "~")
+
+
+def apply(events, table):
+    m = {key(k): v for k, v in table.items()}
+    ours = set(m.values())
+    add = drop = flag = 0
+    for e in events:
+        v = m.get(key(e["title"]))
+        cur = e.get("en")
+        if cur and cur in ours and cur != v:      # 表から入れたものが、題名や表の直しで合わなくなった
+            del e["en"]; cur = None; drop += 1
+        if v and not cur:
+            e["en"] = v; cur = v; add += 1
+        if v and cur == v and cur in ours:
+            flag += e.get("enT") != 1; e["enT"] = 1
+        elif "enT" in e:
+            del e["enT"]; flag += 1
+    return add, drop, flag
+
+
+def main():
+    p = ROOT / "events.json"
+    raw = p.read_text(encoding="utf-8")
+    d = json.loads(raw)
+    add, drop, flag = apply(d["events"], json.loads((ROOT / "tools/event_en.json").read_text(encoding="utf-8")))
+    if add or drop or flag:
+        p.write_text(json.dumps(d, ensure_ascii=False, **FMT(raw)) + ("\n" if raw.endswith("\n") else ""), encoding="utf-8")
+    n = sum(1 for e in d["events"] if e.get("en"))
+    print(f"英語名：入れた {add}・外した {drop}／英語名あり {n}・まだ {len(d['events']) - n}")
+
+
+def FMT(raw):   # events.json の今の書き方（字下げ・区切り）に合わせる
+    if raw.startswith("{\n"):
+        return {"indent": len(re.match(r"\{\n( *)", raw).group(1))}
+    return {"separators": (",", ":")} if not re.match(r'\{"[^"]+": ', raw) else {}
+
+
+if __name__ == "__main__":
+    main()
