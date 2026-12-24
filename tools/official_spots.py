@@ -620,6 +620,9 @@ def dup_named(o, s):
     if sid == "hand":   # 名前がほとんど同じで近い地図側の店は外す
         k = lambda t: re.sub(r"[\W_]+", "", unicodedata.normalize("NFKC", t).lower())
         a, b = k(o["name"]), k(s["name"])
+        # 2026-12-25 店の名前に場所の名前が入っていても（スターバックス 新宿御苑店 → 新宿御苑）、場所のほうは外さない。カフェ・食べるの店が外せるのは、同じ大分類の店か、名前が同じものだけ
+        if o.get("grp") == "カフェ・食べる" and s.get("grp") != o["grp"] and a != b:
+            return False
         return min(len(a), len(b)) >= (3 if (a + b).isascii() else 2) and (a in b or b in a) and dist(o, s) < 400
     if sid not in DEDUPE:
         return False
