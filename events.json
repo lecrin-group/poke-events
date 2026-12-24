@@ -1148,18 +1148,6 @@
    "src": "おきなわ物語（沖縄観光コンベンションビューロー）"
   },
   {
-   "id": "pk08d-infoid601",
-   "title": "テーマ展「国立美術館 コレクション・プラス 近代ヨーロッパの工芸とデザイン」",
-   "pref": "08",
-   "area": "笠間市",
-   "venue": "茨城県陶芸美術館 2階 第2展示室",
-   "cat": "展示会",
-   "start": "2026-09-03",
-   "end": "2026-12-24",
-   "url": "https://www.tougei.museum.ibk.ed.jp/viewer/info.html?id=601",
-   "src": "茨城県陶芸美術館"
-  },
-  {
    "id": "pk39-searcheventid18714",
    "title": "龍馬が慕った髙松順蔵没後150年記念企画展「旅する順蔵、土佐東をめぐる」",
    "pref": "39",
@@ -2617,18 +2605,6 @@
    "end": "2027-02-15",
    "url": "https://htma.rtg.jp/event/detail/?event=00043",
    "src": "飛騨高山観光コンベンション協会"
-  },
-  {
-   "id": "pk27b-2524",
-   "title": "箕面公園昆虫館 企画展「じゅえき太郎のすべて」",
-   "pref": "27",
-   "area": "箕面市",
-   "venue": "館内企画展示コーナー",
-   "cat": "展示会",
-   "start": "2026-10-06",
-   "end": "2027-01-11",
-   "url": "https://minohkankou.net/seasonalinfo/2524/",
-   "src": "箕面市観光協会"
   },
   {
    "id": "pk10h-capsulecharm",
@@ -8104,6 +8080,18 @@
    "start": "2026-11-20",
    "end": "2027-01-11",
    "url": "https://aichinow.pref.aichi.jp/events/detail/1880/",
+   "src": "Aichi Now（愛知県公式観光サイト）"
+  },
+  {
+   "id": "pk23-2867",
+   "title": "レゴランド® ・ジャパン「レゴランドR でメリークリスマス」",
+   "pref": "23",
+   "area": "名古屋市港区",
+   "venue": "レゴランド ® ・ジャパン イベントエリア、他",
+   "cat": "フェス・祭り",
+   "start": "2026-11-20",
+   "end": "2026-12-25",
+   "url": "https://aichinow.pref.aichi.jp/events/detail/2867/",
    "src": "Aichi Now（愛知県公式観光サイト）"
   },
   {
@@ -16557,18 +16545,6 @@
    "src": "行徳文化ホールI&I"
   },
   {
-   "id": "pk13z9-fbd9ee38284e38195e381972",
-   "title": "たっぷり180分!気象予報士のお天気講座~やさしく解説 天気図の見方 実験で気圧や雪の結晶について学ぼう~",
-   "pref": "13",
-   "area": "港区",
-   "venue": "港区立みなと科学館",
-   "cat": "展示会",
-   "start": "2026-12-24",
-   "end": "2026-12-24",
-   "url": "https://minato-kagaku.tokyo/event/%e3%81%9f%e3%81%a3%e3%81%b7%e3%82%8a180%e5%88%86%ef%bc%81%e6%b0%97%e8%b1%a1%e4%ba%88%e5%a0%b1%e5%a3%ab%e3%81%ae%e3%81%8a%e5%a4%a9%e6%b0%97%e8%ac%9b%e5%ba%a7%ef%bd%9e%e3%82%84%e3%81%95%e3%81%97-2/",
-   "src": "港区立みなと科学館"
-  },
-  {
    "id": "pk13z9-windtunnel-1224",
    "title": "風洞実験の実演",
    "pref": "13",
@@ -16843,6 +16819,18 @@
    "end": "2026-12-24",
    "url": "https://ja.kyoto.travel/event/single.php?event_id=5116",
    "src": "京都観光Navi（京都市観光協会）"
+  },
+  {
+   "id": "pk27b-2715",
+   "title": "箕面大滝クリスマスライトアップ",
+   "pref": "27",
+   "area": "箕面市",
+   "venue": "箕面大滝",
+   "cat": "公園・庭園",
+   "start": "2026-12-24",
+   "end": "2026-12-27",
+   "url": "https://minohkankou.net/seasonalinfo/2715/",
+   "src": "箕面市観光協会"
   },
   {
    "id": "pk27c-4270214sennanparklightup",
@@ -22280,15 +22268,15 @@
    "src": "OSAKA-INFO（大阪観光局）"
   },
   {
-   "id": "pk27b-2756",
-   "title": "【勝尾寺】 初詣・新春行事のご案内",
+   "id": "pk27b-2757",
+   "title": "【帝釈寺】 初詣・新春行事のご案内",
    "pref": "27",
    "area": "箕面市",
-   "venue": "勝尾寺",
+   "venue": "帝釈寺",
    "cat": "フェス・祭り",
    "start": "2026-12-31",
-   "end": "2027-01-05",
-   "url": "https://minohkankou.net/seasonalinfo/2756/",
+   "end": "2027-01-03",
+   "url": "https://minohkankou.net/seasonalinfo/2757/",
    "src": "箕面市観光協会"
   },
   {
@@ -25543,15 +25531,15 @@
    "src": "OSAKA-INFO（大阪観光局）"
   },
   {
-   "id": "pk27b-2748",
-   "title": "【箕面山 瀧安寺】 初詣・新春行事のご案内",
+   "id": "pk27b-2755",
+   "title": "【聖天宮 西江寺】 初詣・新春行事のご案内",
    "pref": "27",
    "area": "箕面市",
-   "venue": "箕面山 瀧安寺",
+   "venue": "聖天宮 西江寺",
    "cat": "フェス・祭り",
    "start": "2027-01-01",
-   "end": "2027-01-07",
-   "url": "https://minohkankou.net/seasonalinfo/2748/",
+   "end": "2027-01-15",
+   "url": "https://minohkankou.net/seasonalinfo/2755/",
    "src": "箕面市観光協会"
   },
   {
@@ -25996,6 +25984,18 @@
    "start": "2027-01-01",
    "end": "2027-01-01",
    "url": "https://www.okayama-kanko.jp/event/detail_15261.html",
+   "src": "岡山観光WEB"
+  },
+  {
+   "id": "pk33-15506",
+   "title": "招き猫美術館でめでたい初詣2027",
+   "pref": "33",
+   "area": "岡山市北区",
+   "venue": "招き猫美術館",
+   "cat": "展示会",
+   "start": "2027-01-01",
+   "end": "2027-01-31",
+   "url": "https://www.okayama-kanko.jp/event/detail_15506.html",
    "src": "岡山観光WEB"
   },
   {
@@ -28705,6 +28705,18 @@
    "end": "2027-01-05",
    "url": "https://www.city.bizen.okayama.jp/site/album/36759.html",
    "src": "岡山観光WEB"
+  },
+  {
+   "id": "pk37d-da20270105",
+   "title": "2026年度 コレクション展4",
+   "pref": "37",
+   "area": "高松市",
+   "venue": "高松市美術館 1階常設展示室",
+   "cat": "展示会",
+   "start": "2027-01-05",
+   "end": "2027-03-28",
+   "url": "https://www.city.takamatsu.kagawa.jp/museum/takamatsu/event/exhibitions/exhibition_2026/collection_2026/da_20270105.html",
+   "src": "高松市美術館"
   },
   {
    "id": "pk37z2-entry17604",
@@ -34875,6 +34887,18 @@
    "src": "世田谷まちなか観光交流協会"
   },
   {
+   "id": "pk13l-eventide000003067",
+   "title": "ねりいちinココネリ",
+   "pref": "13",
+   "area": "練馬区",
+   "venue": "ココネリ2階 エスカレーター脇",
+   "cat": "フェス・祭り",
+   "start": "2027-01-13",
+   "end": "2027-01-14",
+   "url": "https://www.nerimakanko.jp/event/detail.php?event_id=e000003067",
+   "src": "ねりま観光センター"
+  },
+  {
    "id": "pk13z8-700",
    "title": "令和8年度荒川区立小学校図画工作展覧会",
    "pref": "13",
@@ -39387,18 +39411,6 @@
    "end": "2027-02-28",
    "url": "https://tateyamacity.com/archives/292",
    "src": "まるごとe! ちば（千葉県公式観光サイト）"
-  },
-  {
-   "id": "pk13l-eventide000003064",
-   "title": "第321回アトリウムミニステージ",
-   "pref": "13",
-   "area": "練馬区",
-   "venue": "練馬区役所本庁舎1階アトリウム",
-   "cat": "フェス・祭り",
-   "start": "2027-01-20",
-   "end": "2027-01-20",
-   "url": "https://www.nerimakanko.jp/event/detail.php?event_id=e000003064",
-   "src": "ねりま観光センター"
   },
   {
    "id": "pk13z7-270120",
@@ -49784,6 +49796,18 @@
    "src": "観光三重"
   },
   {
+   "id": "pk27-11469",
+   "title": "第30回 大阪オートメッセ2027",
+   "pref": "27",
+   "area": "大阪市住之江区",
+   "venue": "大阪市住之江区",
+   "cat": "フェス・祭り",
+   "start": "2027-02-12",
+   "end": "2027-02-14",
+   "url": "https://osaka-info.jp/event/automess-2027/",
+   "src": "OSAKA-INFO（大阪観光局）"
+  },
+  {
    "id": "pk27k-20270212",
    "title": "サー・アンドラーシュ・シフ ピアノ・リサイタル2027",
    "pref": "27",
@@ -54651,6 +54675,18 @@
    "src": "ふくいドットコム（福井県観光連盟）"
   },
   {
+   "id": "pk20a-5935",
+   "title": "コンテンポラリーダンスワークショップ「あなたが踊る、わたしも踊る」成果発表",
+   "pref": "20",
+   "area": "松本市",
+   "venue": "キッセイ文化ホール 中ホール",
+   "cat": "フェス・祭り",
+   "start": "2027-02-27",
+   "end": "2027-02-27",
+   "url": "https://www.matsubun.jp/sponsor/2026/12/post-49.php",
+   "src": "新まつもと物語（松本観光コンベンション協会）"
+  },
+  {
    "id": "pk22m-3611",
    "title": "2/27(土) 寺子屋駿府城「日本の城 時代による変遷」",
    "pref": "22",
@@ -57961,7 +57997,7 @@
    "cat": "フェス・祭り",
    "start": "2027-03-13",
    "end": "2027-03-14",
-   "url": "https://www.osaka-johall.com/event/?ym=202703",
+   "url": "https://kyodo-osaka.co.jp/search/detail/13627",
    "src": "大阪城ホール"
   },
   {
@@ -59837,18 +59873,6 @@
    "src": "札幌コンサートホール Kitara"
   },
   {
-   "id": "pk01z1-52760",
-   "title": "中村 大史 アンサンブルコンサートin幕別",
-   "pref": "01",
-   "area": "幕別町",
-   "venue": "帯広市民文化ホール 幕別町百年記念ホール",
-   "cat": "ライブ",
-   "start": "2027-03-26",
-   "end": "2027-03-26",
-   "url": "https://www.obihiro-foundation.jp/bunka_event/52760/",
-   "src": "帯広市民文化ホール"
-  },
-  {
    "id": "pk03g-r8ichikawadanjuurou",
    "title": "市川團十郎特別公演",
    "pref": "03",
@@ -60003,6 +60027,18 @@
    "end": "2027-03-27",
    "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7574",
    "src": "札幌コンサートホール Kitara"
+  },
+  {
+   "id": "pk01z1-50794",
+   "title": "絵本deクラシック「ブレーメンの音楽隊」",
+   "pref": "01",
+   "area": "帯広市",
+   "venue": "帯広市民文化ホール 大ホール",
+   "cat": "ライブ",
+   "start": "2027-03-27",
+   "end": "2027-03-27",
+   "url": "https://www.obihiro-foundation.jp/bunka_event/50794/",
+   "src": "帯広市民文化ホール"
   },
   {
    "id": "pk01z1-88977",
@@ -61649,6 +61685,18 @@
    "src": "武蔵野市民文化会館"
   },
   {
+   "id": "pk19h-yatsugatakebakers10th",
+   "title": "第10回 八ヶ岳ベーカーズ",
+   "pref": "19",
+   "area": "北杜市",
+   "venue": "萌木の村広場",
+   "cat": "フェス・祭り",
+   "start": "2027-04-11",
+   "end": "2027-04-11",
+   "url": "https://www.moeginomura.co.jp/event/detail/yatsugatakebakers-10th/",
+   "src": "萌木の村"
+  },
+  {
    "id": "pk27i-7178",
    "title": "初演300年記念 柴田真郁×大阪交響楽団 バッハ「マタイ受難曲」",
    "pref": "27",
@@ -62209,7 +62257,7 @@
    "cat": "フェス・祭り",
    "start": "2027-04-22",
    "end": "2027-04-22",
-   "url": "https://www.osaka-johall.com/event/?ym=202704",
+   "url": "https://kyodo-osaka.co.jp/search/detail/14089",
    "src": "大阪城ホール"
   },
   {
@@ -62281,7 +62329,7 @@
    "cat": "フェス・祭り",
    "start": "2027-04-23",
    "end": "2027-04-23",
-   "url": "https://www.osaka-johall.com/event/?ym=202704",
+   "url": "https://kyodo-osaka.co.jp/search/detail/14089",
    "src": "大阪城ホール"
   },
   {
