@@ -94,7 +94,9 @@
    "start": "2026-04-15",
    "end": "2026-12-25",
    "url": "https://osaka-info.jp/event/osaka-monorail-nazo/",
-   "src": "OSAKA-INFO（大阪観光局）"
+   "src": "OSAKA-INFO（大阪観光局）",
+   "en": "Mystery Monorail: The Wish-Granting Sky Train",
+   "enT": 1
   },
   {
    "id": "pk15-42841",
@@ -188,7 +190,9 @@
    "start": "2026-05-01",
    "end": "2026-12-25",
    "url": "https://www.city.miki.lg.jp/soshiki/33/92695.html",
-   "src": "兵庫県公式観光サイト 兵庫観光ナビ"
+   "src": "兵庫県公式観光サイト 兵庫観光ナビ",
+   "en": "Linking Past and Present: Quiz Rally of Miki Battle Sites",
+   "enT": 1
   },
   {
    "id": "pk29a-10294",
@@ -284,7 +288,9 @@
    "start": "2026-06-12",
    "end": "2026-12-25",
    "url": "https://www.okinawastory.jp/event/600022388",
-   "src": "おきなわ物語（沖縄観光コンベンションビューロー）"
+   "src": "おきなわ物語（沖縄観光コンベンションビューロー）",
+   "en": "Okimu Night Museum",
+   "enT": 1
   },
   {
    "id": "pk21-9509",
@@ -544,7 +550,9 @@
    "start": "2026-07-18",
    "end": "2026-12-25",
    "url": "https://www.visit-oita.jp/events/detail/14466",
-   "src": "日本一のおんせん県 大分県の観光情報"
+   "src": "日本一のおんせん県 大分県の観光情報",
+   "en": "Puzzle-Solving Tour: The Mystery Hidden in the Suo Sea",
+   "enT": 1
   },
   {
    "id": "pk46-71090",
@@ -654,7 +662,9 @@
    "start": "2026-07-25",
    "end": "2026-12-25",
    "url": "https://www.aquarium.gr.jp/news/events/31639",
-   "src": "しながわ観光協会"
+   "src": "しながわ観光協会",
+   "en": "Shinagawa Aquarium: Eric Carle and the Colors of Life - Same World, Different Colors",
+   "enT": 1
   },
   {
    "id": "pk21a-6102",
@@ -959,7 +969,9 @@
    "start": "2026-08-22",
    "end": "2026-12-25",
    "url": "https://www.city.hagi.lg.jp/soshiki/14/h72318.html",
-   "src": "おいでませ山口へ（山口県観光連盟）"
+   "src": "おいでませ山口へ（山口県観光連盟）",
+   "en": "Hagi World Heritage Bingo Rally 2026",
+   "enT": 1
   },
   {
    "id": "pk12-15818",
@@ -1097,7 +1109,9 @@
    "start": "2026-09-01",
    "end": "2026-12-25",
    "url": "https://tokyo-tachikawa.org/event/16120/",
-   "src": "立川観光協会"
+   "src": "立川観光協会",
+   "en": "Tama Sake Brewery Stamp Rally",
+   "enT": 1
   },
   {
    "id": "pk16-21003",
@@ -1623,7 +1637,9 @@
    "start": "2026-09-19",
    "end": "2026-12-25",
    "url": "https://fujiyoshida.net/event/index.php?p=816",
-   "src": "富士吉田市観光ガイド"
+   "src": "富士吉田市観光ガイド",
+   "en": "Mt. Fuji Radar Dome Museum Workshops: Autumn-Winter 2026",
+   "enT": 1
   },
   {
    "id": "pk27-11377",
@@ -1691,7 +1707,9 @@
    "start": "2026-09-19",
    "end": "2026-12-25",
    "url": "https://www.okinawastory.jp/event/600023449",
-   "src": "おきなわ物語（沖縄観光コンベンションビューロー）"
+   "src": "おきなわ物語（沖縄観光コンベンションビューロー）",
+   "en": "A Special Night on Kurima Island, Miyakojima: 88 Constellations Illumination 2026",
+   "enT": 1
   },
   {
    "id": "pk46-70379",
@@ -1855,7 +1873,9 @@
    "start": "2026-10-01",
    "end": "2026-12-25",
    "url": "https://more-tohoku.jp/topics/5-city-tour_2026",
-   "src": "せんだい旅日和（仙台観光国際協会）"
+   "src": "せんだい旅日和（仙台観光国際協会）",
+   "en": "Hachinohe, Sendai, Date, Yamagata & Tsuruoka Digital Stamp Rally",
+   "enT": 1
   },
   {
    "id": "pk05a-5000044130",
@@ -2315,7 +2335,9 @@
    "start": "2026-10-01",
    "end": "2026-12-25",
    "url": "https://ja.kyoto.travel/event/single.php?event_id=4434",
-   "src": "京都観光Navi（京都市観光協会）"
+   "src": "京都観光Navi（京都市観光協会）",
+   "en": "Machiya Light-Up Dinner (Nishijin Tondaya)",
+   "enT": 1
   },
   {
    "id": "pk26c-eid1086",
@@ -3858,7 +3880,9 @@
    "start": "2026-10-17",
    "end": "2026-12-25",
    "url": "https://aichinow.pref.aichi.jp/events/detail/3818/",
-   "src": "Aichi Now（愛知県公式観光サイト）"
+   "src": "Aichi Now（愛知県公式観光サイト）",
+   "en": "Furukawa Art Museum & Tamesaburo Memorial: Esprit Antique Exhibition by Antiques Editor Hideko Kitamura",
+   "enT": 1
   },
   {
    "id": "pk24-32962",
@@ -4575,7 +4599,9 @@
    "start": "2026-10-29",
    "end": "2026-12-25",
    "url": "https://www.o-2.jp/event/furuhamalightup2026/",
-   "src": "大田観光協会"
+   "src": "大田観光協会",
+   "en": "Furuhama Light-Up",
+   "enT": 1
   },
   {
    "id": "pk14-1670",
@@ -5467,7 +5493,9 @@
    "start": "2026-11-01",
    "end": "2026-12-25",
    "url": "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw12729",
-   "src": "横浜市観光情報 Yokohama Official Visitors' Guide"
+   "src": "横浜市観光情報 Yokohama Official Visitors' Guide",
+   "en": "Yokohama Anpanman Children's Museum Christmas Event",
+   "enT": 1
   },
   {
    "id": "pk14a-evbidyw13446",
@@ -5479,7 +5507,9 @@
    "start": "2026-11-01",
    "end": "2026-12-25",
    "url": "https://pickles-home.com/news/66474/",
-   "src": "横浜市観光情報 Yokohama Official Visitors' Guide"
+   "src": "横浜市観光情報 Yokohama Official Visitors' Guide",
+   "en": "Pickles the Frog Stamp Rally in Yokohama 2026",
+   "enT": 1
   },
   {
    "id": "pk14a-evbidyw13476",
@@ -6129,7 +6159,9 @@
    "start": "2026-11-03",
    "end": "2026-12-25",
    "url": "https://www.visit-hokkaido.jp/event/detail_11103.html",
-   "src": "北海道観光機構 HOKKAIDO LOVE!"
+   "src": "北海道観光機構 HOKKAIDO LOVE!",
+   "en": "Sapporo Factory Christmas Illumination",
+   "enT": 1
   },
   {
    "id": "pk12-13412",
@@ -6169,7 +6201,9 @@
    "start": "2026-11-03",
    "end": "2026-12-25",
    "url": "https://www.city.tsuruga.lg.jp/page/3749.html",
-   "src": "ふくいドットコム（福井県観光連盟）"
+   "src": "ふくいドットコム（福井県観光連盟）",
+   "en": "Tsuruga Port Illumination Miraie",
+   "enT": 1
   },
   {
    "id": "pk33-101630",
@@ -6264,7 +6298,9 @@
    "start": "2026-11-04",
    "end": "2026-12-25",
    "url": "https://nishinomiya-kanko.jp/event/2869/",
-   "src": "西宮観光協会"
+   "src": "西宮観光協会",
+   "en": "Winter-Only Displays and Family Events",
+   "enT": 1
   },
   {
    "id": "pk28c-2876",
@@ -6276,7 +6312,9 @@
    "start": "2026-11-04",
    "end": "2026-12-25",
    "url": "https://nishinomiya-kanko.jp/event/2876/",
-   "src": "西宮観光協会"
+   "src": "西宮観光協会",
+   "en": "A Tree About 8 m Tall Lights Up Winter in Nishinomiya!",
+   "enT": 1
   },
   {
    "id": "xmas26-grandfront",
@@ -6576,7 +6614,9 @@
    "start": "2026-11-06",
    "end": "2026-12-25",
    "url": "https://www.ueno.or.jp/post/marugotoadvent2026",
-   "src": "上野観光連盟"
+   "src": "上野観光連盟",
+   "en": "Tokyo Christmas Advent in Ueno Park",
+   "enT": 1
   },
   {
    "id": "xmas26-htb",
@@ -6847,7 +6887,9 @@
    "start": "2026-11-07",
    "end": "2026-12-25",
    "url": "https://aichinow.pref.aichi.jp/events/detail/1839/",
-   "src": "Aichi Now（愛知県公式観光サイト）"
+   "src": "Aichi Now（愛知県公式観光サイト）",
+   "en": "Centrair Christmas 2026: The Gift of Time",
+   "enT": 1
   },
   {
    "id": "pk23-4191",
@@ -6967,7 +7009,9 @@
    "start": "2026-11-08",
    "end": "2026-12-25",
    "url": "https://www.granship.or.jp/visitors/event/detail.php?id=3741",
-   "src": "グランシップ"
+   "src": "グランシップ",
+   "en": "GRANSHIP Winter Gift 2026: Original Christmas Tree \"Uru Sea Tree\"",
+   "enT": 1
   },
   {
    "id": "pk14a-evbidyw11783",
@@ -6979,7 +7023,9 @@
    "start": "2026-11-09",
    "end": "2026-12-25",
    "url": "https://expo2027mlo.jp/news/808",
-   "src": "横浜市観光情報 Yokohama Official Visitors' Guide"
+   "src": "横浜市観光情報 Yokohama Official Visitors' Guide",
+   "en": "Queen's Square Yokohama Christmas 2026 x GREEN x EXPO 2027",
+   "enT": 1
   },
   {
    "id": "pk22a-7301",
@@ -7005,7 +7051,9 @@
    "start": "2026-11-10",
    "end": "2026-12-25",
    "url": "https://yamagatakanko.com/festivals/detail_12715.html",
-   "src": "山形県公式観光サイト やまがたへの旅"
+   "src": "山形県公式観光サイト やまがたへの旅",
+   "en": "Red Persimmon Curtain Display",
+   "enT": 1
   },
   {
    "id": "pk11b-009405",
@@ -7123,7 +7171,9 @@
    "start": "2026-11-11",
    "end": "2026-12-25",
    "url": "https://www.nasuhai.co.jp/hotnews/1395/",
-   "src": "那須ハイランドパーク"
+   "src": "那須ハイランドパーク",
+   "en": "Nasu Highland Park: Ai no Katamari X'mas Session 2026",
+   "enT": 1
   },
   {
    "id": "pk14-7895",
@@ -7135,7 +7185,9 @@
    "start": "2026-11-11",
    "end": "2026-12-25",
    "url": "https://shonan.terracemall.com/illumination2026/",
-   "src": "神奈川県観光協会 観光かながわNOW"
+   "src": "神奈川県観光協会 観光かながわNOW",
+   "en": "Terrace Mall Shonan Illumination 2026: Our Blue Xmas",
+   "enT": 1
   },
   {
    "id": "pk23-1944",
@@ -7161,7 +7213,9 @@
    "start": "2026-11-11",
    "end": "2026-12-25",
    "url": "https://aichinow.pref.aichi.jp/events/detail/3561/",
-   "src": "Aichi Now（愛知県公式観光サイト）"
+   "src": "Aichi Now（愛知県公式観光サイト）",
+   "en": "JR Central Towers & JR Gate Tower Christmas",
+   "enT": 1
   },
   {
    "id": "pk23-3875",
@@ -7173,7 +7227,9 @@
    "start": "2026-11-11",
    "end": "2026-12-25",
    "url": "https://aichinow.pref.aichi.jp/events/detail/3875/",
-   "src": "Aichi Now（愛知県公式観光サイト）"
+   "src": "Aichi Now（愛知県公式観光サイト）",
+   "en": "Midland Christmas 2026",
+   "enT": 1
   },
   {
    "id": "xmas26-tdl",
@@ -7359,7 +7415,9 @@
    "start": "2026-11-12",
    "end": "2026-12-25",
    "url": "https://aichinow.pref.aichi.jp/events/detail/3774/",
-   "src": "Aichi Now（愛知県公式観光サイト）"
+   "src": "Aichi Now（愛知県公式観光サイト）",
+   "en": "Konica Minolta Planetarium Manten NAGOYA: Illumination Welcome Dome",
+   "enT": 1
   },
   {
    "id": "pk33-1002194",
@@ -7491,7 +7549,9 @@
    "start": "2026-11-13",
    "end": "2026-12-25",
    "url": "https://ybsh.sotetsu-hotels.com/news/329/",
-   "src": "横浜市観光情報 Yokohama Official Visitors' Guide"
+   "src": "横浜市観光情報 Yokohama Official Visitors' Guide",
+   "en": "Christmas Charity Auction 2026: HOPE FOR SMILE",
+   "enT": 1
   },
   {
    "id": "pk14a-evbidyw7323",
@@ -7609,7 +7669,9 @@
    "start": "2026-11-13",
    "end": "2026-12-25",
    "url": "https://www.visit-oita.jp/events/detail/14577",
-   "src": "日本一のおんせん県 大分県の観光情報"
+   "src": "日本一のおんせん県 大分県の観光情報",
+   "en": "Sanrio Character Park HARMONYLAND CHRISTMAS",
+   "enT": 1
   },
   {
    "id": "sakaeminami-20261113-illumi",
@@ -7766,7 +7828,9 @@
    "start": "2026-11-14",
    "end": "2026-12-25",
    "url": "https://www.visit-hokkaido.jp/event/detail_11139.html",
-   "src": "北海道観光機構 HOKKAIDO LOVE!"
+   "src": "北海道観光機構 HOKKAIDO LOVE!",
+   "en": "Moiwa Shalom Church Illumination & Christmas Tree",
+   "enT": 1
   },
   {
    "id": "pk01b-390",
@@ -7904,7 +7968,9 @@
    "start": "2026-11-14",
    "end": "2026-12-25",
    "url": "https://www.echizenkk.jp/plantpia",
-   "src": "ふくいドットコム（福井県観光連盟）"
+   "src": "ふくいドットコム（福井県観光連盟）",
+   "en": "Fukui Botanical Garden Plantopia: Happy Christmas",
+   "enT": 1
   },
   {
    "id": "pk20-id23125",
@@ -7972,7 +8038,9 @@
    "start": "2026-11-14",
    "end": "2026-12-25",
    "url": "https://aichinow.pref.aichi.jp/events/detail/3749/",
-   "src": "Aichi Now（愛知県公式観光サイト）"
+   "src": "Aichi Now（愛知県公式観光サイト）",
+   "en": "Kiyosu Illumination 2026",
+   "enT": 1
   },
   {
    "id": "pk24-38410",
@@ -8026,7 +8094,9 @@
    "start": "2026-11-14",
    "end": "2026-12-25",
    "url": "https://linearossa.in/christmas.event/",
-   "src": "岡山観光WEB"
+   "src": "岡山観光WEB",
+   "en": "Find the Yellow Lion! Christmas in Yunogo Onsen",
+   "enT": 1
   },
   {
    "id": "pk34-143415",
@@ -8094,7 +8164,9 @@
    "start": "2026-11-14",
    "end": "2026-12-25",
    "url": "https://www.crossroadfukuoka.jp/event/15873",
-   "src": "クロスロードふくおか（福岡県観光連盟）"
+   "src": "クロスロードふくおか（福岡県観光連盟）",
+   "en": "Sawara Christmas Rally 2026",
+   "enT": 1
   },
   {
    "id": "pk40-17399",
@@ -8492,7 +8564,9 @@
    "start": "2026-11-18",
    "end": "2026-12-25",
    "url": "https://osaka-info.jp/event/hankyu-christmas-market/",
-   "src": "OSAKA-INFO（大阪観光局）"
+   "src": "OSAKA-INFO（大阪観光局）",
+   "en": "Hankyu Umeda Main Store: Hankyu Christmas Market 2026",
+   "enT": 1
   },
   {
    "id": "pk28b-2027",
@@ -8571,7 +8645,9 @@
    "start": "2026-11-19",
    "end": "2026-12-25",
    "url": "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw12764",
-   "src": "横浜市観光情報 Yokohama Official Visitors' Guide"
+   "src": "横浜市観光情報 Yokohama Official Visitors' Guide",
+   "en": "LUMINE Pokémon Christmas 2026 (Pokémon Pokopia)",
+   "enT": 1
   },
   {
    "id": "pk14a-evbidyw13523",
@@ -8583,7 +8659,9 @@
    "start": "2026-11-19",
    "end": "2026-12-25",
    "url": "https://www.newoman.jp/yokohama/feature/?cd=000611",
-   "src": "横浜市観光情報 Yokohama Official Visitors' Guide"
+   "src": "横浜市観光情報 Yokohama Official Visitors' Guide",
+   "en": "NEWoMan Yokohama x Ghostbusters: WE GOT CHRISTMAS!",
+   "enT": 1
   },
   {
    "id": "pk14a-evbidyw13590",
@@ -8595,7 +8673,9 @@
    "start": "2026-11-19",
    "end": "2026-12-25",
    "url": "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw13590",
-   "src": "横浜市観光情報 Yokohama Official Visitors' Guide"
+   "src": "横浜市観光情報 Yokohama Official Visitors' Guide",
+   "en": "LUMINE Yokohama: Winter Yokohama Sweet Potato Festival",
+   "enT": 1
   },
   {
    "id": "pk17-31205",
@@ -8906,7 +8986,9 @@
    "start": "2026-11-20",
    "end": "2026-12-25",
    "url": "https://www.yokohama-akarenga.jp/christmas/gate/index.html",
-   "src": "神奈川県観光協会 観光かながわNOW"
+   "src": "神奈川県観光協会 観光かながわNOW",
+   "en": "Shinko Central Plaza: YORUNOYO x Christmas Gate 2026",
+   "enT": 1
   },
   {
    "id": "pk14a-evbidyw13489",
@@ -8932,7 +9014,9 @@
    "start": "2026-11-20",
    "end": "2026-12-25",
    "url": "https://hoshinoresorts.com/ja/hotels/omo7yokohama/",
-   "src": "横浜市観光情報 Yokohama Official Visitors' Guide"
+   "src": "横浜市観光情報 Yokohama Official Visitors' Guide",
+   "en": "OMO7 Yokohama by Hoshino Resorts: Legacy Christmas",
+   "enT": 1
   },
   {
    "id": "pk15-1858",
@@ -8986,7 +9070,9 @@
    "start": "2026-11-20",
    "end": "2026-12-25",
    "url": "https://naganoforestvillage.eternal-story.com/news/%E6%A3%AE%E3%81%8C%E5%A5%8F%E3%81%A7%E3%82%8B%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B92026%E9%96%8B%E5%82%AC/?utm_source=chatgpt.com",
-   "src": "長野県公式観光サイト Go NAGANO"
+   "src": "長野県公式観光サイト Go NAGANO",
+   "en": "Christmas Played by the Forest 2026: Winter Warmth in the Mistletoe",
+   "enT": 1
   },
   {
    "id": "pk23-1844",
@@ -9040,7 +9126,9 @@
    "start": "2026-11-20",
    "end": "2026-12-25",
    "url": "https://aichinow.pref.aichi.jp/events/detail/2867/",
-   "src": "Aichi Now（愛知県公式観光サイト）"
+   "src": "Aichi Now（愛知県公式観光サイト）",
+   "en": "LEGOLAND Japan: LEGOLAND Merry Christmas",
+   "enT": 1
   },
   {
    "id": "pk23-4198",
@@ -9052,7 +9140,9 @@
    "start": "2026-11-20",
    "end": "2026-12-25",
    "url": "https://aichinow.pref.aichi.jp/events/detail/4198/",
-   "src": "Aichi Now（愛知県公式観光サイト）"
+   "src": "Aichi Now（愛知県公式観光サイト）",
+   "en": "Shinzi Katoh Exhibition",
+   "enT": 1
   },
   {
    "id": "pk26-singleeventid4336",
@@ -9064,7 +9154,9 @@
    "start": "2026-11-20",
    "end": "2026-12-25",
    "url": "https://ja.kyoto.travel/event/single.php?event_id=4336",
-   "src": "京都観光Navi（京都市観光協会）"
+   "src": "京都観光Navi（京都市観光協会）",
+   "en": "Agnes Illumination 2026 (Heian Jogakuin University)",
+   "enT": 1
   },
   {
    "id": "pk27-11454",
@@ -9132,7 +9224,9 @@
    "start": "2026-11-20",
    "end": "2026-12-25",
    "url": "https://www.crossroadfukuoka.jp/event/13432",
-   "src": "クロスロードふくおか（福岡県観光連盟）"
+   "src": "クロスロードふくおか（福岡県観光連盟）",
+   "en": "Fukuoka Tower Christmas Illumination",
+   "enT": 1
   },
   {
    "id": "pk40-13434",
@@ -9158,7 +9252,9 @@
    "start": "2026-11-20",
    "end": "2026-12-25",
    "url": "https://www.crossroadfukuoka.jp/event/15745",
-   "src": "クロスロードふくおか（福岡県観光連盟）"
+   "src": "クロスロードふくおか（福岡県観光連盟）",
+   "en": "Murasaki River Night Spectacle",
+   "enT": 1
   },
   {
    "id": "pk40-15866",
@@ -9182,7 +9278,9 @@
    "start": "2026-11-20",
    "end": "2026-12-25",
    "url": "https://www.nagasaki-tabinet.com/event/51730",
-   "src": "ながさき旅ネット（長崎県観光連盟）"
+   "src": "ながさき旅ネット（長崎県観光連盟）",
+   "en": "Kirakira Festival",
+   "enT": 1
   },
   {
    "id": "pk43a-1264",
@@ -9465,7 +9563,9 @@
    "start": "2026-11-21",
    "end": "2026-12-25",
    "url": "https://chiba-porttower.com/article.php?id=102",
-   "src": "まるごとe! ちば（千葉県公式観光サイト）"
+   "src": "まるごとe! ちば（千葉県公式観光サイト）",
+   "en": "Chiba Port Tower Christmas Snow Fantasy 2026",
+   "enT": 1
   },
   {
    "id": "pk13i-ryushiplusonekondou",
@@ -9505,7 +9605,9 @@
    "start": "2026-11-21",
    "end": "2026-12-25",
    "url": "https://miyagasekankou.com/miyagase-christmas-2026/",
-   "src": "神奈川県観光協会 観光かながわNOW"
+   "src": "神奈川県観光協会 観光かながわNOW",
+   "en": "40th Miyagase Christmas Gathering",
+   "enT": 1
   },
   {
    "id": "pk14-6644",
@@ -9699,7 +9801,9 @@
    "start": "2026-11-21",
    "end": "2026-12-25",
    "url": "https://www.city.osaka.lg.jp/keizaisenryaku/page/0000690772.html",
-   "src": "大阪市（イベントのお知らせ）"
+   "src": "大阪市（イベントのお知らせ）",
+   "en": "UMEDA MEETS HEART 2026",
+   "enT": 1
   },
   {
    "id": "pk28-6821",
@@ -9996,7 +10100,9 @@
    "start": "2026-11-22",
    "end": "2026-12-25",
    "url": "https://angelland.or.jp/modules/event/index.php?action=PageView&page_id=1535",
-   "src": "ふくいドットコム（福井県観光連盟）"
+   "src": "ふくいドットコム（福井県観光連盟）",
+   "en": "Christmas at Angel Land",
+   "enT": 1
   },
   {
    "id": "pk24-38933",
@@ -10144,7 +10250,9 @@
    "start": "2026-11-25",
    "end": "2026-12-25",
    "url": "https://www.pokemon.co.jp/info/2026/11/261113_e01.html",
-   "src": "神奈川県観光協会 観光かながわNOW"
+   "src": "神奈川県観光協会 観光かながわNOW",
+   "en": "Yokohama Red Brick Warehouse Christmas Village: Choose! Pokémon Illumination 1025",
+   "enT": 1
   },
   {
    "id": "pk20a-5925",
@@ -10239,7 +10347,9 @@
    "start": "2026-11-26",
    "end": "2026-12-25",
    "url": "https://www.grandtoit.jp/theater/events/",
-   "src": "グラントワ公式"
+   "src": "グラントワ公式",
+   "en": "Granarie 2026 in Grand Toit",
+   "enT": 1
   },
   {
    "id": "hanga-onchi-2026",
@@ -10334,7 +10444,9 @@
    "start": "2026-11-27",
    "end": "2026-12-25",
    "url": "https://www.fuku-e.com/event/detail_6997.html",
-   "src": "ふくいドットコム（福井県観光連盟）"
+   "src": "ふくいドットコム（福井県観光連盟）",
+   "en": "Herbal Illumination",
+   "enT": 1
   },
   {
    "id": "pk23-1105",
@@ -10496,7 +10608,9 @@
    "start": "2026-11-28",
    "end": "2026-12-25",
    "url": "https://hacchi.jp/programs2/season/2026/05.html",
-   "src": "青森県観光情報サイト Amazing AOMORI"
+   "src": "青森県観光情報サイト Amazing AOMORI",
+   "en": "Hacchi Christmas: Christmas Light-Up",
+   "enT": 1
   },
   {
    "id": "pk05-920",
@@ -10634,7 +10748,9 @@
    "start": "2026-11-28",
    "end": "2026-12-25",
    "url": "https://tokyo-tachikawa.org/event/18153/",
-   "src": "立川観光協会"
+   "src": "立川観光協会",
+   "en": "Tachikawa Station Food Trucks",
+   "enT": 1
   },
   {
    "id": "pk14-7378",
@@ -10674,7 +10790,9 @@
    "start": "2026-11-28",
    "end": "2026-12-25",
    "url": "https://www.fuku-e.com/event/detail_5693.html",
-   "src": "ふくいドットコム（福井県観光連盟）"
+   "src": "ふくいドットコム（福井県観光連盟）",
+   "en": "Obama City Machi no Eki Illumination",
+   "enT": 1
   },
   {
    "id": "pk18-8526",
@@ -10714,7 +10832,9 @@
    "start": "2026-11-28",
    "end": "2026-12-25",
    "url": "https://kiyosato.gr.jp/christmas-in-kiyosato/",
-   "src": "富士の国やまなし観光ネット"
+   "src": "富士の国やまなし観光ネット",
+   "en": "Christmas in Kiyosato Highland",
+   "enT": 1
   },
   {
    "id": "pk19-pe0538",
@@ -11103,7 +11223,9 @@
    "start": "2026-11-30",
    "end": "2026-12-25",
    "url": "https://www.miyagi-kankou.or.jp/kakikomi/detail.php?id=20679",
-   "src": "宮城まるごと探訪（宮城県観光連盟）"
+   "src": "宮城まるごと探訪（宮城県観光連盟）",
+   "en": "Sendai Umino-Mori Aquarium: UMINOMORI CHRISTMAS",
+   "enT": 1
   },
   {
    "id": "pk08-eventmodecode916",
@@ -11129,7 +11251,9 @@
    "start": "2026-11-30",
    "end": "2026-12-25",
    "url": "https://mitsui-shopping-park.com/lalaport/tachikawa/",
-   "src": "立川観光協会"
+   "src": "立川観光協会",
+   "en": "Doraemon CHRISTMAS FOR YOU in LaLaport & LAZONA",
+   "enT": 1
   },
   {
    "id": "pk20-id23171",
@@ -11155,7 +11279,9 @@
    "start": "2026-11-30",
    "end": "2026-12-25",
    "url": "https://nishinomiya-kanko.jp/event/2924/",
-   "src": "西宮観光協会"
+   "src": "西宮観光協会",
+   "en": "Kwansei Gakuin University Christmas Illumination 2026: Trees on 3 Campuses",
+   "enT": 1
   },
   {
    "id": "pk40-13759",
@@ -11195,7 +11321,9 @@
    "start": "2026-12-01",
    "end": "2026-12-25",
    "url": "https://www.visit-hokkaido.jp/event/detail_11022.html",
-   "src": "北海道観光機構 HOKKAIDO LOVE!"
+   "src": "北海道観光機構 HOKKAIDO LOVE!",
+   "en": "Hakodate Christmas Fantasy",
+   "enT": 1
   },
   {
    "id": "pk01-11114",
@@ -11263,7 +11391,9 @@
    "start": "2026-12-01",
    "end": "2026-12-25",
    "url": "https://kitamikanko.jp/information/4292/",
-   "src": "北見市観光協会"
+   "src": "北見市観光協会",
+   "en": "JR Kitami Station Christmas Event",
+   "enT": 1
   },
   {
    "id": "pk01m-327",
@@ -11455,7 +11585,9 @@
    "start": "2026-12-01",
    "end": "2026-12-25",
    "url": "https://www.miyagi-kankou.or.jp/kakikomi/detail.php?id=4376",
-   "src": "宮城まるごと探訪（宮城県観光連盟）"
+   "src": "宮城まるごと探訪（宮城県観光連盟）",
+   "en": "Shotaro Ishinomori Hometown Memorial Museum: Pageant of Light 2026",
+   "enT": 1
   },
   {
    "id": "pk04-id4413",
@@ -11495,7 +11627,9 @@
    "start": "2026-12-01",
    "end": "2026-12-25",
    "url": "https://k-akita.com/facility/9844/",
-   "src": "秋田県公式観光サイト アキタファン"
+   "src": "秋田県公式観光サイト アキタファン",
+   "en": "Takanosu Favorite Haunts Survey Team",
+   "enT": 1
   },
   {
    "id": "pk07c-52489",
@@ -11535,7 +11669,9 @@
    "start": "2026-12-01",
    "end": "2026-12-25",
    "url": "https://www.nikko-kankou.org/event/1514",
-   "src": "日光旅ナビ（日光市観光協会）"
+   "src": "日光旅ナビ（日光市観光協会）",
+   "en": "Merry Christmas: SL Taiju Gift of Sparkling Smiles 2026",
+   "enT": 1
   },
   {
    "id": "pk09e-39329",
@@ -11561,7 +11697,9 @@
    "start": "2026-12-01",
    "end": "2026-12-25",
    "url": "https://nasushiobara-kanko.jp/events/39330/",
-   "src": "那須塩原市観光局"
+   "src": "那須塩原市観光局",
+   "en": "Nasu Senbonmatsu Farm: PURE MILK Christmas 2026",
+   "enT": 1
   },
   {
    "id": "pk11b-006724",
@@ -11755,7 +11893,9 @@
    "start": "2026-12-01",
    "end": "2026-12-25",
    "url": "https://www.motomachi.or.jp/event/twinklechristmas2026/",
-   "src": "横浜市観光情報 Yokohama Official Visitors' Guide"
+   "src": "横浜市観光情報 Yokohama Official Visitors' Guide",
+   "en": "Yokohama Motomachi Twinkle Christmas 2026 Prize Draw",
+   "enT": 1
   },
   {
    "id": "pk14a-evbidyw11877",
@@ -11767,7 +11907,9 @@
    "start": "2026-12-01",
    "end": "2026-12-25",
    "url": "https://www.sanwakoutsu.co.jp/special/illumi/",
-   "src": "横浜市観光情報 Yokohama Official Visitors' Guide"
+   "src": "横浜市観光情報 Yokohama Official Visitors' Guide",
+   "en": "Sanwa Kotsu Taxi: Illumination Taxi Tour",
+   "enT": 1
   },
   {
    "id": "pk14a-evbidyw12059",
@@ -11807,7 +11949,9 @@
    "start": "2026-12-01",
    "end": "2026-12-25",
    "url": "https://yokohama-cruising.jp/seabass/plan/000058.php",
-   "src": "横浜市観光情報 Yokohama Official Visitors' Guide"
+   "src": "横浜市観光情報 Yokohama Official Visitors' Guide",
+   "en": "YOKOHAMA MINATOMIRAI NIGHT CRUISE (Fri, Sat, Sun & Holidays)",
+   "enT": 1
   },
   {
    "id": "pk14a-evbidyw13474",
@@ -11917,7 +12061,9 @@
    "start": "2026-12-01",
    "end": "2026-12-25",
    "url": "https://www.city.tonami.lg.jp/kanko/event/6316p/",
-   "src": "とやま観光ナビ"
+   "src": "とやま観光ナビ",
+   "en": "Tulip Park KIRAKIRA Mission",
+   "enT": 1
   },
   {
    "id": "pk16-90122",
@@ -11943,7 +12089,9 @@
    "start": "2026-12-01",
    "end": "2026-12-25",
    "url": "https://tad-toyama.jp/exhibition-event/21011",
-   "src": "富山県美術館"
+   "src": "富山県美術館",
+   "en": "Artist@TAD: Haruki Ueda Open Studio",
+   "enT": 1
   },
   {
    "id": "pk18-8502",
@@ -11955,7 +12103,9 @@
    "start": "2026-12-01",
    "end": "2026-12-25",
    "url": "https://www.city.fukui.lg.jp/kankou/bunka/event/p073431.html",
-   "src": "ふくいドットコム（福井県観光連盟）"
+   "src": "ふくいドットコム（福井県観光連盟）",
+   "en": "Griffis Memorial House: Christmas Party 2026",
+   "enT": 1
   },
   {
    "id": "pk19-nishijimaillumination",
@@ -12191,7 +12341,9 @@
    "start": "2026-12-01",
    "end": "2026-12-25",
    "url": "https://www.uzu-shio.com/event/15643",
-   "src": "兵庫県公式観光サイト 兵庫観光ナビ"
+   "src": "兵庫県公式観光サイト 兵庫観光ナビ",
+   "en": "Uzushio Christmas 2026",
+   "enT": 1
   },
   {
    "id": "pk28-6862",
@@ -12273,7 +12425,9 @@
    "start": "2026-12-01",
    "end": "2026-12-25",
    "url": "https://www.ginzan-wm.jp/events_post/glasstree-12/",
-   "src": "おおだ観光ナビ（大田市観光協会）"
+   "src": "おおだ観光ナビ（大田市観光協会）",
+   "en": "Make a Glass Christmas Tree (December)",
+   "enT": 1
   },
   {
    "id": "pk33-1003080",
@@ -12465,7 +12619,9 @@
    "start": "2026-12-01",
    "end": "2026-12-25",
    "url": "https://www.actland.jp/factory/",
-   "src": "こうち旅ネット（高知県観光コンベンション協会）"
+   "src": "こうち旅ネット（高知県観光コンベンション協会）",
+   "en": "Act Factory: Merry Craft Christmas",
+   "enT": 1
   },
   {
    "id": "pk40-10970",
@@ -12477,7 +12633,9 @@
    "start": "2026-12-01",
    "end": "2026-12-25",
    "url": "https://linktr.ee/oshietemarine",
-   "src": "クロスロードふくおか（福岡県観光連盟）"
+   "src": "クロスロードふくおか（福岡県観光連盟）",
+   "en": "Marine World Uminonakamichi: Christmas of the Sea",
+   "enT": 1
   },
   {
    "id": "pk40-14934",
@@ -12503,7 +12661,9 @@
    "start": "2026-12-01",
    "end": "2026-12-25",
    "url": "https://www.crossroadfukuoka.jp/event/15863",
-   "src": "クロスロードふくおか（福岡県観光連盟）"
+   "src": "クロスロードふくおか（福岡県観光連盟）",
+   "en": "Ohori Park Winter Illumination",
+   "enT": 1
   },
   {
    "id": "pk40-15868",
@@ -12515,7 +12675,9 @@
    "start": "2026-12-01",
    "end": "2026-12-25",
    "url": "https://www.nishitetsu.jp/xmas2026/",
-   "src": "クロスロードふくおか（福岡県観光連盟）"
+   "src": "クロスロードふくおか（福岡県観光連盟）",
+   "en": "Fukuoka Open Top Bus: Christmas Special Run",
+   "enT": 1
   },
   {
    "id": "pk40-17473",
@@ -12555,7 +12717,9 @@
    "start": "2026-12-01",
    "end": "2026-12-25",
    "url": "https://www.sasebo99.com/event/100218",
-   "src": "佐世保観光情報センター"
+   "src": "佐世保観光情報センター",
+   "en": "Umikirara Aquarium Christmas",
+   "enT": 1
   },
   {
    "id": "pk43-7879",
@@ -12693,7 +12857,9 @@
    "start": "2026-12-01",
    "end": "2026-12-25",
    "url": "https://www.okinawastory.jp/event/600023475",
-   "src": "おきなわ物語（沖縄観光コンベンションビューロー）"
+   "src": "おきなわ物語（沖縄観光コンベンションビューロー）",
+   "en": "Kariyushi Santa Arrives from the Sea! Island Christmas",
+   "enT": 1
   },
   {
    "id": "pk47-600023476",
@@ -12775,7 +12941,9 @@
    "start": "2026-12-01",
    "end": "2026-12-25",
    "url": "https://www.mie-u.ac.jp/news/event/2026/12/post-827.html",
-   "src": "三重大学"
+   "src": "三重大学",
+   "en": "Mie University Illumination 2026",
+   "enT": 1
   },
   {
    "id": "skytree-sanrio-hokusai-2026",
@@ -12826,7 +12994,9 @@
    "start": "2026-12-02",
    "end": "2026-12-25",
    "url": "https://www.shimane-art-museum.jp/exhibition/",
-   "src": "島根県立美術館公式"
+   "src": "島根県立美術館公式",
+   "en": "73rd Japan Traditional Kogei Exhibition",
+   "enT": 1
   },
   {
    "id": "oizumi-20261202-xmasfantasy",
@@ -12907,7 +13077,9 @@
    "start": "2026-12-02",
    "end": "2026-12-25",
    "url": "https://www.flower-park.jp/activity/pine-cone-christmastree/",
-   "src": "ぐんまフラワーパーク"
+   "src": "ぐんまフラワーパーク",
+   "en": "Make a Pine Cone Christmas Tree",
+   "enT": 1
   },
   {
    "id": "pk10h-winterbotanicalwreath",
@@ -12975,7 +13147,9 @@
    "start": "2026-12-02",
    "end": "2026-12-25",
    "url": "https://hida-kidsterrace.jp/events/xmaswreath2026/",
-   "src": "飛騨高山観光コンベンション協会"
+   "src": "飛騨高山観光コンベンション協会",
+   "en": "Make a Christmas Wreath!",
+   "enT": 1
   },
   {
    "id": "pk26-singleeventid14253",
@@ -12987,7 +13161,9 @@
    "start": "2026-12-02",
    "end": "2026-12-25",
    "url": "https://ja.kyoto.travel/event/single.php?event_id=14253",
-   "src": "京都観光Navi（京都市観光協会）"
+   "src": "京都観光Navi（京都市観光協会）",
+   "en": "Tatsumi Engeki BOX (Gion Kofukuza Theater)",
+   "enT": 1
   },
   {
    "id": "pk33-1003036",
@@ -13041,7 +13217,9 @@
    "start": "2026-12-02",
    "end": "2026-12-25",
    "url": "https://www.shimane-art-museum.jp/exhibition/",
-   "src": "島根県立美術館公式"
+   "src": "島根県立美術館公式",
+   "en": "73rd Japan Traditional Kogei Exhibition",
+   "enT": 1
   },
   {
    "id": "tutankhamen-night-museum-202612",
@@ -13271,7 +13449,9 @@
    "start": "2026-12-04",
    "end": "2026-12-25",
    "url": "https://www.utsunomiya-cvb.org/event/detail_30205.html",
-   "src": "宇都宮観光ナビ（宇都宮観光コンベンション協会）"
+   "src": "宇都宮観光ナビ（宇都宮観光コンベンション協会）",
+   "en": "Miyanohashi & Tagawa Xmas! 2026",
+   "enT": 1
   },
   {
    "id": "pk12-13278",
@@ -13449,7 +13629,9 @@
    "start": "2026-12-04",
    "end": "2026-12-25",
    "url": "https://yamaguchi-tourism.jp/event/detail_20067.html",
-   "src": "おいでませ山口へ（山口県観光連盟）"
+   "src": "おいでませ山口へ（山口県観光連盟）",
+   "en": "Nagato Yumoto Noel 2026",
+   "enT": 1
   },
   {
    "id": "pk40-11341",
@@ -13969,7 +14151,9 @@
    "start": "2026-12-05",
    "end": "2026-12-25",
    "url": "https://bandaicity.com/xmas-market/",
-   "src": "にいがた観光ナビ"
+   "src": "にいがた観光ナビ",
+   "en": "Bandai Rainbow Light-Up",
+   "enT": 1
   },
   {
    "id": "pk16-102987",
@@ -14581,7 +14765,9 @@
    "start": "2026-12-05",
    "end": "2026-12-25",
    "url": "https://www.kitakyu-u.ac.jp/news/2026/12/007019.html",
-   "src": "北九州市立大学"
+   "src": "北九州市立大学",
+   "en": "Hibiki Illumination 2026",
+   "enT": 1
   },
   {
    "id": "winter-wonder-park-yokohama-2026",
@@ -14858,7 +15044,9 @@
    "start": "2026-12-08",
    "end": "2026-12-25",
    "url": "https://aichinow.pref.aichi.jp/events/detail/1891/",
-   "src": "Aichi Now（愛知県公式観光サイト）"
+   "src": "Aichi Now（愛知県公式観光サイト）",
+   "en": "Port of Nagoya Public Aquarium: Christmas Aquarium Event",
+   "enT": 1
   },
   {
    "id": "pk38-7088",
@@ -14884,7 +15072,9 @@
    "start": "2026-12-09",
    "end": "2026-12-25",
    "url": "https://www.kanko-setagaya.jp/event/305",
-   "src": "世田谷まちなか観光交流協会"
+   "src": "世田谷まちなか観光交流協会",
+   "en": "Street Artist Exhibition x Magonote-bin x Adult Drama Club x Tanaka Dai",
+   "enT": 1
   },
   {
    "id": "pk15-44842",
@@ -15226,7 +15416,9 @@
    "start": "2026-12-11",
    "end": "2026-12-25",
    "url": "https://chiba-yumenowa.com/home.php?sid=109",
-   "src": "まるごとe! ちば（千葉県公式観光サイト）"
+   "src": "まるごとe! ちば（千葉県公式観光サイト）",
+   "en": "Chiba Christmas Market 2026",
+   "enT": 1
   },
   {
    "id": "pk15-43225",
@@ -15336,7 +15528,9 @@
    "start": "2026-12-11",
    "end": "2026-12-25",
    "url": "https://ueki-onsenkumiai.com/wp/12%e6%9c%8811%e6%97%a5%ef%bd%9e25%e6%97%a5%e9%96%8b%e5%82%ac%e6%a4%8d%e6%9c%a8%e6%b8%a9%e6%b3%89%e3%80%8c%e6%b9%af%e5%b9%bb%e7%81%af2026%e3%80%8d%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/",
-   "src": "もっと、もーっと！くまもっと。（熊本県観光連盟）"
+   "src": "もっと、もーっと！くまもっと。（熊本県観光連盟）",
+   "en": "UekiArtSpa: Ueki Onsen Yugento Lanterns 2026",
+   "enT": 1
   },
   {
    "id": "pk43a-1268",
@@ -15348,7 +15542,9 @@
    "start": "2026-12-11",
    "end": "2026-12-25",
    "url": "https://kumamoto-guide.jp/events/detail/1268",
-   "src": "熊本市観光ガイド"
+   "src": "熊本市観光ガイド",
+   "en": "Ueki Onsen Hot Spring Stamp Rally",
+   "enT": 1
   },
   {
    "id": "pk45-2761",
@@ -15508,7 +15704,9 @@
    "start": "2026-12-12",
    "end": "2026-12-25",
    "url": "https://tonojikan.jp/event/261212-kazenooka-christmas/",
-   "src": "遠野時間（遠野市観光協会）"
+   "src": "遠野時間（遠野市観光協会）",
+   "en": "Michi-no-Eki Tono Kaze no Oka: Christmas Event",
+   "enT": 1
   },
   {
    "id": "pk04-id20603",
@@ -15546,7 +15744,9 @@
    "start": "2026-12-12",
    "end": "2026-12-25",
    "url": "https://yurihonjo-kanko.jp/event/%e7%94%b1%e5%88%a9%e9%ab%98%e5%8e%9f%e9%89%84%e9%81%93%e3%80%8c%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e5%88%97%e8%bb%8a%e3%80%8d/",
-   "src": "由利本荘市観光協会"
+   "src": "由利本荘市観光協会",
+   "en": "Yuri Kogen Railway: Christmas Train",
+   "enT": 1
   },
   {
    "id": "pk11-161442",
@@ -15642,7 +15842,9 @@
    "start": "2026-12-12",
    "end": "2026-12-25",
    "url": "https://www.info-toyama.com/events/103746",
-   "src": "とやま観光ナビ"
+   "src": "とやま観光ナビ",
+   "en": "YKK AP Technology Museum: Dream Window Christmas Tree",
+   "enT": 1
   },
   {
    "id": "pk20a-3003",
@@ -15962,7 +16164,9 @@
    "start": "2026-12-12",
    "end": "2026-12-25",
    "url": "https://www.okinawastory.jp/event/600023672",
-   "src": "おきなわ物語（沖縄観光コンベンションビューロー）"
+   "src": "おきなわ物語（沖縄観光コンベンションビューロー）",
+   "en": "A Snake on the Tree!? Okinawa World's Slightly Unusual Christmas",
+   "enT": 1
   },
   {
    "id": "pk47-600023714",
@@ -16070,7 +16274,9 @@
    "start": "2026-12-13",
    "end": "2026-12-25",
    "url": "https://ja.kyoto.travel/event/single.php?event_id=2339",
-   "src": "京都観光Navi（京都市観光協会）"
+   "src": "京都観光Navi（京都市観光協会）",
+   "en": "Ofukuume Lucky Plum Offering (Kitano Tenmangu)",
+   "enT": 1
   },
   {
    "id": "pk26-singleeventid4123",
@@ -16207,7 +16413,9 @@
    "start": "2026-12-14",
    "end": "2026-12-25",
    "url": "https://mojiko-retoro9.jp/notice/kanmon_kaikyo_museum/post-2587/",
-   "src": "クロスロードふくおか（福岡県観光連盟）"
+   "src": "クロスロードふくおか（福岡県観光連盟）",
+   "en": "Mojiko Retro Christmas 2026",
+   "enT": 1
   },
   {
    "id": "acros-oshogatsu-dentoukougei-2026",
@@ -16274,7 +16482,9 @@
    "start": "2026-12-15",
    "end": "2026-12-25",
    "url": "https://maruchiba.jp/event/detail_16127.html",
-   "src": "まるごとe! ちば（千葉県公式観光サイト）"
+   "src": "まるごとe! ちば（千葉県公式観光サイト）",
+   "en": "Former Tega Church: Special Display of Lithograph Icons of the Royal Doors",
+   "enT": 1
   },
   {
    "id": "pk13f-article7082",
@@ -16328,7 +16538,9 @@
    "start": "2026-12-15",
    "end": "2026-12-25",
    "url": "https://www.kankomie.or.jp/event/7601",
-   "src": "観光三重"
+   "src": "観光三重",
+   "en": "Tsukinami-sai Monthly Festival (Ise Jingu)",
+   "enT": 1
   },
   {
    "id": "pk33-100831",
@@ -16368,7 +16580,9 @@
    "start": "2026-12-16",
    "end": "2026-12-25",
    "url": "https://www.kanko-setagaya.jp/event/311",
-   "src": "世田谷まちなか観光交流協会"
+   "src": "世田谷まちなか観光交流協会",
+   "en": "Spices and Welfare",
+   "enT": 1
   },
   {
    "id": "pk13z9-2026winterair",
@@ -16505,7 +16719,9 @@
    "start": "2026-12-17",
    "end": "2026-12-25",
    "url": "https://musashino-kanko.com/musashino-event/sunroad_winter_scratch2026/",
-   "src": "武蔵野市観光機構"
+   "src": "武蔵野市観光機構",
+   "en": "Sun Road 2026 Winter Scratch Card Sale",
+   "enT": 1
   },
   {
    "id": "pk17a-50500",
@@ -16890,7 +17106,9 @@
    "start": "2026-12-18",
    "end": "2026-12-25",
    "url": "https://www.visit-oita.jp/events/detail/14575",
-   "src": "日本一のおんせん県 大分県の観光情報"
+   "src": "日本一のおんせん県 大分県の観光情報",
+   "en": "Beppu Cable Rakutenchi: Christmas Illumination & Night Opening",
+   "enT": 1
   },
   {
    "id": "pk47-600023530",
@@ -17028,7 +17246,9 @@
    "start": "2026-12-19",
    "end": "2026-12-25",
    "url": "https://www.sentabi.jp/events/238",
-   "src": "せんだい旅日和（仙台観光国際協会）"
+   "src": "せんだい旅日和（仙台観光国際協会）",
+   "en": "Tabi-Kore Festival 2026 Winter",
+   "enT": 1
   },
   {
    "id": "pk06-13663",
@@ -17138,7 +17358,9 @@
    "start": "2026-12-19",
    "end": "2026-12-25",
    "url": "https://www.tobuzoo.com/event/13893.html",
-   "src": "東武動物公園"
+   "src": "東武動物公園",
+   "en": "Christmas Magic of Regina II",
+   "enT": 1
   },
   {
    "id": "pk11e-13926",
@@ -17192,7 +17414,9 @@
    "start": "2026-12-19",
    "end": "2026-12-25",
    "url": "https://ariake.shopping-sumitomo-rd.com/event/5080/",
-   "src": "江東区観光協会"
+   "src": "江東区観光協会",
+   "en": "Ariake Garden Christmas 2026",
+   "enT": 1
   },
   {
    "id": "pk14e-10476ganaevent",
@@ -17484,7 +17708,9 @@
    "start": "2026-12-19",
    "end": "2026-12-25",
    "url": "https://www.kobesuma-seaworld.jp/guide/event/10753/",
-   "src": "神戸須磨シーワールド"
+   "src": "神戸須磨シーワールド",
+   "en": "A Special Night at the Aquarium: Sumasea Christmas 2026",
+   "enT": 1
   },
   {
    "id": "pk29-jygbsh31nl",
@@ -17496,7 +17722,9 @@
    "start": "2026-12-19",
    "end": "2026-12-25",
    "url": "https://yamatoji.nara-kankou.or.jp/02nature/07park/02west_area/narakenumamikyuryokoen/event/jygbsh31nl/",
-   "src": "あをによし なら旅ネット（奈良県ビジターズビューロー）"
+   "src": "あをによし なら旅ネット（奈良県ビジターズビューロー）",
+   "en": "Kirameki Marche in Umami Christmas (Umami Kyuryo Park, Nara)",
+   "enT": 1
   },
   {
    "id": "pk31b-3323",
@@ -17536,7 +17764,9 @@
    "start": "2026-12-19",
    "end": "2026-12-25",
    "url": "https://www.miyama-park.jp/news/1567",
-   "src": "岡山観光WEB"
+   "src": "岡山観光WEB",
+   "en": "Miyama English Garden: Fantasy of Light 2026",
+   "enT": 1
   },
   {
    "id": "pk33-100616",
@@ -17660,7 +17890,9 @@
    "start": "2026-12-19",
    "end": "2026-12-25",
    "url": "https://www.awanavi.jp/archives/event/64463",
-   "src": "阿波ナビ（徳島県観光情報サイト）"
+   "src": "阿波ナビ（徳島県観光情報サイト）",
+   "en": "Matsushigate Light-Up",
+   "enT": 1
   },
   {
    "id": "pk38c-46800",
@@ -18045,7 +18277,9 @@
    "start": "2026-12-22",
    "end": "2026-12-25",
    "url": "https://beppu-tourism.com/event/16464/",
-   "src": "別府たび（別府市観光協会）"
+   "src": "別府たび（別府市観光協会）",
+   "en": "6th Winter Solstice Scent Event: Zabon & Yuzu Footbath",
+   "enT": 1
   },
   {
    "id": "pk45-2718",
@@ -18085,7 +18319,9 @@
    "start": "2026-12-23",
    "end": "2026-12-25",
    "url": "https://sapporofactory.jp/event/detail/694",
-   "src": "サッポロファクトリー"
+   "src": "サッポロファクトリー",
+   "en": "Yamaha Electone Christmas on Stage",
+   "enT": 1
   },
   {
    "id": "pk07c-52476",
@@ -18097,7 +18333,9 @@
    "start": "2026-12-23",
    "end": "2026-12-25",
    "url": "https://kankou-iwaki.or.jp/event/52476",
-   "src": "いわき市観光サイト"
+   "src": "いわき市観光サイト",
+   "en": "Norio Awazu Collection: Record Concert",
+   "enT": 1
   },
   {
    "id": "pk10d-13533",
@@ -18137,7 +18375,9 @@
    "start": "2026-12-23",
    "end": "2026-12-25",
    "url": "https://reservedcruise.com/christmas-cruise-private.html?ref=top_banner_xmas_private",
-   "src": "神奈川県観光協会 観光かながわNOW"
+   "src": "神奈川県観光協会 観光かながわNOW",
+   "en": "Reserved Cruise for Two: Christmas Charter",
+   "enT": 1
   },
   {
    "id": "pk15-13516",
@@ -18163,7 +18403,9 @@
    "start": "2026-12-23",
    "end": "2026-12-25",
    "url": "https://ja.kyoto.travel/event/single.php?event_id=16209",
-   "src": "京都観光Navi（京都市観光協会）"
+   "src": "京都観光Navi（京都市観光協会）",
+   "en": "Christmas Market at Kyoto Botanical Gardens",
+   "enT": 1
   },
   {
    "id": "pk27-11483",
@@ -18175,7 +18417,9 @@
    "start": "2026-12-23",
    "end": "2026-12-25",
    "url": "https://osaka-info.jp/event/santamaria-Xmas2026/",
-   "src": "OSAKA-INFO（大阪観光局）"
+   "src": "OSAKA-INFO（大阪観光局）",
+   "en": "Santa Maria Xmas Twilight Cruise",
+   "enT": 1
   },
   {
    "id": "pk27l-event53094",
@@ -18215,7 +18459,9 @@
    "start": "2026-12-23",
    "end": "2026-12-25",
    "url": "https://www.okinawastory.jp/event/600023556",
-   "src": "おきなわ物語（沖縄観光コンベンションビューロー）"
+   "src": "おきなわ物語（沖縄観光コンベンションビューロー）",
+   "en": "Christmas Sparkle Night Lounge",
+   "enT": 1
   },
   {
    "id": "tif-20261223-1023",
@@ -18280,7 +18526,9 @@
    "start": "2026-12-24",
    "end": "2026-12-25",
    "url": "https://www.kagakukan.sendai-c.ed.jp/event_/15202/",
-   "src": "仙台市科学館"
+   "src": "仙台市科学館",
+   "en": "Science Show",
+   "enT": 1
   },
   {
    "id": "pk11-162410",
@@ -18292,7 +18540,9 @@
    "start": "2026-12-24",
    "end": "2026-12-25",
    "url": "https://chocotabi-saitama.jp/event/162410/",
-   "src": "ちょこたび埼玉（埼玉県公式観光サイト）"
+   "src": "ちょこたび埼玉（埼玉県公式観光サイト）",
+   "en": "Kitamoto Christmas Night Marche",
+   "enT": 1
   },
   {
    "id": "pk11e-13864",
@@ -18304,7 +18554,9 @@
    "start": "2026-12-24",
    "end": "2026-12-25",
    "url": "https://www.tobuzoo.com/event/13864.html",
-   "src": "東武動物公園"
+   "src": "東武動物公園",
+   "en": "Animals' Christmas Photos 2026",
+   "enT": 1
   },
   {
    "id": "pk13z9-windtunnel-1224",
@@ -18330,7 +18582,9 @@
    "start": "2026-12-24",
    "end": "2026-12-25",
    "url": "https://www.kanagawa-kankou.or.jp/event/7899",
-   "src": "神奈川県観光協会 観光かながわNOW"
+   "src": "神奈川県観光協会 観光かながわNOW",
+   "en": "Reserved Cruise: Christmas Cruise",
+   "enT": 1
   },
   {
    "id": "pk14a-evbidyw12041",
@@ -18342,7 +18596,9 @@
    "start": "2026-12-24",
    "end": "2026-12-25",
    "url": "https://www.sanwakoutsu.co.jp/news/u1f25kx-w/",
-   "src": "横浜市観光情報 Yokohama Official Visitors' Guide"
+   "src": "横浜市観光情報 Yokohama Official Visitors' Guide",
+   "en": "Sanwa Kotsu Taxi Special: Sanwa Claus Taxi",
+   "enT": 1
   },
   {
    "id": "pk14c-448722-1224",
@@ -18424,7 +18680,9 @@
    "start": "2026-12-24",
    "end": "2026-12-25",
    "url": "https://www.mirai-ra.jp/event/45331/",
-   "src": "浜松科学館 みらいーら"
+   "src": "浜松科学館 みらいーら",
+   "en": "Mini Workshop: Make a Christmas Thaumatrope",
+   "enT": 1
   },
   {
    "id": "pk23-2252-1224",
@@ -18450,7 +18708,9 @@
    "start": "2026-12-24",
    "end": "2026-12-25",
    "url": "https://www.biwakokisen.co.jp/season_event/18072/",
-   "src": "滋賀・びわ湖観光情報"
+   "src": "滋賀・びわ湖観光情報",
+   "en": "Christmas Cruise 2026",
+   "enT": 1
   },
   {
    "id": "pk27b-2715",
@@ -18490,7 +18750,9 @@
    "start": "2026-12-24",
    "end": "2026-12-25",
    "url": "https://bb-tiara.co.jp/topics/1732/",
-   "src": "岡山観光WEB"
+   "src": "岡山観光WEB",
+   "en": "Former Okayama Kaikosha CHRISTMAS MARKET 2026",
+   "enT": 1
   },
   {
    "id": "pk33-1003089",
@@ -18516,7 +18778,9 @@
    "start": "2026-12-24",
    "end": "2026-12-25",
    "url": "https://www.okayama-kanko.jp/event/detail_101154.html",
-   "src": "岡山観光WEB"
+   "src": "岡山観光WEB",
+   "en": "Morinomachi Grace: Christmas Market in Morinomachi 2026",
+   "enT": 1
   },
   {
    "id": "pk35-19792",
@@ -18528,7 +18792,9 @@
    "start": "2026-12-24",
    "end": "2026-12-25",
    "url": "https://yamaguchi-tourism.jp/event/detail_19792.html",
-   "src": "おいでませ山口へ（山口県観光連盟）"
+   "src": "おいでませ山口へ（山口県観光連盟）",
+   "en": "Christmas no Yoru in Mine 2026",
+   "enT": 1
   },
   {
    "id": "pk36-1400",
@@ -18540,7 +18806,9 @@
    "start": "2026-12-24",
    "end": "2026-12-25",
    "url": "https://www.awanavi.jp/archives/event/1400",
-   "src": "阿波ナビ（徳島県観光情報サイト）"
+   "src": "阿波ナビ（徳島県観光情報サイト）",
+   "en": "Santa Comes to Kawa no Eki!",
+   "enT": 1
   },
   {
    "id": "pk36-1667",
@@ -18608,7 +18876,9 @@
    "start": "2026-12-24",
    "end": "2026-12-25",
    "url": "https://www.nagasaki-tabinet.com/event/64922",
-   "src": "ながさき旅ネット（長崎県観光連盟）"
+   "src": "ながさき旅ネット（長崎県観光連盟）",
+   "en": "Glover Garden Heart Candle Event",
+   "enT": 1
   },
   {
    "id": "pk44-14560",
@@ -18634,7 +18904,9 @@
    "start": "2026-12-24",
    "end": "2026-12-25",
    "url": "https://www.okinawastory.jp/event/600023669",
-   "src": "おきなわ物語（沖縄観光コンベンションビューロー）"
+   "src": "おきなわ物語（沖縄観光コンベンションビューロー）",
+   "en": "Magic & Jazz Christmas Dinner",
+   "enT": 1
   },
   {
    "id": "pk47-600023736",
@@ -18646,7 +18918,9 @@
    "start": "2026-12-24",
    "end": "2026-12-25",
    "url": "https://www.okinawastory.jp/event/600023736",
-   "src": "おきなわ物語（沖縄観光コンベンションビューロー）"
+   "src": "おきなわ物語（沖縄観光コンベンションビューロー）",
+   "en": "Christmas Night Garden",
+   "enT": 1
   },
   {
    "id": "pk47-600023740",
@@ -18698,7 +18972,9 @@
    "start": "2026-12-24",
    "end": "2026-12-25",
    "url": "https://www.mokucolle.com/",
-   "src": "東京ビッグサイト"
+   "src": "東京ビッグサイト",
+   "en": "WOOD Collection (Mokukore) 2026 Plus",
+   "enT": 1
   },
   {
    "id": "xmas26-hiroshima-1224",
@@ -18762,7 +19038,9 @@
    "start": "2026-12-25",
    "end": "2026-12-25",
    "url": "https://www.sapporo-community-plaza.jp/event_scarts.php?num=5544",
-   "src": "札幌市民交流プラザ（SCARTS）"
+   "src": "札幌市民交流プラザ（SCARTS）",
+   "en": "Reading Performance: Hamanasu Vol.63",
+   "enT": 1
   },
   {
    "id": "pk01a-eventscartsnum5724",
@@ -18842,7 +19120,9 @@
    "start": "2026-12-25",
    "end": "2026-12-25",
    "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7396",
-   "src": "札幌コンサートホール Kitara"
+   "src": "札幌コンサートホール Kitara",
+   "en": "Tomohiro Hatta Piano Recital 2026: The Finest Sound for Christmas",
+   "enT": 1
   },
   {
    "id": "pk02-8990",
@@ -18882,7 +19162,9 @@
    "start": "2026-12-25",
    "end": "2026-12-25",
    "url": "https://www.city.tono.lg.jp/kanko-bunka/kanko-pr/505.html",
-   "src": "遠野時間（遠野市観光協会）"
+   "src": "遠野時間（遠野市観光協会）",
+   "en": "mm1 Children's Wood Space Opening Ceremony",
+   "enT": 1
   },
   {
    "id": "pk03f-11453",
@@ -18894,7 +19176,9 @@
    "start": "2026-12-25",
    "end": "2026-12-25",
    "url": "https://www.iwate-kenmin.jp/events/11453",
-   "src": "岩手県民会館"
+   "src": "岩手県民会館",
+   "en": "42nd Ito Music School Piano Recital",
+   "enT": 1
   },
   {
    "id": "pk04e-20261225saruyamatakibi",
@@ -18906,7 +19190,9 @@
    "start": "2026-12-25",
    "end": "2026-12-25",
    "url": "https://www.city.sendai.jp/zoo/event/day/20261225_saruyamatakibi.html",
-   "src": "八木山動物公園"
+   "src": "八木山動物公園",
+   "en": "Bonfire at Monkey Mountain",
+   "enT": 1
   },
   {
    "id": "pk04z1-6611",
@@ -18918,7 +19204,9 @@
    "start": "2026-12-25",
    "end": "2026-12-25",
    "url": "https://tagajo-bunka.jp/event/6611/",
-   "src": "多賀城市民会館"
+   "src": "多賀城市民会館",
+   "en": "Play with the Piano! December",
+   "enT": 1
   },
   {
    "id": "pk04z2-22166",
@@ -18930,7 +19218,9 @@
    "start": "2026-12-25",
    "end": "2026-12-25",
    "url": "https://bunka.natori.or.jp/event/22166/",
-   "src": "タイハクホール名取（名取市文化会館）"
+   "src": "タイハクホール名取（名取市文化会館）",
+   "en": "Christmas SHOW: The Best Present for Everyone's Heart",
+   "enT": 1
   },
   {
    "id": "pk05d-14511",
@@ -18942,7 +19232,9 @@
    "start": "2026-12-25",
    "end": "2026-12-25",
    "url": "https://akiat.jp/events/14511",
-   "src": "あきた芸術劇場ミルハス"
+   "src": "あきた芸術劇場ミルハス",
+   "en": "Akita Commercial High School Wind Band: 68th Regular Concert",
+   "enT": 1
   },
   {
    "id": "pk07z1-12254584",
@@ -18954,7 +19246,9 @@
    "start": "2026-12-25",
    "end": "2026-12-25",
    "url": "https://bunka-manabi.or.jp/kc-center/event/2026/12254584.html",
-   "src": "けんしん郡山文化センター（郡山市民文化センター）"
+   "src": "けんしん郡山文化センター（郡山市民文化センター）",
+   "en": "Music Competition",
+   "enT": 1
   },
   {
    "id": "pk08b-id5247prevurleventlist",
@@ -19008,7 +19302,9 @@
    "start": "2026-12-25",
    "end": "2026-12-25",
    "url": "https://www.tekona.net/bunkakaikan/event/20032/",
-   "src": "行徳文化ホールI&I"
+   "src": "行徳文化ホールI&I",
+   "en": "Puppet Show: The Marvelous Village Veiled in Mist",
+   "enT": 1
   },
   {
    "id": "pk13b-eid2391",
@@ -19034,7 +19330,9 @@
    "start": "2026-12-25",
    "end": "2026-12-25",
    "url": "https://www.o-2.jp/event/hanepyon-greeting/",
-   "src": "大田観光協会"
+   "src": "大田観光協会",
+   "en": "Hanepyon Is Coming! & Goods Sale",
+   "enT": 1
   },
   {
    "id": "pk13z2-1010084",
@@ -19046,7 +19344,9 @@
    "start": "2026-12-25",
    "end": "2026-12-25",
    "url": "https://www.musashino.or.jp/bunka/1002092/1010084.html",
-   "src": "武蔵野市民文化会館"
+   "src": "武蔵野市民文化会館",
+   "en": "Pipe Organ Experience",
+   "enT": 1
   },
   {
    "id": "pk13z9-aroma202612",
@@ -19058,7 +19358,9 @@
    "start": "2026-12-25",
    "end": "2026-12-25",
    "url": "https://minato-kagaku.tokyo/event/aroma_202612/",
-   "src": "港区立みなと科学館"
+   "src": "港区立みなと科学館",
+   "en": "Aroma Planetarium",
+   "enT": 1
   },
   {
    "id": "pk13z9-e38191e381a6e381bfe38288",
@@ -19070,7 +19372,9 @@
    "start": "2026-12-25",
    "end": "2026-12-25",
    "url": "https://minato-kagaku.tokyo/event/%e7%b5%b5%e6%9c%ac%e3%81%a7%e3%82%b5%e3%82%a4%e3%82%a8%e3%83%b3%e3%82%b9%ef%bc%81%e3%82%ad%e3%83%a9%e3%82%ad%e3%83%a9%e6%81%90%e7%ab%9c%e3%82%92%e8%a6%8b%e3%81%a4%e3%81%91%e3%81%a6%e3%81%bf%e3%82%88/",
-   "src": "港区立みなと科学館"
+   "src": "港区立みなと科学館",
+   "en": "Science with Picture Books! Find the Sparkling Dinosaurs!",
+   "enT": 1
   },
   {
    "id": "pk14-7898",
@@ -19082,7 +19386,9 @@
    "start": "2026-12-25",
    "end": "2026-12-25",
    "url": "https://www.kanagawa-kankou.or.jp/event/7898",
-   "src": "神奈川県観光協会 観光かながわNOW"
+   "src": "神奈川県観光協会 観光かながわNOW",
+   "en": "Reserved Cruise: Christmas Factory Night View Jungle Cruise",
+   "enT": 1
   },
   {
    "id": "pk14a-evbidyw13485",
@@ -19122,7 +19428,9 @@
    "start": "2026-12-25",
    "end": "2026-12-25",
    "url": "https://sagamiharashimin-k.jp/event/1747",
-   "src": "相模原市民会館"
+   "src": "相模原市民会館",
+   "en": "Winter Vacation Children's Movie Show",
+   "enT": 1
   },
   {
    "id": "pk17-30743",
@@ -19148,7 +19456,9 @@
    "start": "2026-12-25",
    "end": "2026-12-25",
    "url": "https://www.hokuto-kanko.jp/event/event-18440/",
-   "src": "ほくとナビ（北杜市観光協会）"
+   "src": "ほくとナビ（北杜市観光協会）",
+   "en": "Merry Christmas to the Children: Christmas Horse Carriage Ride",
+   "enT": 1
   },
   {
    "id": "pk19g-10329",
@@ -19160,7 +19470,9 @@
    "start": "2026-12-25",
    "end": "2026-12-25",
    "url": "https://www.yamanashi-kbh.jp/visitors/event-calendar/10329/",
-   "src": "YCC県民文化ホール"
+   "src": "YCC県民文化ホール",
+   "en": "Christmas Joint Concert: Tamana Girls' & Yamanashi Gakuin High School Wind Bands",
+   "enT": 1
   },
   {
    "id": "pk19h-halls2026",
@@ -19172,7 +19484,9 @@
    "start": "2026-12-25",
    "end": "2026-12-25",
    "url": "https://www.moeginomura.co.jp/event/detail/halls2026/",
-   "src": "萌木の村"
+   "src": "萌木の村",
+   "en": "40th Anniversary: Music Box Museum Christmas Special Concert",
+   "enT": 1
   },
   {
    "id": "pk20-id16929",
@@ -19224,7 +19538,8 @@
    "start": "2026-12-25",
    "end": "2026-12-25",
    "url": "https://www.t-cn.gr.jp/15618/",
-   "src": "豊田市コンサートホール"
+   "src": "豊田市コンサートホール",
+   "en": "Orchestra & Classic Christmas Concert"
   },
   {
    "id": "pk24-17460",
@@ -19276,7 +19591,9 @@
    "start": "2026-12-25",
    "end": "2026-12-25",
    "url": "https://ja.kyoto.travel/event/single.php?event_id=15961",
-   "src": "京都観光Navi（京都市観光協会）"
+   "src": "京都観光Navi（京都市観光協会）",
+   "en": "KEITO SAITO Christmas Dinner Live in Kyoto",
+   "enT": 1
   },
   {
    "id": "pk26-singleeventid16119",
@@ -19288,7 +19605,9 @@
    "start": "2026-12-25",
    "end": "2026-12-25",
    "url": "https://www.kyoto-tower.jp/event/piano-christmas2026/",
-   "src": "京都観光Navi（京都市観光協会）"
+   "src": "京都観光Navi（京都市観光協会）",
+   "en": "Piano Concert at Christmas Dusk with Night Views (NIDEC Kyoto Tower)",
+   "enT": 1
   },
   {
    "id": "pk26-singleeventid2338",
@@ -19300,7 +19619,9 @@
    "start": "2026-12-25",
    "end": "2026-12-25",
    "url": "https://ja.kyoto.travel/event/single.php?event_id=2338",
-   "src": "京都観光Navi（京都市観光協会）"
+   "src": "京都観光Navi（京都市観光協会）",
+   "en": "Shimai Tenjin: Last Market of the Year (Kitano Tenmangu)",
+   "enT": 1
   },
   {
    "id": "pk26q-148465",
@@ -19354,7 +19675,9 @@
    "start": "2026-12-25",
    "end": "2026-12-25",
    "url": "https://www.izumihall.jp/schedule/20261225",
-   "src": "住友生命いずみホール"
+   "src": "住友生命いずみホール",
+   "en": "Music Supplement Vol.19: Ami Inoi",
+   "enT": 1
   },
   {
    "id": "pk27m-event17989",
@@ -19366,7 +19689,9 @@
    "start": "2026-12-25",
    "end": "2026-12-25",
    "url": "https://maytheater.jp/event/2026/event-17989/",
-   "src": "吹田市文化会館 メイシアター"
+   "src": "吹田市文化会館 メイシアター",
+   "en": "Christmas Concert 2026",
+   "enT": 1
   },
   {
    "id": "pk28e-d5066111215sid0000000001",
@@ -19378,7 +19703,9 @@
    "start": "2026-12-25",
    "end": "2026-12-25",
    "url": "https://www1.gcenter-hyogo.jp/contents_parts/ConcertDetail.aspx?kid=5066111215&sid=0000000001",
-   "src": "兵庫県立芸術文化センター"
+   "src": "兵庫県立芸術文化センター",
+   "en": "Kwansei Gakuin University Wind Band: 65th Regular Concert",
+   "enT": 1
   },
   {
    "id": "pk28e-d5066111233sid0000000001",
@@ -19390,7 +19717,9 @@
    "start": "2026-12-25",
    "end": "2026-12-25",
    "url": "https://www1.gcenter-hyogo.jp/contents_parts/ConcertDetail.aspx?kid=5066111233&sid=0000000001",
-   "src": "兵庫県立芸術文化センター"
+   "src": "兵庫県立芸術文化センター",
+   "en": "37th FIORE Piano Concert",
+   "enT": 1
   },
   {
    "id": "pk35-19161",
@@ -19402,7 +19731,9 @@
    "start": "2026-12-25",
    "end": "2026-12-25",
    "url": "https://onoda-cci.or.jp/hanabi2024/",
-   "src": "おいでませ山口へ（山口県観光連盟）"
+   "src": "おいでませ山口へ（山口県観光連盟）",
+   "en": "Onoda Christmas Fireworks 2026",
+   "enT": 1
   },
   {
    "id": "pk36-74886",
@@ -19428,7 +19759,9 @@
    "start": "2026-12-25",
    "end": "2026-12-25",
    "url": "https://www.miyama-kk.com/detail.php?c=5",
-   "src": "クロスロードふくおか（福岡県観光連盟）"
+   "src": "クロスロードふくおか（福岡県観光連盟）",
+   "en": "Kami-Kusuda Tenmangu: Great Shimenawa Rope Procession (Miyama City)",
+   "enT": 1
   },
   {
    "id": "pk42-102203",
@@ -19454,7 +19787,9 @@
    "start": "2026-12-25",
    "end": "2026-12-25",
    "url": "https://asotakamori-kanko.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/takamori%e3%83%90%e3%83%ab-in-december%e3%80%80%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%82%b9%e3%83%9a%e3%82%b7%e3%83%a3%e3%83%ab/",
-   "src": "もっと、もーっと！くまもっと。（熊本県観光連盟）"
+   "src": "もっと、もーっと！くまもっと。（熊本県観光連盟）",
+   "en": "TAKAMORI Bar in December",
+   "enT": 1
   },
   {
    "id": "pk45z1-4789",
@@ -19478,7 +19813,9 @@
    "start": "2026-12-25",
    "end": "2026-12-25",
    "url": "https://www.houzanhall.com/event/17040/",
-   "src": "宝山ホール"
+   "src": "宝山ホール",
+   "en": "50th JFA U-12 Football Championship: Opening Ceremony",
+   "enT": 1
   },
   {
    "id": "pk47-600023733",
