@@ -8,7 +8,7 @@ def key(x): return re.sub(r'\d+','N',u.unquote(u.urlsplit(x).path))
 def shape(x):
     s=u.urlsplit(x); p=[a for a in s.path.split('/') if a]
     q=re.sub(r'=[^&]*','=*',s.query)
-    return '/'.join(p[:-1])+('/*' if p and not s.query else '/'+(p[-1] if p else ''))+'?'+q
+    return '/'.join(p[:-1])+('/*' if p and not s.query else '/'+(re.sub(r'\d+','*',p[-1]) if p else ''))+'?'+q
 def links(fu,h,host):
     o=[]
     for a,b in re.findall(r'(?is)<a\s[^>]*?href=["\']([^"\'#]+)[^>]*>(.*?)</a>',h):
@@ -18,7 +18,7 @@ def links(fu,h,host):
         o.append((v,(ver.text(b)+' '+' '.join(re.findall(r'alt="([^"]*)"',b))).strip()[:200]))
     return o
 def run(t):
-    p,seed=t; host=u.urlsplit(seed).netloc.replace('www.',''); out='t11/d3/%s_%s_%s.json'%(p,host,__import__('hashlib').md5(seed.encode()).hexdigest()[:5])
+    p,seed=t; host=u.urlsplit(seed).netloc.replace('www.',''); out='t12/d3/%s_%s_%s.json'%(p,host,__import__('hashlib').md5(seed.encode()).hexdigest()[:5])
     if os.path.exists(out): return
     t0=time.time(); res=[]; err=0; nl=0
     def get(x):
@@ -38,7 +38,7 @@ def run(t):
             if re.search(r'^(観光)?スポット|スポット(一覧|検索|を探す)|施設(一覧|検索)|加盟店|会員(一覧|紹介|名簿)|店舗(一覧|検索|紹介)|お店|SHOP|見る',x.strip(' ー・'),re.I) and len(y)<=16 and not re.search(r'イベント|フェス',z): seen.add(v);Q.append((2,len(seen),v,0));return
             if re.search(CF,z,re.I) and len(x)<45 and not re.search(NO,z,re.I): seen.add(v);Q.append((0,len(seen),v,1))
             elif re.search(GR,z,re.I) and len(x)<45 and not re.search(NO,z,re.I): seen.add(v);Q.append((1,len(seen),v,0))
-        for v,x in ([] if u.urlsplit(seed).query or 'gourmet' in seed else L): push(v,x)
+        for v,x in []: push(v,x)
         if u.urlsplit(seed).path.strip('/'): Q.append((0,0,seed,1))
         while Q and nl<34 and err<6 and time.time()-t0<240:
             Q.sort(); pr,_,x,tag=Q.pop(0); fu,h=get(x); nl+=1
@@ -46,7 +46,7 @@ def run(t):
             K=links(fu,h,host); g=collections.Counter(); sh={}
             for v,a in K:
                 if (v in nav and not re.search(CF,a+u.unquote(v),re.I)) or (re.search(NO,v,re.I) and not re.search(r'/feature/|/gallery/',v)): continue
-                if re.search(r'(page[/=_]?\d+|[?&](p|pg|paged|offset|start)=\d+|index_\d+\.\w+|/\d{1,2}/?$)',v) and (a.strip().isdigit() or re.search('次|next|»|>|›',a,re.I) or len(a)<4):
+                if re.search(r'(page[/=_]?\d+|[?&](p|pg|paged|offset|start)=\d+|index_\d+\.\w+|index_\d+_[\d_-]*\.html|/\d{1,2}/?$)',v) and (a.strip().isdigit() or re.search('次|next|»|>|›',a,re.I) or len(a)<4):
                     if v not in seen and ok(v): seen.add(v);Q.append((pr,len(seen),v,tag)) 
                     continue
                 if v not in sh: g[shape(v)]+=1
@@ -54,7 +54,7 @@ def run(t):
             for v,a in sh.items():
                 if g[shape(v)]>=3 and ok(v) and v not in seen:
                     o=D.setdefault(v,[0,'']); o[0]|=tag; o[1]=max(o[1],a.strip(),key=len)
-                elif nl<20 and not u.urlsplit(seed).query and 'gourmet' not in seed: push(v,a)
+                elif 0: push(v,a)
             if len(re.findall(r'住所|所在地|〒|TEL|電話',ver.text(h)))>=5: res.append(dict(pref=p,url=fu,link='',tag=tag,h=h,multi=1))
         P=[(0 if a[0] else 1 if re.search(CF,a[1]+u.unquote(v),re.I) else 2,i,v,a) for i,(v,a) in enumerate(D.items())]; P.sort(key=lambda z:z[:2])
         n2=sum(z[0]==2 for z in P); P=[z for z in P if z[0]<2 or n2<=130]
@@ -65,6 +65,12 @@ def run(t):
         json.dump(res,open(out,'w'),ensure_ascii=False)
         print(p,host,'一覧',nl,'店らしい',len(D),'カフェ印',sum(z[0]<2 for z in P),'読めた',len(res),'失敗',err,round(time.time()-t0),'秒',flush=True)
     except Exception as e: print(p,host,'だめ',repr(e)[:80],flush=True)
+def grp(g):
+    h=u.urlsplit(g[0][1]).netloc.replace('www.','')
+    while not(any(h in f for f in os.listdir('t12/d2')) or ' '+h+' ' in open('t12/a1.log').read() or 'owari' in open('t12/a1.log').read()): time.sleep(5)
+    for t in g: run(t)
 if __name__=='__main__':
-    os.makedirs('t11/d3',exist_ok=True); T=[l.split() for l in open(A[0]) if l.strip()]
-    with ThreadPoolExecutor(24) as ex: list(ex.map(run,T))
+    G=collections.defaultdict(list)
+    for l in open(A[0]):
+        if l.strip(): t=l.split(); G[u.urlsplit(t[1]).netloc].append(t)
+    with ThreadPoolExecutor(20) as ex: list(ex.map(grp,G.values()))

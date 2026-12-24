@@ -1,14 +1,11 @@
 import json,re,hashlib,collections
 B='poke-events/tools/site_spots.json'; L=json.load(open(B)); keys={o['key'] for o in L}; n0=len(L); bad=[]
-for o in json.load(open('t11/final.json')):
+for o in json.load(open('t12/final.json')):
     n=o['name']
-    if '素朴だけれど' in n: continue
-    if 'たねの隣り' in n: n='Caféたねの隣り（ぶどうのたね）'
-    if 'Sumika' in n: n='サンデー・カフェ（Sumika Living）'
-    n=re.sub(r'^&Myuu','&Myuu',n)
-    o['addr']=o['addr'].replace('県/','県')
-    for a0,b0 in (('高知県佐川町','高知県高岡郡佐川町'),('茨城県大洗町','茨城県東茨城郡大洗町'),('鹿児島県南大隅町','鹿児島県肝属郡南大隅町'),('高知県三原村','高知県幡多郡三原村'),('千葉県九十九里町','千葉県山武郡九十九里町')): o['addr']=o['addr'].replace(a0,b0)
-    a=re.match(r'(..?.?県)(千葉市.{1,3}?区|福岡市.{1,3}?区|北九州市.{1,5}?区|広島市.{1,4}?区|[^\d]{1,4}?郡[^\d]{1,6}?[町村]|廿日市市|四日市市|[^\d]{1,6}?市)',o['addr'])
+    o['addr']=re.sub(r'^(北海道|.{2,3}県)/',r'\1',o['addr'])
+    o['addr']=o['addr'].replace('北海道余市町','北海道余市郡余市町').replace('北海道余市郡余市郡','北海道余市郡')
+    for a0,b0 in (('神奈川県寒川町','神奈川県高座郡寒川町'),('神奈川県箱根町','神奈川県足柄下郡箱根町'),('島根県隠岐の島町','島根県隠岐郡隠岐の島町'),('北海道ニセコ町','北海道虻田郡ニセコ町'),('岩手県紫波町','岩手県紫波郡紫波町'),('北海道幕別町','北海道中川郡幕別町'),('北海道音更町','北海道河東郡音更町'),('岩手県大槌町','岩手県上閉伊郡大槌町'),('群馬県中之条町','群馬県吾妻郡中之条町')): o['addr']=o['addr'].replace(a0,b0)
+    a=re.match(r'(北海道|..?.?県)(余市郡余市町|(?:横浜|川崎|相模原|新潟|札幌|千葉)市.{1,4}?区|千葉市.{1,3}?区|福岡市.{1,3}?区|北九州市.{1,5}?区|広島市.{1,4}?区|[^\d]{1,4}?郡[^\d]{1,6}?[町村]|廿日市市|四日市市|[^\d]{1,6}?市)',o['addr'])
     if not a: bad.append((n,o['addr'])); continue
     k='ov'+hashlib.md5((o['cat']+o['url']+n).encode()).hexdigest()[:9]
     if k in keys: continue

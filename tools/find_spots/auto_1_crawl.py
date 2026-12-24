@@ -18,7 +18,7 @@ def links(fu,h,host):
         o.append((v,(ver.text(b)+' '+' '.join(re.findall(r'alt="([^"]*)"',b))).strip()[:200]))
     return o
 def run(t):
-    p,seed=t; host=u.urlsplit(seed).netloc.replace('www.',''); out='t11/d2/%s_%s.json'%(p,host)
+    p,seed=t; host=u.urlsplit(seed).netloc.replace('www.',''); out='t12/d2/%s_%s.json'%(p,host)
     if os.path.exists(out): return
     t0=time.time(); res=[]; err=0; nl=0
     def get(x):
@@ -66,5 +66,5 @@ def run(t):
         print(p,host,'一覧',nl,'店らしい',len(D),'カフェ印',sum(z[0]<2 for z in P),'読めた',len(res),'失敗',err,round(time.time()-t0),'秒',flush=True)
     except Exception as e: print(p,host,'だめ',repr(e)[:80],flush=True)
 if __name__=='__main__':
-    os.makedirs('t11/d2',exist_ok=True); T=[l.split() for l in open(A[0]) if l.strip()]
-    with ThreadPoolExecutor(24) as ex: list(ex.map(run,T))
+    os.makedirs('t12/d2',exist_ok=True); T=[l.split() for l in open(A[0]) if l.strip()]
+    with ThreadPoolExecutor(40) as ex: list(ex.map(run,T))

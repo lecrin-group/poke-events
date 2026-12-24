@@ -4,7 +4,7 @@ src=open('six/pick.py').read()
 for v in('CAFE','SW','NG','CH','GEN'): exec(re.search(r'^%s=.*$'%v,src,re.M).group(0))
 NG+=r'|クラブ$|キャバ|道の駅|農園|産直|物産|市場$|酒場|ビール|ブルワリー|ワイナリー|バーガー|パン$|ベーカリー$|スーパー|ドライブイン|観光案内|ふるさと館|まるごと|美術館$|博物館$|商工会|協会|弁当|仕出|寿し|焼き肉|そば処|海の家|キャンプ|ドラッグ|薬局|生花|写真|美容|整体|歯科|クリニック|不動産|学習|保険'
 CH+=r'|サザコーヒー|スターバック|ヴィドフランス|ミスター|丸亀|ローソン|セブン|ファミリーマート|コージーコーナー|椿屋|カフェ・ド・クリエ|ベックス|エクセルシオール|珈琲所|ミスターデ|千疋屋|ゴディバ|リンツ|BLUE SEAL|ブルーシール|コールドストーン|銀だこ|サブウェイ|いきなり'
-P={'08':'茨城県','12':'千葉県','10':'群馬県','40':'福岡県','07':'福島県','44':'大分県','46':'鹿児島県','39':'高知県','16':'富山県','34':'広島県','38':'愛媛県'}
+P={'14':'神奈川県','15':'新潟県','09':'栃木県','03':'岩手県','32':'島根県','01':'北海道','08':'茨城県','12':'千葉県','10':'群馬県'}
 AD=r'((?:%s)?\s?(?:[^\s\d、。]{1,4}郡\s)?[^\s\d、。:：()（）「」]{1,5}(?:市|郡|町|村)\s?[^\s、。]{0,22}?\s?\d[\d\-－−‐ー―番地丁目の号]*)'
 clean=lambda x:re.sub(r'\s+',' ',unicodedata.normalize('NFKC',html.unescape(x))).strip(' 　・|｜-–:：>»«【】')
 C={};st=collections.Counter();log=collections.defaultdict(list);per=collections.Counter()
@@ -27,7 +27,7 @@ def cat_of(n,tag,lab=''):
     if re.search(SW,lab,re.I): return 'スイーツ'
     return ('スイーツ' if tag==2 else 'カフェ・喫茶店') if tag else None
 H={}
-for f in glob.glob('t11/d/*.json')+glob.glob('t11/d2/*.json')+glob.glob('t11/d3/*.json'):
+for f in glob.glob('t12/d2/*.json')+glob.glob('t12/d3/*.json'):
     for r in json.load(open(f)): H[r['url']]=r
 by=collections.defaultdict(list)
 for r in H.values(): by[r['url'].split('/')[2]].append(r)
@@ -59,5 +59,5 @@ for host,R in by.items():
         c=cat_of(n,tag,L.group(1) if L else '')
         if not c: st['カフェでない']+=1; continue
         add(p,r['url'],n,m.group(1),t[max(0,m.start()-300):m.end()+260],c,r['link'])
-json.dump(list(C.values()),open('t11/cand.json','w'),ensure_ascii=False,indent=0)
+json.dump(list(C.values()),open('t12/cand.json','w'),ensure_ascii=False,indent=0)
 print(len(H),dict(st),len(C),collections.Counter(P[k[0]] for k in C)); print(per.most_common(70)); print('住所なし',collections.Counter(log['住所なし']).most_common(25)); print('NG',log['NG'][:60]); print('閉店',log['閉店'][:30])
