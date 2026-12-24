@@ -1399,5 +1399,8 @@
 {"id":"n8865379669","name":"無明橋","grp":"展望・景色","cat":"観光名所","pref":"44","area":"豊後高田市","lat":33.58082,"lon":131.54277,"m":1},
 {"id":"n6784724144","name":"熊野摩崖仏","grp":"展望・景色","cat":"観光名所","pref":"44","area":"豊後高田市","lat":33.47832,"lon":131.52605,"en":"Kumano Magaibutsu","wd":"Q3200358"},
 {"id":"n6773442547","name":"真玉海岸","grp":"展望・景色","cat":"観光名所","pref":"44","area":"豊後高田市","lat":33.62114,"lon":131.47173,"wd":"Q11583313"},
-{"id":"n6780204127","name":"長崎鼻","grp":"展望・景色","cat":"観光名所","pref":"44","area":"豊後高田市","lat":33.6841,"lon":131.5228,"m":1}
+{"id":"n6780204127","name":"長崎鼻","grp":"展望・景色","cat":"観光名所","pref":"44","area":"豊後高田市","lat":33.6841,"lon":131.5228,"m":1},
+{"id":"of-hand-ov55b128b10","name":"Kamenos","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"44","area":"速見郡日出町","lat":33.3726,"lon":131.49559,"url":"https://hijinavi.com/spots/detail/104"},
+{"id":"of-hand-ove80246ef1","name":"Manoa Cafe","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"44","area":"速見郡日出町","lat":33.35205,"lon":131.5879,"url":"https://hijinavi.com/spots/detail/110"},
+{"id":"of-hand-ov3fe98e5ee","name":"真清水カフェ","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"44","area":"速見郡日出町","lat":33.36887,"lon":131.53158,"url":"https://hijinavi.com/spots/detail/105"}
 ]}

@@ -636,6 +636,7 @@
 {"id":"of-namco-NAM00238","name":"namco軽井沢プリンスショッピングプラザ店","grp":"ゲーム・アミューズメント","cat":"ゲームセンター","pref":"20","area":"北佐久郡軽井沢町","lat":36.34215,"lon":138.63127,"url":"https://bandainamco-am.co.jp/game_center/loc/karuizawa-psp/"},
 {"id":"of-hand-ov072ed1df9","name":"BonOkawa軽井沢チョコレートファクトリー","grp":"カフェ・食べる","cat":"スイーツ","pref":"20","area":"北佐久郡軽井沢町","lat":36.34378,"lon":138.6213,"url":"http://www.bon-okawa.co.jp/"},
 {"id":"of-hand-f9730b7b","name":"SNOOPY茶屋 軽井沢","grp":"エンタメカフェ・学食","cat":"テーマカフェ・キャラクターカフェ","pref":"20","area":"北佐久郡軽井沢町","lat":36.34833,"lon":138.59695,"url":"https://www.snoopychaya.jp/","aka":"スヌーピーカフェ スヌーピー茶屋"},
+{"id":"of-hand-ov3b3ceaeb2","name":"軽井沢viitta あそび堂","grp":"ゲーム・アミューズメント","cat":"ボードゲームカフェ","pref":"20","area":"北佐久郡軽井沢町","lat":36.3489,"lon":138.59215,"url":"https://asobido.com/"},
 {"id":"of-hand-pgdaa50823","name":"八方尾根パラグライダースクール","grp":"スポーツ・体を動かす","cat":"パラグライダー","pref":"20","area":"北安曇郡白馬村","lat":36.70369,"lon":137.81895,"url":"https://hakubapara.com/"},
 {"id":"w1261398498","name":"長者の森キャンプ場","grp":"公園・自然","cat":"キャンプ・グランピング","pref":"20","area":"北相木村","lat":36.06527,"lon":138.62934},
 {"id":"w1255161360","name":"北相木村考古博物館","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"20","area":"北相木村","lat":36.05884,"lon":138.55096},

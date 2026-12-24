@@ -4708,18 +4708,6 @@
    "src": "山形県公式観光サイト やまがたへの旅"
   },
   {
-   "id": "pk12-10829",
-   "title": "花摘み",
-   "pref": "12",
-   "area": "南房総市",
-   "venue": "道の駅 おおつの里花倶楽部",
-   "cat": "フェス・祭り",
-   "start": "2026-11-01",
-   "end": "2027-05-20",
-   "url": "https://maruchiba.jp/event/detail_10829.html",
-   "src": "まるごとe! ちば（千葉県公式観光サイト）"
-  },
-  {
    "id": "pk12-11508",
    "title": "大荒行入行会",
    "pref": "12",
@@ -10357,18 +10345,6 @@
    "start": "2026-12-01",
    "end": "2027-02-28",
    "url": "https://maruchiba.jp/event/detail_10894.html",
-   "src": "まるごとe! ちば（千葉県公式観光サイト）"
-  },
-  {
-   "id": "pk12-13403",
-   "title": "かんべレタス狩り",
-   "pref": "12",
-   "area": "館山市",
-   "venue": "安西農園",
-   "cat": "フェス・祭り",
-   "start": "2026-12-01",
-   "end": "2027-03-31",
-   "url": "https://maruchiba.jp/event/detail_13403.html",
    "src": "まるごとe! ちば（千葉県公式観光サイト）"
   },
   {
@@ -16399,18 +16375,6 @@
    "src": "滋賀・びわ湖観光情報"
   },
   {
-   "id": "pk27b-2715",
-   "title": "箕面大滝クリスマスライトアップ",
-   "pref": "27",
-   "area": "箕面市",
-   "venue": "箕面大滝",
-   "cat": "公園・庭園",
-   "start": "2026-12-24",
-   "end": "2026-12-27",
-   "url": "https://minohkankou.net/seasonalinfo/2715/",
-   "src": "箕面市観光協会"
-  },
-  {
    "id": "pk27c-4270214sennanparklightup",
    "title": "12月24日~2月14日 Sennan Park Light up vol.7 2026-2027",
    "pref": "27",
@@ -21844,15 +21808,15 @@
    "src": "OSAKA-INFO（大阪観光局）"
   },
   {
-   "id": "pk27b-2756",
-   "title": "【勝尾寺】 初詣・新春行事のご案内",
+   "id": "pk27b-2757",
+   "title": "【帝釈寺】 初詣・新春行事のご案内",
    "pref": "27",
    "area": "箕面市",
-   "venue": "勝尾寺",
+   "venue": "帝釈寺",
    "cat": "フェス・祭り",
    "start": "2026-12-31",
-   "end": "2027-01-05",
-   "url": "https://minohkankou.net/seasonalinfo/2756/",
+   "end": "2027-01-03",
+   "url": "https://minohkankou.net/seasonalinfo/2757/",
    "src": "箕面市観光協会"
   },
   {
@@ -25119,15 +25083,15 @@
    "src": "OSAKA-INFO（大阪観光局）"
   },
   {
-   "id": "pk27b-2755",
-   "title": "【聖天宮 西江寺】 初詣・新春行事のご案内",
+   "id": "pk27b-2748",
+   "title": "【箕面山 瀧安寺】 初詣・新春行事のご案内",
    "pref": "27",
    "area": "箕面市",
-   "venue": "聖天宮 西江寺",
+   "venue": "箕面山 瀧安寺",
    "cat": "フェス・祭り",
    "start": "2027-01-01",
-   "end": "2027-01-15",
-   "url": "https://minohkankou.net/seasonalinfo/2755/",
+   "end": "2027-01-07",
+   "url": "https://minohkankou.net/seasonalinfo/2748/",
    "src": "箕面市観光協会"
   },
   {
@@ -39600,18 +39564,6 @@
    "end": "2027-01-23",
    "url": "https://natalie.mu/stage/news/703245",
    "src": "京都芸術センター"
-  },
-  {
-   "id": "pk27b-2709",
-   "title": "【オープンハイキング】2027年1月22日(金):天上ヶ岳に登る",
-   "pref": "27",
-   "area": "箕面市",
-   "venue": "阪急箕面駅前",
-   "cat": "フェス・祭り",
-   "start": "2027-01-22",
-   "end": "2027-01-22",
-   "url": "https://minohkankou.net/seasonalinfo/2709/",
-   "src": "箕面市観光協会"
   },
   {
    "id": "pk27h-nightmuseum",
