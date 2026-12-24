@@ -2,8 +2,8 @@ import sys,json,re,duckdb,collections,time
 sys.path.insert(0,'.');sys.path.insert(0,'poke-events/tools');sys.argv=['x']
 from judge import dist,nk,near,S
 import official_spots as O
-C=json.load(open('t12/cand.json')); P={'14':'神奈川県','15':'新潟県','09':'栃木県','03':'岩手県','32':'島根県','01':'北海道','08':'茨城県','12':'千葉県','10':'群馬県'}
-gc=json.load(open('t12/gc.json' if __import__('os').path.exists('t12/gc.json') else 't11/gc.json'))
+C=json.load(open('t13/cand.json')); P={'42':'長崎県','11':'埼玉県','43':'熊本県','45':'宮崎県','41':'佐賀県','35':'山口県','39':'高知県','44':'大分県'}
+gc=json.load(open('t13/gc.json' if __import__('os').path.exists('t13/gc.json') else 't12/gc.json'))
 import urllib.request,urllib.parse
 def geo(a):
     if a in gc: return gc[a]
@@ -14,7 +14,7 @@ def geo(a):
     return gc[a]
 from concurrent.futures import ThreadPoolExecutor
 with ThreadPoolExecutor(3) as ex: G=list(ex.map(lambda o:geo(o['addr']),C))
-json.dump(gc,open('t12/gc.json','w'),ensure_ascii=False)
+json.dump(gc,open('t13/gc.json','w'),ensure_ascii=False)
 c=duckdb.connect('ov.db',read_only=True)
 ov=collections.defaultdict(list)
 rough=lambda g:len(g[2])<8 or bool(re.search('[市町村区]$',g[2]))
@@ -49,7 +49,7 @@ for o,g in zip(C,G):
     if any(s['cat']==o['cat'] and dist(la,ln,s['lat'],s['lon'])<25 for s in near(la,ln)): st['すぐ隣に同じジャンル']+=1; show['隣'].append(o['name']); continue
     if any(dist(la,ln,x['lat'],x['lon'])<500 and (srt(x['name']) in k or k in srt(x['name'])) for x in ok): st['二重']+=1; continue
     ok.append(dict(o,lat=round(la,5),lon=round(ln,5))); 
-json.dump(ok,open('t12/ok.json','w'),ensure_ascii=False,indent=0)
+json.dump(ok,open('t13/ok.json','w'),ensure_ascii=False,indent=0)
 print(st,len(ok),collections.Counter(o['pref'] for o in ok),'店データに在る',sum(o['ov'] is not None for o in ok)); 
 for k,v in show.items(): print(k,v[:45] if k in('業種','載') else v[:150])
 for p in P: print(p,'／'.join(f"{o['cat'][0]}{o['name']}{'' if o['ov'] else '*'}" for o in ok if o['pref']==p))

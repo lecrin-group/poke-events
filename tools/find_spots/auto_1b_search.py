@@ -18,7 +18,7 @@ def links(fu,h,host):
         o.append((v,(ver.text(b)+' '+' '.join(re.findall(r'alt="([^"]*)"',b))).strip()[:200]))
     return o
 def run(t):
-    p,seed=t; host=u.urlsplit(seed).netloc.replace('www.',''); out='t12/d3/%s_%s_%s.json'%(p,host,__import__('hashlib').md5(seed.encode()).hexdigest()[:5])
+    p,seed=t; host=u.urlsplit(seed).netloc.replace('www.',''); out='t13/d3/%s_%s_%s.json'%(p,host,__import__('hashlib').md5(seed.encode()).hexdigest()[:5])
     if os.path.exists(out): return
     t0=time.time(); res=[]; err=0; nl=0
     def get(x):
@@ -67,7 +67,7 @@ def run(t):
     except Exception as e: print(p,host,'だめ',repr(e)[:80],flush=True)
 def grp(g):
     h=u.urlsplit(g[0][1]).netloc.replace('www.','')
-    while not(any(h in f for f in os.listdir('t12/d2')) or ' '+h+' ' in open('t12/a1.log').read() or 'owari' in open('t12/a1.log').read()): time.sleep(5)
+    while not(any(h in f for f in os.listdir('t13/d2')) or ' '+h+' ' in open('t13/a1.log').read() or 'owari' in open('t13/a1.log').read()): time.sleep(5)
     for t in g: run(t)
 if __name__=='__main__':
     G=collections.defaultdict(list)
