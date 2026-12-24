@@ -849,6 +849,7 @@
 {"id":"n4345296829","name":"鬼太郎ハウス","grp":"展望・景色","cat":"観光名所","pref":"47","area":"国頭村","lat":26.71439,"lon":128.26976,"en":"Kitaro House","m":1},
 {"id":"w412912391","name":"道の駅 ゆいゆい国頭","grp":"カフェ・食べる","cat":"道の駅","pref":"47","area":"国頭村","lat":26.73192,"lon":128.16945,"en":"Road Station YuiYui Kunigami","wd":"Q11640984","url":"https://www.yuiyui-k.jp/"},
 {"id":"w1037499481","name":"道の駅やんばるパイナップルの丘 安波","grp":"カフェ・食べる","cat":"道の駅","pref":"47","area":"国頭村","lat":26.705,"lon":128.28075,"en":"Yambaru Pineapple hills Aha","url":"https://pineapple-hills.jp/","hours":"10:00-17:00","wd":"Q109594496"},
+{"id":"of-hand-ova8d6adbc1","name":"スターバックス コーヒー 沖縄本部町店","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"47","area":"国頭郡本部町","lat":26.68214,"lon":127.88322,"url":"https://store.starbucks.co.jp/detail-1543/","aka":"スタバ スターバックス コンセプトストア Starbucks"},
 {"id":"n9739411185","name":"おおぎみの直売所 がじゅまる館","grp":"買う・街歩き","cat":"お土産・物産館","pref":"47","area":"大宜味村","lat":26.66086,"lon":128.10235,"hours":"Mo-Fr 10:00-18:00; Sa-Su,PH 09:30-18:30","m":1},
 {"id":"n4557394827","name":"キザハコーヒー","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"47","area":"大宜味村","lat":26.69017,"lon":128.10793,"en":"KIZAHA COFFEE","url":"https://kizaha.exblog.jp/"},
 {"id":"n2002201036","name":"小春や","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"47","area":"大宜味村","lat":26.70333,"lon":128.14952,"en":"Koharuya","m":1},

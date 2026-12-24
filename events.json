@@ -1282,18 +1282,6 @@
    "src": "兵庫県公式観光サイト 兵庫観光ナビ"
   },
   {
-   "id": "pk27b-2574",
-   "title": "大阪国際空港周辺デジタルスタンプラリー",
-   "pref": "27",
-   "area": "箕面市",
-   "venue": "7市(箕面市、池田市、伊丹市、川西市、吹田市、宝塚市、豊中市)合計29スポット",
-   "cat": "フェス・祭り",
-   "start": "2026-09-14",
-   "end": "2027-01-12",
-   "url": "https://minohkankou.net/seasonalinfo/2574/",
-   "src": "箕面市観光協会"
-  },
-  {
    "id": "pk28b-1985",
    "title": "ひめのみち",
    "pref": "28",
@@ -4706,6 +4694,18 @@
    "end": "2027-02-28",
    "url": "https://www.oshimen-yamagata.jp/2026/10/stamprally-2027.html",
    "src": "山形県公式観光サイト やまがたへの旅"
+  },
+  {
+   "id": "pk12-10829",
+   "title": "花摘み",
+   "pref": "12",
+   "area": "南房総市",
+   "venue": "道の駅 おおつの里花倶楽部",
+   "cat": "フェス・祭り",
+   "start": "2026-11-01",
+   "end": "2027-05-20",
+   "url": "https://maruchiba.jp/event/detail_10829.html",
+   "src": "まるごとe! ちば（千葉県公式観光サイト）"
   },
   {
    "id": "pk12-11508",
@@ -10345,6 +10345,18 @@
    "start": "2026-12-01",
    "end": "2027-02-28",
    "url": "https://maruchiba.jp/event/detail_10894.html",
+   "src": "まるごとe! ちば（千葉県公式観光サイト）"
+  },
+  {
+   "id": "pk12-13403",
+   "title": "かんべレタス狩り",
+   "pref": "12",
+   "area": "館山市",
+   "venue": "安西農園",
+   "cat": "フェス・祭り",
+   "start": "2026-12-01",
+   "end": "2027-03-31",
+   "url": "https://maruchiba.jp/event/detail_13403.html",
    "src": "まるごとe! ちば（千葉県公式観光サイト）"
   },
   {
@@ -16373,6 +16385,18 @@
    "end": "2026-12-25",
    "url": "https://www.biwakokisen.co.jp/season_event/18072/",
    "src": "滋賀・びわ湖観光情報"
+  },
+  {
+   "id": "pk27b-2715",
+   "title": "箕面大滝クリスマスライトアップ",
+   "pref": "27",
+   "area": "箕面市",
+   "venue": "箕面大滝",
+   "cat": "公園・庭園",
+   "start": "2026-12-24",
+   "end": "2026-12-27",
+   "url": "https://minohkankou.net/seasonalinfo/2715/",
+   "src": "箕面市観光協会"
   },
   {
    "id": "pk27c-4270214sennanparklightup",
@@ -39566,6 +39590,18 @@
    "src": "京都芸術センター"
   },
   {
+   "id": "pk27b-2709",
+   "title": "【オープンハイキング】2027年1月22日(金):天上ヶ岳に登る",
+   "pref": "27",
+   "area": "箕面市",
+   "venue": "阪急箕面駅前",
+   "cat": "フェス・祭り",
+   "start": "2027-01-22",
+   "end": "2027-01-22",
+   "url": "https://minohkankou.net/seasonalinfo/2709/",
+   "src": "箕面市観光協会"
+  },
+  {
    "id": "pk27h-nightmuseum",
    "title": "大阪市立美術館 ナイトミュージアム",
    "pref": "27",
@@ -45889,15 +45925,15 @@
    "src": "まるごとe! ちば（千葉県公式観光サイト）"
   },
   {
-   "id": "pk12-10841",
+   "id": "pk12-10836",
    "title": "節分会",
    "pref": "12",
-   "area": "成田市",
-   "venue": "成田山新勝寺",
+   "area": "市川市",
+   "venue": "中山法華経寺",
    "cat": "フェス・祭り",
    "start": "2027-02-03",
    "end": "2027-02-03",
-   "url": "https://maruchiba.jp/event/detail_10841.html",
+   "url": "https://temple.nichiren.or.jp/1041026-hokekyoji/",
    "src": "まるごとe! ちば（千葉県公式観光サイト）"
   },
   {
@@ -48470,18 +48506,6 @@
    "end": "2027-02-14",
    "url": "https://www.hirosaki-kanko.or.jp/web/edit.html?id=cat02_winter_yuki",
    "src": "青森県観光情報サイト Amazing AOMORI"
-  },
-  {
-   "id": "pk12-10843",
-   "title": "季節の花「菜の花」",
-   "pref": "12",
-   "area": "南房総市",
-   "venue": "道の駅 とみうら枇杷倶楽部",
-   "cat": "公園・庭園",
-   "start": "2027-02-10",
-   "end": "2027-03-20",
-   "url": "https://maruchiba.jp/event/detail_10843.html",
-   "src": "まるごとe! ちば（千葉県公式観光サイト）"
   },
   {
    "id": "pk12-13491",
