@@ -1,4 +1,4 @@
-{"schema":1,"updated":"2026-12-26T00:09+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
+{"schema":1,"updated":"2026-12-26T00:47+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
 {"id":"w426287810","name":"かすみがうらOGMゴルフクラブ","grp":"スポーツ・体を動かす","cat":"ゴルフ場","pref":"08","area":"かすみがうら市","lat":36.08927,"lon":140.36232},
 {"id":"w426537979","name":"セゴビアゴルフクラブ イン チヨダ【PGM】","grp":"スポーツ・体を動かす","cat":"ゴルフ場","pref":"08","area":"かすみがうら市","lat":36.20441,"lon":140.22345},
 {"id":"w426273080","name":"ワンウエイゴルフクラブ","grp":"スポーツ・体を動かす","cat":"ゴルフ場","pref":"08","area":"かすみがうら市","lat":36.09074,"lon":140.26615},
@@ -917,7 +917,8 @@
 {"id":"pk-08-130","name":"大子おやき学校","grp":"見る・学ぶ","cat":"歴史的建造物","pref":"08","area":"大子町","lat":36.83751,"lon":140.31183,"url":"https://www.ibarakiguide.jp/spot.php?mode=detail&code=130"},
 {"id":"pk-08-161","name":"旧上岡小学校","grp":"見る・学ぶ","cat":"歴史的建造物","pref":"08","area":"大子町","lat":36.77331,"lon":140.33166,"url":"https://www.ibarakiguide.jp/spot.php?mode=detail&code=161"},
 {"id":"pk-08-30","name":"大子温泉 やみぞ","grp":"温泉・リラックス","cat":"温泉","pref":"08","area":"大子町","lat":36.79323,"lon":140.36404,"url":"https://www.ibarakiguide.jp/spot.php?mode=detail&code=30"},
-{"id":"pk-08-122","name":"月待の滝","grp":"展望・景色","cat":"滝","pref":"08","area":"大子町","lat":36.80489,"lon":140.37061,"url":"https://www.ibarakiguide.jp/spot.php?mode=detail&code=122"},
+{"id":"wd-Q11516101","name":"月待の滝","grp":"展望・景色","cat":"滝","pref":"08","area":"大子町","lat":36.81001,"lon":140.37375,"url":"https://www.ibarakiguide.jp/spot.php?mode=detail&code=122"},
+{"id":"pk-08-247","name":"月待の滝 もみじ苑","grp":"展望・景色","cat":"滝","pref":"08","area":"大子町","lat":36.80489,"lon":140.37061,"url":"https://www.ibarakiguide.jp/spot.php?mode=detail&code=247"},
 {"id":"n5558951422","name":"生瀬の滝","grp":"展望・景色","cat":"滝","pref":"08","area":"大子町","lat":36.76319,"lon":140.40924},
 {"id":"pk-08-176","name":"生瀬の滝","grp":"展望・景色","cat":"滝","pref":"08","area":"大子町","lat":36.75319,"lon":140.43162,"url":"https://www.ibarakiguide.jp/spot.php?mode=detail&code=176"},
 {"id":"pk-08-5","name":"袋田の滝","grp":"展望・景色","cat":"滝","pref":"08","area":"大子町","lat":36.7511,"lon":140.392,"url":"https://www.ibarakiguide.jp/spot.php?mode=detail&code=5"},

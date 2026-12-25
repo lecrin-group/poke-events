@@ -1,4 +1,4 @@
-{"schema":1,"updated":"2026-12-26T00:09+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
+{"schema":1,"updated":"2026-12-26T00:47+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
 {"id":"of-capsule-S90000382","name":"本屋さんのガシャポンのデパート TSUTAYAいまじん白揚ウイングタウン岡崎店","grp":"ポップカルチャー","cat":"ガチャガチャ専門店","pref":"23","area":" 岡崎市","lat":34.92355,"lon":137.17476,"url":"https://gashapon.jp/shop/shop.php?shop_code=S90000382","aka":"カプセルトイ ガチャガチャ ガシャポン"},
 {"id":"pk-23-914","name":"鳳凰山甚目寺(甚目寺観音)","grp":"神社・お寺","cat":"お寺","pref":"23","area":"あま市","lat":35.19512,"lon":136.82287,"url":"https://aichinow.pref.aichi.jp/spots/detail/914/"},
 {"id":"of-hand-ov97553695e","name":"Bremony","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"23","area":"あま市","lat":35.18871,"lon":136.78576,"url":"https://bremonycoffee.myshopify.com/"},
@@ -236,6 +236,7 @@
 {"id":"pk-23-1765","name":"一宮モーニング","grp":"展望・景色","cat":"観光名所","pref":"23","area":"一宮市","lat":35.30218,"lon":136.79734,"url":"https://aichinow.pref.aichi.jp/spots/detail/1765/"},
 {"id":"pk-23-2124","name":"大江川緑道","grp":"展望・景色","cat":"観光名所","pref":"23","area":"一宮市","lat":35.30826,"lon":136.80859,"url":"https://aichinow.pref.aichi.jp/spots/detail/2124/"},
 {"id":"pk-23-3022","name":"尾張一宮香物 三井宮蔵本店","grp":"展望・景色","cat":"観光名所","pref":"23","area":"一宮市","lat":35.28122,"lon":136.83401,"url":"https://aichinow.pref.aichi.jp/spots/detail/3022/"},
+{"id":"pk-23-2123","name":"木曽川堤","grp":"展望・景色","cat":"観光名所","pref":"23","area":"一宮市","lat":35.36195,"lon":136.79226,"url":"https://aichinow.pref.aichi.jp/spots/detail/2123/"},
 {"id":"pk-23-2663","name":"金銀花酒造","grp":"カフェ・食べる","cat":"酒蔵・ワイナリー・ブルワリー","pref":"23","area":"一宮市","lat":35.32802,"lon":136.79382,"url":"https://aichinow.pref.aichi.jp/spots/detail/2663/"},
 {"id":"w266145908","name":"五城グランド","grp":"スポーツ・体を動かす","cat":"野球場・サッカー場","pref":"23","area":"一宮市","lat":35.30128,"lon":136.74336,"m":1},
 {"id":"w108337920","name":"奥町公園 野球場","grp":"スポーツ・体を動かす","cat":"野球場・サッカー場","pref":"23","area":"一宮市","lat":35.33121,"lon":136.77074,"m":1},
@@ -3273,6 +3274,7 @@
 {"id":"n1423985238","name":"常滑市立陶芸研究所","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"23","area":"常滑市","lat":34.88741,"lon":136.85062,"wd":"Q117220457","url":"https://www.tokoname-tounomori.jp/togeikenkyujo/"},
 {"id":"n5485488273","name":"廻船問屋瀧田家","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"23","area":"常滑市","lat":34.88792,"lon":136.83913,"url":"https://aichinow.pref.aichi.jp/spots/detail/993/"},
 {"id":"wd-Q11581436","name":"盛田味の館","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"23","area":"常滑市","lat":34.82736,"lon":136.86611,"url":"https://morita.moritakk.com/yakata/"},
+{"id":"wd-Q131468158","name":"盛田昭夫塾","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"23","area":"常滑市","lat":34.83139,"lon":136.86667,"url":"https://akiomorita.com/library/"},
 {"id":"n1423995701","name":"窯のある広場・資料館","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"23","area":"常滑市","lat":34.88162,"lon":136.84896,"en":"Kiln Plaza Ticket and Information","hours":"Th-Tu 10:00-17:00"},
 {"id":"n2500756784","name":"大野城","grp":"見る・学ぶ","cat":"城・城跡","pref":"23","area":"常滑市","lat":34.92854,"lon":136.83373,"wd":"Q11260902","url":"https://aichinow.pref.aichi.jp/spots/detail/995/"},
 {"id":"pk-23-992","name":"めんたいパークとこなめ","grp":"公園・自然","cat":"大きな公園","pref":"23","area":"常滑市","lat":34.89015,"lon":136.82622,"url":"https://aichinow.pref.aichi.jp/spots/detail/992/"},
@@ -3306,7 +3308,6 @@
 {"id":"pk-23-255","name":"一般財団法人 天涯文化財団 (盛田昭夫塾)","grp":"展望・景色","cat":"観光名所","pref":"23","area":"常滑市","lat":34.83002,"lon":136.86769,"url":"https://www.nagoya-info.jp/spot/detail/255/"},
 {"id":"pk-23-34","name":"中部国際空港 セントレア","grp":"展望・景色","cat":"観光名所","pref":"23","area":"常滑市","lat":34.85907,"lon":136.81462,"url":"https://aichinow.pref.aichi.jp/spots/detail/34/"},
 {"id":"w570961111","name":"登窯","grp":"展望・景色","cat":"観光名所","pref":"23","area":"常滑市","lat":34.88624,"lon":136.83998,"m":1},
-{"id":"pk-23-4153","name":"盛田昭夫塾","grp":"展望・景色","cat":"観光名所","pref":"23","area":"常滑市","lat":34.83123,"lon":136.86673,"url":"https://aichinow.pref.aichi.jp/spots/detail/4153/"},
 {"id":"pk-23-308","name":"見守り猫「とこにゃん」(常滑やきもの散歩道内)","grp":"展望・景色","cat":"観光名所","pref":"23","area":"常滑市","lat":34.89006,"lon":136.83825,"url":"https://aichinow.pref.aichi.jp/spots/detail/308/"},
 {"id":"n7749931698","name":"足湯カフェ","grp":"温泉・リラックス","cat":"足湯","pref":"23","area":"常滑市","lat":34.88896,"lon":136.83911,"en":"footbath cafe"},
 {"id":"pk-23-3961","name":"澤田北倉/白老 澤田酒造株式会社 直営店","grp":"カフェ・食べる","cat":"酒蔵・ワイナリー・ブルワリー","pref":"23","area":"常滑市","lat":34.85886,"lon":136.8597,"url":"https://aichinow.pref.aichi.jp/spots/detail/3961/"},
@@ -3965,7 +3966,6 @@
 {"id":"n9555115804","name":"晴嵐館","grp":"見る・学ぶ","cat":"美術館・ギャラリー","pref":"23","area":"江南市","lat":35.32806,"lon":136.87833},
 {"id":"w1037299027","name":"青山ギャラリー","grp":"見る・学ぶ","cat":"美術館・ギャラリー","pref":"23","area":"江南市","lat":35.34606,"lon":136.86806},
 {"id":"pk-23-985","name":"すいとぴあ江南","grp":"展望・景色","cat":"観光名所","pref":"23","area":"江南市","lat":35.37091,"lon":136.87866,"url":"https://aichinow.pref.aichi.jp/spots/detail/985/"},
-{"id":"pk-23-2123","name":"木曽川堤","grp":"展望・景色","cat":"観光名所","pref":"23","area":"江南市","lat":35.36195,"lon":136.79226,"url":"https://aichinow.pref.aichi.jp/spots/detail/2123/"},
 {"id":"of-hand-oveda8e3c4a","name":"勲碧酒造","grp":"カフェ・食べる","cat":"酒蔵・ワイナリー・ブルワリー","pref":"23","area":"江南市","lat":35.30692,"lon":136.87936,"url":"http://www.kunpeki.co.jp"},
 {"id":"w523714518","name":"三稜館","grp":"スポーツ・体を動かす","cat":"アリーナ・体育館","pref":"23","area":"津島市","lat":35.16722,"lon":136.71603,"m":1},
 {"id":"n6690323386","name":"葉苅スポーツの家","grp":"スポーツ・体を動かす","cat":"アリーナ・体育館","pref":"23","area":"津島市","lat":35.19056,"lon":136.76375,"m":1},
