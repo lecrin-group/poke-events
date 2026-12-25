@@ -502,6 +502,7 @@ def src_hand():
          "体験工房": "体験・つくる", "人力車": "体験・インバウンド", "忍者・侍体験": "体験・インバウンド", "相撲を見ながら食べる": "体験・インバウンド",
          "物を壊す・斧投げ": "ゲーム・アミューズメント", "寄席・演芸場": "観る・聴く",
          "和太鼓・坐禅・日本文化体験": "体験・インバウンド",   # 2026-12-26 海外の日本案内を手がかりに、公式で体験と住所を確かめた所
+         "変身・コスプレ体験": "体験・インバウンド", "サイクリング・レンタサイクル": "体験・インバウンド", "公道カート": "体験・インバウンド",   # 2026-12-26 ナギサ「コスプレ体験とか」「サイクリングとか」
          "茶道・書道・和菓子体験": "体験・インバウンド",   # 2026-12-24 1か所ずつ公式で体験と住所を確かめた所
          "サーフィン": "スポーツ・体を動かす"}   # サーフィンは日本サーフィン連盟の公認スクール一覧 https://www.nsa-surf.org/school/list/（住所はスクールを開く海岸）   # アニメイトは公式の店舗一覧 https://www.animate.co.jp/shop/search/area:N/（2026-12-22）   # ボウリングは日本ボウリング場協会「全国加盟ボウリング場」の地域別PDF（2026-12-22 ナギサ「読んでいいよ」。読み取りは tools/bowl_parse.py）
     out = [dict(r, grp=G[r["cat"]]) for r in json.load(open(os.path.join(HERE, "hand_spots.json"), encoding="utf-8"))]
@@ -719,6 +720,7 @@ def main():
         p = os.path.join(ROOT, "spots", f)
         d = json.load(open(p, encoding="utf-8"))
         mine = by.get(pref, [])
+        before = json.dumps(d["spots"], ensure_ascii=False)   # fix() は中身を直接書きかえるので、先に写しておく（2026-12-26。印だけ変わった県が保存されなかった）
         keep = []
         for s in d["spots"]:
             if s["id"].startswith(("of-", "wd-")):
@@ -746,7 +748,7 @@ def main():
             if not any(dist(w, {"lat": a, "lon": b}) < 3000 and (k in n or (len(n) > 3 and n in k)) for a, b, n in have):
                 mine = mine + [w]
         lst = sorted(keep + mine, key=lambda s: (s.get("area", ""), s["cat"], s["name"]))
-        if lst == d["spots"]:
+        if json.dumps(lst, ensure_ascii=False) == before:
             continue
         with open(p, "w", encoding="utf-8") as fo:   # build_spots.py と同じ書き方
             fo.write('{"schema":1,"updated":"%s","source":"%s","spots":[\n' % (d.get("updated", ""), d.get("source", "")))

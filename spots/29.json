@@ -1507,6 +1507,7 @@
 {"id":"w813386514","name":"飛鳥寺","grp":"神社・お寺","cat":"お寺","pref":"29","area":"明日香村","lat":34.47865,"lon":135.82017,"en":"Asuka-dera Temple","hours":"09:00-17:30","wd":"Q779755"},
 {"id":"of-hand-ov7969c250c","name":"Matsuyama Cafe","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"29","area":"明日香村","lat":34.46549,"lon":135.79855,"url":"http://matsuyamacafe.jp/"},
 {"id":"n4511204589","name":"しじん","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"29","area":"明日香村","lat":34.47766,"lon":135.82298,"en":"sizin","m":1},
+{"id":"of-hand-tk091d5229","name":"明日香レンタサイクル","grp":"体験・インバウンド","cat":"サイクリング・レンタサイクル","pref":"29","area":"明日香村","lat":34.46246,"lon":135.8018,"url":"http://www.k-asuka.com","aka":"レンタサイクル サイクリング 自転車 レンタル rental bike cycling"},
 {"id":"n1423058462","name":"奈良県立万葉文化館","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"29","area":"明日香村","lat":34.47723,"lon":135.82231,"en":"Nara Prefecture Complex of Man'yo Culture","hours":"10:00-17:00","wd":"Q11445177","url":"https://www.manyo.jp/"},
 {"id":"n4483325190","name":"明日香民族資料館","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"29","area":"明日香村","lat":34.47655,"lon":135.8227},
 {"id":"wd-Q132234293","name":"犬養万葉記念館","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"29","area":"明日香村","lat":34.47048,"lon":135.82257,"url":"https://inukai.nara.jp/"},

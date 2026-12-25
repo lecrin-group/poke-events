@@ -814,7 +814,7 @@
 {"id":"n4401445390","name":"綾 酒泉の杜","grp":"展望・景色","cat":"展望スポット・夜景","pref":"45","area":"綾町","lat":31.993,"lon":131.23573,"url":"https://www.kanko-miyazaki.jp/spot/1043"},
 {"id":"pk-45-1004","name":"綾の照葉大吊橋","grp":"展望・景色","cat":"展望スポット・夜景","pref":"45","area":"綾町","lat":32.02863,"lon":131.19441,"url":"https://www.kanko-miyazaki.jp/spot/1004"},
 {"id":"n13299373275","name":"尾立展望台","grp":"展望・景色","cat":"展望台・タワー","pref":"45","area":"綾町","lat":32.01024,"lon":131.23027},
-{"id":"of-hand-68289a09","name":"雲海酒造 綾自然蔵見学館","grp":"見る・学ぶ","cat":"工場見学","pref":"45","area":"綾町","lat":31.99481,"lon":131.24036,"url":"https://aya-sizengura-kengakukan.jp/info"},
+{"id":"of-hand-68289a09","name":"雲海酒造 綾自然蔵見学館","grp":"見る・学ぶ","cat":"工場見学","pref":"45","area":"綾町","lat":31.99481,"lon":131.24036,"url":"https://aya-sizengura-kengakukan.jp/info","aka":"製作体験 工場見学","also":["体験工房"]},
 {"id":"pk-45-1111","name":"綾馬事公苑","grp":"公園・自然","cat":"植物園・フラワーパーク","pref":"45","area":"綾町","lat":32.0048,"lon":131.2418,"url":"https://www.kanko-miyazaki.jp/spot/1111"},
 {"id":"n11115750573","name":"竹野のホルトノキ","grp":"展望・景色","cat":"観光名所","pref":"45","area":"綾町","lat":32.02929,"lon":131.21239,"m":1},
 {"id":"pk-45-1109","name":"西の正倉院","grp":"神社・お寺","cat":"お寺","pref":"45","area":"美郷町","lat":32.38647,"lon":131.33156,"url":"https://www.kanko-miyazaki.jp/spot/1109"},
