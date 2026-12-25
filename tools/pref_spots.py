@@ -59,6 +59,7 @@ def main():
                 continue
             a = next((x for x in areas if x in r["addr"]), None) or min(cand, key=lambda s: dist(r, s)).get("area", "")
             s = {"id": r.get("id") or f"pk-{pref}-{re.findall(r'[0-9]+', r['url'])[-1]}", "name": r["name"], "grp": G[r["cat"]], "cat": r["cat"], "pref": pref, "area": a, "lat": r["lat"], "lon": r["lon"], "url": r["url"]}
+            spot_fix.tag(s)
             lst.append(s); put(s); add += 1
         lst.sort(key=lambda s: (s.get("area", ""), s["cat"], s["name"]))
         with open(p, "w", encoding="utf-8") as fo:   # build_spots.py と同じ書き方

@@ -92,7 +92,7 @@ R = [
     ("体験・つくる", "果物狩り・観光農園", lambda t: has(r"いちご狩り|ぶどう狩り|果物狩り|観光農園", nm(t)) or (has(r"(りんご|リンゴ|ぶどう|ブドウ|いちご|イチゴ|みかん|さくらんぼ|なし|果樹)園|梨園|苺園|いちご農園|ブルーベリー", nm(t)) and (t.get("shop") in ("farm", "greengrocer") or t.get("tourism") or t.get("landuse") == "orchard"))),
     # ---- 体験・インバウンド（2026-11-27 ナギサ決定で新設。OSM には少ないので、あとで公式サイトを確かめたリストでも足す）
     ("体験・インバウンド", "着物・浴衣レンタル", lambda t: has(r"着物レンタル|レンタル着物|浴衣レンタル|きものレンタル", nm(t))),
-    ("体験・インバウンド", "人力車", lambda t: has(r"人力車", nm(t)) and not t.get("tourism") == "museum"),
+    ("体験・インバウンド", "人力車", lambda t: has(r"人力車", nm(t)) and not has(r"ラーメン|らーめん|食堂", nm(t)) and t.get("amenity") not in ("restaurant", "fast_food", "cafe", "bar", "pub") and not t.get("tourism") == "museum"),   # 2026-12-25「信州ラーメン 人力車」が4件入っていた
     ("体験・インバウンド", "相撲を見ながら食べる", lambda t: has(r"相撲|SUMO|Sumo", nm(t)) and (t.get("amenity") in ("restaurant", "bar", "pub", "theatre") or has(r"ショー|SHOW|Show|レストラン|ちゃんこ", nm(t)))),
     ("体験・インバウンド", "忍者・侍体験", lambda t: has(r"忍者|NINJA|Ninja|侍|サムライ|SAMURAI|Samurai", nm(t)) and has(r"体験|道場|DOJO|Dojo|ショー|SHOW|Show|レストラン|ミュージアム|MUSEUM|Museum|EXPERIENCE|Experience|屋敷", nm(t)) and t.get("highway") != "services"),
     ("体験・インバウンド", "茶道・書道・和菓子体験", lambda t: has(r"茶道体験|書道体験|和菓子作り|和菓子づくり", nm(t))),
@@ -196,6 +196,8 @@ R = [
     ("カフェ・食べる", "酒蔵・ワイナリー・ブルワリー", lambda t: t.get("craft") in ("winery", "brewery", "distillery", "sake_brewery") or (has(r"酒造|酒蔵|ワイナリー|ブルワリー|ブリュワリー|ブルーイング|醸造所|蒸溜所|蒸留所|[Ww]inery|WINERY|[Bb]rewery|BREWERY|[Dd]istillery", nm(t)) and not has(r"駐車場|跡$|倉庫|社宅|寮$", nm(t)) and not t.get("amenity") and not t.get("highway") and t.get("shop") not in ("clothes", "supermarket"))),
     ("カフェ・食べる", "市場・朝市", lambda t: t.get("amenity") == "marketplace"),
     ("カフェ・食べる", "サービスエリア", lambda t: t.get("highway") == "services"),
+    # 2026-12-25 ナギサ「物壊すところとかあったよね。ストレス発散する」
+    ("ゲーム・アミューズメント", "物を壊す・斧投げ", lambda t: has(r"REEAST ?ROOM|AXE THROWING|斧投げ|(?i:rage ?room)|物を壊す", nm(t))),
     # ---- 夜・大人の遊び
     ("夜・大人の遊び", "ポーカー・アミューズメントカジノ", lambda t: has(r"ポーカー|カジノ", nm(t)) and t.get("leisure") != "adult_gaming_centre"),
     ("夜・大人の遊び", "クラブ", lambda t: t.get("amenity") == "nightclub"),

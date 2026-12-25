@@ -8,6 +8,8 @@
 #     ・地図に無い公式の駅は足す
 import json, math, os, re, sys, time, unicodedata, urllib.parse
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import spot_fix
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 OUT = os.path.join(HERE, "michinoeki.json")
 PREFS = "北海道 青森県 岩手県 宮城県 秋田県 山形県 福島県 茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県 新潟県 富山県 石川県 福井県 山梨県 長野県 岐阜県 静岡県 愛知県 三重県 滋賀県 京都府 大阪府 兵庫県 奈良県 和歌山県 鳥取県 島根県 岡山県 広島県 山口県 徳島県 香川県 愛媛県 高知県 福岡県 佐賀県 長崎県 熊本県 大分県 宮崎県 鹿児島県 沖縄県".split()
@@ -85,6 +87,7 @@ def apply():
                 continue
             a = next((x for x in areas if x in o["addr"]), "") or min(others, key=lambda s: dist(o, s)).get("area", "")
             keep.append({"id": f"me-{pref}-{o['id']}", "name": "道の駅 " + o["name"], "grp": G, "cat": "道の駅", "pref": pref, "area": a, "lat": o["lat"], "lon": o["lon"], "url": (o["url"] if f"me-{pref}-{o['id']}" in NOURL else o["hp"]) or o["url"]})
+            spot_fix.tag(keep[-1])
             tot["足した"] += 1
         lst = sorted(others + keep, key=lambda s: (s.get("area", ""), s["cat"], s["name"]))
         with open(p, "w", encoding="utf-8") as fo:
