@@ -79484,5 +79484,265 @@
 "lon": 140.71613,
 "key": "ov36e82f698",
 "aka": "手作り体験 ものづくり体験"
+},
+{
+"grp": "体験・インバウンド",
+"cat": "和太鼓・坐禅・日本文化体験",
+"name": "三線専門店 ナビィ三線",
+"addr": "沖縄県那覇市",
+"url": "http://www.nabbie.com",
+"lat": 26.21626,
+"lon": 127.69011,
+"key": "ov622fd7d81",
+"aka": "三線体験 三味線 沖縄の楽器 sanshin"
+},
+{
+"grp": "体験・インバウンド",
+"cat": "和太鼓・坐禅・日本文化体験",
+"name": "容山銘尺八",
+"addr": "東京都豊島区",
+"url": "https://www.yozan-hikichi.co.jp",
+"lat": 35.72709,
+"lon": 139.72825,
+"key": "ov69d82f500",
+"aka": "尺八体験 和楽器 shakuhachi"
+},
+{
+"grp": "体験・インバウンド",
+"cat": "和太鼓・坐禅・日本文化体験",
+"name": "三味線屋 三萃園",
+"addr": "愛知県刈谷市",
+"url": "https://www.shamisen.ne.jp/shamisen_life/shop/index.html",
+"lat": 35.03021,
+"lon": 137.01685,
+"key": "ov722216b5b",
+"aka": "三味線体験 和楽器 shamisen"
+},
+{
+"grp": "体験・インバウンド",
+"cat": "和太鼓・坐禅・日本文化体験",
+"name": "春日とよ裕美也 小唄・三味線教室",
+"addr": "東京都台東区",
+"url": "https://tol-app.jp/s/yumiya",
+"lat": 35.71862,
+"lon": 139.76676,
+"key": "ov2da428def",
+"aka": "三味線体験 小唄 和楽器 shamisen"
+},
+{
+"grp": "体験・つくる",
+"cat": "体験工房",
+"name": "コザ工芸館ふんどぅ",
+"addr": "沖縄県沖縄市",
+"url": "https://fundou.jimdofree.com/",
+"lat": 26.33616,
+"lon": 127.79896,
+"key": "ovb480ecd2d",
+"aka": "シーサー作り シーサー色塗り 沖縄 工芸体験"
+},
+{
+"grp": "体験・つくる",
+"cat": "体験工房",
+"name": "七宝焼の家",
+"addr": "群馬県みなかみ町",
+"url": "https://www.shippouyaki.jp/",
+"lat": 36.69694,
+"lon": 138.90774,
+"key": "ov568ff02f0",
+"aka": "七宝焼体験 七宝焼 cloisonne"
+},
+{
+"grp": "体験・つくる",
+"cat": "体験工房",
+"name": "(株)太田七宝",
+"addr": "愛知県津島市",
+"url": "https://ota-shippo.com/",
+"lat": 35.17648,
+"lon": 136.74079,
+"key": "ov3832a8c45",
+"aka": "七宝焼体験 尾張七宝 cloisonne"
+},
+{
+"grp": "体験・つくる",
+"cat": "体験工房",
+"name": "江戸小紋染工房小林染芸",
+"addr": "東京都板橋区",
+"url": "https://www.edokomon-somekoubou.com/",
+"lat": 35.78921,
+"lon": 139.65951,
+"key": "ova720921cc",
+"aka": "江戸小紋 染め体験 染物体験"
+},
+{
+"grp": "体験・インバウンド",
+"cat": "和太鼓・坐禅・日本文化体験",
+"name": "小山太鼓店",
+"addr": "岩手県一関市",
+"url": "https://oyamataiko.com/",
+"lat": 38.9347,
+"lon": 141.42638,
+"key": "ov28220afaf",
+"aka": "和太鼓体験 太鼓体験 太鼓教室 taiko ミニ太鼓作り"
+},
+{
+"grp": "体験・インバウンド",
+"cat": "和太鼓・坐禅・日本文化体験",
+"name": "未来太鼓道場",
+"addr": "神奈川県川崎市多摩区",
+"url": "http://www.mirai-taikodoujou.com/inquiry.html",
+"lat": 35.61998,
+"lon": 139.5608,
+"key": "ov16eb5c3e6",
+"aka": "和太鼓体験 太鼓体験 太鼓教室 taiko"
+},
+{
+"grp": "体験・インバウンド",
+"cat": "和太鼓・坐禅・日本文化体験",
+"name": "太鼓の泉 響和館",
+"addr": "石川県白山市",
+"url": "https://www.taiko.or.jp/",
+"lat": 36.48337,
+"lon": 136.511,
+"key": "ov84e00a9a8",
+"aka": "和太鼓体験 太鼓体験 太鼓教室 taiko"
+},
+{
+"grp": "体験・インバウンド",
+"cat": "和太鼓・坐禅・日本文化体験",
+"name": "高野山 宿坊 福智院 Koyasan Fukuchiin",
+"addr": "和歌山県高野町",
+"url": "http://www.fukuchiin.com/",
+"lat": 34.21593,
+"lon": 135.58498,
+"key": "ovf11686207",
+"aka": "写経体験 禅 宿坊 念珠作り",
+"also": [
+"お寺"
+]
+},
+{
+"grp": "体験・インバウンド",
+"cat": "和太鼓・坐禅・日本文化体験",
+"name": "臨済宗妙心寺派 東國寺 Tokoku-ji Zen Temple",
+"addr": "静岡県藤枝市",
+"url": "http://tokokuji.com/",
+"lat": 34.87262,
+"lon": 138.22522,
+"key": "ov64ce8ce7f",
+"aka": "写経体験 禅",
+"also": [
+"お寺"
+]
+},
+{
+"grp": "体験・インバウンド",
+"cat": "和太鼓・坐禅・日本文化体験",
+"name": "狗留孫山 修禅寺",
+"addr": "山口県下関市",
+"url": "http://www.kurusonzan.or.jp/",
+"lat": 33.95773,
+"lon": 130.94215,
+"key": "ovcd95569ae",
+"aka": "写経体験 禅",
+"also": [
+"お寺"
+]
+},
+{
+"grp": "体験・インバウンド",
+"cat": "和太鼓・坐禅・日本文化体験",
+"name": "大安禅寺",
+"addr": "福井県福井市",
+"url": "http://www.daianzenji.jp/",
+"lat": 36.10207,
+"lon": 136.16785,
+"key": "ova581ab6ea",
+"aka": "坐禅体験 座禅 写経体験 禅 zazen",
+"also": [
+"お寺"
+]
+},
+{
+"grp": "体験・インバウンド",
+"cat": "和太鼓・坐禅・日本文化体験",
+"name": "和文化サロンなごみ",
+"addr": "大阪府大阪市中央区",
+"url": "https://nagomi-culture.jp/",
+"lat": 34.682,
+"lon": 135.50043,
+"key": "ov6821f7ce1",
+"aka": "茶道体験 書道体験 着物 日本文化体験",
+"also": [
+"茶道・書道・和菓子体験"
+]
+},
+{
+"grp": "体験・インバウンド",
+"cat": "着物・浴衣レンタル",
+"name": "わぷらす奈良",
+"addr": "奈良県奈良市",
+"url": "http://waplusnara.jp/",
+"lat": 34.6818,
+"lon": 135.78899,
+"key": "ovc10bb600d",
+"aka": "着物レンタル 着付け体験 kimono 茶道体験",
+"also": [
+"茶道・書道・和菓子体験"
+]
+},
+{
+"grp": "体験・つくる",
+"cat": "体験工房",
+"name": "幸楽窯",
+"addr": "佐賀県西松浦郡有田町",
+"url": "https://kouraku.jp.net/",
+"lat": 33.19482,
+"lon": 129.88125,
+"key": "ovc339cf513",
+"aka": "陶芸体験 絵付け体験 有田焼 トレジャーハンティング pottery"
+},
+{
+"grp": "体験・インバウンド",
+"cat": "忍者・侍体験",
+"name": "日本刀販売 勇進堂",
+"addr": "大阪府大阪市都島区",
+"url": "http://www.yushindou.com/",
+"lat": 34.70502,
+"lon": 135.53616,
+"key": "ov9d2b37657",
+"aka": "居合体験 試し斬り 日本刀 侍体験 samurai"
+},
+{
+"grp": "体験・つくる",
+"cat": "体験工房",
+"name": "盆栽・苔玉専門店 みくに園",
+"addr": "福井県坂井市",
+"url": "http://minato.bonsai-mikunien.com/",
+"lat": 36.22118,
+"lon": 136.15829,
+"key": "ov08bc8d861",
+"aka": "盆栽体験 盆栽作り bonsai"
+},
+{
+"grp": "体験・つくる",
+"cat": "体験工房",
+"name": "Bonsai Bar Siki",
+"addr": "神奈川県横浜市戸塚区",
+"url": "https://bonsaibariki.com",
+"lat": 35.4228,
+"lon": 139.5559,
+"key": "ova677f80c6",
+"aka": "盆栽体験 盆栽作り bonsai"
+},
+{
+"grp": "体験・つくる",
+"cat": "体験工房",
+"name": "金継ぎ暮らし",
+"addr": "東京都目黒区",
+"url": "https://kintsugikurashi.co.jp/",
+"lat": 35.60886,
+"lon": 139.67031,
+"key": "ovbe5e91f8f",
+"aka": "金継ぎ体験 金継ぎ教室 kintsugi"
 }
 ]

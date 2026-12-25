@@ -1480,6 +1480,7 @@
 {"id":"w1516689413","name":"南海電気鉄道鋼索線","grp":"展望・景色","cat":"ロープウェイ・ケーブルカー","pref":"30","area":"高野町","lat":34.22774,"lon":135.57746,"en":"Nankai Cable Line","wd":"Q6963724","url":"https://www.nankai.co.jp/koya/cablecar/"},
 {"id":"w393564262","name":"霊宝館","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"30","area":"高野町","lat":34.21131,"lon":135.58148},
 {"id":"w393562428","name":"高野山霊宝館","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"30","area":"高野町","lat":34.21128,"lon":135.58103,"en":"Reihokan Museum","url":"https://www.reihokan.or.jp/","hours":"Mo-Su 08:30-17:00","wd":"Q11673069"},
+{"id":"of-hand-ovf11686207","name":"高野山 宿坊 福智院 Koyasan Fukuchiin","grp":"体験・インバウンド","cat":"和太鼓・坐禅・日本文化体験","pref":"30","area":"高野町","lat":34.21593,"lon":135.58498,"url":"http://www.fukuchiin.com/","aka":"写経体験 禅 宿坊 念珠作り","also":["お寺"]},
 {"id":"n313229523","name":"Eko-in 恵光院","grp":"神社・お寺","cat":"小さい神社・お寺","pref":"30","area":"高野町","lat":34.2125,"lon":135.59407,"en":"Keikō-in Temple","url":"https://www.ekoin.jp/"},
 {"id":"w505957964","name":"Henjoko-in","grp":"神社・お寺","cat":"小さい神社・お寺","pref":"30","area":"高野町","lat":34.21299,"lon":135.59184,"url":"https://eng-shukubo.net/shukubo/henjoko-in/","wd":"Q107040856"},
 {"id":"n4746923021","name":"Hoon-in","grp":"神社・お寺","cat":"小さい神社・お寺","pref":"30","area":"高野町","lat":34.21215,"lon":135.57748,"url":"https://www.hoon-in.com/"},

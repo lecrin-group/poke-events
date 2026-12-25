@@ -96,6 +96,7 @@ R = [
     ("体験・インバウンド", "相撲を見ながら食べる", lambda t: has(r"相撲|SUMO|Sumo", nm(t)) and (t.get("amenity") in ("restaurant", "bar", "pub", "theatre") or has(r"ショー|SHOW|Show|レストラン|ちゃんこ", nm(t)))),
     ("体験・インバウンド", "忍者・侍体験", lambda t: has(r"忍者|NINJA|Ninja|侍|サムライ|SAMURAI|Samurai", nm(t)) and has(r"体験|道場|DOJO|Dojo|ショー|SHOW|Show|レストラン|ミュージアム|MUSEUM|Museum|EXPERIENCE|Experience|屋敷", nm(t)) and t.get("highway") != "services"),
     ("体験・インバウンド", "茶道・書道・和菓子体験", lambda t: has(r"茶道体験|書道体験|和菓子作り|和菓子づくり", nm(t))),
+    ("体験・インバウンド", "和太鼓・坐禅・日本文化体験", lambda t: has(r"太鼓体験|坐禅体験|座禅体験|写経体験|三線体験|三味線体験|日本文化体験", nm(t))),   # 2026-12-26 海外の日本案内によく出る体験
     ("体験・インバウンド", "寿司・料理体験", lambda t: has(r"寿司体験|寿司教室|料理体験", nm(t))),
     ("体験・インバウンド", "公道カート", lambda t: has(r"公道カート|ストリートカート|ストリート カート|STREET KART|Street Kart|カート体験", nm(t))),
     ("観る・聴く", "寄席・演芸場", lambda t: has(r"寄席|演芸場", nm(t))),

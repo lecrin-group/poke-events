@@ -33,6 +33,17 @@
 - 作業用フォルダを /private/tmp に置くと、パソコンの再起動で消える。消えない所に置く
 - 読むのは回線が空いているとき。店データの取り直し（約7分）と同時にすると、つながらないサイトが出る
 
+### 9回目（2026-12-26）：外国人向けの日本案内サイトを手がかりにする
+
+店データだけでは、外国人に人気の体験（忍者・侍・金継ぎ・食品サンプル・料理教室・坐禅・和太鼓）が出てこない。海外向けの紹介記事に出る所を拾い、**公式サイトで名前・住所・体験・2025年以降の更新を確かめてから**入れる。記事の文・写真は写さない。
+- `kaigai_1_themes.py`・`kaigai_2_pick.py`：店データから探す種類と選び方（作業用フォルダでは themes.py・pick.py。2_cand.py・3_ver.py を cand.py・ver.py の名前で一緒に使う）
+- `kaigai_3_links.py 記事の一覧 出力`：紹介記事から外の公式リンクだけ集める。記事のアドレスは想像せず、検索で本物を出す
+- `kaigai_4_hv.py 一覧`：公式サイトを開き、住所・体験の文・年・休業を出す
+- `kaigai_5_hand.py`・`kaigai_5_add.py`：選んだ所と足し方（済み。もう動かさない）
+- 読める：japan-guide・Tokyo Cheapo・GO TOKYO・kyoto.travel・Tsunagu Japan・MATCHA・Time Out・Japan Web Magazine・Dive! Hiroshima
+- 読まない：Inside Kyoto・Japan Travel（en.japantravel.com）・Voyapon（AI を断っている）、Viator・GetYourGuide・Just One Cookbook（403）、観光局の Experiences in Japan（途中から403）
+- `aliases.json` は「県|名前」でも書ける（同じ名前のお寺が別の県にあるとき）
+
 ### 8回目（2026-12-25 夜）：体験（そば打ち・わんこそば・箸作り・陶芸・着物・人力車・物を壊す所など）
 
 `taiken_*.py`（作業用フォルダには番号を取った名前 themes.py・cand.py・top.py・judge2.py・pick.py・sel2.py・add.py・hand_new.py・soba.py・soba2.py で置く。3_ver.py・4_judge.py・6_fresh.py も使う）。

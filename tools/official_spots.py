@@ -501,6 +501,7 @@ def src_hand():
          # 2026-12-25 ナギサ「体験系がまだまだ足りてない」：わんこそば・そば打ち・箸作り・刀作り・人力車・相撲・お笑い・物を壊す所。1か所ずつ公式で住所を確かめた所
          "体験工房": "体験・つくる", "人力車": "体験・インバウンド", "忍者・侍体験": "体験・インバウンド", "相撲を見ながら食べる": "体験・インバウンド",
          "物を壊す・斧投げ": "ゲーム・アミューズメント", "寄席・演芸場": "観る・聴く",
+         "和太鼓・坐禅・日本文化体験": "体験・インバウンド",   # 2026-12-26 海外の日本案内を手がかりに、公式で体験と住所を確かめた所
          "茶道・書道・和菓子体験": "体験・インバウンド",   # 2026-12-24 1か所ずつ公式で体験と住所を確かめた所
          "サーフィン": "スポーツ・体を動かす"}   # サーフィンは日本サーフィン連盟の公認スクール一覧 https://www.nsa-surf.org/school/list/（住所はスクールを開く海岸）   # アニメイトは公式の店舗一覧 https://www.animate.co.jp/shop/search/area:N/（2026-12-22）   # ボウリングは日本ボウリング場協会「全国加盟ボウリング場」の地域別PDF（2026-12-22 ナギサ「読んでいいよ」。読み取りは tools/bowl_parse.py）
     out = [dict(r, grp=G[r["cat"]]) for r in json.load(open(os.path.join(HERE, "hand_spots.json"), encoding="utf-8"))]
@@ -730,7 +731,7 @@ def main():
                 removed += 1; continue
             keep.append(s)
         for s in keep:
-            a = ALIAS.get(s["name"])
+            a = ALIAS.get(s["pref"] + "|" + s["name"]) or ALIAS.get(s["name"])
             if a:
                 s["aka"] = a
             elif "aka" in s:
