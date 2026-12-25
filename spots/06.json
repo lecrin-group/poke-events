@@ -1,4 +1,4 @@
-{"schema":1,"updated":"2026-12-21T14:48+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
+{"schema":1,"updated":"2026-12-26T00:09+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
 {"id":"w404327817","name":"三川町役場 町民体育館","grp":"スポーツ・体を動かす","cat":"アリーナ・体育館","pref":"06","area":"三川町","lat":38.78513,"lon":139.84593,"en":"Mikawa Town Gymansium","url":"http://town.mikawa.yamagata.jp/kurashi/sports/taiikukan.html","hours":"09:00-21:30"},
 {"id":"of-gigo-shonai","name":"GiGO庄内","grp":"ゲーム・アミューズメント","cat":"ゲームセンター","pref":"06","area":"三川町","lat":38.82028,"lon":139.83405,"url":"https://www.gigo.co.jp/shops/shonai"},
 {"id":"of-fantasy-www-fantasy-co-jp-shoplist-shop-1055041","name":"PRIZE SPOT PALO 三川店","grp":"ゲーム・アミューズメント","cat":"ゲームセンター","pref":"06","area":"三川町","lat":38.81575,"lon":139.83566,"url":"https://www.fantasy.co.jp/shoplist/shop-1055041/"},
@@ -14,7 +14,7 @@
 {"id":"w387273867","name":"なの花温泉;田田","grp":"温泉・リラックス","cat":"スーパー銭湯・日帰り温泉","pref":"06","area":"三川町","lat":38.78368,"lon":139.84692,"en":"Nanohana Hot Spring - Denden"},
 {"id":"n7023077370","name":"ボルダリングジムキイストーン三川","grp":"スポーツ・体を動かす","cat":"ボルダリング・クライミング","pref":"06","area":"三川町","lat":38.81645,"lon":139.83684},
 {"id":"w1486460847","name":"庄内青果市場","grp":"カフェ・食べる","cat":"市場・朝市","pref":"06","area":"三川町","lat":38.82507,"lon":139.84618},
-{"id":"n7023021521","name":"イオンシネマ","grp":"観る・聴く","cat":"映画館","pref":"06","area":"三川町","lat":38.81616,"lon":139.83686,"en":"AEON Cinema","hours":"Mo-Su 09:00-最終上映時間まで"},
+{"id":"n7023021521","name":"イオンシネマ","grp":"観る・聴く","cat":"映画館","pref":"06","area":"三川町","lat":38.81616,"lon":139.83686,"en":"AEON Cinema","hours":"Mo-Su 09:00+ \"until last screening\""},
 {"id":"w384842747","name":"道の駅庄内みかわマイデル","grp":"カフェ・食べる","cat":"道の駅","pref":"06","area":"三川町","lat":38.78201,"lon":139.84693,"url":"https://www.iroribinosato.info/maideru.html","hours":"09:00-18:00","wd":"Q11641295"},
 {"id":"n5132411238","name":"Atelier Nature","grp":"買う・街歩き","cat":"お土産・物産館","pref":"06","area":"上山市","lat":38.1611,"lon":140.27804,"m":1},
 {"id":"n5960554467","name":"HATAKE Cafe","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"06","area":"上山市","lat":38.11476,"lon":140.26362,"m":1},

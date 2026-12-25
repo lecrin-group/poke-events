@@ -1,4 +1,4 @@
-{"schema":1,"updated":"2026-12-21T14:48+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
+{"schema":1,"updated":"2026-12-26T00:09+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
 {"id":"n13926185098","name":"つるた土産物店","grp":"買う・街歩き","cat":"お土産・物産館","pref":"42","area":"五島市","lat":32.69593,"lon":128.85112,"m":1},
 {"id":"n13926187473","name":"中本製麺福江工場","grp":"買う・街歩き","cat":"お土産・物産館","pref":"42","area":"五島市","lat":32.69733,"lon":128.81721,"m":1},
 {"id":"n13523386527","name":"山本海産物","grp":"買う・街歩き","cat":"お土産・物産館","pref":"42","area":"五島市","lat":32.69453,"lon":128.8422,"url":"https://shop.yamamoto-kaisanbutsu.jp/"},
@@ -1316,7 +1316,7 @@
 {"id":"n6380332926","name":"Twenty-Six Martyrs Museum","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"42","area":"長崎市","lat":32.75451,"lon":129.87163,"hours":"09:00-17:00","wd":"Q84029","url":"http://www.26martyrs.com/","aka":"日本二十六聖人記念館"},
 {"id":"n2503923838","name":"グラスロード1571","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"42","area":"長崎市","lat":32.73506,"lon":129.87002,"en":"Glass Road 1571","url":"https://www.1571.jp/"},
 {"id":"n1423797426","name":"シーボルト記念館","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"42","area":"長崎市","lat":32.75586,"lon":129.89223,"en":"Siebold Memorial Museum","url":"https://www.city.nagasaki.lg.jp","hours":"Tu-Su 09:00-17:00","wd":"Q1049762"},
-{"id":"w793726175","name":"ド・ロ神父記念館（出津救助院いわし網工場）","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"42","area":"長崎市","lat":32.84392,"lon":129.70092,"en":"name=Memorial House for Father de Rotzthe Reverend Father ：Sardine-fishing net: Shitsu relief Institut Sardine-fishing net Workshop","wd":"Q107323093","url":"https://www.city.nagasaki.lg.jp/kanko/820000/828000/p000827.html"},
+{"id":"w793726175","name":"ド・ロ神父記念館（出津救助院いわし網工場）","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"42","area":"長崎市","lat":32.84392,"lon":129.70092,"en":"Memorial House for Father de Rotzthe Reverend Father","wd":"Q107323093","url":"https://www.city.nagasaki.lg.jp/kanko/820000/828000/p000827.html"},
 {"id":"n9820952490","name":"中の茶屋・清水崑展示館","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"42","area":"長崎市","lat":32.73981,"lon":129.88023},
 {"id":"n3828906058","name":"亀山社中資料館","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"42","area":"長崎市","lat":32.74908,"lon":129.88766,"en":"Kameyama Shachu Museum","wd":"Q11370877","url":"https://www.at-nagasaki.jp/spot/1047"},
 {"id":"w793726185","name":"出津救助院マカロニ工場","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"42","area":"長崎市","lat":32.84365,"lon":129.70123,"en":"Shitsu Relief Institut Macaroni Workshop"},
@@ -1332,6 +1332,7 @@
 {"id":"w718120975","name":"長崎原爆資料館","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"42","area":"長崎市","lat":32.77275,"lon":129.86447,"en":"Nagasaki Atomic Bomb Museum","hours":"Mo-Su 08:30-17:00","wd":"Q1099077"},
 {"id":"n1423821128","name":"長崎孔子廟中国歴代博物館 Confucian Shrine","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"42","area":"長崎市","lat":32.73548,"lon":129.87268,"en":"Koshi-byo & Historical Museum of China"},
 {"id":"n1423821372","name":"長崎市外海歴史民俗資料館","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"42","area":"長崎市","lat":32.84269,"lon":129.69972,"wd":"Q123517238","url":"https://www.city.nagasaki.lg.jp/kanko/820000/828000/p000837.html"},
+{"id":"w253834618","name":"長崎市歴史民俗資料館","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"42","area":"長崎市","lat":32.7728,"lon":129.86503,"en":"Nagasaki City Museum of History and Folklore","url":"https://www.city.nagasaki.lg.jp/page/2481.html"},
 {"id":"n1423821381","name":"長崎市歴史民俗資料館","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"42","area":"長崎市","lat":32.76401,"lon":129.86874},
 {"id":"n4693930592","name":"長崎市永井隆記念館","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"42","area":"長崎市","lat":32.7789,"lon":129.86564,"en":"Nagai Takashi Memorial Museum","hours":"Mo-Su 09:00-17:00; Dec 29-Jan 03 closed","wd":"Q118111277","url":"https://nagaitakashi.nagasakipeace.jp/"},
 {"id":"w1458263737","name":"長崎歴史文化博物館","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"42","area":"長崎市","lat":32.75294,"lon":129.87947,"en":"Nagasaki Museum of History and Culture","url":"https://www.nmhc.jp/","hours":"Mo-Su 08:30-19:00","wd":"Q73613"},
@@ -1514,7 +1515,7 @@
 {"id":"w375933470","name":"爆心地碑","grp":"見る・学ぶ","cat":"歴史的建造物","pref":"42","area":"長崎市","lat":32.77376,"lon":129.86324,"en":"Hypocenter Monument","wd":"Q11569305"},
 {"id":"n5336401732","name":"眼鏡橋","grp":"見る・学ぶ","cat":"歴史的建造物","pref":"42","area":"長崎市","lat":32.74729,"lon":129.87999,"en":"Megane Bridge","wd":"Q74710"},
 {"id":"n13651317328","name":"織部灯籠","grp":"見る・学ぶ","cat":"歴史的建造物","pref":"42","area":"長崎市","lat":32.75381,"lon":129.89331,"m":1},
-{"id":"n9710382017","name":"被爆当時の地層","grp":"見る・学ぶ","cat":"歴史的建造物","pref":"42","area":"長崎市","lat":32.7732,"lon":129.86353,"en":"Ground level at the time of the atomic bombing","m":1},
+{"id":"n9710382017","name":"被爆当時の地層","grp":"見る・学ぶ","cat":"歴史的建造物","pref":"42","area":"長崎市","lat":32.77332,"lon":129.86345,"en":"Ground level at the time of the atomic bombing","m":1},
 {"id":"w248199328","name":"長崎奉行所","grp":"見る・学ぶ","cat":"歴史的建造物","pref":"42","area":"長崎市","lat":32.75254,"lon":129.8798,"m":1},
 {"id":"n9710350117","name":"長崎市原子爆弾無縁死没者追悼祈念堂","grp":"見る・学ぶ","cat":"歴史的建造物","pref":"42","area":"長崎市","lat":32.77687,"lon":129.86287,"m":1},
 {"id":"w736995297","name":"長崎造船所 占勝閣","grp":"見る・学ぶ","cat":"歴史的建造物","pref":"42","area":"長崎市","lat":32.7382,"lon":129.8571,"en":"Mitsubishi Senshokaku Guest House","wd":"Q66092177"},

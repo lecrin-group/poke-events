@@ -1,4 +1,4 @@
-{"schema":1,"updated":"2026-12-21T14:48+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
+{"schema":1,"updated":"2026-12-26T00:09+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
 {"id":"w1568178904","name":"レストパークいの","grp":"買う・街歩き","cat":"お土産・物産館","pref":"39","area":"いの町","lat":33.55007,"lon":133.44077,"m":1},
 {"id":"n8064244285","name":"白猪谷オートキャンプ場","grp":"公園・自然","cat":"キャンプ・グランピング","pref":"39","area":"いの町","lat":33.75204,"lon":133.19792},
 {"id":"w690497249","name":"天然の湯;吾北むささび温泉","grp":"温泉・リラックス","cat":"スーパー銭湯・日帰り温泉","pref":"39","area":"いの町","lat":33.62677,"lon":133.30017},
@@ -33,6 +33,7 @@
 {"id":"of-hand-ov1bc6b2359","name":"風工房","grp":"カフェ・食べる","cat":"スイーツ","pref":"39","area":"中土佐町","lat":33.32977,"lon":133.23089,"url":"https://kaze-sweets.com/"},
 {"id":"n3267197643","name":"鈴ヶ森","grp":"公園・自然","cat":"山","pref":"39","area":"中土佐町","lat":33.35643,"lon":133.05108,"en":"Mt. Suzugamori","wd":"Q31688869"},
 {"id":"w1169279829","name":"久礼大正町市場","grp":"カフェ・食べる","cat":"市場・朝市","pref":"39","area":"中土佐町","lat":33.32906,"lon":133.23066,"en":"Kure Taisho-machi Market","url":"http://xn--3iqz5v2uac6ljot32netg.com/"},
+{"id":"n13044642302","name":"久礼八幡宮","grp":"神社・お寺","cat":"神社","pref":"39","area":"中土佐町","lat":33.32763,"lon":133.22997,"en":"Kure Hachimangu Shrine","url":"https://www.attaka.or.jp/kanko/dtl.php?ID=934","hours":"Mo-Fr 09:00-16:00; Sa 09:00-12:00"},
 {"id":"w1168510071","name":"道の駅 なかとさ","grp":"カフェ・食べる","cat":"道の駅","pref":"39","area":"中土佐町","lat":33.32227,"lon":133.23473,"url":"https://www.nakatosa.com/","wd":"Q33914475"},
 {"id":"n5537391622","name":"西岡酒造","grp":"カフェ・食べる","cat":"酒蔵・ワイナリー・ブルワリー","pref":"39","area":"中土佐町","lat":33.33114,"lon":133.2278,"hours":"Mo-Su 09:00-16:00","m":1},
 {"id":"n13247210796","name":"Cha Cafe Asunaro","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"39","area":"仁淀川町","lat":33.54182,"lon":133.08634,"url":"https://asunaro-cafe.com"},

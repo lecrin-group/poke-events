@@ -1,4 +1,4 @@
-{"schema":1,"updated":"2026-12-21T14:48+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
+{"schema":1,"updated":"2026-12-26T00:09+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
 {"id":"n2043015584","name":"第86番札所 志度寺","grp":"神社・お寺","cat":"お寺","pref":"37","area":"さぬき市","lat":34.32425,"lon":134.17964,"en":"86 Shido-ji","wd":"Q11490894"},
 {"id":"n1047293559","name":"第87番札所 長尾寺 (Nagao-ji);中務茂兵衛の標石　（長尾寺本堂前）","grp":"神社・お寺","cat":"お寺","pref":"37","area":"さぬき市","lat":34.26668,"lon":134.17171,"en":"87 Nagao-ji;Mohei Nakatsukasa Guidepost Stone (In front of 87th Main Hall)","wd":"Q11651831"},
 {"id":"n302548391","name":"第88番札所 大窪寺 (Okubo-ji)","grp":"神社・お寺","cat":"お寺","pref":"37","area":"さぬき市","lat":34.19136,"lon":134.20687,"en":"88 Okubo-ji","wd":"Q667111"},
@@ -1044,7 +1044,7 @@
 {"id":"w903997705","name":"高松市国分寺文化センター","grp":"観る・聴く","cat":"劇場・ホール","pref":"37","area":"高松市","lat":34.2996,"lon":133.95924},
 {"id":"n10933733354","name":"ねこカフェ肉灸","grp":"生きもの","cat":"動物カフェ","pref":"37","area":"高松市","lat":34.33869,"lon":134.05032},
 {"id":"n4627926289","name":"四国村ギャラリー","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"37","area":"高松市","lat":34.34556,"lon":134.10884,"en":"Shikoku Mura Gallery","wd":"Q17211689","url":"https://www.shikokumura.or.jp/guide/facilities/shikokumura-gallery-waterscape-garden/"},
-{"id":"w422803841","name":"屋島寺宝物館","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"37","area":"高松市","lat":34.35777,"lon":134.10103,"en":"Yashima Temple Museum","wd":"Q133052041"},
+{"id":"w422803841","name":"屋島寺宝物館","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"37","area":"高松市","lat":34.35777,"lon":134.10103,"en":"Yashima Temple Museum","url":"https://88shikokuhenro.jp/84yashimaji/","wd":"Q133052041"},
 {"id":"n10312138967","name":"漆芸研究所","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"37","area":"高松市","lat":34.34192,"lon":134.04502},
 {"id":"n1423740501","name":"瀬戸内海歴史民俗資料館","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"37","area":"高松市","lat":34.37835,"lon":133.93126,"wd":"Q11566553"},
 {"id":"w330454413","name":"男木島灯台資料館","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"37","area":"高松市","lat":34.4335,"lon":134.06085,"en":"Ogijima Lighthouse Museum"},
@@ -1214,9 +1214,9 @@
 {"id":"n9520699416","name":"平尾篤勇美術館","grp":"見る・学ぶ","cat":"美術館・ギャラリー","pref":"37","area":"高松市","lat":34.34748,"lon":134.0517},
 {"id":"n11477318438","name":"松村画廊","grp":"見る・学ぶ","cat":"美術館・ギャラリー","pref":"37","area":"高松市","lat":34.34694,"lon":134.04961},
 {"id":"n10304513037","name":"歯ART美術館","grp":"見る・学ぶ","cat":"美術館・ギャラリー","pref":"37","area":"高松市","lat":34.36879,"lon":134.15923},
-{"id":"n1423745215","name":"香川県立ミュージアム","grp":"見る・学ぶ","cat":"美術館・ギャラリー","pref":"37","area":"高松市","lat":34.34972,"lon":134.05329,"en":"The Kagawa Museum","hours":"Mo-Su 09:00-17:00","wd":"Q7743932"},
+{"id":"w248187703","name":"香川県立ミュージアム","grp":"見る・学ぶ","cat":"美術館・ギャラリー","pref":"37","area":"高松市","lat":34.3497,"lon":134.05332,"en":"The Kagawa Museum","url":"https://www.kmuseum.pref.kagawa.lg.jp/","hours":"Mo-Su 09:00-17:00","wd":"Q7743932"},
 {"id":"n1423746523","name":"高松市立塩江美術館","grp":"見る・学ぶ","cat":"美術館・ギャラリー","pref":"37","area":"高松市","lat":34.1756,"lon":134.08127,"wd":"Q123484301","url":"https://www.city.takamatsu.kagawa.jp/museum/shionoe/"},
-{"id":"w331774182","name":"高松市美術館","grp":"見る・学ぶ","cat":"美術館・ギャラリー","pref":"37","area":"高松市","lat":34.34405,"lon":134.04923,"en":"Takamatsu City Museum of Art","wd":"Q11670406","url":"https://www.city.takamatsu.kagawa.jp/museum/takamatsu/"},
+{"id":"w331774182","name":"高松市美術館","grp":"見る・学ぶ","cat":"美術館・ギャラリー","pref":"37","area":"高松市","lat":34.34405,"lon":134.04923,"en":"Takamatsu Art Museum","url":"https://www.city.takamatsu.kagawa.jp/museum/takamatsu/","wd":"Q11670406"},
 {"id":"n1990328693","name":"ラウンドワンスタジアム 高松店","grp":"ゲーム・アミューズメント","cat":"複合アミューズメント","pref":"37","area":"高松市","lat":34.33884,"lon":134.06714,"also":["ボウリング","カラオケ","ゲームセンター","ダーツ","ビリヤード","バッティングセンター","卓球"],"en":"ROUND1 STADIUM","url":"https://www.round1.co.jp/shop/tenpo/kagawa-takamatu.html"},
 {"id":"n10920708004","name":"快活CLUB","grp":"ゲーム・アミューズメント","cat":"複合アミューズメント","pref":"37","area":"高松市","lat":34.33948,"lon":134.05227,"en":"Kaikatsu Club","url":"https://www.kaikatsu.jp/shop/detail/20664.html","hours":"24/7"},
 {"id":"w1310827157","name":"快活CLUB高松中央通り店","grp":"ゲーム・アミューズメント","cat":"複合アミューズメント","pref":"37","area":"高松市","lat":34.3209,"lon":134.0409,"en":"Kaikatsu Club","url":"https://www.kaikatsu.jp/shop/detail/20665.html","hours":"24/7"},
