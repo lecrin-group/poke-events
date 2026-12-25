@@ -13,7 +13,8 @@ import json, re, sys, unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-key = lambda t: re.sub(r"\s+", "", unicodedata.normalize("NFKC", t)).replace("〜", "~")
+# 文末のあとに付く「 3 11」のような数字は、元のサイトの表示の数で毎日変わるので見ない
+key = lambda t: re.sub(r"\s+", "", re.sub(r"(?<=[す。])\s+\d+\s+\d+$", "", unicodedata.normalize("NFKC", t))).replace("〜", "~")
 
 
 def apply(events, table):
