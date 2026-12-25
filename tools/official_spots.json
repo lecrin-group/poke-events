@@ -20458,17 +20458,6 @@
 "url": "https://bandainamco-am.co.jp/kids/asobiparkplus/loc/minatomirai.html"
 },
 {
-"id": "of-namco-NKD00016",
-"name": "あそびパークPLUS ラゾーナ川崎店",
-"grp": "遊園地・テーマパーク",
-"cat": "キッズパーク・屋内遊び場",
-"pref": "14",
-"area": "川崎市幸区",
-"lat": 35.53296,
-"lon": 139.69592,
-"url": "https://bandainamco-am.co.jp/kids/asobiparkplus/loc/kawasaki.html"
-},
-{
 "id": "of-namco-NKD00031",
 "name": "ウルトラアスレチック横浜",
 "grp": "遊園地・テーマパーク",
@@ -29889,28 +29878,6 @@
 "lat": 34.35101,
 "lon": 134.00308,
 "url": "https://www.gigo.co.jp/shops/a-takamatsu"
-},
-{
-"id": "of-gigo-kidsmarket-a-takamatsu",
-"name": "キッズマーケット イオンモール高松",
-"grp": "遊園地・テーマパーク",
-"cat": "キッズパーク・屋内遊び場",
-"pref": "37",
-"area": "高松市",
-"lat": 34.35101,
-"lon": 134.00308,
-"url": "https://www.gigo.co.jp/shops/kidsmarket-a-takamatsu"
-},
-{
-"id": "of-gigo-funvillage-a-takamatsu",
-"name": "【閉店】FUN VILLAGE in TAKAMATSU (GiGO イオンモール高松内)",
-"grp": "ゲーム・アミューズメント",
-"cat": "ゲームセンター",
-"pref": "37",
-"area": "高松市",
-"lat": 34.35101,
-"lon": 134.00308,
-"url": "https://www.gigo.co.jp/shops/funvillage-a-takamatsu"
 },
 {
 "id": "of-gigo-marugame",
