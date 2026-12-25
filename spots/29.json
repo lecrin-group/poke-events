@@ -1192,6 +1192,7 @@
 {"id":"n8554115882","name":"近鉄百貨店","grp":"買う・街歩き","cat":"百貨店","pref":"29","area":"奈良市","lat":34.69486,"lon":135.78461},
 {"id":"of-hand-ovc10bb600d","name":"わぷらす奈良","grp":"体験・インバウンド","cat":"着物・浴衣レンタル","pref":"29","area":"奈良市","lat":34.6818,"lon":135.78899,"url":"http://waplusnara.jp/","aka":"着物レンタル 着付け体験 kimono 茶道体験","also":["茶道・書道・和菓子体験"]},
 {"id":"of-hand-ovf0384418f","name":"わぷらす奈良公園バスターミナル店","grp":"体験・インバウンド","cat":"着物・浴衣レンタル","pref":"29","area":"奈良市","lat":34.68503,"lon":135.83382,"url":"http://waplusnara.jp/","aka":"着物レンタル 着付け体験 kimono 茶道体験 書道体験"},
+{"id":"of-hand-tka41ae08c","name":"彩織着物 Saori Kimono","grp":"体験・インバウンド","cat":"着物・浴衣レンタル","pref":"29","area":"奈良市","lat":34.68293,"lon":135.82796,"url":"https://www.saorikimono.com/","aka":"着物レンタル 着付け体験 kimono rental"},
 {"id":"of-hand-ov0627dcfcc","name":"桜きもの京都 奈良店","grp":"体験・インバウンド","cat":"着物・浴衣レンタル","pref":"29","area":"奈良市","lat":34.68191,"lon":135.82854,"url":"https://www.sakura-kimono-kyoto.com/","aka":"着物レンタル 着付け体験 kimono"},
 {"id":"of-hand-ove6ee119f6","name":"着物あそびにっこり","grp":"体験・インバウンド","cat":"着物・浴衣レンタル","pref":"29","area":"奈良市","lat":34.67782,"lon":135.8357,"url":"http://www.nikkori-nara.com","aka":"着物レンタル 着付け体験 kimono"},
 {"id":"w1134669588","name":"手向山八幡宮","grp":"神社・お寺","cat":"神社","pref":"29","area":"奈良市","lat":34.68797,"lon":135.84468,"en":"Tamukeyama Hachiman Shrine","url":"http://tamukeyama.or.jp/","hours":"Mo-Su 07:00-16:00","wd":"Q11496939"},

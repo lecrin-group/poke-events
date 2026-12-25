@@ -206,7 +206,7 @@ def fix(s):
         s.pop("en", None)
     if kc in (sd.get("movecat") or {}):
         s["grp"], s["cat"] = sd["movecat"][kc]
-    if s["id"] in (sd.get("seturl") or {}) and s.get("url"):
+    if s["id"] in (sd.get("seturl") or {}):   # 2026-12-26 リンクが無い所にも付ける（公式サイトが無く、SNS だけの所）
         s["url"] = sd["seturl"][s["id"]]
     if s["cat"] == "ショッピングセンター（中規模）" and s["id"][1:].isdigit() and s["name"] not in (sd.get("midkeep") or []) and (not MID_OK.search(s["name"]) or MID_NG.search(s["name"])):
         return None

@@ -79746,5 +79746,10 @@
 "lon": 139.67031,
 "key": "ovbe5e91f8f",
 "aka": "金継ぎ体験 金継ぎ教室 kintsugi"
-}
+},
+{"grp": "体験・つくる", "cat": "体験工房", "name": "松代焼窯元 松代陶苑", "addr": "長野県長野市松代町", "url": "http://matsushiro-touen.com/", "lat": 36.56236, "lon": 138.18307, "key": "ovd140ba366", "aka": "陶芸体験 陶芸教室 電動ろくろ 手びねり pottery 松代焼"},
+{"grp": "体験・つくる", "cat": "体験工房", "name": "レザークラフトぱれっと 教室", "addr": "愛知県名古屋市緑区", "url": "https://p-leather.net/", "lat": 35.0927, "lon": 136.966, "key": "ov6ca1ee7c8", "aka": "レザークラフト体験 革小物作り leather craft"},
+{"grp": "体験・インバウンド", "cat": "人力車", "name": "ひこね亀樂車", "addr": "滋賀県彦根市", "url": "http://hikonekirakusya.com/", "lat": 35.26669, "lon": 136.25442, "key": "ov41c84bde1", "aka": "人力車 観光案内 rickshaw 彦根城 亀楽車"},
+{"grp": "体験・つくる", "cat": "体験工房", "name": "アカネス 清水店", "addr": "京都府京都市東山区", "url": "https://akanece.com/", "lat": 34.99828, "lon": 135.77793, "key": "ovf885e253b", "aka": "指輪作り 手作りリング アクセサリー作り ring making"},
+{"grp": "体験・つくる", "cat": "体験工房", "name": "鹿田喜造漆店", "addr": "京都府京都市下京区麩屋町通仏光寺上る俵屋町290", "url": "https://www.instagram.com/shikata_urushi/", "lat": 35.00161, "lon": 135.76571, "key": "ove9b540c18", "aka": "金継ぎ体験 金継ぎ教室 kintsugi 京都金継ぎ工房 漆"}
 ]
