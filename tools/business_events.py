@@ -4,8 +4,9 @@
 # 取り先は主催者・会場の公式の一覧だけ（まとめサイトは使わない）。robots.txt で断っている所は読まない。申し込みが終わったもの・海外だけの会場は入れない
 #   cci 各地の商工会議所・よろず支援拠点・県の産業支援センター（下の CCI の表。同じ形の一覧を1つの読み方で読む。2026-12-21 ナギサ「ビジネスのイベントも」）
 #   jnet21 中小機構 J-Net21 のセミナー告知の新着 RSS（全国。前回分に足していく） / hub 東京都 Startup Hub Tokyo / bigsight 東京ビッグサイト（入場区分が商談） / makuhari 幕張メッセ（対象がビジネス） / osakacci 大阪商工会議所 / sapporocci 札幌商工会議所
+# 使い方：python3 tools/business_events.py（全部。sync-events）／ local（Mac でしか読めない所だけ）
 # 取れなかった取り先は、前回の分（まだ終わっていないもの）をそのまま残す
-import collections, concurrent.futures, datetime, hashlib, html, json, os, re, time, unicodedata, urllib.error, urllib.parse, urllib.request, urllib.robotparser
+import collections, concurrent.futures, datetime, hashlib, html, json, os, re, sys, time, unicodedata, urllib.error, urllib.parse, urllib.request, urllib.robotparser
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "business.json")
 UA = {"User-Agent": "Mozilla/5.0 poke-events-business"}
@@ -260,7 +261,7 @@ CCI = [("noshiro", "能代商工会議所", "05", "能代市", "https://www.nosh
        ("yorozu47", "沖縄県よろず支援拠点", "47", "", "https://yorozu-okinawa.go.jp/?post_type=seminar_info")]
 BIZ = re.compile(r"セミナー|ウェビナー|講座|講演|講習|研修|交流会|相談会|商談会|説明会|勉強会|フォーラム|展示会|見本市|ワークショップ|塾|ゼミナール|研究会|シンポジウム|マッチング|ピッチ|EXPO|ビジネスフェア", re.I)
 NOT = re.compile(r"^終了|【終了】|コーディネーター募集|公募|更新しました|お申込みページ|一覧はこちら|掲載企業募集|マッチングサイト|詳しく見る|ご相談ください|何でもご相談|主催オンライン講座$|日\s*時|^セミナー・イベント$|^セミナー/イベント$|各種セミナー|チケット|販売|検定|満席|定員に達|受付(を)?終了|締め?切|終了しました|中止|延期|入社式|採用|募集要項|アーカイブ|動画配信中|報告書|結果|一覧$|お知らせ$")
-DR = re.compile(r"(?:(20\d\d)\s*[年./-]\s*|令和\s*(\d{1,2})\s*年\s*)?(\d{1,2})\s*[月./]\s*(\d{1,2})(?!\d)\s*日?\s*(?:[（(]\s*([月火水木金土日])|)")
+DR = re.compile(r"(?:(20\d\d)\s*[年./-]\s*|令和\s*(\d{1,2})\s*年\s*)?(\d{1,2})\s*[月./]\s*(\d{1,2})(?!\d|\s*(?:日程|コース))\s*日?\s*(?:[（(]\s*([月火水木金土日])|)")
 OLD = re.compile(r"平成|令和\s*元年|令和\s*[1-7]年(?!度)|20(?:0\d|1\d|2[0-5])年")
 
 def day(x):
@@ -283,6 +284,44 @@ def day(x):
 
 MAXOPEN = 25   # 1つの一覧で開く催しのページの数の上限
 
+# 2026-12-27 GitHub のサーバーからは時間切れで読めない6か所（日本の普通の回線なら読める。robots.txt でも断っていない）。
+# Mac で `python3 tools/business_events.py local` を動かすと tools/business_local.json に置かれ、本番はそれを使う（動かさなければ新しい催しは増えない）。
+# ノーステック財団はサーバーに 403（お断り）を返すので、ここには入れない
+LOCAL = ("kanazawa", "tsu", "himeji", "saga", "obihiro", "takamatsu")
+# 古いお知らせ（2014〜2025年）を年を書かずに残している一覧。題名か URL に今年度の年がはっきりあり、日付も題名か催しのページにあるものだけ入れる（津。2026-12-27。一覧の隣の文字は別の催しの日付のことがあった）
+YEARLESS = ("tsu",)
+def has_year(t, href):
+    y = TODAY.year
+    fy = y if TODAY.month >= 4 else y - 1
+    pat = "|".join([str(y), str(y + 1), str(fy)] + [rf"(?:令和|R)\s*\.?{x - 2018}(?!\d)" for x in (y, y + 1, fy)])
+    return bool(re.search(pat, t + " " + href))
+LOCAL_JSON = os.path.join(ROOT, "tools", "business_local.json")
+LOCAL_RUN = False
+
+def load_local():
+    return json.load(open(LOCAL_JSON, encoding="utf-8")) if os.path.exists(LOCAL_JSON) else {}
+
+def kept(sid, name):
+    if sid in LOCAL and sid in load_local():
+        return load_local()[sid]
+    old = json.load(open(OUT, encoding="utf-8")).get("events", []) if os.path.exists(OUT) else []
+    return [e for e in old if e["id"].startswith("bz-cci-") and e["src"] == name]
+
+def local():
+    """LOCAL の分だけ読んで business_local.json に。読めなかった所は前のまま。business.json は触らない"""
+    global LOCAL_RUN
+    LOCAL_RUN = True
+    rows = [r for r in CCI if r[0] in LOCAL]
+    d = load_local()
+    with concurrent.futures.ThreadPoolExecutor(6) as ex:
+        for r, got in zip(rows, ex.map(cci1, rows)):
+            if got is not None:
+                d[r[0]] = sorted((e for e in got if e["end"] >= T and e["url"].startswith("https://")), key=lambda e: (e["start"], e["id"]))
+    d = {k: [e for e in d[k] if e["end"] >= T] for k in sorted(d) if k in LOCAL}
+    with open(LOCAL_JSON, "w", encoding="utf-8") as f:
+        f.write(json.dumps(d, ensure_ascii=False, indent=0) + "\n")
+    print("business_local.json", {k: len(v) for k, v in d.items()})
+
 # 2026-12-27 1か所ずつだと30分の制限をこえるので、6か所ずつ同時に読む（サイトは全部別。1つのサイトは今までどおり間をあけて順番に読む）
 def cci(city):
     with concurrent.futures.ThreadPoolExecutor(6) as ex:
@@ -294,14 +333,19 @@ def cci1(row):
     try:
         h = get(u)
     except Exception as ex:
-        print("  ", name, "読めない", repr(ex)[:60]); return out
-    dom = re.sub(r"^www\.", "", u.split("/")[2]); n = opened = 0; seen = set()
+        if LOCAL_RUN:
+            print("  ", name, "読めない", repr(ex)[:60]); return None
+        out = kept(sid, name)      # 読めなければ、Mac で読んだ分か前回の分を残す
+        print("  ", name, "読めない", repr(ex)[:60], "→ 残した", len(out)); return out
+    dom = re.sub(r"^www\.", "", u.split("/")[2]); n = opened = 0; seen = set(); bad = []
     for m in re.finditer(r'<a\s[^>]*href="([^"#]+)"[^>]*>(.*?)</a>', h, re.S):
         t, href = TX(m.group(2)), urllib.parse.urljoin(u, m.group(1).strip())
         host = href.split("/")[2] if href.startswith("http") else ""
         if not (8 <= len(t) <= 150) or href in seen or not (host.endswith(dom) or host.endswith((".lg.jp", ".go.jp", "nahacci.com"))) or not BIZ.search(t) or NOT.search(t) or OLD.search(t) or re.fullmatch(r"(?:他団体)?(?:セミナー|イベント)\s*(?:[&＆・]|&amp;)?\s*(?:イベント|情報)?\s*", t):
             continue
         tt = re.sub(r"^20\d\d\s*[年./]\s*\d{1,2}\s*[月./]\s*\d{1,2}\s*日?\s+(?=.*(?:開催日|\d{1,2}\s*[/月]\s*\d{1,2}))", "", t)   # 頭の「載せた日」は飛ばす（長崎県中央会など）
+        if sid in YEARLESS and not has_year(t, href):
+            continue
         a = day(re.split(r"申込|締切|しめきり|受付|まで", tt)[0])   # 題名の日付（申込しめ切りの日は使わない）
         if not a and not href.lower().endswith(".pdf") and opened < MAXOPEN:   # 無ければページを開き「日時・開催日」の欄の日付
             opened += 1
@@ -309,9 +353,9 @@ def cci1(row):
                 x = TX(get(href))
                 lb = re.search(r"(?:日\s*時|開催日時?|開催期間|日\s*程|期\s*日|と\s*き)\s*[:：]?\s*(.{0,60})", x)
                 a = day(lb.group(1)) if lb else ""
-            except Exception:
-                pass
-        if not a:   # 一覧で題名のすぐ後ろに書いてある日付（となりの催しの日付を拾わないよう、すぐ後ろの45字だけ）
+            except Exception as ex:
+                bad.append(repr(ex)[:50])
+        if not a and sid not in YEARLESS:   # 一覧で題名のすぐ後ろに書いてある日付（となりの催しの日付を拾わないよう、すぐ後ろの45字だけ）
             a = day(re.split(r"申込|締切|まで", TX(h[m.end():m.end() + 300])[:45])[0])
         if not a:
             continue
@@ -323,10 +367,11 @@ def cci1(row):
             continue
         if t in seen or NOT.search(t) or len(t) < 8 or re.fullmatch(r"(?:他団体)?(?:セミナー|イベント)\s*(?:[&＆・]|&amp;)?\s*(?:イベント|情報)?\s*", t):   # 見出しだけの題名は入れない。同じ一覧に同じ講座が2回出るときは最初の1つ
             continue
+        t = re.sub(r"^「(.+)」の受付を開始しました$", r"\1", t).strip()      # 姫路
         on = bool(re.search(r"オンライン|Zoom|ウェビナー|Web配信|WEB", t, re.I))
         seen.add(href); seen.add(t); n += 1
         out.append(ev("cci", t, a, a, href.replace("http://", "https://"), name, pref, cty, name if not on else "オンライン", online=on))
-    print("  ", name, n)
+    print("  ", name, n, f"（催しのページ {opened} のうち読めない {len(bad)}：{bad[0]}）" if bad else "")
     return out
 
 # 2026-12-21 ナギサ「全部お願い」（東京・名古屋・横浜など大都市の商工会議所が読めない分）：国の中小企業基盤整備機構 J-Net21 の
@@ -390,4 +435,4 @@ def main():
     print("business.json", len(res), collections.Counter(e["cat"] for e in res), "オンライン", sum("online" in e for e in res))
 
 if __name__ == "__main__":
-    main()
+    local() if "local" in sys.argv[1:] else main()

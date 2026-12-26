@@ -19,7 +19,8 @@ def todo(out):
     rows = []
     for c, (data, table) in F.items():
         done = {key(k) for k in load(table)}
-        for e in load(data)["events"]:
+        more = sum(load("tools/business_local.json").values(), []) if c == "b" and (ROOT / "tools/business_local.json").exists() else []
+        for e in load(data)["events"] + more:
             t = " ".join(e["title"].split()).replace("|", "｜")
             if not e.get("en") and JA.search(t) and key(e["title"]) not in done:
                 done.add(key(e["title"])); rows.append((c, t, " ".join((e.get("venue") or "").split()).replace("|", "｜")))
