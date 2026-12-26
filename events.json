@@ -1392,6 +1392,20 @@
    "enT": 1
   },
   {
+   "id": "pk27b-2574",
+   "title": "大阪国際空港周辺デジタルスタンプラリー",
+   "pref": "27",
+   "area": "箕面市",
+   "venue": "7市(箕面市、池田市、伊丹市、川西市、吹田市、宝塚市、豊中市)合計29スポット",
+   "cat": "フェス・祭り",
+   "start": "2026-09-14",
+   "end": "2027-01-12",
+   "url": "https://minohkankou.net/seasonalinfo/2574/",
+   "src": "箕面市観光協会",
+   "en": "Osaka International Airport Area Digital Stamp Rally",
+   "enT": 1
+  },
+  {
    "id": "pk28b-1985",
    "title": "ひめのみち",
    "pref": "28",
@@ -10885,20 +10899,6 @@
    "enT": 1
   },
   {
-   "id": "pk27b-2694",
-   "title": "第23回 箕面の山大掃除大作戦",
-   "pref": "27",
-   "area": "箕面市",
-   "venue": "基本的に箕面駅前発着ですが、勝尾寺川沿いなどを清掃する際は一部現地に近い場所で集合・発着のコースがあります。",
-   "cat": "フェス・祭り",
-   "start": "2026-12-01",
-   "end": "2026-12-26",
-   "url": "https://minohkankou.net/seasonalinfo/2694/",
-   "src": "箕面市観光協会",
-   "en": "23rd Mt. Minoh Big Cleanup",
-   "enT": 1
-  },
-  {
    "id": "pk28-6862",
    "title": "淡路島で冬季限定「クリスマスRIB 2026」",
    "pref": "28",
@@ -13034,6 +13034,20 @@
    "url": "https://www.maebashibungakukan.jp/kikaku/8693.html",
    "src": "前橋文学館",
    "en": "My World of Sakutaro: Award-Winning Works",
+   "enT": 1
+  },
+  {
+   "id": "pk27b-2686",
+   "title": "【日曜日開催】止々呂美ふれあい朝市(12月)",
+   "pref": "27",
+   "area": "箕面市",
+   "venue": "箕面市上止々呂美内信寺北(国道43号沿い) 駐車場30台(無料)トイレあり",
+   "cat": "フェス・祭り",
+   "start": "2026-12-06",
+   "end": "2026-12-27",
+   "url": "https://minohkankou.net/seasonalinfo/2686/",
+   "src": "箕面市観光協会",
+   "en": "Todoromi Fureai Morning Market (Sundays, December)",
    "enT": 1
   },
   {
@@ -18702,34 +18716,6 @@
    "enT": 1
   },
   {
-   "id": "sc-okayama-u-e7316610",
-   "title": "レインボーコンサート バレエとピアノと語りによる「くるみ割り人形」ハイライト",
-   "pref": "33",
-   "area": "",
-   "venue": "Junko Fukutake Hall",
-   "cat": "ライブ",
-   "start": "2026-12-26",
-   "end": "2026-12-26",
-   "url": "https://www.okayama-u.ac.jp/tp/event/event_id3956.html",
-   "src": "岡山大学",
-   "en": "Rainbow Concert: The Nutcracker Highlights with Ballet, Piano and Narration",
-   "enT": 1
-  },
-  {
-   "id": "sc-tsukuba-tech-ea04d9ed",
-   "title": "12月26日 「学ぼう!TX講座~TXのユニバーサルデザイン~」",
-   "pref": "08",
-   "area": "つくば市",
-   "venue": "筑波技術大学",
-   "cat": "フェス・祭り",
-   "start": "2026-12-26",
-   "end": "2026-12-26",
-   "url": "https://www.tsukuba-tech.ac.jp/announcements/2026/12/04002158.html",
-   "src": "筑波技術大学",
-   "en": "TX Lecture: Universal Design on the Tsukuba Express (Dec 26)",
-   "enT": 1
-  },
-  {
    "id": "showakinen-shogatsukazari-2026",
    "title": "年中行事「正月飾り」＠こもれびの里",
    "pref": "13",
@@ -18780,18 +18766,6 @@
    "url": "https://trx.jp/schejule",
    "src": "https://trx.jp/schejule",
    "en": "Tokyo City Flea Market (Oi Racecourse)"
-  },
-  {
-   "id": "vn-johall-90afb3af",
-   "title": "M!LK",
-   "pref": "27",
-   "area": "大阪市中央区",
-   "venue": "大阪城ホール",
-   "cat": "フェス・祭り",
-   "start": "2026-12-26",
-   "end": "2026-12-26",
-   "url": "https://kyodo-osaka.co.jp/search/detail/12687",
-   "src": "大阪城ホール"
   },
   {
    "id": "vn-portmesse-bced3fa9",
@@ -21969,17 +21943,17 @@
    "enT": 1
   },
   {
-   "id": "pk27b-2756",
-   "title": "【勝尾寺】 初詣・新春行事のご案内",
+   "id": "pk27b-2757",
+   "title": "【帝釈寺】 初詣・新春行事のご案内",
    "pref": "27",
    "area": "箕面市",
-   "venue": "勝尾寺",
+   "venue": "帝釈寺",
    "cat": "フェス・祭り",
    "start": "2026-12-31",
-   "end": "2027-01-05",
-   "url": "https://minohkankou.net/seasonalinfo/2756/",
+   "end": "2027-01-03",
+   "url": "https://minohkankou.net/seasonalinfo/2757/",
    "src": "箕面市観光協会",
-   "en": "Katsuo-ji Temple: Hatsumode & New Year Events",
+   "en": "Taishaku-ji Temple: Hatsumode & New Year Events",
    "enT": 1
   },
   {
@@ -25811,17 +25785,17 @@
    "enT": 1
   },
   {
-   "id": "pk27b-2748",
-   "title": "【箕面山 瀧安寺】 初詣・新春行事のご案内",
+   "id": "pk27b-2755",
+   "title": "【聖天宮 西江寺】 初詣・新春行事のご案内",
    "pref": "27",
    "area": "箕面市",
-   "venue": "箕面山 瀧安寺",
+   "venue": "聖天宮 西江寺",
    "cat": "フェス・祭り",
    "start": "2027-01-01",
-   "end": "2027-01-07",
-   "url": "https://minohkankou.net/seasonalinfo/2748/",
+   "end": "2027-01-15",
+   "url": "https://minohkankou.net/seasonalinfo/2755/",
    "src": "箕面市観光協会",
-   "en": "Minoh Ryuan-ji Temple: Hatsumode & New Year Events",
+   "en": "Shotengu Saiko-ji Temple: New Year Visit (Hatsumode) and New Year Events",
    "enT": 1
   },
   {
@@ -39760,7 +39734,7 @@
    "id": "pk43h-innadedrumevdate20270116",
    "title": "みんなで叩こう ~雨をよぶたいこものがたり~",
    "pref": "43",
-   "area": "宇土市",
+   "area": "熊本市",
    "venue": "宇土市民会館 大会議室(熊本県宇土市123)",
    "cat": "フェス・祭り",
    "start": "2027-01-16",
@@ -45033,6 +45007,18 @@
    "enT": 1
   },
   {
+   "id": "vn-portmesse-1ffe1289",
+   "title": "NEXZ 1ST ASIA TOUR<SAUCIN’THE WORLD>IN JAPAN",
+   "pref": "23",
+   "area": "名古屋市港区",
+   "venue": "ポートメッセなごや 第1展示館",
+   "cat": "ライブ",
+   "start": "2027-01-23",
+   "end": "2027-01-24",
+   "url": "https://www.kyodotokai.co.jp",
+   "src": "ポートメッセなごや"
+  },
+  {
    "id": "akarenga-aozora-relay-2027",
    "title": "第20回横浜あおぞらリレーマラソンin赤レンガ",
    "pref": "14",
@@ -46938,6 +46924,18 @@
    "url": "https://www.livenationhip.co.jp/all-events/bruno-mars-tickets-ae147754",
    "src": "https://www.tokyo-dome.co.jp/dome/event/schedule.html?date=2027-01-01",
    "en": "Bruno Mars - The Romantic Tour in Japan (Tokyo Dome)"
+  },
+  {
+   "id": "vn-portmesse-c62ad8f3",
+   "title": "AI・DX総合展2027 冬 名古屋",
+   "pref": "23",
+   "area": "名古屋市港区",
+   "venue": "ポートメッセなごや 第2展示館",
+   "cat": "フェス・祭り",
+   "start": "2027-01-27",
+   "end": "2027-01-29",
+   "url": "https://schema.org\",\"@type\":\"Event\",\"name\":\"NiziU",
+   "src": "ポートメッセなごや"
   },
   {
    "id": "ariake-20270128-toukenranbu",

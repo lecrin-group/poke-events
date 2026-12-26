@@ -6227,7 +6227,8 @@
 "venue": "Junko Fukutake Hall",
 "addr": "",
 "open": "地域の方",
-"shut": false
+"shut": false,
+"skip": 1
 }
 ],
 "https://www.okayama-u.ac.jp/tp/event/event_id3979.html": [
@@ -7296,7 +7297,8 @@
 "venue": "SO GOOD books & styles（静岡県藤枝市藤枝1丁目4 -12江﨑新聞ビル3階）",
 "addr": "",
 "open": "",
-"shut": false
+"shut": false,
+"skip": 1
 }
 ],
 "https://www.shizuoka.ac.jp/event/detail.html?CN=12496": [
@@ -10166,7 +10168,8 @@
 "venue": "",
 "addr": "",
 "open": "地域の方",
-"shut": false
+"shut": false,
+"skip": 1
 }
 ],
 "https://www.tsukuba-tech.ac.jp/announcements/2026/12/15002177.html": [
@@ -11039,7 +11042,8 @@
 "venue": "琉球大学 千原キャンパス",
 "addr": "",
 "open": "",
-"shut": false
+"shut": false,
+"skip": 1
 }
 ],
 "https://www.u-ryukyu.ac.jp/event/98764/": [
