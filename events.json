@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-25T15:48:00+09:00",
+ "updated": "2026-12-26T15:50:00+09:00",
  "events": [
   {
    "id": "expo70-20260314-beforeafter",
@@ -1387,6 +1387,20 @@
    "url": "https://www.hyogo-tourism.jp/event/detail_6677.html",
    "src": "兵庫県公式観光サイト 兵庫観光ナビ",
    "en": "Try Kendo!",
+   "enT": 1
+  },
+  {
+   "id": "pk27b-2574",
+   "title": "大阪国際空港周辺デジタルスタンプラリー",
+   "pref": "27",
+   "area": "箕面市",
+   "venue": "7市(箕面市、池田市、伊丹市、川西市、吹田市、宝塚市、豊中市)合計29スポット",
+   "cat": "フェス・祭り",
+   "start": "2026-09-14",
+   "end": "2027-01-12",
+   "url": "https://minohkankou.net/seasonalinfo/2574/",
+   "src": "箕面市観光協会",
+   "en": "Osaka International Airport Area Digital Stamp Rally",
    "enT": 1
   },
   {
@@ -10861,6 +10875,20 @@
    "enT": 1
   },
   {
+   "id": "pk27b-2694",
+   "title": "第23回 箕面の山大掃除大作戦",
+   "pref": "27",
+   "area": "箕面市",
+   "venue": "基本的に箕面駅前発着ですが、勝尾寺川沿いなどを清掃する際は一部現地に近い場所で集合・発着のコースがあります。",
+   "cat": "フェス・祭り",
+   "start": "2026-12-01",
+   "end": "2026-12-26",
+   "url": "https://minohkankou.net/seasonalinfo/2694/",
+   "src": "箕面市観光協会",
+   "en": "23rd Mt. Minoh Big Cleanup",
+   "enT": 1
+  },
+  {
    "id": "pk28-6862",
    "title": "淡路島で冬季限定「クリスマスRIB 2026」",
    "pref": "28",
@@ -14930,7 +14958,7 @@
    "title": "すぐ行こ!すぐソコ!すごスノー!! スタンプラリー",
    "pref": "34",
    "area": "庄原市",
-   "venue": "広島県内7スキー場",
+   "venue": "広島県内7スキー場+対象施設",
    "cat": "フェス・祭り",
    "start": "2026-12-18",
    "end": "2027-02-28",
@@ -16164,6 +16192,19 @@
    "en": "Snow Man DOME TOUR 2026-2027 ALL SUITE (Tokyo Dome)"
   },
   {
+   "id": "wintercup-2026",
+   "title": "SoftBank ウインターカップ2026 第79回全国高等学校バスケットボール選手権大会",
+   "pref": "13",
+   "area": "渋谷区",
+   "venue": "東京体育館 ほか",
+   "cat": "スポーツ",
+   "start": "2026-12-23",
+   "end": "2026-12-29",
+   "url": "https://wintercup2026.japanbasketball.jp/",
+   "src": "https://wintercup2026.japanbasketball.jp/",
+   "en": "SoftBank Winter Cup 2026: All-Japan High School Basketball Championship"
+  },
+  {
    "id": "xmas26-risoukyo",
    "title": "鯉艸郷クリスマスマーケット2026",
    "pref": "02",
@@ -16286,20 +16327,6 @@
    "url": "https://www.kyoto-aquarium.com/lp/winternightaqua/",
    "src": "京都観光Navi（京都市観光協会）",
    "en": "Aquarium at Night: Winter Season (Kyoto Aquarium)",
-   "enT": 1
-  },
-  {
-   "id": "pk27b-2715",
-   "title": "箕面大滝クリスマスライトアップ",
-   "pref": "27",
-   "area": "箕面市",
-   "venue": "箕面大滝",
-   "cat": "公園・庭園",
-   "start": "2026-12-24",
-   "end": "2026-12-27",
-   "url": "https://minohkankou.net/seasonalinfo/2715/",
-   "src": "箕面市観光協会",
-   "en": "Minoh Falls Christmas Light-Up",
    "enT": 1
   },
   {
@@ -17200,20 +17227,6 @@
    "url": "https://yamagatakanko.com/festivals/detail_13324.html",
    "src": "山形県公式観光サイト やまがたへの旅",
    "en": "Kaminoyama Castle Workshop: New Year Decorations & Lucky Rakes",
-   "enT": 1
-  },
-  {
-   "id": "pk06-13925",
-   "title": "【樹氷鑑賞にオススメ】蔵王ライザワールド往復リフト券",
-   "pref": "06",
-   "area": "上山市",
-   "venue": "上山市",
-   "cat": "フェス・祭り",
-   "start": "2026-12-26",
-   "end": "2027-03-14",
-   "url": "https://widgets.bokun.io/online-sales/d763923c-2ed0-4965-864a-55b5268cd29a/experience/1286798",
-   "src": "山形県公式観光サイト やまがたへの旅",
-   "en": "Zao Liza World Round-Trip Lift Ticket for Viewing Snow Monsters",
    "enT": 1
   },
   {
@@ -18151,6 +18164,18 @@
    "src": "京都観光Navi（京都市観光協会）"
   },
   {
+   "id": "pk26-singleeventid16028",
+   "title": "京都ハンナリーズ12月26日(土)~27日(日)琉球ゴールデンキングス戦【島津アリーナ京都】",
+   "pref": "26",
+   "area": "京都市北区",
+   "venue": "島津アリーナ京都(京都府立体育館)",
+   "cat": "フェス・祭り",
+   "start": "2026-12-26",
+   "end": "2026-12-27",
+   "url": "https://game.hannaryz.jp/gamelp/game_20261226_20261227/",
+   "src": "京都観光Navi（京都市観光協会）"
+  },
+  {
    "id": "pk26-singleeventid16030",
    "title": "クリスマスチャリティコンサートVol.17 聖夜の響き~メサイアとミュージカル~【京都市立京都堀川音楽高等学校 音楽ホール】",
    "pref": "26",
@@ -18945,6 +18970,19 @@
    "en": "Girl'Bomb!! Year-End Thanksgiving Festival (Idol Live)"
   },
   {
+   "id": "budokan-20261227-tk",
+   "title": "TK from 凛として時雨",
+   "pref": "13",
+   "area": "千代田区",
+   "venue": "日本武道館",
+   "cat": "ライブ",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "url": "https://www.nipponbudokan.or.jp/",
+   "src": "https://www.nipponbudokan.or.jp/",
+   "en": "TK from Ling tosite sigure at Nippon Budokan"
+  },
+  {
    "id": "expo70-flea-market-20261227",
    "title": "万博フリマ「東の広場」",
    "pref": "27",
@@ -18970,6 +19008,19 @@
    "src": "https://www.fmfm-king.com/amaiseki12-27/",
    "en": "Osaka Ama Site Park Festival (Market, Marche & Food Trucks)",
    "enT": 1
+  },
+  {
+   "id": "hanazono-rugby-106-2026",
+   "title": "第106回全国高等学校ラグビーフットボール大会（花園）",
+   "pref": "27",
+   "area": "東大阪市",
+   "venue": "東大阪市花園ラグビー場・東大阪市多目的球技広場",
+   "cat": "スポーツ",
+   "start": "2026-12-27",
+   "end": "2027-01-07",
+   "url": "https://www.rugby-japan.jp/news/54349",
+   "src": "https://www.rugby-japan.jp/news/54349",
+   "en": "106th All-Japan High School Rugby Tournament (Hanazono)"
   },
   {
    "id": "pk01a-eventscartsnum5582",
@@ -20334,6 +20385,19 @@
    "en": "Genin wa Jibun ni Aru. GNJB FC Limited Tour Laboratory (Zepp Haneda)"
   },
   {
+   "id": "budokan-20261228-yellowmonkey",
+   "title": "THE YELLOW MONKEY",
+   "pref": "13",
+   "area": "千代田区",
+   "venue": "日本武道館",
+   "cat": "ライブ",
+   "start": "2026-12-28",
+   "end": "2026-12-28",
+   "url": "https://www.nipponbudokan.or.jp/",
+   "src": "https://www.nipponbudokan.or.jp/",
+   "en": "THE YELLOW MONKEY at Nippon Budokan"
+  },
+  {
    "id": "hs-soccer-105-2026",
    "title": "第105回 全国高校サッカー選手権大会",
    "pref": "13",
@@ -20401,6 +20465,20 @@
    "enT": 1
   },
   {
+   "id": "pk06-13925",
+   "title": "【樹氷鑑賞にオススメ】蔵王ライザワールド往復リフト券",
+   "pref": "06",
+   "area": "上山市",
+   "venue": "上山市",
+   "cat": "フェス・祭り",
+   "start": "2026-12-28",
+   "end": "2027-03-14",
+   "url": "https://widgets.bokun.io/online-sales/d763923c-2ed0-4965-864a-55b5268cd29a/experience/1286798",
+   "src": "山形県公式観光サイト やまがたへの旅",
+   "en": "Zao Liza World Round-Trip Lift Ticket for Viewing Snow Monsters",
+   "enT": 1
+  },
+  {
    "id": "pk09c-7306",
    "title": "イヴァーム音楽教室 ウィンターコンサート",
    "pref": "09",
@@ -20441,6 +20519,18 @@
    "src": "J:Com 浦安音楽ホール",
    "en": "Welcome the New Year Quietly: Play and Sing Together Concert",
    "enT": 1
+  },
+  {
+   "id": "pk13m-18434",
+   "title": "特別イベント お正月まつり【PLAY! PARK】",
+   "pref": "13",
+   "area": "立川市",
+   "venue": "PLAY! PARK",
+   "cat": "フェス・祭り",
+   "start": "2026-12-28",
+   "end": "2027-01-24",
+   "url": "https://tokyo-tachikawa.org/event/18434/",
+   "src": "立川観光協会"
   },
   {
    "id": "pk14a-evbidyw13551",
@@ -20656,6 +20746,19 @@
    "url": "https://rapstar-abema.com",
    "src": "https://ariake-arena.tokyo/event/",
    "en": "STARZ 2026 - Rap Star Finals (Ariake Arena)"
+  },
+  {
+   "id": "budokan-20261229-bucktick",
+   "title": "BUCK∞TICK",
+   "pref": "13",
+   "area": "千代田区",
+   "venue": "日本武道館",
+   "cat": "ライブ",
+   "start": "2026-12-29",
+   "end": "2026-12-29",
+   "url": "https://www.nipponbudokan.or.jp/",
+   "src": "https://www.nipponbudokan.or.jp/",
+   "en": "BUCK∞TICK at Nippon Budokan"
   },
   {
    "id": "comiket-c109-2026",
@@ -21016,6 +21119,19 @@
    "end": "2026-12-29",
    "url": "https://www.yumebanchi.jp/event/53689/",
    "src": "大阪城ホール"
+  },
+  {
+   "id": "budokan-20261230-hotei",
+   "title": "布袋寅泰",
+   "pref": "13",
+   "area": "千代田区",
+   "venue": "日本武道館",
+   "cat": "ライブ",
+   "start": "2026-12-30",
+   "end": "2026-12-30",
+   "url": "https://www.nipponbudokan.or.jp/",
+   "src": "https://www.nipponbudokan.or.jp/",
+   "en": "Tomoyasu Hotei at Nippon Budokan"
   },
   {
    "id": "fj-7ac840-20261230",
@@ -22017,6 +22133,18 @@
    "src": "あをによし なら旅ネット（奈良県ビジターズビューロー）",
    "en": "Kannon Mando-e: Ten Thousand Lights (Hase-dera Temple)",
    "enT": 1
+  },
+  {
+   "id": "pk29-ueqb87i2q6",
+   "title": "除夜の鐘【宝山寺(ほうざんじ)】",
+   "pref": "29",
+   "area": "生駒市",
+   "venue": "宝山寺",
+   "cat": "フェス・祭り",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "url": "https://yamatoji.nara-kankou.or.jp/01shaji/02tera/02west_area/hozanji/event/ueqb87i2q6/",
+   "src": "あをによし なら旅ネット（奈良県ビジターズビューロー）"
   },
   {
    "id": "pk29a-10212",
@@ -25775,18 +25903,16 @@
    "enT": 1
   },
   {
-   "id": "pk27b-2748",
-   "title": "【箕面山 瀧安寺】 初詣・新春行事のご案内",
+   "id": "pk27b-2755",
+   "title": "【聖天宮 西江寺】 初詣・新春行事のご案内",
    "pref": "27",
    "area": "箕面市",
-   "venue": "箕面山 瀧安寺",
+   "venue": "聖天宮 西江寺",
    "cat": "フェス・祭り",
    "start": "2027-01-01",
-   "end": "2027-01-07",
-   "url": "https://minohkankou.net/seasonalinfo/2748/",
-   "src": "箕面市観光協会",
-   "en": "Minoh Ryuan-ji Temple: Hatsumode & New Year Events",
-   "enT": 1
+   "end": "2027-01-15",
+   "url": "https://minohkankou.net/seasonalinfo/2755/",
+   "src": "箕面市観光協会"
   },
   {
    "id": "pk27e-50179",
@@ -27780,6 +27906,19 @@
    "en": "New Year at Tokyo Metropolitan Gardens: Tonogayato Gardens"
   },
   {
+   "id": "univ-rugby-63-semifinal-2027",
+   "title": "第63回全国大学ラグビーフットボール選手権大会 準決勝",
+   "pref": "13",
+   "area": "新宿区",
+   "venue": "MUFGスタジアム（国立競技場）",
+   "cat": "スポーツ",
+   "start": "2027-01-02",
+   "end": "2027-01-02",
+   "url": "https://www.rugby-japan.jp/tournament/8959",
+   "src": "https://www.rugby-japan.jp/tournament/8959",
+   "en": "63rd All-Japan University Rugby Championship: Semifinals"
+  },
+  {
    "id": "yagiyama-zoo-newyear-2027",
    "title": "八木山動物公園 令和9年 正月開園イベント",
    "pref": "04",
@@ -28897,6 +29036,19 @@
    "url": "https://www.yokohama-arena.co.jp/event/detail/travis-japan-concert-tour-2027-jewelry-basket",
    "src": "https://www.yokohama-arena.co.jp/event/detail/travis-japan-concert-tour-2027-jewelry-basket",
    "en": "Travis Japan Concert Tour 2027 Jewelry Basket (Yokohama)"
+  },
+  {
+   "id": "budokan-kakizome-63-2027",
+   "title": "第63回全日本書初め大展覧会 席書大会",
+   "pref": "13",
+   "area": "千代田区",
+   "venue": "日本武道館",
+   "cat": "フェス・祭り",
+   "start": "2027-01-05",
+   "end": "2027-01-05",
+   "url": "https://www.nipponbudokan.or.jp/activities/shodo/kakizome/",
+   "src": "https://www.nipponbudokan.or.jp/activities/shodo/kakizome/",
+   "en": "63rd All-Japan New Year Calligraphy Contest"
   },
   {
    "id": "dezome-hiroshima-2027",
@@ -31803,6 +31955,30 @@
    "enT": 1
   },
   {
+   "id": "pk13m-17786",
+   "title": "新春子ども凧あげ大会 ~みんなで元気よく遊ぼう~",
+   "pref": "13",
+   "area": "立川市",
+   "venue": "多摩川河川敷市民運動場(柴崎福祉会館南側)",
+   "cat": "フェス・祭り",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "url": "https://tokyo-tachikawa.org/event/17786/",
+   "src": "立川観光協会"
+  },
+  {
+   "id": "pk13m-18138",
+   "title": "たましん美術館企画展「存在を問う―多摩の美術家3人展II 桑名紗衣子/佐藤幸恵/増川寿一」",
+   "pref": "13",
+   "area": "立川市",
+   "venue": "たましん美術館",
+   "cat": "展示会",
+   "start": "2027-01-09",
+   "end": "2027-03-22",
+   "url": "https://tokyo-tachikawa.org/event/18138/",
+   "src": "立川観光協会"
+  },
+  {
    "id": "pk13o-9092",
    "title": "「刀剣展」",
    "pref": "13",
@@ -33179,6 +33355,58 @@
    "en": "Forest Bonfire Cafe at Wako Jurin Park"
   },
   {
+   "id": "zepp-20270109-blacklive",
+   "title": "BLACK LIVE -Rise of Starless-",
+   "pref": "14",
+   "area": "横浜市西区",
+   "venue": "KT Zepp Yokohama",
+   "cat": "ライブ",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "url": "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=155035",
+   "src": "https://www.zepp.co.jp/hall/yokohama/schedule/single/?rid=155035",
+   "en": "BLACK LIVE -Rise of Starless-"
+  },
+  {
+   "id": "zepp-20270109-hakoniwa",
+   "title": "OTONA CHILD.presents『超HAKONIWA！』",
+   "pref": "27",
+   "area": "大阪市此花区",
+   "venue": "Zepp Osaka Bayside",
+   "cat": "ライブ",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "url": "https://www.zepp.co.jp/hall/osakabayside/schedule/single/?rid=162281",
+   "src": "https://www.zepp.co.jp/hall/osakabayside/schedule/single/?rid=162281",
+   "en": "OTONA CHILD. presents Cho HAKONIWA!"
+  },
+  {
+   "id": "zepp-20270109-lienel",
+   "title": "Lienel New Year Party 〜あけおめ2027〜",
+   "pref": "13",
+   "area": "大田区",
+   "venue": "Zepp Haneda(TOKYO)",
+   "cat": "ライブ",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "url": "https://www.zepp.co.jp/hall/haneda/schedule/single/?rid=162686",
+   "src": "https://www.zepp.co.jp/hall/haneda/schedule/single/?rid=162686",
+   "en": "Lienel New Year Party 2027"
+  },
+  {
+   "id": "zepp-20270109-retroriron",
+   "title": "レトロリロン Zepp Tour 2027「アブノーマルライフハック」",
+   "pref": "40",
+   "area": "福岡市中央区",
+   "venue": "Zepp Fukuoka",
+   "cat": "ライブ",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "url": "https://www.zepp.co.jp/hall/fukuoka/schedule/single/?rid=169624",
+   "src": "https://www.zepp.co.jp/hall/fukuoka/schedule/single/?rid=169624",
+   "en": "Retro Riron Zepp Tour 2027"
+  },
+  {
    "id": "akaboo-20270110-supercomiccity-kansai",
    "title": "SUPER COMIC CITY 関西",
    "pref": "27",
@@ -34474,20 +34702,6 @@
    "enT": 1
   },
   {
-   "id": "pk27b-2643",
-   "title": "【オープンハイキング】2027年1月10日(日):新年の足慣らし",
-   "pref": "27",
-   "area": "箕面市",
-   "venue": "阪急箕面駅(集合) 一目千本解散[箕面大滝まで徒歩3分・阪急箕面駅まで徒歩40分]",
-   "cat": "フェス・祭り",
-   "start": "2027-01-10",
-   "end": "2027-01-10",
-   "url": "https://minohkankou.net/seasonalinfo/2643/",
-   "src": "箕面市観光協会",
-   "en": "Open Hiking: New Year Warm-Up Walk (Jan 10, 2027)",
-   "enT": 1
-  },
-  {
    "id": "pk27f-78937",
    "title": "越冬昆虫の観察会<要事前申込>",
    "pref": "27",
@@ -35159,6 +35373,19 @@
    "en": "48th Setagaya New Year Children's Festival"
   },
   {
+   "id": "sumo-202701",
+   "title": "大相撲 令和9年一月場所（初場所）",
+   "pref": "13",
+   "area": "墨田区",
+   "venue": "国技館",
+   "cat": "スポーツ",
+   "start": "2027-01-10",
+   "end": "2027-01-24",
+   "url": "https://www.sumo.or.jp/Admission/schedule/",
+   "src": "https://www.sumo.or.jp/Admission/schedule/",
+   "en": "Grand Sumo January Tournament 2027 (Tokyo)"
+  },
+  {
    "id": "teppozu-20270110-kanchumisogi",
    "title": "第72回 鐵砲洲稲荷神社寒中水浴大会「寒中禊」",
    "pref": "13",
@@ -35183,6 +35410,19 @@
    "url": "https://www.tsurumi-ryokuchi.jp/events/27855/",
    "src": "https://www.tsurumi-ryokuchi.jp/",
    "en": "Horse Petting Event at Tsurumi Ryokuchi Riding Ground"
+  },
+  {
+   "id": "univ-rugby-63-final-2027",
+   "title": "第63回全国大学ラグビーフットボール選手権大会 決勝",
+   "pref": "13",
+   "area": "新宿区",
+   "venue": "MUFGスタジアム（国立競技場）",
+   "cat": "スポーツ",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "url": "https://www.rugby-japan.jp/tournament/8959",
+   "src": "https://www.rugby-japan.jp/tournament/8959",
+   "en": "63rd All-Japan University Rugby Championship: Final"
   },
   {
    "id": "vn-johall-76317ded",
@@ -35223,6 +35463,19 @@
    "src": "幕張メッセ",
    "en": "Arknights: Endfield 1st Anniversary Festival",
    "enT": 1
+  },
+  {
+   "id": "budokan-kagamibiraki-2027",
+   "title": "令和9年 鏡開き式・武道始め",
+   "pref": "13",
+   "area": "千代田区",
+   "venue": "日本武道館",
+   "cat": "フェス・祭り",
+   "start": "2027-01-11",
+   "end": "2027-01-11",
+   "url": "https://www.nipponbudokan.or.jp/activities/budo/kagami-biraki/",
+   "src": "https://www.nipponbudokan.or.jp/activities/budo/kagami-biraki/",
+   "en": "Nippon Budokan Kagami-biraki Ceremony 2027"
   },
   {
    "id": "dezome-mie-taki-2027",
@@ -36382,6 +36635,18 @@
    "enT": 1
   },
   {
+   "id": "pk13m-18062",
+   "title": "Gatelier → New Year 2027",
+   "pref": "13",
+   "area": "立川市",
+   "venue": "立川アートスペース",
+   "cat": "フェス・祭り",
+   "start": "2027-01-12",
+   "end": "2027-01-17",
+   "url": "https://tokyo-tachikawa.org/event/18062/",
+   "src": "立川観光協会"
+  },
+  {
    "id": "pk13o-5064",
    "title": "青梅だるま市",
    "pref": "13",
@@ -37050,6 +37315,58 @@
    "enT": 1
   },
   {
+   "id": "bleague-allstar-2027",
+   "title": "りそなグループ B.LEAGUE ALL-STAR GAME WEEKEND 2027 IN AICHI-NAGOYA",
+   "pref": "23",
+   "area": "名古屋市北区",
+   "venue": "IGアリーナ・名城公園北園広場",
+   "cat": "スポーツ",
+   "start": "2027-01-15",
+   "end": "2027-01-17",
+   "url": "https://www.nagoya-info.jp/event/detail/1464/",
+   "src": "https://www.nagoya-info.jp/event/detail/1464/",
+   "en": "B.LEAGUE All-Star Game Weekend 2027 in Aichi-Nagoya"
+  },
+  {
+   "id": "hiraoka-tondo-2027",
+   "title": "平岡八幡宮 左義長（とんど祭）",
+   "pref": "26",
+   "area": "京都市右京区",
+   "venue": "平岡八幡宮",
+   "cat": "フェス・祭り",
+   "start": "2027-01-15",
+   "end": "2027-01-15",
+   "url": "https://ja.kyoto.travel/event/single.php?event_id=7501",
+   "src": "https://ja.kyoto.travel/event/single.php?event_id=7501",
+   "en": "Hiraoka Hachimangu Tondo Fire Festival"
+  },
+  {
+   "id": "imakumano-sagicho-2027",
+   "title": "新熊野神社 左義長神事",
+   "pref": "26",
+   "area": "京都市東山区",
+   "venue": "新熊野神社",
+   "cat": "フェス・祭り",
+   "start": "2027-01-15",
+   "end": "2027-01-15",
+   "url": "https://ja.kyoto.travel/event/single.php?event_id=7501",
+   "src": "https://ja.kyoto.travel/event/single.php?event_id=7501",
+   "en": "Imakumano Shrine Sagicho Fire Ritual"
+  },
+  {
+   "id": "jtta-alljapan-junior-2027",
+   "title": "全農杯 2027年全日本卓球選手権大会（ジュニアの部）",
+   "pref": "28",
+   "area": "神戸市",
+   "venue": "グリーンアリーナ神戸",
+   "cat": "スポーツ",
+   "start": "2027-01-15",
+   "end": "2027-01-17",
+   "url": "https://jtta.or.jp/news/39783",
+   "src": "https://jtta.or.jp/news/39783",
+   "en": "2027 All-Japan Table Tennis Championships (Junior)"
+  },
+  {
    "id": "pk01-10015",
    "title": "流氷砕氷船ガリンコ号",
    "pref": "01",
@@ -37230,6 +37547,18 @@
    "src": "大田観光協会",
    "en": "Noge Army vs Kamata Army: All-Out War, Meow!",
    "enT": 1
+  },
+  {
+   "id": "pk13m-18376",
+   "title": "立川印ブロッコリー・ストロベリーWEEK2027",
+   "pref": "13",
+   "area": "立川市",
+   "venue": "立川市",
+   "cat": "フェス・祭り",
+   "start": "2027-01-15",
+   "end": "2027-01-24",
+   "url": "https://tokyo-tachikawa.org/event/18376/",
+   "src": "立川観光協会"
   },
   {
    "id": "pk13z1-44103",
@@ -37704,6 +38033,19 @@
    "src": "延岡総合文化センター",
    "en": "Fukuda Co. 80th Anniversary Exhibition",
    "enT": 1
+  },
+  {
+   "id": "sanzenin-sagicho-2027",
+   "title": "三千院 左義長",
+   "pref": "26",
+   "area": "京都市左京区",
+   "venue": "三千院",
+   "cat": "フェス・祭り",
+   "start": "2027-01-15",
+   "end": "2027-01-15",
+   "url": "https://ja.kyoto.travel/event/single.php?event_id=7501",
+   "src": "https://ja.kyoto.travel/event/single.php?event_id=7501",
+   "en": "Sanzen-in Sagicho Fire Ritual"
   },
   {
    "id": "setagaya-boroichi-202701",
@@ -40795,6 +41137,18 @@
    "enT": 1
   },
   {
+   "id": "pk28e-d5066110128sid0000000001",
+   "title": "熊本地震・能登半島地震支援チャリティー「LIGHT HOUSE to the Future 2027」",
+   "pref": "28",
+   "area": "西宮市",
+   "venue": "兵庫県立芸術文化センター 阪急 中ホール",
+   "cat": "ライブ",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "url": "https://www1.gcenter-hyogo.jp/contents_parts/ConcertDetail.aspx?kid=5066110128&sid=0000000001",
+   "src": "兵庫県立芸術文化センター"
+  },
+  {
    "id": "pk28z2-20270117",
    "title": "防災訓練コンサート",
    "pref": "28",
@@ -41312,6 +41666,19 @@
    "en": "Saitama Yose Shikisaitei: Hayashiya Hanahei Rakugo Show"
   },
   {
+   "id": "stvcup-jump-2027",
+   "title": "第66回STVカップ国際スキージャンプ競技大会",
+   "pref": "01",
+   "area": "札幌市中央区",
+   "venue": "大倉山ジャンプ競技場",
+   "cat": "スポーツ",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "url": "https://okurayama-jump.jp/information/",
+   "src": "https://okurayama-jump.jp/information/",
+   "en": "66th STV Cup International Ski Jumping Competition"
+  },
+  {
    "id": "tt-kani24",
    "title": "第24回カニ感謝祭",
    "pref": "31",
@@ -41324,6 +41691,19 @@
    "src": "境港観光協会",
    "en": "24th Crab Thanksgiving Festival",
    "enT": 1
+  },
+  {
+   "id": "womens-ekiden-45-2027",
+   "title": "皇后盃 第45回全国女子駅伝",
+   "pref": "26",
+   "area": "京都市右京区",
+   "venue": "たけびしスタジアム京都 発着",
+   "cat": "スポーツ",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "url": "https://www.womens-ekiden.jp/",
+   "src": "https://www.womens-ekiden.jp/",
+   "en": "45th Empress's Cup National Women's Ekiden (Kyoto)"
   },
   {
    "id": "pk11a-e5898de4ba88e7b484e588b6",
@@ -41504,6 +41884,32 @@
    "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20270118_0930",
    "src": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20270118_0930",
    "en": "Kalafina Anniversary LIVE 2027 (Tokyo International Forum)"
+  },
+  {
+   "id": "jtta-alljapan-2027",
+   "title": "天皇杯・皇后杯 2027年全日本卓球選手権大会（一般の部）",
+   "pref": "13",
+   "area": "渋谷区",
+   "venue": "東京体育館",
+   "cat": "スポーツ",
+   "start": "2027-01-19",
+   "end": "2027-01-24",
+   "url": "https://jtta.or.jp/news/39786",
+   "src": "https://jtta.or.jp/news/39786",
+   "en": "2027 All-Japan Table Tennis Championships"
+  },
+  {
+   "id": "jump-wc-zao-2027",
+   "title": "FIS女子スキージャンプワールドカップ2027 蔵王大会",
+   "pref": "06",
+   "area": "山形市",
+   "venue": "アリオンテック蔵王シャンツェ",
+   "cat": "スポーツ",
+   "start": "2027-01-19",
+   "end": "2027-01-20",
+   "url": "https://www.city.yamagata-yamagata.lg.jp/bunkasports/sports/1006712/1019782.html",
+   "src": "https://www.city.yamagata-yamagata.lg.jp/bunkasports/sports/1006712/1019782.html",
+   "en": "FIS Women's Ski Jumping World Cup 2027 Zao"
   },
   {
    "id": "kyoceradome-20270119-brunomars",
@@ -42281,6 +42687,19 @@
    "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20270121_1127",
    "src": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20270121_1127",
    "en": "Terminator 2 in Concert (Tokyo International Forum)"
+  },
+  {
+   "id": "jump-wc-sapporo-2027",
+   "title": "FISジャンプワールドカップ2027 札幌大会",
+   "pref": "01",
+   "area": "札幌市中央区",
+   "venue": "大倉山ジャンプ競技場",
+   "cat": "スポーツ",
+   "start": "2027-01-22",
+   "end": "2027-01-24",
+   "url": "https://okurayama-jump.jp/information/",
+   "src": "https://okurayama-jump.jp/information/",
+   "en": "FIS Ski Jumping World Cup 2027 Sapporo"
   },
   {
    "id": "mu-opam-col4",
@@ -44697,6 +45116,19 @@
    "enT": 1
   },
   {
+   "id": "hiroshima-ekiden-32-2027",
+   "title": "天皇盃 第32回全国都道府県対抗男子駅伝競走大会（ひろしま男子駅伝）",
+   "pref": "34",
+   "area": "広島市中区",
+   "venue": "平和記念公園前 発着",
+   "cat": "スポーツ",
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "url": "https://hiroshima-ekiden.com/about/",
+   "src": "https://hiroshima-ekiden.com/about/",
+   "en": "32nd Emperor's Cup National Men's Ekiden (Hiroshima)"
+  },
+  {
    "id": "pk01d-25768-0124",
    "title": "知って楽しむ北海道の生活文化―〈たべる〉編―(全4回)",
    "pref": "01",
@@ -45361,6 +45793,18 @@
    "src": "観光三重",
    "en": "Hatsu Atago Grand Festival & Atago Market",
    "enT": 1
+  },
+  {
+   "id": "pk24-42498",
+   "title": "観光列車「つどい」足湯列車",
+   "pref": "24",
+   "area": "菰野町",
+   "venue": "観光列車「つどい」足湯列車(近鉄名古屋駅~湯の山温泉駅間)",
+   "cat": "フェス・祭り",
+   "start": "2027-01-24",
+   "end": "2027-02-28",
+   "url": "https://www.kankomie.or.jp/event/42498",
+   "src": "観光三重"
   },
   {
    "id": "pk24-43467",
@@ -46239,6 +46683,18 @@
    "src": "兵庫県立芸術文化センター"
   },
   {
+   "id": "pk46a-16952",
+   "title": "卒業研究発表会",
+   "pref": "46",
+   "area": "鹿児島市",
+   "venue": "宝山ホール",
+   "cat": "ライブ",
+   "start": "2027-01-26",
+   "end": "2027-01-26",
+   "url": "https://www.houzanhall.com/event/16952/",
+   "src": "宝山ホール"
+  },
+  {
    "id": "tif-20270126-1102",
    "title": "日曜劇場『VIVANT』オーケストラコンサート",
    "pref": "13",
@@ -46473,6 +46929,18 @@
    "src": "岡山観光WEB",
    "en": "Nozaki Family Hina Doll Exhibition",
    "enT": 1
+  },
+  {
+   "id": "pk43f-283552",
+   "title": "第24回くまもと子どもの美術展",
+   "pref": "43",
+   "area": "熊本市",
+   "venue": "熊本県立美術館 本館 第1展示室 第3室",
+   "cat": "展示会",
+   "start": "2027-01-27",
+   "end": "2027-01-31",
+   "url": "https://www.pref.kumamoto.jp/site/museum/283552.html",
+   "src": "熊本県立美術館"
   },
   {
    "id": "pk47-600022873",
@@ -48514,6 +48982,19 @@
    "en": "Kanagawa Children's Festival"
   },
   {
+   "id": "katsuta-marathon-2027",
+   "title": "第74回勝田全国マラソン",
+   "pref": "08",
+   "area": "ひたちなか市",
+   "venue": "表町商店街〜石川運動ひろば",
+   "cat": "スポーツ",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "url": "https://katsutamarathon.jp/outline/",
+   "src": "https://katsutamarathon.jp/outline/",
+   "en": "74th Katsuta Marathon"
+  },
+  {
    "id": "kawahaku-mamemaki-2027",
    "title": "かわはくで豆まき",
    "pref": "11",
@@ -48887,6 +49368,18 @@
    "src": "まるごとe! ちば（千葉県公式観光サイト）",
    "en": "Arinobu Fukuhara Cup 47th Tateyama Wakashio Marathon",
    "enT": 1
+  },
+  {
+   "id": "pk12-13515",
+   "title": "特別展示「2027年 干支の生き物~海の未(ヒツジ)たち~」",
+   "pref": "12",
+   "area": "鴨川市",
+   "venue": "鴨川シーワールド",
+   "cat": "展示会",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "url": "https://www.kamogawa-seaworld.jp/event/event_info/16635/",
+   "src": "まるごとe! ちば（千葉県公式観光サイト）"
   },
   {
    "id": "pk12-16203",
@@ -49585,6 +50078,19 @@
    "src": "https://www2.recycler.jp/hall_detail.php?eventautonum=045270131",
    "en": "Kiba Park Flea Market",
    "enT": 1
+  },
+  {
+   "id": "shinjuku-half-2027",
+   "title": "第24回新宿シティハーフマラソン・区民健康マラソン",
+   "pref": "13",
+   "area": "新宿区",
+   "venue": "MUFGスタジアム（国立競技場）",
+   "cat": "スポーツ",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "url": "https://www.regasu-shinjuku.or.jp/?p=215657",
+   "src": "https://www.regasu-shinjuku.or.jp/?p=215657",
+   "en": "24th Shinjuku City Half Marathon"
   },
   {
    "id": "tif-20270131-0723",
@@ -52200,6 +52706,45 @@
    "url": "https://www.yugawara.or.jp/event/953/",
    "src": "https://www.yugawara.or.jp/event/953/",
    "en": "Yugawara Plum Grove Festival \"Ume no Utage\""
+  },
+  {
+   "id": "beppu-oita-marathon-2027",
+   "title": "第75回別府大分毎日マラソン大会",
+   "pref": "44",
+   "area": "大分市",
+   "venue": "高崎山・うみたまご前 スタート",
+   "cat": "スポーツ",
+   "start": "2027-02-07",
+   "end": "2027-02-07",
+   "url": "https://www.betsudai.com/",
+   "src": "https://www.betsudai.com/",
+   "en": "75th Beppu-Oita Mainichi Marathon"
+  },
+  {
+   "id": "budokan-kobudo-50-2027",
+   "title": "第50回日本古武道演武大会",
+   "pref": "13",
+   "area": "千代田区",
+   "venue": "日本武道館",
+   "cat": "スポーツ",
+   "start": "2027-02-07",
+   "end": "2027-02-07",
+   "url": "https://www.nipponbudokan.or.jp/activities/budo/kobudo-demonstration/",
+   "src": "https://www.nipponbudokan.or.jp/activities/budo/kobudo-demonstration/",
+   "en": "50th Japanese Kobudo Demonstration"
+  },
+  {
+   "id": "ehime-marathon-2027",
+   "title": "第64回愛媛マラソン",
+   "pref": "38",
+   "area": "松山市",
+   "venue": "愛媛県庁前〜城山公園",
+   "cat": "スポーツ",
+   "start": "2027-02-07",
+   "end": "2027-02-07",
+   "url": "https://www.ehimemarathon.jp/outline/",
+   "src": "https://www.ehimemarathon.jp/outline/",
+   "en": "64th Ehime Marathon"
   },
   {
    "id": "fj-1aa437-20270207",
@@ -55089,6 +55634,18 @@
    "enT": 1
   },
   {
+   "id": "pk19g-11316",
+   "title": "ソノリテ甲府吹奏楽団 第32回WINTER CONCERT",
+   "pref": "19",
+   "area": "甲府市",
+   "venue": "YCC県民文化ホール",
+   "cat": "ライブ",
+   "start": "2027-02-13",
+   "end": "2027-02-13",
+   "url": "https://www.yamanashi-kbh.jp/visitors/event-calendar/11316/",
+   "src": "YCC県民文化ホール"
+  },
+  {
    "id": "pk20-id23213",
    "title": "第44回 いいやま雪まつり",
    "pref": "20",
@@ -55701,6 +56258,32 @@
    "url": "https://trx.jp/schejule",
    "src": "https://trx.jp/schejule",
    "en": "Tokyo City Flea Market (Oi Racecourse)"
+  },
+  {
+   "id": "budokan-tankendo-26-2027",
+   "title": "第26回全日本短剣道大会",
+   "pref": "13",
+   "area": "千代田区",
+   "venue": "日本武道館",
+   "cat": "スポーツ",
+   "start": "2027-02-14",
+   "end": "2027-02-14",
+   "url": "https://www.nipponbudokan.or.jp/",
+   "src": "https://www.nipponbudokan.or.jp/",
+   "en": "26th All-Japan Tankendo Tournament"
+  },
+  {
+   "id": "hamamatsu-marathon-2027",
+   "title": "第23回浜松シティマラソン",
+   "pref": "22",
+   "area": "浜松市",
+   "venue": "浜松市役所前〜四ツ池公園陸上競技場",
+   "cat": "スポーツ",
+   "start": "2027-02-14",
+   "end": "2027-02-14",
+   "url": "https://www.city.hamamatsu.shizuoka.jp/documents/175318/20260814_2.pdf",
+   "src": "https://www.city.hamamatsu.shizuoka.jp/documents/175318/20260814_2.pdf",
+   "en": "23rd Hamamatsu City Marathon"
   },
   {
    "id": "pk01e-18292",
@@ -58240,6 +58823,71 @@
    "enT": 1
   },
   {
+   "id": "kitakyushu-marathon-2027",
+   "title": "北九州マラソン2027",
+   "pref": "40",
+   "area": "北九州市",
+   "venue": "北九州市内コース",
+   "cat": "スポーツ",
+   "start": "2027-02-21",
+   "end": "2027-02-21",
+   "url": "https://www.kitakyushu-marathon.jp/",
+   "src": "https://www.kitakyushu-marathon.jp/",
+   "en": "Kitakyushu Marathon 2027"
+  },
+  {
+   "id": "kochi-ryoma-marathon-2027",
+   "title": "高知龍馬マラソン2027",
+   "pref": "39",
+   "area": "高知市",
+   "venue": "高知市内ほか",
+   "cat": "スポーツ",
+   "start": "2027-02-21",
+   "end": "2027-02-21",
+   "url": "https://ryoma-marathon.jp/outline/",
+   "src": "https://ryoma-marathon.jp/outline/",
+   "en": "Kochi Ryoma Marathon 2027"
+  },
+  {
+   "id": "kumamotojo-marathon-2027",
+   "title": "熊本城マラソン2027",
+   "pref": "43",
+   "area": "熊本市",
+   "venue": "熊本市内コース",
+   "cat": "スポーツ",
+   "start": "2027-02-21",
+   "end": "2027-02-21",
+   "url": "https://kumamotojyo-marathon.jp/outline.php",
+   "src": "https://kumamotojyo-marathon.jp/outline.php",
+   "en": "Kumamoto Castle Marathon 2027"
+  },
+  {
+   "id": "kyoto-marathon-2027",
+   "title": "京都マラソン2027",
+   "pref": "26",
+   "area": "京都市",
+   "venue": "京都市内コース",
+   "cat": "スポーツ",
+   "start": "2027-02-21",
+   "end": "2027-02-21",
+   "url": "https://kyoto-marathon.com/info/",
+   "src": "https://kyoto-marathon.com/info/",
+   "en": "Kyoto Marathon 2027"
+  },
+  {
+   "id": "ome-marathon-59-2027",
+   "title": "第59回青梅マラソン",
+   "pref": "13",
+   "area": "青梅市",
+   "venue": "東青梅4丁目 スタート",
+   "cat": "スポーツ",
+   "start": "2027-02-21",
+   "end": "2027-02-21",
+   "url": "https://www.ohme-marathon.jp/outline/",
+   "src": "https://www.ohme-marathon.jp/outline/",
+   "en": "59th Ome Marathon"
+  },
+  {
    "id": "pk01d-25720",
    "title": "羊毛をタマネギの皮で染めてみよう",
    "pref": "01",
@@ -58405,20 +59053,6 @@
    "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20270221_1127",
    "src": "東京国際フォーラム",
    "en": "Oedo Antique Market",
-   "enT": 1
-  },
-  {
-   "id": "pk13o-10636",
-   "title": "旅する青梅のマルシェ×第59回青梅マラソン",
-   "pref": "13",
-   "area": "青梅市",
-   "venue": "河辺駅南口(SPS河辺駅前駐車場内)",
-   "cat": "スポーツ",
-   "start": "2027-02-21",
-   "end": "2027-02-21",
-   "url": "https://www.omekanko.gr.jp/event/10636/",
-   "src": "青梅市観光協会",
-   "en": "Traveling Ome Marche x 59th Ome Marathon",
    "enT": 1
   },
   {
@@ -59296,6 +59930,18 @@
    "src": "滋賀・びわ湖観光情報",
    "en": "Biwaichi by Bus: Around Lake Biwa",
    "enT": 1
+  },
+  {
+   "id": "pk26r-y2027m2key1229",
+   "title": "千住真理子 ヴァイオリン・リサイタル2027~春への誘い~",
+   "pref": "26",
+   "area": "京都市",
+   "venue": "京都コンサートホール",
+   "cat": "ライブ",
+   "start": "2027-02-23",
+   "end": "2027-02-23",
+   "url": "https://www.kyotoconcerthall.org/calendar/?y=2027&m=2#key1229",
+   "src": "京都コンサートホール"
   },
   {
    "id": "pk28e-d5062412339sid0000000001",
@@ -60345,6 +60991,18 @@
    "enT": 1
   },
   {
+   "id": "pk26r-y2027m2key1231",
+   "title": "錦織健 プレミアム・リサイタル2027",
+   "pref": "26",
+   "area": "京都市",
+   "venue": "京都コンサートホール",
+   "cat": "ライブ",
+   "start": "2027-02-27",
+   "end": "2027-02-27",
+   "url": "https://www.kyotoconcerthall.org/calendar/?y=2027&m=2#key1231",
+   "src": "京都コンサートホール"
+  },
+  {
    "id": "pk26r-y2027m2key709",
    "title": "オムロン パイプオルガン コンサートシリーズVol.79 「オルガニスト・エトワール “鈴木優人 ~シャコンヌとパッサカリア~”」",
    "pref": "26",
@@ -60633,6 +61291,32 @@
    "src": "おきなわ物語（沖縄観光コンベンションビューロー）",
    "en": "34th Yomitan Yachimun (Pottery) Market",
    "enT": 1
+  },
+  {
+   "id": "budokan-kakizome-ten-63-2027",
+   "title": "第63回全日本書初め大展覧会 展覧会",
+   "pref": "13",
+   "area": "千代田区",
+   "venue": "日本武道館",
+   "cat": "展示会",
+   "start": "2027-02-28",
+   "end": "2027-02-28",
+   "url": "https://www.nipponbudokan.or.jp/activities/shodo/kakizome/",
+   "src": "https://www.nipponbudokan.or.jp/activities/shodo/kakizome/",
+   "en": "63rd All-Japan New Year Calligraphy Exhibition"
+  },
+  {
+   "id": "osaka-marathon-2027",
+   "title": "大阪マラソン2027",
+   "pref": "27",
+   "area": "大阪市中央区",
+   "venue": "大阪府庁前〜大阪城公園",
+   "cat": "スポーツ",
+   "start": "2027-02-28",
+   "end": "2027-02-28",
+   "url": "https://www.osaka-marathon.com/2027/info/gist",
+   "src": "https://www.osaka-marathon.com/2027/info/gist",
+   "en": "Osaka Marathon 2027"
   },
   {
    "id": "pk01d-25724",
@@ -63118,6 +63802,19 @@
    "enT": 1
   },
   {
+   "id": "tokyo-marathon-2027",
+   "title": "東京マラソン2027",
+   "pref": "13",
+   "area": "新宿区",
+   "venue": "東京都内コース",
+   "cat": "スポーツ",
+   "start": "2027-03-07",
+   "end": "2027-03-07",
+   "url": "https://www.marathon.tokyo/",
+   "src": "https://www.marathon.tokyo/",
+   "en": "Tokyo Marathon 2027"
+  },
+  {
    "id": "vn-bigsight-06885ccd",
    "title": "I・Doll VOL.79",
    "pref": "13",
@@ -63883,6 +64580,18 @@
    "enT": 1
   },
   {
+   "id": "pk19g-11319",
+   "title": "サックスカルテットの世界~魅惑の室内楽~",
+   "pref": "19",
+   "area": "甲府市",
+   "venue": "YCC県民文化ホール",
+   "cat": "ライブ",
+   "start": "2027-03-13",
+   "end": "2027-03-13",
+   "url": "https://www.yamanashi-kbh.jp/visitors/event-calendar/11319/",
+   "src": "YCC県民文化ホール"
+  },
+  {
    "id": "pk22e-id3644",
    "title": "グランシップ寄席 ~五街道雲助一門会~",
    "pref": "22",
@@ -64228,6 +64937,19 @@
    "url": "https://www.yokohama-akarenga.jp/event/2027_0314/",
    "src": "https://www.yokohama-akarenga.jp/event/",
    "en": "EXCITING PORSCHE XX"
+  },
+  {
+   "id": "biwako-marathon-2027",
+   "title": "びわ湖マラソン2027",
+   "pref": "25",
+   "area": "大津市",
+   "venue": "皇子山陸上競技場〜烏丸半島",
+   "cat": "スポーツ",
+   "start": "2027-03-14",
+   "end": "2027-03-14",
+   "url": "https://biwako-marathon.com/outline/",
+   "src": "https://biwako-marathon.com/outline/",
+   "en": "Lake Biwa Marathon 2027"
   },
   {
    "id": "pk03f-11711",
@@ -64622,6 +65344,45 @@
    "enT": 1
   },
   {
+   "id": "shizuoka-marathon-2027",
+   "title": "静岡マラソン2027",
+   "pref": "22",
+   "area": "静岡市",
+   "venue": "静岡市内コース",
+   "cat": "スポーツ",
+   "start": "2027-03-14",
+   "end": "2027-03-14",
+   "url": "https://www.city.shizuoka.lg.jp/697_000123.html",
+   "src": "https://www.city.shizuoka.lg.jp/697_000123.html",
+   "en": "Shizuoka Marathon 2027"
+  },
+  {
+   "id": "sumo-202703",
+   "title": "大相撲 令和9年三月場所（春場所）",
+   "pref": "27",
+   "area": "大阪市浪速区",
+   "venue": "エディオンアリーナ大阪",
+   "cat": "スポーツ",
+   "start": "2027-03-14",
+   "end": "2027-03-28",
+   "url": "https://www.sumo.or.jp/Admission/schedule/",
+   "src": "https://www.sumo.or.jp/Admission/schedule/",
+   "en": "Grand Sumo March Tournament 2027 (Osaka)"
+  },
+  {
+   "id": "tokushima-marathon-2027",
+   "title": "とくしまマラソン2027",
+   "pref": "36",
+   "area": "徳島市",
+   "venue": "徳島市・鳴門市ほか",
+   "cat": "スポーツ",
+   "start": "2027-03-14",
+   "end": "2027-03-14",
+   "url": "https://tokushima-marathon.jp/outline/",
+   "src": "https://tokushima-marathon.jp/outline/",
+   "en": "Tokushima Marathon 2027"
+  },
+  {
    "id": "pk23-70",
    "title": "田縣神社 豊年祭",
    "pref": "23",
@@ -64970,6 +65731,19 @@
    "src": "おいでませ山口へ（山口県観光連盟）",
    "en": "Forest Adventure Akiyoshidai",
    "enT": 1
+  },
+  {
+   "id": "senbatsu-baseball-99-2027",
+   "title": "第99回選抜高等学校野球大会（春のセンバツ）",
+   "pref": "28",
+   "area": "西宮市",
+   "venue": "阪神甲子園球場",
+   "cat": "スポーツ",
+   "start": "2027-03-19",
+   "end": "2027-03-31",
+   "url": "https://www.jhbf.or.jp/",
+   "src": "https://www.jhbf.or.jp/",
+   "en": "99th National High School Baseball Invitational Tournament (Spring Koshien)"
   },
   {
    "id": "nk-gmnh-75",
@@ -65530,6 +66304,19 @@
    "enT": 1
   },
   {
+   "id": "itabashi-marathon-2027",
+   "title": "2027板橋Cityマラソン",
+   "pref": "13",
+   "area": "板橋区",
+   "venue": "荒川河川敷（戸田橋上流）",
+   "cat": "スポーツ",
+   "start": "2027-03-21",
+   "end": "2027-03-21",
+   "url": "https://www.city.itabashi.tokyo.jp/bunka/1067058/jigyo/1067119/1005202.html",
+   "src": "https://www.city.itabashi.tokyo.jp/bunka/1067058/jigyo/1067119/1005202.html",
+   "en": "Itabashi City Marathon 2027"
+  },
+  {
    "id": "pk01o-eventnum7573",
    "title": "札幌交響楽団演奏会 みんなでたのしむオーケストラ~ユニバーサルコンサート~",
    "pref": "01",
@@ -65878,6 +66665,19 @@
    "src": "おきなわ物語（沖縄観光コンベンションビューロー）",
    "en": "7th Itoman Peace Marathon",
    "enT": 1
+  },
+  {
+   "id": "sagasakura-marathon-2027",
+   "title": "さが桜マラソン2027",
+   "pref": "41",
+   "area": "佐賀市",
+   "venue": "SAGAサンライズパーク周辺",
+   "cat": "スポーツ",
+   "start": "2027-03-21",
+   "end": "2027-03-21",
+   "url": "https://www.sagasakura-marathon.jp/outline/",
+   "src": "https://www.sagasakura-marathon.jp/outline/",
+   "en": "Saga Sakura Marathon 2027"
   },
   {
    "id": "vn-bigsight-d0ad76e9",
@@ -66632,6 +67432,19 @@
    "enT": 1
   },
   {
+   "id": "budokan-hs-judo-49-2027",
+   "title": "第49回全国高等学校柔道選手権大会",
+   "pref": "13",
+   "area": "千代田区",
+   "venue": "日本武道館",
+   "cat": "スポーツ",
+   "start": "2027-03-27",
+   "end": "2027-03-28",
+   "url": "https://www.nipponbudokan.or.jp/",
+   "src": "https://www.nipponbudokan.or.jp/",
+   "en": "49th All-Japan High School Judo Championships"
+  },
+  {
    "id": "pk01o-eventnum7548",
    "title": "UHB北海道文化放送開局55周年記念事業 反田恭平&ザルツブルク・モーツァルテウム管弦楽団 日本ツアー2027 札幌公演",
    "pref": "01",
@@ -67132,6 +67945,32 @@
    "src": "大阪城ホール",
    "en": "Ae! group",
    "enT": 1
+  },
+  {
+   "id": "akiha-sakura-marathon-2027",
+   "title": "第50回天竜区秋葉ダムさくらマラソン",
+   "pref": "22",
+   "area": "浜松市天竜区",
+   "venue": "秋葉ダム湖畔",
+   "cat": "スポーツ",
+   "start": "2027-03-28",
+   "end": "2027-03-28",
+   "url": "https://www.city.hamamatsu.shizuoka.jp/ty-kyodo/270328-50sakuramarason.html",
+   "src": "https://www.city.hamamatsu.shizuoka.jp/ty-kyodo/270328-50sakuramarason.html",
+   "en": "50th Akiha Dam Sakura Marathon"
+  },
+  {
+   "id": "nerima-kobushi-half-2027",
+   "title": "練馬こぶしハーフマラソン2027",
+   "pref": "13",
+   "area": "練馬区",
+   "venue": "都立光が丘公園",
+   "cat": "スポーツ",
+   "start": "2027-03-28",
+   "end": "2027-03-28",
+   "url": "https://www.city.nerima.tokyo.jp/kusei/koho/hodo/r8/r810/20261029.files/20261029.pdf",
+   "src": "https://www.city.nerima.tokyo.jp/kusei/koho/hodo/r8/r810/20261029.files/20261029.pdf",
+   "en": "Nerima Kobushi Half Marathon 2027"
   },
   {
    "id": "pk01o-eventnum7505",
@@ -69056,6 +69895,32 @@
    "src": "GMOアリーナさいたま"
   },
   {
+   "id": "kasumigaura-marathon-2027",
+   "title": "かすみがうらマラソン兼国際ブラインドマラソン2027",
+   "pref": "08",
+   "area": "土浦市",
+   "venue": "川口運動公園周辺",
+   "cat": "スポーツ",
+   "start": "2027-04-18",
+   "end": "2027-04-18",
+   "url": "https://kasumigaura-marathon.jp/outline/",
+   "src": "https://kasumigaura-marathon.jp/outline/",
+   "en": "Kasumigaura Marathon 2027 / International Blind Marathon"
+  },
+  {
+   "id": "nagano-marathon-29-2027",
+   "title": "第29回長野マラソン",
+   "pref": "20",
+   "area": "長野市",
+   "venue": "長野市内コース",
+   "cat": "スポーツ",
+   "start": "2027-04-18",
+   "end": "2027-04-18",
+   "url": "https://www.naganomarathon.gr.jp/",
+   "src": "https://www.naganomarathon.gr.jp/",
+   "en": "29th Nagano Marathon"
+  },
+  {
    "id": "pk22z1-5154",
    "title": "伊藤悠貴(チェロ)&上原彩子(ピアノ)デュオリサイタル",
    "pref": "22",
@@ -69774,6 +70639,19 @@
    "src": "大阪城ホール",
    "en": "Taro Hakase, Chisako Takashima & Iwao Furusawa: THE THREE VIOLINISTS ARENA TOUR 2027",
    "enT": 1
+  },
+  {
+   "id": "sumo-202705",
+   "title": "大相撲 令和9年五月場所（夏場所）",
+   "pref": "13",
+   "area": "墨田区",
+   "venue": "国技館",
+   "cat": "スポーツ",
+   "start": "2027-05-09",
+   "end": "2027-05-23",
+   "url": "https://www.sumo.or.jp/Admission/schedule/",
+   "src": "https://www.sumo.or.jp/Admission/schedule/",
+   "en": "Grand Sumo May Tournament 2027 (Tokyo)"
   },
   {
    "id": "vn-johall-74f3c235",
