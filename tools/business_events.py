@@ -5,7 +5,7 @@
 #   cci 各地の商工会議所・よろず支援拠点・県の産業支援センター（下の CCI の表。同じ形の一覧を1つの読み方で読む。2026-12-21 ナギサ「ビジネスのイベントも」）
 #   jnet21 中小機構 J-Net21 のセミナー告知の新着 RSS（全国。前回分に足していく） / hub 東京都 Startup Hub Tokyo / bigsight 東京ビッグサイト（入場区分が商談） / makuhari 幕張メッセ（対象がビジネス） / osakacci 大阪商工会議所 / sapporocci 札幌商工会議所
 # 取れなかった取り先は、前回の分（まだ終わっていないもの）をそのまま残す
-import collections, datetime, hashlib, html, json, os, re, time, unicodedata, urllib.error, urllib.parse, urllib.request, urllib.robotparser
+import collections, concurrent.futures, datetime, hashlib, html, json, os, re, time, unicodedata, urllib.error, urllib.parse, urllib.request, urllib.robotparser
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "business.json")
 UA = {"User-Agent": "Mozilla/5.0 poke-events-business"}
@@ -283,45 +283,50 @@ def day(x):
 
 MAXOPEN = 25   # 1つの一覧で開く催しのページの数の上限
 
+# 2026-12-27 1か所ずつだと30分の制限をこえるので、6か所ずつ同時に読む（サイトは全部別。1つのサイトは今までどおり間をあけて順番に読む）
 def cci(city):
+    with concurrent.futures.ThreadPoolExecutor(6) as ex:
+        return [e for part in ex.map(cci1, CCI) for e in part]
+
+def cci1(row):
     out = []
-    for sid, name, pref, cty, u in CCI:
-        try:
-            h = get(u)
-        except Exception as ex:
-            print("  ", name, "読めない", repr(ex)[:60]); continue
-        dom = re.sub(r"^www\.", "", u.split("/")[2]); n = opened = 0; seen = set()
-        for m in re.finditer(r'<a\s[^>]*href="([^"#]+)"[^>]*>(.*?)</a>', h, re.S):
-            t, href = TX(m.group(2)), urllib.parse.urljoin(u, m.group(1).strip())
-            host = href.split("/")[2] if href.startswith("http") else ""
-            if not (8 <= len(t) <= 150) or href in seen or not (host.endswith(dom) or host.endswith((".lg.jp", ".go.jp", "nahacci.com"))) or not BIZ.search(t) or NOT.search(t) or OLD.search(t) or re.fullmatch(r"(?:他団体)?(?:セミナー|イベント)\s*(?:[&＆・]|&amp;)?\s*(?:イベント|情報)?\s*", t):
-                continue
-            tt = re.sub(r"^20\d\d\s*[年./]\s*\d{1,2}\s*[月./]\s*\d{1,2}\s*日?\s+(?=.*(?:開催日|\d{1,2}\s*[/月]\s*\d{1,2}))", "", t)   # 頭の「載せた日」は飛ばす（長崎県中央会など）
-            a = day(re.split(r"申込|締切|しめきり|受付|まで", tt)[0])   # 題名の日付（申込しめ切りの日は使わない）
-            if not a and not href.lower().endswith(".pdf") and opened < MAXOPEN:   # 無ければページを開き「日時・開催日」の欄の日付
-                opened += 1
-                try:
-                    x = TX(get(href))
-                    lb = re.search(r"(?:日\s*時|開催日時?|開催期間|日\s*程|期\s*日|と\s*き)\s*[:：]?\s*(.{0,60})", x)
-                    a = day(lb.group(1)) if lb else ""
-                except Exception:
-                    pass
-            if not a:   # 一覧で題名のすぐ後ろに書いてある日付（となりの催しの日付を拾わないよう、すぐ後ろの45字だけ）
-                a = day(re.split(r"申込|締切|まで", TX(h[m.end():m.end() + 300])[:45])[0])
-            if not a:
-                continue
-            t = re.sub(r"^(?:20\d\d\s*[年./]\s*\d{1,2}\s*[月./]\s*\d{1,2}\s*日?\s*)?(?:New!?\s*|NEW\s*|イベント・セミナー\s*|セミナー・講習会\s*|販路開拓\s*|募集中\s*|講演会・セミナー\s*|公開\s+|会員情報\s*|イベント\s+(?:20\d\d/\d+/\d+(?:\([^)]*\))?\s*)?)*", "", t).strip() or t   # 頭の「載せた日」「New!」などを外す
-            t = re.sub(r"^(セミナー|イベント|お知らせ|その他お知らせ|その他|経営|創業|セミナー・イベント|会員限定)\s+|^開催日[:：]\S+\s*|\s*開催[:：].*$|\s+(?:個別相談会|セミナー)?\s*開催日(?:程)?[:：].*$|\s*掲載日[:：].*$|\s+20\d\d\.\d\d?\.\d\d?$", "", t)
-            for _ in range(4):      # 盛岡・高松・青森など：頭の「経営支援」「2026.12.14」「【1月27日開催】」と、後ろの「開催日 …」
-                t = re.sub(r"^(?:募集中|受付中|経営支援|取引支援|経営相談|他機関より|20\d\d\s*[./]\s*\d{1,2}\s*[./]\s*\d{1,2}|【\d{1,2}月\d{1,2}日開催】)\s*|\s+開催日\s+(?:令和|20\d\d).*$", "", t).strip()
-            if re.search(r"より】$|募集終了|受付終了|出展者募集|サプライヤー|各種講習会|^セミナー情報|^開催予定セミナー$", t) or re.match(r"\s*(?:募集|受付)終了", tt):
-                continue
-            if t in seen or NOT.search(t) or len(t) < 8 or re.fullmatch(r"(?:他団体)?(?:セミナー|イベント)\s*(?:[&＆・]|&amp;)?\s*(?:イベント|情報)?\s*", t):   # 見出しだけの題名は入れない。同じ一覧に同じ講座が2回出るときは最初の1つ
-                continue
-            on = bool(re.search(r"オンライン|Zoom|ウェビナー|Web配信|WEB", t, re.I))
-            seen.add(href); seen.add(t); n += 1
-            out.append(ev("cci", t, a, a, href.replace("http://", "https://"), name, pref, cty, name if not on else "オンライン", online=on))
-        print("  ", name, n)
+    sid, name, pref, cty, u = row
+    try:
+        h = get(u)
+    except Exception as ex:
+        print("  ", name, "読めない", repr(ex)[:60]); return out
+    dom = re.sub(r"^www\.", "", u.split("/")[2]); n = opened = 0; seen = set()
+    for m in re.finditer(r'<a\s[^>]*href="([^"#]+)"[^>]*>(.*?)</a>', h, re.S):
+        t, href = TX(m.group(2)), urllib.parse.urljoin(u, m.group(1).strip())
+        host = href.split("/")[2] if href.startswith("http") else ""
+        if not (8 <= len(t) <= 150) or href in seen or not (host.endswith(dom) or host.endswith((".lg.jp", ".go.jp", "nahacci.com"))) or not BIZ.search(t) or NOT.search(t) or OLD.search(t) or re.fullmatch(r"(?:他団体)?(?:セミナー|イベント)\s*(?:[&＆・]|&amp;)?\s*(?:イベント|情報)?\s*", t):
+            continue
+        tt = re.sub(r"^20\d\d\s*[年./]\s*\d{1,2}\s*[月./]\s*\d{1,2}\s*日?\s+(?=.*(?:開催日|\d{1,2}\s*[/月]\s*\d{1,2}))", "", t)   # 頭の「載せた日」は飛ばす（長崎県中央会など）
+        a = day(re.split(r"申込|締切|しめきり|受付|まで", tt)[0])   # 題名の日付（申込しめ切りの日は使わない）
+        if not a and not href.lower().endswith(".pdf") and opened < MAXOPEN:   # 無ければページを開き「日時・開催日」の欄の日付
+            opened += 1
+            try:
+                x = TX(get(href))
+                lb = re.search(r"(?:日\s*時|開催日時?|開催期間|日\s*程|期\s*日|と\s*き)\s*[:：]?\s*(.{0,60})", x)
+                a = day(lb.group(1)) if lb else ""
+            except Exception:
+                pass
+        if not a:   # 一覧で題名のすぐ後ろに書いてある日付（となりの催しの日付を拾わないよう、すぐ後ろの45字だけ）
+            a = day(re.split(r"申込|締切|まで", TX(h[m.end():m.end() + 300])[:45])[0])
+        if not a:
+            continue
+        t = re.sub(r"^(?:20\d\d\s*[年./]\s*\d{1,2}\s*[月./]\s*\d{1,2}\s*日?\s*)?(?:New!?\s*|NEW\s*|イベント・セミナー\s*|セミナー・講習会\s*|販路開拓\s*|募集中\s*|講演会・セミナー\s*|公開\s+|会員情報\s*|イベント\s+(?:20\d\d/\d+/\d+(?:\([^)]*\))?\s*)?)*", "", t).strip() or t   # 頭の「載せた日」「New!」などを外す
+        t = re.sub(r"^(セミナー|イベント|お知らせ|その他お知らせ|その他|経営|創業|セミナー・イベント|会員限定)\s+|^開催日[:：]\S+\s*|\s*開催[:：].*$|\s+(?:個別相談会|セミナー)?\s*開催日(?:程)?[:：].*$|\s*掲載日[:：].*$|\s+20\d\d\.\d\d?\.\d\d?$", "", t)
+        for _ in range(4):      # 盛岡・高松・青森など：頭の「経営支援」「2026.12.14」「【1月27日開催】」と、後ろの「開催日 …」
+            t = re.sub(r"^(?:募集中|受付中|経営支援|取引支援|経営相談|他機関より|20\d\d\s*[./]\s*\d{1,2}\s*[./]\s*\d{1,2}|【\d{1,2}月\d{1,2}日開催】)\s*|\s+開催日\s+(?:令和|20\d\d).*$", "", t).strip()
+        if re.search(r"より】$|募集終了|受付終了|出展者募集|サプライヤー|各種講習会|^セミナー情報|^開催予定セミナー$", t) or re.match(r"\s*(?:募集|受付)終了", tt):
+            continue
+        if t in seen or NOT.search(t) or len(t) < 8 or re.fullmatch(r"(?:他団体)?(?:セミナー|イベント)\s*(?:[&＆・]|&amp;)?\s*(?:イベント|情報)?\s*", t):   # 見出しだけの題名は入れない。同じ一覧に同じ講座が2回出るときは最初の1つ
+            continue
+        on = bool(re.search(r"オンライン|Zoom|ウェビナー|Web配信|WEB", t, re.I))
+        seen.add(href); seen.add(t); n += 1
+        out.append(ev("cci", t, a, a, href.replace("http://", "https://"), name, pref, cty, name if not on else "オンライン", online=on))
+    print("  ", name, n)
     return out
 
 # 2026-12-21 ナギサ「全部お願い」（東京・名古屋・横浜など大都市の商工会議所が読めない分）：国の中小企業基盤整備機構 J-Net21 の

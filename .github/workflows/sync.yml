@@ -19,6 +19,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       # 2026-12-21 順番待ちのあとに走る分が、待つ前の古い状態から始めて最新とぶつかっていた → いつも main の最新から始める
+      # 2026-12-27 timeout -k …：GitHub の timeout-minutes だけだと、止めたはずの python が裏で動き続け、あとの手順の結果（ビジネスの英語名729件）を上書きした → python 自体を先に止める
       - uses: actions/checkout@v4
         with:
           ref: main
@@ -26,15 +27,15 @@ jobs:
       - name: フリーマーケット（東京リサイクル運動市民の会の公式スケジュール）を入れる
         run: python3 tools/flea.py
       - name: 関東以外の県の公式観光サイトからイベントを入れる（読めなかった県は前のまま。ほかの手順は止めない）
-        run: python3 tools/pref_events.py
+        run: timeout -k 20 59m python3 tools/pref_events.py
         continue-on-error: true
         timeout-minutes: 60
       - name: 大きな会場（東京ビッグサイト・幕張メッセ）の一般向けの催しを入れる（tools/venue_events.py）
-        run: python3 tools/venue_events.py
+        run: timeout -k 20 9m python3 tools/venue_events.py
         continue-on-error: true
         timeout-minutes: 10
       - name: 大学の「だれでも入れる」催しと、一般入場OKの文化祭を入れる（tools/school_events.py。文化祭は週1の school-fes.yml が見つけた分）
-        run: python3 tools/school_events.py
+        run: timeout -k 20 14m python3 tools/school_events.py
         continue-on-error: true
         timeout-minutes: 15
       - name: 初詣（公式で確かめた手書きの一覧 tools/hatsumode_hand.json）を入れる
@@ -44,7 +45,7 @@ jobs:
         run: python3 tools/event_en.py
         continue-on-error: true
       - name: ビジネスのイベント（セミナー・展示会/商談会など）を公式の一覧から business.json に作る
-        run: python3 tools/business_events.py
+        run: timeout -k 20 29m python3 tools/business_events.py
         continue-on-error: true
         timeout-minutes: 30
       - name: ビジネスの英語名（tools/business_en.json）を当てはめる
