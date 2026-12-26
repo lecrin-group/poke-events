@@ -4037,7 +4037,7 @@
    "cat": "展示会",
    "start": "2026-10-20",
    "end": "2027-02-28",
-   "url": "https://maruchiba.jp/event/detail_11544.html",
+   "url": "https://www.city.chiba.jp/kasori/index.html",
    "src": "まるごとe! ちば（千葉県公式観光サイト）",
    "en": "Exhibition: Kasori B Pottery (Southern Chiba)",
    "enT": 1
@@ -20690,17 +20690,17 @@
    "enT": 1
   },
   {
-   "id": "pk27b-2757",
-   "title": "【帝釈寺】 初詣・新春行事のご案内",
+   "id": "pk27b-2756",
+   "title": "【勝尾寺】 初詣・新春行事のご案内",
    "pref": "27",
    "area": "箕面市",
-   "venue": "帝釈寺",
+   "venue": "勝尾寺",
    "cat": "フェス・祭り",
    "start": "2026-12-31",
-   "end": "2027-01-03",
-   "url": "https://minohkankou.net/seasonalinfo/2757/",
+   "end": "2027-01-05",
+   "url": "https://minohkankou.net/seasonalinfo/2756/",
    "src": "箕面市観光協会",
-   "en": "Taishaku-ji Temple: Hatsumode & New Year Events",
+   "en": "Katsuo-ji Temple: Hatsumode & New Year Events",
    "enT": 1
   },
   {
@@ -24544,17 +24544,17 @@
    "enT": 1
   },
   {
-   "id": "pk27b-2755",
-   "title": "【聖天宮 西江寺】 初詣・新春行事のご案内",
+   "id": "pk27b-2748",
+   "title": "【箕面山 瀧安寺】 初詣・新春行事のご案内",
    "pref": "27",
    "area": "箕面市",
-   "venue": "聖天宮 西江寺",
+   "venue": "箕面山 瀧安寺",
    "cat": "フェス・祭り",
    "start": "2027-01-01",
-   "end": "2027-01-15",
-   "url": "https://minohkankou.net/seasonalinfo/2755/",
+   "end": "2027-01-07",
+   "url": "https://minohkankou.net/seasonalinfo/2748/",
    "src": "箕面市観光協会",
-   "en": "Shotengu Saiko-ji Temple: New Year Visit (Hatsumode) and New Year Events",
+   "en": "Minoh Ryuan-ji Temple: Hatsumode & New Year Events",
    "enT": 1
   },
   {
@@ -33353,20 +33353,6 @@
    "enT": 1
   },
   {
-   "id": "pk27b-2643",
-   "title": "【オープンハイキング】2027年1月10日(日):新年の足慣らし",
-   "pref": "27",
-   "area": "箕面市",
-   "venue": "阪急箕面駅(集合) 一目千本解散[箕面大滝まで徒歩3分・阪急箕面駅まで徒歩40分]",
-   "cat": "フェス・祭り",
-   "start": "2027-01-10",
-   "end": "2027-01-10",
-   "url": "https://minohkankou.net/seasonalinfo/2643/",
-   "src": "箕面市観光協会",
-   "en": "Open Hiking: New Year Warm-Up Walk (Jan 10, 2027)",
-   "enT": 1
-  },
-  {
    "id": "pk27f-78937",
    "title": "越冬昆虫の観察会<要事前申込>",
    "pref": "27",
@@ -41630,6 +41616,20 @@
    "url": "https://natalie.mu/stage/news/703245",
    "src": "京都芸術センター",
    "en": "Co-program 2026 Category A: Yuika Uchida \"Respect Peoplez\"",
+   "enT": 1
+  },
+  {
+   "id": "pk27b-2709",
+   "title": "【オープンハイキング】2027年1月22日(金):天上ヶ岳に登る",
+   "pref": "27",
+   "area": "箕面市",
+   "venue": "阪急箕面駅前",
+   "cat": "フェス・祭り",
+   "start": "2027-01-22",
+   "end": "2027-01-22",
+   "url": "https://minohkankou.net/seasonalinfo/2709/",
+   "src": "箕面市観光協会",
+   "en": "Open Hiking: Climb Mt. Tenjogatake (Jan 22, 2027)",
    "enT": 1
   },
   {
