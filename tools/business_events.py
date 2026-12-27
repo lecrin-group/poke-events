@@ -18,6 +18,7 @@ ROB = {}
 TX = lambda s: re.sub(r"\s+", " ", unicodedata.normalize("NFKC", html.unescape(re.sub(r"<[^>]+>", " ", s or ""))).replace("\u200b", "")).strip()
 
 def get(u):
+    u = urllib.parse.quote(u, safe="%/:?&=#+,;@~!$'()*[]")      # 日本語の入ったアドレス（神戸・岐阜など）。もう直してある %E3… はそのまま
     b = "/".join(u.split("/")[:3])
     if b not in ROB:
         r = urllib.robotparser.RobotFileParser()
@@ -260,7 +261,7 @@ CCI = [("noshiro", "能代商工会議所", "05", "能代市", "https://www.nosh
        ("yorozu44", "大分県よろず支援拠点", "44", "", "https://www.yorozu-oita.go.jp/"),
        ("yorozu47", "沖縄県よろず支援拠点", "47", "", "https://yorozu-okinawa.go.jp/?post_type=seminar_info")]
 BIZ = re.compile(r"セミナー|ウェビナー|講座|講演|講習|研修|交流会|相談会|商談会|説明会|勉強会|フォーラム|展示会|見本市|ワークショップ|塾|ゼミナール|研究会|シンポジウム|マッチング|ピッチ|EXPO|ビジネスフェア", re.I)
-NOT = re.compile(r"^終了|【終了】|コーディネーター募集|公募|更新しました|お申込みページ|一覧はこちら|掲載企業募集|マッチングサイト|詳しく見る|ご相談ください|何でもご相談|主催オンライン講座$|日\s*時|^セミナー・イベント$|^セミナー/イベント$|各種セミナー|チケット|販売|検定|満席|定員に達|受付(を)?終了|締め?切|終了しました|中止|延期|入社式|採用|募集要項|アーカイブ|動画配信中|報告書|結果|一覧$|お知らせ$")
+NOT = re.compile(r"^終了|^ビジネスマッチング$|会報誌|【終了】|コーディネーター募集|公募|更新しました|お申込みページ|一覧はこちら|掲載企業募集|マッチングサイト|詳しく見る|ご相談ください|何でもご相談|主催オンライン講座$|日\s*時|^セミナー・イベント$|^セミナー/イベント$|各種セミナー|チケット|販売|検定|満席|定員に達|受付(を)?終了|締め?切|終了しました|中止|延期|入社式|採用|募集要項|アーカイブ|動画配信中|報告書|結果|一覧$|お知らせ$")
 DR = re.compile(r"(?:(20\d\d)\s*[年./-]\s*|令和\s*(\d{1,2})\s*年\s*)?(\d{1,2})\s*[月./]\s*(\d{1,2})(?!\d|\s*(?:日程|コース))\s*日?\s*(?:[（(]\s*([月火水木金土日])|)")
 OLD = re.compile(r"平成|令和\s*元年|令和\s*[1-7]年(?!度)|20(?:0\d|1\d|2[0-5])年")
 
@@ -283,6 +284,7 @@ def day(x):
     return ""
 
 MAXOPEN = 25   # 1つの一覧で開く催しのページの数の上限
+MAXOPENS = {"kobe": 60}   # 催しが多く、日付がページにしか無い所
 
 # 2026-12-27 GitHub のサーバーからは時間切れで読めない6か所（日本の普通の回線なら読める。robots.txt でも断っていない）。
 # Mac で `python3 tools/business_events.py local` を動かすと tools/business_local.json に置かれ、本番はそれを使う（動かさなければ新しい催しは増えない）。
@@ -295,6 +297,13 @@ def has_year(t, href):
     fy = y if TODAY.month >= 4 else y - 1
     pat = "|".join([str(y), str(y + 1), str(fy)] + [rf"(?:令和|R)\s*\.?{x - 2018}(?!\d)" for x in (y, y + 1, fy)])
     return bool(re.search(pat, t + " " + href))
+# 一覧の題名の隣にある日付を使ってよい所（2026-12-28 1か所ずつ並びを見て確かめた）。ほかの所は、題名か催しのページの日付だけ。
+# 神戸・福岡県よろずは日付が題名の前にあるのに後ろを読み、次の催しの日付になっていた
+AFTER = ("sendai", "fukuoka", "kitakyushu", "fujisawa", "hachinohe", "yonezawa")
+BEFORE = ("yorozu40",)
+def near(x):
+    """題名の隣の日付。中止と書いてあれば入れない"""
+    return "" if re.search(r"日\s*(?:[（(].[)）])?\s*(?:[\d:：~〜～\- ]*(?:[（(]会場[^)）]*[)）])?)?\s*【?中止", x) else day(x)
 LOCAL_JSON = os.path.join(ROOT, "tools", "business_local.json")
 LOCAL_RUN = False
 
@@ -347,7 +356,7 @@ def cci1(row):
         if sid in YEARLESS and not has_year(t, href):
             continue
         a = day(re.split(r"申込|締切|しめきり|受付|まで", tt)[0])   # 題名の日付（申込しめ切りの日は使わない）
-        if not a and not href.lower().endswith(".pdf") and opened < MAXOPEN:   # 無ければページを開き「日時・開催日」の欄の日付
+        if not a and not href.lower().endswith(".pdf") and opened < MAXOPENS.get(sid, MAXOPEN):   # 無ければページを開き「日時・開催日」の欄の日付
             opened += 1
             try:
                 x = TX(get(href))
@@ -355,8 +364,12 @@ def cci1(row):
                 a = day(lb.group(1)) if lb else ""
             except Exception as ex:
                 bad.append(repr(ex)[:50])
-        if not a and sid not in YEARLESS:   # 一覧で題名のすぐ後ろに書いてある日付（となりの催しの日付を拾わないよう、すぐ後ろの45字だけ）
-            a = day(re.split(r"申込|締切|まで", TX(h[m.end():m.end() + 300])[:45])[0])
+        if not a and sid in AFTER:   # 一覧で題名のすぐ後ろに書いてある日付（すぐ後ろの45字だけ）
+            a = near(re.split(r"申込|締切|まで", TX(h[m.end():m.end() + 300])[:45])[0])
+        if not a and sid in BEFORE:   # 一覧で題名のすぐ前に書いてある日付（前のリンクから後ろだけ）
+            b = TX(re.sub(r"^[^<]*>", "", h[max(0, m.start() - 1500):m.start()].rsplit("</a>", 1)[-1]))
+            k = [x.start() for x in re.finditer(r"20\d\d\s*年\s*\d{1,2}\s*月", b)]
+            a = near(b[k[-1]:]) if k else ""
         if not a:
             continue
         t = re.sub(r"^(?:20\d\d\s*[年./]\s*\d{1,2}\s*[月./]\s*\d{1,2}\s*日?\s*)?(?:New!?\s*|NEW\s*|イベント・セミナー\s*|セミナー・講習会\s*|販路開拓\s*|募集中\s*|講演会・セミナー\s*|公開\s+|会員情報\s*|イベント\s+(?:20\d\d/\d+/\d+(?:\([^)]*\))?\s*)?)*", "", t).strip() or t   # 頭の「載せた日」「New!」などを外す
