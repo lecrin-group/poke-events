@@ -450,6 +450,7 @@ def main():
         k = (re.sub(r"\W", "", e["title"]).lower(), e["start"])
         if e["end"] < T or k in seen:
             continue
+        e["url"] = e["url"].replace("&amp;", "&")      # &amp; のままだと開けない（千葉・埼玉など）。id は変えない
         seen.add(k); res.append(e)
     with open(OUT, "w", encoding="utf-8") as f:
         f.write('{"schema":1,"updated":"%s","cats":%s,"events":[\n' % (T, json.dumps(CATS, ensure_ascii=False)) + ",\n".join(json.dumps(e, ensure_ascii=False, separators=(",", ":")) for e in res) + "\n]}\n")
