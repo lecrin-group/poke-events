@@ -297,10 +297,10 @@ def has_year(t, href):
     fy = y if TODAY.month >= 4 else y - 1
     pat = "|".join([str(y), str(y + 1), str(fy)] + [rf"(?:令和|R)\s*\.?{x - 2018}(?!\d)" for x in (y, y + 1, fy)])
     return bool(re.search(pat, t + " " + href))
-# 一覧の題名の隣にある日付を使ってよい所（2026-12-28 1か所ずつ並びを見て確かめた）。ほかの所は、題名か催しのページの日付だけ。
-# 神戸・福岡県よろず・甲府は日付が題名の前にあるのに後ろを読み、次の催しの日付になっていた
-AFTER = ("sendai", "fukuoka", "kitakyushu", "fujisawa", "hachinohe", "yonezawa")
-BEFORE = ("yorozu40", "kofu")
+# 一覧の題名の隣にある日付を使ってよい所（2026-12-28 催しのページの日付と1件ずつ比べて確かめた）。ほかの所は、題名か催しのページの日付だけ。
+# 神戸・福岡県よろず・甲府・福岡と北九州の商工会議所は日付が題名の前にあるのに後ろを読み、次の催しの日付になっていた
+AFTER = ("sendai", "fujisawa", "hachinohe", "yonezawa")
+BEFORE = ("yorozu40", "kofu", "fukuoka", "kitakyushu")
 def near(x):
     """題名の隣の日付。中止と書いてあれば入れない"""
     return "" if re.search(r"日\s*(?:[（(].[)）])?\s*(?:[\d:：~〜～\- ]*(?:[（(]会場[^)）]*[)）])?)?\s*【?中止", x) else day(x)
@@ -360,7 +360,7 @@ def cci1(row):
             continue
         a = day(re.split(r"申込|締切|しめきり|受付|まで", tt)[0])   # 題名の日付（申込しめ切りの日は使わない）
         if not a and sid in BEFORE:   # 一覧で題名のすぐ前に書いてある日付（前のリンクから後ろだけ）。ページは開かない
-            b = TX(re.sub(r"^[^<]*>", "", h[max(0, m.start() - 1500):m.start()].rsplit("</a>", 1)[-1]))[-120:]
+            b = TX(re.sub(r"^[^<]*>", "", h[max(0, m.start() - 1500):m.start()].rsplit("</a>", 1)[-1]))
             k = list(re.finditer(r"(?:20\d\d\s*年\s*)?\d{1,2}\s*[月/]\s*\d{1,2}\s*日?\s*[（(][月火水木金土日]", b))
             a = near(b[k[-1].start():]) if k else ""
             if not a:
