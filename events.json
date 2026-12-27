@@ -1362,20 +1362,6 @@
    "enT": 1
   },
   {
-   "id": "pk27b-2574",
-   "title": "大阪国際空港周辺デジタルスタンプラリー",
-   "pref": "27",
-   "area": "箕面市",
-   "venue": "7市(箕面市、池田市、伊丹市、川西市、吹田市、宝塚市、豊中市)合計29スポット",
-   "cat": "フェス・祭り",
-   "start": "2026-09-14",
-   "end": "2027-01-12",
-   "url": "https://minohkankou.net/seasonalinfo/2574/",
-   "src": "箕面市観光協会",
-   "en": "Osaka International Airport Area Digital Stamp Rally",
-   "enT": 1
-  },
-  {
    "id": "pk28b-1985",
    "title": "ひめのみち",
    "pref": "28",
@@ -22056,17 +22042,17 @@
    "enT": 1
   },
   {
-   "id": "pk27b-2748",
-   "title": "【箕面山 瀧安寺】 初詣・新春行事のご案内",
+   "id": "pk27b-2755",
+   "title": "【聖天宮 西江寺】 初詣・新春行事のご案内",
    "pref": "27",
    "area": "箕面市",
-   "venue": "箕面山 瀧安寺",
+   "venue": "聖天宮 西江寺",
    "cat": "フェス・祭り",
    "start": "2027-01-01",
-   "end": "2027-01-07",
-   "url": "https://minohkankou.net/seasonalinfo/2748/",
+   "end": "2027-01-15",
+   "url": "https://minohkankou.net/seasonalinfo/2755/",
    "src": "箕面市観光協会",
-   "en": "Minoh Ryuan-ji Temple: Hatsumode & New Year Events",
+   "en": "Shotengu Saiko-ji Temple: New Year Visit (Hatsumode) and New Year Events",
    "enT": 1
   },
   {
@@ -36524,7 +36510,7 @@
    "id": "pk43h-innadedrumevdate20270116",
    "title": "みんなで叩こう ~雨をよぶたいこものがたり~",
    "pref": "43",
-   "area": "宇土市",
+   "area": "熊本市",
    "venue": "宇土市民会館 大会議室(熊本県宇土市123)",
    "cat": "フェス・祭り",
    "start": "2027-01-16",
