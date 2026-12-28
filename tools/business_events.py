@@ -261,7 +261,7 @@ CCI = [("noshiro", "能代商工会議所", "05", "能代市", "https://www.nosh
        ("yorozu44", "大分県よろず支援拠点", "44", "", "https://www.yorozu-oita.go.jp/"),
        ("yorozu47", "沖縄県よろず支援拠点", "47", "", "https://yorozu-okinawa.go.jp/?post_type=seminar_info")]
 BIZ = re.compile(r"セミナー|ウェビナー|講座|講演|講習|研修|交流会|相談会|商談会|説明会|勉強会|フォーラム|展示会|見本市|ワークショップ|塾|ゼミナール|研究会|シンポジウム|マッチング|ピッチ|EXPO|ビジネスフェア", re.I)
-NOT = re.compile(r"^終了|^ビジネスマッチング$|会報誌|^セミナー・イベント情報$|^最新のセミナー・部会情報$|【終了】|コーディネーター募集|公募|更新しました|お申込みページ|一覧はこちら|掲載企業募集|マッチングサイト|詳しく見る|ご相談ください|何でもご相談|主催オンライン講座$|日\s*時|^セミナー・イベント$|^セミナー/イベント$|各種セミナー|チケット|販売|検定|満席|定員に達|受付(を)?終了|締め?切|終了しました|中止|延期|入社式|採用|募集要項|アーカイブ|動画配信中|報告書|結果|一覧$|お知らせ$")
+NOT = re.compile(r"^終了|随時更新|開催中$|^ビジネスマッチング$|会報誌|^セミナー・イベント情報$|^最新のセミナー・部会情報$|【終了】|コーディネーター募集|公募|更新しました|お申込みページ|一覧はこちら|掲載企業募集|マッチングサイト|詳しく見る|ご相談ください|何でもご相談|主催オンライン講座$|日\s*時|^セミナー・イベント$|^セミナー/イベント$|各種セミナー|チケット|販売|検定|満席|定員に達|受付(を)?終了|締め?切|終了しました|中止|延期|入社式|採用|募集要項|アーカイブ|動画配信中|報告書|結果|一覧$|お知らせ$")
 DR = re.compile(r"(?:(20\d\d)\s*[年./-]\s*|令和\s*(\d{1,2})\s*年\s*)?(\d{1,2})\s*[月./]\s*(\d{1,2})(?!\d|\s*(?:日程|コース))\s*日?\s*(?:[（(]\s*([月火水木金土日])|)")
 OLD = re.compile(r"平成|令和\s*元年|令和\s*[1-7]年(?!度)|20(?:0\d|1\d|2[0-5])年")
 
@@ -347,6 +347,7 @@ def cci1(row):
         out = kept(sid, name)      # 読めなければ、Mac で読んだ分か前回の分を残す
         print("  ", name, "読めない", repr(ex)[:60], "→ 残した", len(out)); return out
     dom = re.sub(r"^www\.", "", u.split("/")[2]); n = opened = 0; seen = set(); bad = []
+    known = {re.sub(r"\W", "", x["title"]).lower() for x in (json.load(open(OUT, encoding="utf-8"))["events"] if os.path.exists(OUT) else []) if x["src"] == name and x["start"] == T}
     links = {urllib.parse.urljoin(u, x.strip()) for x in re.findall(r'<a\s[^>]*href="([^"#]+)"', h)}
     for m in re.finditer(r'<a\s[^>]*href="([^"#]+)"[^>]*>(.*?)</a>', h, re.S):
         t, href = TX(m.group(2).split("</li>")[0] if sid == "kofu" else m.group(2)), urllib.parse.urljoin(u, m.group(1).strip())      # 甲府はリンクに説明文と講師も入っている。最初の欄だけが題名
@@ -358,7 +359,9 @@ def cci1(row):
         tt = re.sub(r"^20\d\d\s*[年./]\s*\d{1,2}\s*[月./]\s*\d{1,2}\s*日?\s+(?=.*(?:開催日|\d{1,2}\s*[/月]\s*\d{1,2}))", "", t)   # 頭の「載せた日」は飛ばす（長崎県中央会など）
         if sid in YEARLESS and not has_year(t, href):
             continue
-        a = day(re.split(r"申込|締切|しめきり|受付|まで", tt)[0])   # 題名の日付（申込しめ切りの日は使わない）
+        a = day(re.split(r"申込|締切|しめきり|受付|募集(?:期間|期限)?[:：]|まで", tt)[0])   # 題名の日付（申込しめ切りの日は使わない）
+        if a == T and re.sub(r"\W", "", t).lower() not in known:      # 今日の日付は「載せた日」のことが多い。前から載っている催しだけ信じる
+            a = ""
         if not a and sid in BEFORE:   # 一覧で題名のすぐ前に書いてある日付（前のリンクから後ろだけ）。ページは開かない
             b = TX(re.sub(r"^[^<]*>", "", h[max(0, m.start() - 1500):m.start()].rsplit("</a>", 1)[-1]))
             k = list(re.finditer(r"(?:20\d\d\s*年\s*)?\d{1,2}\s*[月/]\s*\d{1,2}\s*日?\s*[（(][月火水木金土日]", b))
@@ -378,6 +381,7 @@ def cci1(row):
                 bad.append(repr(ex)[:50])
         if not a and sid in AFTER:   # 一覧で題名のすぐ後ろに書いてある日付（すぐ後ろの45字だけ）
             a = near(re.split(r"申込|締切|まで", TX(h[m.end():m.end() + 300])[:45])[0])
+            a = "" if a == T else a
         if not a:
             continue
         t = re.sub(r"^(?:20\d\d\s*[年./]\s*\d{1,2}\s*[月./]\s*\d{1,2}\s*日?\s*)?(?:New!?\s*|NEW\s*|イベント・セミナー\s*|セミナー・講習会\s*|販路開拓\s*|募集中\s*|講演会・セミナー\s*|公開\s+|会員情報\s*|イベント\s+(?:20\d\d/\d+/\d+(?:\([^)]*\))?\s*)?)*", "", t).strip() or t   # 頭の「載せた日」「New!」などを外す
