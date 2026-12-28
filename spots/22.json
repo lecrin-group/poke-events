@@ -516,6 +516,7 @@
 {"id":"n5242344513","name":"猫越岳","grp":"公園・自然","cat":"山","pref":"22","area":"伊豆市","lat":34.85779,"lon":138.86373,"m":1},
 {"id":"n5385284602","name":"達磨山","grp":"公園・自然","cat":"山","pref":"22","area":"伊豆市","lat":34.955,"lon":138.83929,"en":"Mt. Daruma","wd":"Q11641900"},
 {"id":"n6763302344","name":"魂ノ山","grp":"公園・自然","cat":"山","pref":"22","area":"伊豆市","lat":34.8845,"lon":138.84027,"m":1},
+{"id":"of-hand-ov675c0d5a7","name":"アドベンチャーサポート","grp":"公園・自然","cat":"川遊び・カヌー","pref":"22","area":"伊豆市","lat":34.97187,"lon":138.9304,"url":"http://www.adventuresupport.net/","aka":"カヌー カヤック SUP ラフティング"},
 {"id":"n10571986204","name":"宝輪観世音","grp":"見る・学ぶ","cat":"歴史的建造物","pref":"22","area":"伊豆市","lat":35.00354,"lon":139.00898,"en":"Statue Of Nyoin Rin Kannon","m":1},
 {"id":"n5321377187","name":"指月殿","grp":"見る・学ぶ","cat":"歴史的建造物","pref":"22","area":"伊豆市","lat":34.96938,"lon":138.92802,"en":"Shigetsuden","m":1},
 {"id":"wd-Q11423862","name":"土肥温泉","grp":"温泉・リラックス","cat":"温泉","pref":"22","area":"伊豆市","lat":34.90656,"lon":138.80233},
@@ -667,6 +668,7 @@
 {"id":"w515962343","name":"PICA表富士","grp":"公園・自然","cat":"キャンプ・グランピング","pref":"22","area":"富士宮市","lat":35.29896,"lon":138.70071,"url":"https://www.pica-resort.jp/omotefuji/"},
 {"id":"n12105612575","name":"fuji camp village","grp":"公園・自然","cat":"キャンプ・グランピング","pref":"22","area":"富士宮市","lat":35.35983,"lon":138.55972},
 {"id":"w640260125","name":"ふもとっぱらキャンプ場","grp":"公園・自然","cat":"キャンプ・グランピング","pref":"22","area":"富士宮市","lat":35.39848,"lon":138.56467,"en":"Fumotoppara Camp Site"},
+{"id":"of-hand-ov01dda6643","name":"グランレガロあさぎり","grp":"公園・自然","cat":"キャンプ・グランピング","pref":"22","area":"富士宮市","lat":35.31603,"lon":138.60784,"url":"https://gran-regalo.com/","aka":"グランピング キャンプ"},
 {"id":"n11756896540","name":"井出トマト農園 富士高原トマトフィールド","grp":"公園・自然","cat":"キャンプ・グランピング","pref":"22","area":"富士宮市","lat":35.37331,"lon":138.5975,"url":"https://corp.idetomato.com/experience#fujiplateau"},
 {"id":"w1585596136","name":"天子の森オートキャンプ場","grp":"公園・自然","cat":"キャンプ・グランピング","pref":"22","area":"富士宮市","lat":35.33697,"lon":138.55938,"en":"Tenshi-no-mori car campsite","url":"https://tenshinomori.net/"},
 {"id":"w640270539","name":"富士山YMCAグローバル・エコ・ヴィレッジ","grp":"公園・自然","cat":"キャンプ・グランピング","pref":"22","area":"富士宮市","lat":35.34193,"lon":138.58325},
@@ -3973,6 +3975,6 @@
 {"id":"of-hand-ov5bd0b5507","name":"ジェリーの謎解きルーム","grp":"遊園地・テーマパーク","cat":"謎解き・脱出ゲーム","pref":"22","area":"静岡市駿河区","lat":34.96584,"lon":138.38927,"url":"https://www.tanteijelly.com/mysterycafe"},
 {"id":"me-22-19970","name":"道の駅 宇津ノ谷峠（静岡側）","grp":"カフェ・食べる","cat":"道の駅","pref":"22","area":"静岡市駿河区","lat":34.9374615,"lon":138.3097174,"url":"https://www.cbr.mlit.go.jp/michinoeki/shizuoka/shizuoka04_1.html"},
 {"id":"w129602958","name":"ファンタジスタ静岡 フットサルスタジアム","grp":"スポーツ・体を動かす","cat":"野球場・サッカー場","pref":"22","area":"静岡市駿河区","lat":34.96824,"lon":138.35394,"m":1},
-{"id":"of-capsule-S90001809","name":"ガシャココ サントムーン柿田川","grp":"ポップカルチャー","cat":"ガチャガチャ専門店","pref":"22","area":"静岡県駿東郡清水町","lat":35.10937,"lon":138.9024,"url":"https://gashapon.jp/shop/shop.php?shop_code=S90001809","aka":"カプセルトイ ガチャガチャ ガシャポン"},
+{"id":"of-capsule-S90001809","name":"ガシャココ サントムーン柿田川","grp":"ポップカルチャー","cat":"ガチャガチャ専門店","pref":"22","area":"駿東郡清水町","lat":35.10937,"lon":138.9024,"url":"https://gashapon.jp/shop/shop.php?shop_code=S90001809","aka":"カプセルトイ ガチャガチャ ガシャポン"},
 {"id":"of-taito-00001656","name":"メルヘンランド ウェルディ長泉店","grp":"ゲーム・アミューズメント","cat":"ゲームセンター","pref":"22","area":"駿東郡長泉町","lat":35.14826,"lon":138.8909,"url":"https://www.taito.co.jp/store/00001656"}
 ]}

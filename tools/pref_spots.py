@@ -5,6 +5,7 @@
 import json, math, os, re, sys, unicodedata
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import spot_fix
+from flea import PREFS
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 norm = lambda t: re.sub(r"[\W_]+", "", unicodedata.normalize("NFKC", t).lower()).replace("ヶ", "が").replace("ケ", "が")
 core = lambda t: norm(re.sub(r"[（(].*?[)）]", "", t)) or norm(t)
@@ -26,6 +27,8 @@ try:
 except Exception:
     _sd = {}
 DROP, NOURL = _sd.get("drop") or {}, _sd.get("nourl") or {}
+MOVEC = _sd.get("movecat") or {}   # 県のサイトの所もジャンルを直せるように（2026-12-28。あかいくつ → バスツアー・観光バス）
+NO_PREF = re.compile("^(?:%s)" % "|".join(PREFS))   # 市区町村のはずの所に付いた県名
 
 def main():
     ip = os.path.join(ROOT, "spots", "index.json"); idx = json.load(open(ip, encoding="utf-8"))
@@ -40,6 +43,8 @@ def main():
         for s in lst:
             if s.get("url") and s["id"] in NOURL:
                 s.pop("url")
+            if s.get("area"):
+                s["area"] = NO_PREF.sub("", s["area"])
         areas, grid = sorted({s["area"] for s in lst if s.get("area")}, key=len, reverse=True), {}
         put = lambda s: grid.setdefault((int(s["lat"] * 50), int(s["lon"] * 50)), []).append(s)
         near = lambda r: [s for i in (-1, 0, 1) for j in (-1, 0, 1) for s in grid.get((int(r["lat"] * 50) + i, int(r["lon"] * 50) + j), [])]
@@ -49,6 +54,9 @@ def main():
         for r in rows:
             if (pref + "|" + r["name"]) in DROP:
                 continue
+            mv = MOVEC.get(pref + "|" + r["cat"] + "|" + r["name"])
+            if mv:
+                r = dict(r, cat=mv[1])
             cand = near(r)
             hit = next((s for s in cand if same(r, s)), None)
             if hit:
@@ -58,7 +66,7 @@ def main():
             if not cand:   # まわりに何も無い＝位置がおかしいかもしれない（県の外など）
                 continue
             a = next((x for x in areas if x in r["addr"]), None) or min(cand, key=lambda s: dist(r, s)).get("area", "")
-            s = {"id": r.get("id") or f"pk-{pref}-{re.findall(r'[0-9]+', r['url'])[-1]}", "name": r["name"], "grp": G[r["cat"]], "cat": r["cat"], "pref": pref, "area": a, "lat": r["lat"], "lon": r["lon"], "url": r["url"]}
+            s = {"id": r.get("id") or f"pk-{pref}-{re.findall(r'[0-9]+', r['url'])[-1]}", "name": r["name"], "grp": (G.get(r["cat"]) or mv[0]), "cat": r["cat"], "pref": pref, "area": a, "lat": r["lat"], "lon": r["lon"], "url": r["url"]}
             spot_fix.tag(s)
             lst.append(s); put(s); add += 1
         lst.sort(key=lambda s: (s.get("area", ""), s["cat"], s["name"]))

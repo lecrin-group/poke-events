@@ -40,7 +40,9 @@ def addr(s):
     s = re.sub(r"〒?\s*\d{3}-?\d{4}\s*", "", s).strip()
     for i, p in enumerate(PREFS):
         if s.startswith(p):
-            rest = s[len(p):]
+            rest = s[len(p):].strip()
+            while rest.startswith(p):   # 「神奈川県神奈川県横浜市…」のように県名が2回ある住所（2026-12-28）
+                rest = rest[len(p):].strip()
             m = re.match(r"(.+?市.+?区|.+?郡.+?[町村]|.+?[市区町村])", rest)
             a = m.group(1) if m else ""
             if a.endswith("市") and rest[len(a):len(a) + 1] == "市":   # 四日市市・廿日市市・野々市市

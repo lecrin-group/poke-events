@@ -842,6 +842,7 @@
 {"id":"w263354409","name":"東武ワールドスクウェア","grp":"遊園地・テーマパーク","cat":"テーマパーク・遊園地","pref":"09","area":"日光市","lat":36.80755,"lon":139.71147,"en":"Tobu World Square","url":"https://www.tobuws.co.jp/","wd":"Q1188532"},
 {"id":"w192646740","name":"江戸ワンダーランド日光江戸村","grp":"遊園地・テーマパーク","cat":"テーマパーク・遊園地","pref":"09","area":"日光市","lat":36.79289,"lon":139.69711,"en":"Edo Wonderland Nikko Edomura","wd":"Q11504885","url":"http://edowonderland.net/"},
 {"id":"w389464223","name":"足尾銅山観光","grp":"遊園地・テーマパーク","cat":"テーマパーク・遊園地","pref":"09","area":"日光市","lat":36.63315,"lon":139.43963,"en":"Ashio Copper Mine","hours":"Mo-Su 09:00-17:00","wd":"Q2797958"},
+{"id":"of-hand-tk4953259a","name":"湯西川ダックツアー","grp":"乗る・移動を楽しむ","cat":"バスツアー・観光バス","pref":"09","area":"日光市","lat":36.94028,"lon":139.65147,"url":"https://www.japan-ducktour.com/","aka":"観光バス バスツアー 定期観光バス 水陸両用バス 湯西川ダム 川治"},
 {"id":"n12164941001","name":"ながた　日光ビール","grp":"夜・大人の遊び","cat":"バー","pref":"09","area":"日光市","lat":36.74045,"lon":139.49148,"en":"Nagata - Nikko beer","m":1},
 {"id":"w26604601","name":"明智平ロープウェイ","grp":"展望・景色","cat":"ロープウェイ・ケーブルカー","pref":"09","area":"日光市","lat":36.73727,"lon":139.51609,"en":"Akechidaira Ropeway","wd":"Q4700568","url":"https://www.nikko-kotsu.co.jp/cht/ropeway/"},
 {"id":"w192941006","name":"鬼怒川温泉ロープウェイ","grp":"展望・景色","cat":"ロープウェイ・ケーブルカー","pref":"09","area":"日光市","lat":36.83908,"lon":139.71625,"en":"Kinugawa Onsen Ropeway","url":"https://ropeway.kinu1.com/","hours":"Mo-Su 09:00-16:00"},

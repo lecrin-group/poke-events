@@ -20,7 +20,7 @@ import spot_fix
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
-from flea import addr, get, text   # 住所 → (県コード, 市区町村) は flea.py と同じもの
+from flea import PREFS, addr, get, text   # 住所 → (県コード, 市区町村) は flea.py と同じもの
 
 UA = {"User-Agent": "Mozilla/5.0 poke-events-official-spots"}
 PREFS47 = "北海道 青森県 岩手県 宮城県 秋田県 山形県 福島県 茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県 新潟県 富山県 石川県 福井県 山梨県 長野県 岐阜県 静岡県 愛知県 三重県 滋賀県 京都府 大阪府 兵庫県 奈良県 和歌山県 鳥取県 島根県 岡山県 広島県 山口県 徳島県 香川県 愛媛県 高知県 福岡県 佐賀県 長崎県 熊本県 大分県 宮崎県 鹿児島県 沖縄県".split()
@@ -506,6 +506,7 @@ def src_hand():
          "茶道・書道・和菓子体験": "体験・インバウンド",   # 2026-12-24 1か所ずつ公式で体験と住所を確かめた所
          # 2026-12-28 ナギサ「ヘリコプターとかクルージングとか」「屋形船」「高級車や高級バイクのレンタル」「グランピング？バーベキュー会場を」。1か所ずつ公式で確かめた所
          "ヘリコプター・遊覧飛行": "乗る・移動を楽しむ", "高級車・バイクのレンタル": "乗る・移動を楽しむ", "遊覧船・水上バス": "乗る・移動を楽しむ", "屋形船": "夜・大人の遊び",
+         "バスツアー・観光バス": "乗る・移動を楽しむ", "カート・サーキット": "スポーツ・体を動かす", "乗馬": "スポーツ・体を動かす",   # 2026-12-28 ナギサ「ハトバスみたいな街を周回するバスツアーは？」
          "バーベキュー場": "公園・自然", "キャンプ・グランピング": "公園・自然", "ダイビング": "スポーツ・体を動かす",
          "サーフィン": "スポーツ・体を動かす"}   # サーフィンは日本サーフィン連盟の公認スクール一覧 https://www.nsa-surf.org/school/list/（住所はスクールを開く海岸）   # アニメイトは公式の店舗一覧 https://www.animate.co.jp/shop/search/area:N/（2026-12-22）   # ボウリングは日本ボウリング場協会「全国加盟ボウリング場」の地域別PDF（2026-12-22 ナギサ「読んでいいよ」。読み取りは tools/bowl_parse.py）
     out = [dict(r, grp=G[r["cat"]]) for r in json.load(open(os.path.join(HERE, "hand_spots.json"), encoding="utf-8"))]
@@ -623,7 +624,9 @@ def geocode(a):
 def dist(a, b):
     return math.hypot((a["lat"] - b["lat"]) * 111000, (a["lon"] - b["lon"]) * 91000)
 
-NO_EAT = {"ヘリコプター・遊覧飛行", "高級車・バイクのレンタル", "屋形船", "遊覧船・水上バス", "バーベキュー場"}   # 場所の名前が入りやすいジャンル。ジャンルのちがう所は外さない
+NO_EAT = {"バスツアー・観光バス", "ヘリコプター・遊覧飛行", "高級車・バイクのレンタル", "屋形船", "遊覧船・水上バス", "バーベキュー場"}   # 場所の名前が入りやすいジャンル。ジャンルのちがう所は外さない
+
+NO_PREF = re.compile("^(?:%s)" % "|".join(PREFS))
 
 def dup_named(o, s):
     sid = o["id"].split("-")[1]
@@ -691,6 +694,7 @@ def main():
     nou, seu = spot_fix.spot_drop().get("nourl") or {}, spot_fix.spot_drop().get("seturl") or {}
     mvc = spot_fix.spot_drop().get("movecat") or {}
     for s in allo:
+        s["area"] = NO_PREF.sub("", s.get("area") or "")
         if s["pref"] + "|" + s["cat"] + "|" + s["name"] in mvc:      # 公式の店もジャンルを移せるように（2026-12-23。GiGO のコラボカフェ → カフェ・飲食）
             s["grp"], s["cat"] = mvc[s["pref"] + "|" + s["cat"] + "|" + s["name"]]
         if s["id"] in nou:
@@ -733,6 +737,8 @@ def main():
         for s in d["spots"]:
             if s["id"].startswith(("of-", "wd-")):
                 continue
+            if s.get("area"):   # 2026-12-28 市区町村のはずの所に県名が付いていて「神奈川県神奈川県横浜市中区」と出ていた
+                s["area"] = NO_PREF.sub("", s["area"])
             s = spot_fix.fix(s)   # 分類まちがいと、檻・跡地など施設でないものを直す（tools/spot_fix.py）
             if not s:
                 continue
