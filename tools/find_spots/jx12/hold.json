@@ -1,0 +1,1310 @@
+[
+{
+"name": "シービューランチ",
+"addr": "長崎県平戸市",
+"cat": "乗馬",
+"url": "http://h-svr.com/"
+},
+{
+"name": "九谷光仙窯",
+"addr": "石川県金沢市",
+"cat": "体験工房",
+"url": "http://kutanikosen.com/"
+},
+{
+"name": "九谷焼窯元陶匠大雅",
+"addr": "石川県加賀市",
+"cat": "体験工房",
+"url": "http://www.kutani-taigadou.jp/"
+},
+{
+"name": "エンゼル乗馬クラブ",
+"addr": "広島県安芸高田市",
+"cat": "乗馬",
+"url": "https://www.angel-horse.com/"
+},
+{
+"name": "樹ノ音工房",
+"addr": "福島県会津美里町",
+"cat": "体験工房",
+"url": "http://www.kinooto.com/"
+},
+{
+"name": "丸兄商社-有田焼ろくろ体験",
+"addr": "佐賀県有田町",
+"cat": "体験工房",
+"url": "http://www.maru-kei.com/"
+},
+{
+"name": "陶芸教室土遊び",
+"addr": "東京都世田谷区",
+"cat": "体験工房",
+"url": "http://www.tsuchiasobi.com"
+},
+{
+"name": "プラヤサーフ",
+"addr": "三重県志摩市",
+"cat": "サーフィン",
+"url": "https://www.playa-surf.com/"
+},
+{
+"name": "ダイビングショップ イエローフィン",
+"addr": "静岡県伊東市",
+"cat": "ダイビング",
+"url": "http://www.yellow-f.com/"
+},
+{
+"name": "株式会社 アトリエ陶",
+"addr": "北海道江別市",
+"cat": "体験工房",
+"url": "http://www.ebetsuart.net/"
+},
+{
+"name": "カヌー工房&カフェギャラリー番匠",
+"addr": "埼玉県ときがわ町",
+"cat": "川遊び・カヌー",
+"url": "https://cafegallery-banjo.jimdofree.com/"
+},
+{
+"name": "ルパン・ダイビングショップ",
+"addr": "神奈川県横浜市青葉区",
+"cat": "ダイビング",
+"url": "http://lupinds.com/"
+},
+{
+"name": "そば&ろくろ体験  乃利陶窯",
+"addr": "佐賀県有田町",
+"cat": "体験工房",
+"url": "http://noritou.com/"
+},
+{
+"name": "レゼールサーフ(有限会社レゼール)",
+"addr": "福井県坂井市",
+"cat": "川遊び・カヌー",
+"url": "http://www.lesailes.jp/"
+},
+{
+"name": "八重干瀬マリンハート宮古島",
+"addr": "沖縄県宮古島市",
+"cat": "ダイビング",
+"url": "http://www.yabiji.jp/"
+},
+{
+"name": "石垣島ダイビングショップ Fun Sea【ファンシー】石垣島",
+"addr": "沖縄県石垣市",
+"cat": "ダイビング",
+"url": "https://www.ishigaki-diving-shop.com/"
+},
+{
+"name": "アトリエSUYO",
+"addr": "大阪府大阪市東成区",
+"cat": "体験工房",
+"url": "http://www.suyo.info/index.html"
+},
+{
+"name": "フリーダム・サーフカンパニー",
+"addr": "新潟県長岡市",
+"cat": "サーフィン",
+"url": "http://www.freedomsurf.net/"
+},
+{
+"name": "鎌倉手作り工房一の蔵",
+"addr": "神奈川県鎌倉市",
+"cat": "体験工房",
+"url": "http://www.kamakura-ichi.com"
+},
+{
+"name": "陶芸体験たわん",
+"addr": "長野県南牧村",
+"cat": "体験工房",
+"url": "https://www.t-tawan.com/"
+},
+{
+"name": "トレジャーサーフ",
+"addr": "千葉県横芝光町",
+"cat": "サーフィン",
+"url": "https://www.tsurf.net/"
+},
+{
+"name": "Rays Farm",
+"addr": "三重県志摩市",
+"cat": "体験工房",
+"url": "https://raysfarm.jp/"
+},
+{
+"name": "グラスキャリコ",
+"addr": "神奈川県小田原市",
+"cat": "体験工房",
+"url": "http://www.glasscalico.com/"
+},
+{
+"name": "マリンクルーアゲイン",
+"addr": "沖縄県恩納村",
+"cat": "ダイビング",
+"url": "http://www.marin-again.com"
+},
+{
+"name": "Saga アウトドアガイドクラブ",
+"addr": "佐賀県佐賀市",
+"cat": "川遊び・カヌー",
+"url": "http://guide-club.jp/"
+},
+{
+"name": "晴栄窯",
+"addr": "千葉県八街市",
+"cat": "体験工房",
+"url": "http://seieigama.jimdofree.com"
+},
+{
+"name": "いそべ陶苑 陶芸教室 販売センター",
+"addr": "茨城県笠間市",
+"cat": "体験工房",
+"url": "http://www.kasamayaki.jp"
+},
+{
+"name": "シーカヤック&SUP沖縄 islandwish",
+"addr": "沖縄県糸満市",
+"cat": "川遊び・カヌー",
+"url": "https://islandwish-okinawa.jp/"
+},
+{
+"name": "オーシャンダイバーズ石垣島",
+"addr": "沖縄県石垣市",
+"cat": "ダイビング",
+"url": "http://www.odi-badboys.com/"
+},
+{
+"name": "浜松ガイド",
+"addr": "静岡県浜松市中央区",
+"cat": "川遊び・カヌー",
+"url": "http://guide-jp.com/hamamatsu/"
+},
+{
+"name": "Seven Oceans Club",
+"addr": "沖縄県恩納村",
+"cat": "ダイビング",
+"url": "http://www.7oc.jp"
+},
+{
+"name": "Bluebird Canoe",
+"addr": "群馬県片品村",
+"cat": "川遊び・カヌー",
+"url": "http://kuwaphoto.com/bluebird_canoe"
+},
+{
+"name": "Iyota Horse Club",
+"addr": "福岡県北九州市若松区",
+"cat": "乗馬",
+"url": "http://iyotahorse.com/"
+},
+{
+"name": "Doors Surf Studio",
+"addr": "愛知県蒲郡市竹谷町",
+"cat": "サーフィン",
+"url": "http://www.doors-surf.com/"
+},
+{
+"name": "Rad Sheep Outdoors",
+"addr": "長野県長野市",
+"cat": "川遊び・カヌー",
+"url": "https://www.outdoorbase-nagano.com/"
+},
+{
+"name": "Atelier Lammin Candle",
+"addr": "東京都足立区",
+"cat": "体験工房",
+"url": "http://lammincandle.com/"
+},
+{
+"name": "乗馬クラブメインフィールズ",
+"addr": "北海道札幌市北区",
+"cat": "乗馬",
+"url": "https://onouma8.wixsite.com/-site"
+},
+{
+"name": "TRUE COLOR",
+"addr": "三重県紀北町",
+"cat": "ダイビング",
+"url": "https://truecolor-owase.com/"
+},
+{
+"name": "竹ネイチャーアカデミー",
+"addr": "東京都小笠原村",
+"cat": "ダイビング",
+"url": "http://take-na.com/"
+},
+{
+"name": "Sunrise Surf Shop",
+"addr": "宮崎県日向市",
+"cat": "サーフィン",
+"url": "http://www.sunrise-surfshop.com/"
+},
+{
+"name": "タイムマリン宮古島",
+"addr": "沖縄県宮古島市",
+"cat": "ダイビング",
+"url": "http://www.timemarine-m.com/"
+},
+{
+"name": "富岳せのうみカヌー倶楽部",
+"addr": "山梨県富士河口湖町",
+"cat": "川遊び・カヌー",
+"url": "https://senoumicanoe.jimdofree.com/"
+},
+{
+"name": "Blue Marine 02",
+"addr": "東京都新島村",
+"cat": "ダイビング",
+"url": "http://bluemarine02.com/"
+},
+{
+"name": "アクロス瀬戸内カヌースクール",
+"addr": "兵庫県たつの市",
+"cat": "川遊び・カヌー",
+"url": "http://acrs-kq.com/index.html"
+},
+{
+"name": "ブルーピーター",
+"addr": "京都府京都市左京区",
+"cat": "ダイビング",
+"url": "https://www.blue-peter.jp/"
+},
+{
+"name": "北広島乗馬クラブ",
+"addr": "北海道北広島市",
+"cat": "乗馬",
+"url": "http://www.kitahiro-rc.com/"
+},
+{
+"name": "渓山窯",
+"addr": "佐賀県有田町",
+"cat": "体験工房",
+"url": "http://www.arita-keizan.jp/"
+},
+{
+"name": "乗馬クラブニューシーズン",
+"addr": "静岡県御殿場市",
+"cat": "乗馬",
+"url": "http://www.newseason.jp/"
+},
+{
+"name": "久保アグリファーム  wondermilk  FALO",
+"addr": "広島県広島市佐伯区",
+"cat": "寿司・料理体験",
+"url": "http://kuboagrifarm.co.jp"
+},
+{
+"name": "河口湖クラフトパーク",
+"addr": "山梨県富士河口湖町",
+"cat": "体験工房",
+"url": "http://kcraftpark.com/"
+},
+{
+"name": "タオサーフ",
+"addr": "福岡県福津市",
+"cat": "サーフィン",
+"url": "http://www.taosurf.jp"
+},
+{
+"name": "Craft Hands ローハイド",
+"addr": "北海道函館市",
+"cat": "体験工房",
+"url": "http://www.rawhide.co.jp/"
+},
+{
+"name": "乗馬クラブアクシス",
+"addr": "千葉県富里市",
+"cat": "乗馬",
+"url": "http://www.rc-axis.jp/"
+},
+{
+"name": "むめい窯",
+"addr": "島根県松江市",
+"cat": "体験工房",
+"url": "https://www.mumeigama.com/"
+},
+{
+"name": "アトリエ・イアン",
+"addr": "東京都三鷹市",
+"cat": "体験工房",
+"url": "http://atelier-ian.com/"
+},
+{
+"name": "ウェーブGグラス工房",
+"addr": "福岡県那珂川市",
+"cat": "体験工房",
+"url": "http://www.wave-g.com/"
+},
+{
+"name": "亀工房",
+"addr": "栃木県那須町",
+"cat": "体験工房",
+"url": "http://www.kamekoubou.com/"
+},
+{
+"name": "Bearcats ウインドサーフィン 大阪淀川",
+"addr": "大阪府大阪市西淀川区",
+"cat": "サーフィン",
+"url": "https://bearcats.sakura.ne.jp/"
+},
+{
+"name": "石垣島ダイビングショップ Sea Monkey",
+"addr": "沖縄県石垣市",
+"cat": "ダイビング",
+"url": "http://ishigaki-diving-shop.net/index.html"
+},
+{
+"name": "天翔窯 和泉陶芸教室",
+"addr": "千葉県市川市",
+"cat": "体験工房",
+"url": "http://www.tenshowgama.com/"
+},
+{
+"name": "犬山乗馬クラブ",
+"addr": "愛知県犬山市",
+"cat": "乗馬",
+"url": "https://inuyamaridingclub.com/"
+},
+{
+"name": "陶工房 きらくっぽ",
+"addr": "大阪府堺市南区",
+"cat": "体験工房",
+"url": "http://www.kirakupo.com/"
+},
+{
+"name": "Sunbeach Beach House",
+"addr": "茨城県東茨城郡大洗町",
+"cat": "川遊び・カヌー",
+"url": "http://sunbeach-surf.com/"
+},
+{
+"name": "ウィズ・スポーツ",
+"addr": "群馬県みなかみ町",
+"cat": "川遊び・カヌー",
+"url": "http://go-withsports.com/"
+},
+{
+"name": "沖縄ダイビングショップ CHRONOS Ocean Field",
+"addr": "沖縄県北中城村",
+"cat": "ダイビング",
+"url": "http://chronos.tv/"
+},
+{
+"name": "Equal Surf イコールサーフ",
+"addr": "兵庫県姫路市",
+"cat": "サーフィン",
+"url": "http://www.equal-825.com/"
+},
+{
+"name": "ロコブロス",
+"addr": "沖縄県那覇市",
+"cat": "ダイビング",
+"url": "http://www.l-bros.com/"
+},
+{
+"name": "ガラス工房蕾",
+"addr": "石川県白山市",
+"cat": "体験工房",
+"url": "http://www.tsubomi-glass.com/"
+},
+{
+"name": "G diving 石垣島",
+"addr": "沖縄県石垣市",
+"cat": "ダイビング",
+"url": "http://g-diving.com/"
+},
+{
+"name": "ブルーベリー工房 Patina",
+"addr": "香川県善通寺市",
+"cat": "寿司・料理体験",
+"url": "https://ta-ku-mi.org/aguri/"
+},
+{
+"name": "ガラス工房やまむら(西宮市)",
+"addr": "兵庫県西宮市",
+"cat": "体験工房",
+"url": "http://www.yamamura.co.jp/gsy/"
+},
+{
+"name": "マリンハウスおきなわ",
+"addr": "沖縄県那覇市",
+"cat": "ダイビング",
+"url": "http://www.e-mho.jp/"
+},
+{
+"name": "榛名パラグライダーパーク",
+"addr": "群馬県高崎市",
+"cat": "パラグライダー",
+"url": "http://www.haruna-pgp.com"
+},
+{
+"name": "陶工房 高谷",
+"addr": "大阪府池田市",
+"cat": "体験工房",
+"url": "http://www.toukoubou-takatani.com/"
+},
+{
+"name": "備前焼 黄哉窯",
+"addr": "岡山県備前市",
+"cat": "体験工房",
+"url": "http://miki7.biz/"
+},
+{
+"name": "Prime Scuba Ishigaki",
+"addr": "沖縄県石垣市",
+"cat": "ダイビング",
+"url": "https://www.primescuba-ishigaki.com/"
+},
+{
+"name": "Oceans Stand Up Paddle School and SUP Club",
+"addr": "神奈川県逗子市",
+"cat": "川遊び・カヌー",
+"url": "http://waters.cc/"
+},
+{
+"name": "Glass Studio Ark",
+"addr": "京都府向日市",
+"cat": "体験工房",
+"url": "http://www.jplampwork.com/"
+},
+{
+"name": "R-MATES Okinawa Diving Club",
+"addr": "沖縄県那覇市",
+"cat": "ダイビング",
+"url": "https://r-mates.jp/"
+},
+{
+"name": "PACIFICO SURF HOUSE",
+"addr": "徳島県海陽町",
+"cat": "サーフィン",
+"url": "https://pacificosurfhouse.com/"
+},
+{
+"name": "Develop SURF&SEA",
+"addr": "鳥取県鳥取市",
+"cat": "川遊び・カヌー",
+"url": "http://develop-ss.com/"
+},
+{
+"name": "LowerSurf",
+"addr": "東京都葛飾区",
+"cat": "サーフィン",
+"url": "http://lower-surf.com/"
+},
+{
+"name": "ダイビングショップ  SEAN",
+"addr": "東京都葛飾区",
+"cat": "ダイビング",
+"url": "https://www.ds-sean.com/"
+},
+{
+"name": "松島パラグライダー体験",
+"addr": "宮城県七ヶ浜町",
+"cat": "パラグライダー",
+"url": "http://g-resort.co/"
+},
+{
+"name": "乗馬クラブリバーサイドステーブル浜北",
+"addr": "静岡県磐田市",
+"cat": "乗馬",
+"url": "https://www.joubaclub-riverside.com"
+},
+{
+"name": "唐橋焼窯元",
+"addr": "滋賀県大津市",
+"cat": "体験工房",
+"url": "http://www.karahashiyaki.co.jp/"
+},
+{
+"name": "SUP Colony",
+"addr": "滋賀県大津市",
+"cat": "川遊び・カヌー",
+"url": "http://www.dunpas.jp/sup/index.html"
+},
+{
+"name": "プロテクトダイビング沖縄",
+"addr": "東京都渋谷区",
+"cat": "ダイビング",
+"url": "https://kairi0711.wixsite.com/protect-diving"
+},
+{
+"name": "バブルボックスダイバーズ",
+"addr": "沖縄県北谷町",
+"cat": "ダイビング",
+"url": "http://www.bb-divers.com/"
+},
+{
+"name": "菖蒲沢ダイビングセンター",
+"addr": "静岡県河津町",
+"cat": "ダイビング",
+"url": "https://shobuzawa.com/"
+},
+{
+"name": "村木陶芸スタジオ",
+"addr": "新潟県新潟市西蒲区",
+"cat": "体験工房",
+"url": "http://www.muraki-tgst.com/"
+},
+{
+"name": "夢幻庵備前焼工房",
+"addr": "岡山県備前市",
+"cat": "体験工房",
+"url": "http://www.mugenan.co.jp/"
+},
+{
+"name": "千葉ライディングパーク",
+"addr": "千葉県千葉市若葉区",
+"cat": "乗馬",
+"url": "http://www.chiba-rp.com/"
+},
+{
+"name": "千秋工房陶芸教室",
+"addr": "東京都目黒区",
+"cat": "体験工房",
+"url": "http://www.sensyu-k.com/"
+},
+{
+"name": "かおりキャンドル工房",
+"addr": "東京都青梅市",
+"cat": "体験工房",
+"url": "http://www.kaoricandle.jp/"
+},
+{
+"name": "グレアサーフショップ",
+"addr": "徳島県徳島市",
+"cat": "サーフィン",
+"url": "http://www.glaresurf.jp/"
+},
+{
+"name": "陶芸ねるこ窯",
+"addr": "広島県東広島市",
+"cat": "体験工房",
+"url": "http://www2.hp-ez.com/hp/neruko"
+},
+{
+"name": "加賀獅子頭 知田工房",
+"addr": "石川県白山市",
+"cat": "体験工房",
+"url": "https://www.chidakoubou.com/"
+},
+{
+"name": "中井木工",
+"addr": "三重県紀北町",
+"cat": "体験工房",
+"url": "http://www.nakaimokkou.com/"
+},
+{
+"name": "ダイブセンター シーバット",
+"addr": "沖縄県石垣市",
+"cat": "ダイビング",
+"url": "http://www.cosmos.ne.jp/~seabat"
+},
+{
+"name": "工房 陶片朴・さぶ庵",
+"addr": "佐賀県小城市",
+"cat": "体験工房",
+"url": "https://clayzys.jimdofree.com/"
+},
+{
+"name": "King Fisher 沖縄",
+"addr": "沖縄県那覇市",
+"cat": "ダイビング",
+"url": "http://www.kingfisher-okinawa.com/"
+},
+{
+"name": "アイランドエキスパート久米島",
+"addr": "沖縄県久米島町",
+"cat": "ダイビング",
+"url": "http://ie-kumejima.com/"
+},
+{
+"name": "ダイブセンターOKKY",
+"addr": "鹿児島県奄美市",
+"cat": "ダイビング",
+"url": "https://divecenterokky.com/"
+},
+{
+"name": "広島アウトリガーカヌークラブ",
+"addr": "広島県広島市西区",
+"cat": "川遊び・カヌー",
+"url": "http://st-company.com/"
+},
+{
+"name": "ひなちゃんママの陶芸教室",
+"addr": "神奈川県横浜市神奈川区",
+"cat": "体験工房",
+"url": "https://hinachanmama.wordpress.com/"
+},
+{
+"name": "アトリエ ポプリアート",
+"addr": "広島県東広島市",
+"cat": "体験工房",
+"url": "http://www7a.biglobe.ne.jp/~popuri_art/popuri/"
+},
+{
+"name": "工房南",
+"addr": "大阪府河南町",
+"cat": "体験工房",
+"url": "http://koubou373.com/"
+},
+{
+"name": "ワイズダイビングサポート",
+"addr": "愛知県稲沢市",
+"cat": "ダイビング",
+"url": "https://ys-diving.heteml.net/"
+},
+{
+"name": "Nut.Surf ナットサーフ",
+"addr": "愛知県安城市",
+"cat": "サーフィン",
+"url": "https://nutsurf.wixsite.com/nutsurf"
+},
+{
+"name": "虎渓窯",
+"addr": "岐阜県多治見市",
+"cat": "体験工房",
+"url": "http://kokeigama.jp"
+},
+{
+"name": "尾山幸陶芸教室",
+"addr": "神奈川県海老名市",
+"cat": "体験工房",
+"url": "http://www.oyama-engei.com"
+},
+{
+"name": "源ZO-NE キャンドルハウス",
+"addr": "熊本県熊本市中央区",
+"cat": "体験工房",
+"url": "http://candle-h.com"
+},
+{
+"name": "工房32豆",
+"addr": "鳥取県米子市",
+"cat": "体験工房",
+"url": "http://32mame.180r.com/"
+},
+{
+"name": "あそび屋 長良川のラフティング",
+"addr": "岐阜県郡上市",
+"cat": "川遊び・カヌー",
+"url": "http://www.tst-j.com/asobiya/index.html"
+},
+{
+"name": "かりせーさ 電動ろくろ体験1500円",
+"addr": "愛知県常滑市",
+"cat": "体験工房",
+"url": "http://kariseisa.web.fc2.com/"
+},
+{
+"name": "屋久島ダイビングステーションまる",
+"addr": "鹿児島県屋久島町",
+"cat": "ダイビング",
+"url": "http://maru-yakushima.net/"
+},
+{
+"name": "ODSS Shikoku",
+"addr": "徳島県三好市",
+"cat": "川遊び・カヌー",
+"url": "http://www.odss-shikoku.jp/"
+},
+{
+"name": "”No Limit” surf  shop",
+"addr": "愛知県春日井市",
+"cat": "サーフィン",
+"url": "http://no-limitsurf.com/"
+},
+{
+"name": "The Roots surfshop",
+"addr": "千葉県九十九里町",
+"cat": "サーフィン",
+"url": "http://roots-surf.jp/"
+},
+{
+"name": "Tanimachi Glass Hono Koubou",
+"addr": "大阪府大阪市中央区",
+"cat": "体験工房",
+"url": "http://tanimachi-glass.com/"
+},
+{
+"name": "kirakira glass",
+"addr": "長野県白馬村",
+"cat": "体験工房",
+"url": "http://kirakiraglass.com/"
+},
+{
+"name": "Full Moon Diving Adventures",
+"addr": "東京都杉並区",
+"cat": "ダイビング",
+"url": "http://www.fmdatokyo.com/"
+},
+{
+"name": "Forward Surf",
+"addr": "愛知県田原市",
+"cat": "サーフィン",
+"url": "http://forward-surf.com/"
+},
+{
+"name": "DEEP SURF",
+"addr": "千葉県一宮町",
+"cat": "サーフィン",
+"url": "http://deepsurf.info/"
+},
+{
+"name": "Misty",
+"addr": "神奈川県藤沢市",
+"cat": "サーフィン",
+"url": "http://www.misty-shonan.com/"
+},
+{
+"name": "マリンブルーカケロマ",
+"addr": "鹿児島県奄美市",
+"cat": "ダイビング",
+"url": "https://marinebluekakeroma.com/"
+},
+{
+"name": "八丈ダイバーズサービスブーメラン",
+"addr": "東京都八丈町",
+"cat": "ダイビング",
+"url": "http://www.hachijojima.co.jp/"
+},
+{
+"name": "工房ゆふら",
+"addr": "静岡県浜松市中央区",
+"cat": "体験工房",
+"url": "http://yufura.com/"
+},
+{
+"name": "オリーブダイビングクラブ",
+"addr": "東京都八丈町",
+"cat": "ダイビング",
+"url": "http://olive-diving.com/"
+},
+{
+"name": "ミンキーダイビングスクール",
+"addr": "愛知県稲沢市",
+"cat": "ダイビング",
+"url": "https://www.minky.jp/"
+},
+{
+"name": "グリーンディスカバリー",
+"addr": "群馬県中之条町",
+"cat": "川遊び・カヌー",
+"url": "http://www.greendiscovery.jp/"
+},
+{
+"name": "信楽陶芸村",
+"addr": "滋賀県甲賀市",
+"cat": "体験工房",
+"url": "http://www.biwako.ne.jp/~shiga-to"
+},
+{
+"name": "日本海乗馬クラブ",
+"addr": "新潟県長岡市",
+"cat": "乗馬",
+"url": "http://www.niigata-web.info/n-joba"
+},
+{
+"name": "手打そば 石橋庵",
+"addr": "埼玉県秩父市",
+"cat": "寿司・料理体験",
+"url": "http://www.ishibashi-an.com"
+},
+{
+"name": "上村乗馬苑",
+"addr": "鹿児島県鹿児島市",
+"cat": "乗馬",
+"url": "http://www.uma-kamimura.com/"
+},
+{
+"name": "市川窯",
+"addr": "栃木県那珂川町",
+"cat": "体験工房",
+"url": "http://ichikawagama.sakura.ne.jp/"
+},
+{
+"name": "プルメリアサーフデザイン",
+"addr": "神奈川県平塚市",
+"cat": "サーフィン",
+"url": "http://www.plumeriasurfdesign.com/"
+},
+{
+"name": "水木サーフ",
+"addr": "茨城県日立市",
+"cat": "サーフィン",
+"url": "http://www.mizukisurf.com"
+},
+{
+"name": "ガラス工房るん",
+"addr": "兵庫県丹波篠山市",
+"cat": "体験工房",
+"url": "http://www.glass-rung.com/"
+},
+{
+"name": "石垣島マリンショップ・HanaTola",
+"addr": "沖縄県石垣市",
+"cat": "ダイビング",
+"url": "http://hanatola.com/"
+},
+{
+"name": "丹文窯",
+"addr": "兵庫県三田市",
+"cat": "体験工房",
+"url": "http://tanbungama.com/"
+},
+{
+"name": "Surf shop Bulbousbow サーフショップ バルバス・バウ",
+"addr": "大阪府堺市北区",
+"cat": "サーフィン",
+"url": "https://bulbousbowsurf.com/"
+},
+{
+"name": "染元 平木屋",
+"addr": "石川県金沢市",
+"cat": "体験工房",
+"url": "http://www.hirakiya.info/"
+},
+{
+"name": "アイランドストリーム",
+"addr": "和歌山県湯浅町",
+"cat": "川遊び・カヌー",
+"url": "https://www.island-stream.com/"
+},
+{
+"name": "かわなべ馬事公苑",
+"addr": "鹿児島県南九州市",
+"cat": "乗馬",
+"url": "http://www.uma-f.com/"
+},
+{
+"name": "飯綱高原乗馬倶楽部",
+"addr": "長野県長野市",
+"cat": "乗馬",
+"url": "http://iizunajoba.com"
+},
+{
+"name": "エヘガザル富士山牧場",
+"addr": "静岡県富士宮市",
+"cat": "乗馬",
+"url": "http://ehegazaru.com/"
+},
+{
+"name": "キャンドル体験工房 庭カフェ",
+"addr": "静岡県伊東市",
+"cat": "体験工房",
+"url": "http://niwacafe.sakura.ne.jp/"
+},
+{
+"name": "Superb(スパーブ)Outdoor/LifestyleService",
+"addr": "愛知県一宮市",
+"cat": "川遊び・カヌー",
+"url": "http://theshopsuperb.jp/"
+},
+{
+"name": "チャーリーズサーフ 一ノ瀬さゆり",
+"addr": "千葉県一宮町",
+"cat": "サーフィン",
+"url": "http://charliessurf.jp/"
+},
+{
+"name": "サントラスト ラフティング",
+"addr": "熊本県人吉市",
+"cat": "川遊び・カヌー",
+"url": "https://kumamotorafting.wixsite.com/suntrust"
+},
+{
+"name": "ダイビングスクール海風",
+"addr": "新潟県新潟市中央区",
+"cat": "川遊び・カヌー",
+"url": "https://www.sado-diving.com/?mobile=1"
+},
+{
+"name": "ダイビングショップボヌール",
+"addr": "大阪府大阪市城東区",
+"cat": "ダイビング",
+"url": "http://www.divingshop-bonheur.com/"
+},
+{
+"name": "彩泥窯 Saideigama",
+"addr": "東京都渋谷区",
+"cat": "体験工房",
+"url": "http://saideigama.com"
+},
+{
+"name": "久高島ダイビングサービス",
+"addr": "沖縄県南城市",
+"cat": "ダイビング",
+"url": "http://www.kudaka-ds.com/"
+},
+{
+"name": "ひがしこうちgeo-sup(ジオ・サップ)",
+"addr": "高知県安芸郡東洋町",
+"cat": "川遊び・カヌー",
+"url": "http://geo-sup.com/"
+},
+{
+"name": "かすみジオクラブ Sup & Kayak",
+"addr": "兵庫県香美町",
+"cat": "川遊び・カヌー",
+"url": "http://kasumigeokayak.wixsite.com/kgkc"
+},
+{
+"name": "ウォーターボール",
+"addr": "沖縄県那覇市",
+"cat": "ダイビング",
+"url": "http://waterball-diving.com/"
+},
+{
+"name": "八ヶ岳ウエスタン牧場",
+"addr": "山梨県北杜市",
+"cat": "乗馬",
+"url": "http://www.ywr.jp"
+},
+{
+"name": "アドベンチャーサポート",
+"addr": "静岡県伊豆市",
+"cat": "川遊び・カヌー",
+"url": "http://www.adventuresupport.net/"
+},
+{
+"name": "カヌーシーダ秋田",
+"addr": "秋田県大館市",
+"cat": "川遊び・カヌー",
+"url": "https://canoecedarakita2008.wixsite.com/website-1"
+},
+{
+"name": "Leba Surf",
+"addr": "三重県志摩市",
+"cat": "サーフィン",
+"url": "http://www.le-ba-surf.jp/"
+},
+{
+"name": "B-GROW surf & farm",
+"addr": "福岡県宗像市",
+"cat": "サーフィン",
+"url": "http://www.b-grow.jp/"
+},
+{
+"name": "恩納潜水沖縄",
+"addr": "沖縄県北中城村",
+"cat": "ダイビング",
+"url": "http://www.onnasensui.jp/"
+},
+{
+"name": "オーシャンブルー",
+"addr": "沖縄県石垣市",
+"cat": "ダイビング",
+"url": "http://www.ocean-b.net/"
+},
+{
+"name": "工房ゆふら",
+"addr": "静岡県浜松市中央区",
+"cat": "体験工房",
+"url": "http://yufura.com/"
+},
+{
+"name": "ダイビングショップ ピンクマーメイド",
+"addr": "沖縄県恩納村",
+"cat": "ダイビング",
+"url": "https://blue-okinawa.com/"
+},
+{
+"name": "Tanimoto Horse Ranch",
+"addr": "京都府京丹波町",
+"cat": "乗馬",
+"url": "http://tanimoto-horse-ranch.com/"
+},
+{
+"name": "グランピングリゾート ヨーカブシ",
+"addr": "沖縄県石垣市",
+"cat": "キャンプ・グランピング",
+"url": "http://yokabushi.jp/"
+},
+{
+"name": "奥出雲ワイルドグランピング",
+"addr": "島根県仁多郡奥出雲町",
+"cat": "キャンプ・グランピング",
+"url": "https://okuizumo.co.jp/glamping/"
+},
+{
+"name": "石垣島川平湾 グラスボート 海邦マリン(石垣島 グラスボート)",
+"addr": "沖縄県石垣市",
+"cat": "遊覧船・水上バス",
+"url": "https://kaiho-marine.com/"
+},
+{
+"name": "グランレガロあさぎり",
+"addr": "静岡県富士宮市",
+"cat": "キャンプ・グランピング",
+"url": "https://gran-regalo.com/"
+},
+{
+"name": "屋形船 鈴木屋",
+"addr": "東京都中央区",
+"cat": "屋形船",
+"url": "http://www.suzuki-ya.co.jp/"
+},
+{
+"name": "和歌の浦遊覧船",
+"addr": "和歌山県和歌山市",
+"cat": "遊覧船・水上バス",
+"url": "https://wakanourabay.com/"
+},
+{
+"name": "海鮮bbq竈(かまど)",
+"addr": "宮城県塩竈市",
+"cat": "バーベキュー場",
+"url": "https://bbq-kamado.com/"
+},
+{
+"name": "LUMP court isumi 千葉 グランピング",
+"addr": "千葉県いすみ市",
+"cat": "キャンプ・グランピング",
+"url": "https://www.chiba-isumi-glamping.com/"
+},
+{
+"name": "駅近バーベキュー 楽園タウン池袋",
+"addr": "東京都豊島区",
+"cat": "バーベキュー場",
+"url": "https://rakuen-ikebukuro-bbq.com/"
+},
+{
+"name": "江東旧中川水彩パーク手ぶらBBQ",
+"addr": "東京都江東区",
+"cat": "バーベキュー場",
+"url": "https://gjub001.gorp.jp/"
+},
+{
+"name": "まるのもり Glamping with Dog",
+"addr": "千葉県市原市",
+"cat": "キャンプ・グランピング",
+"url": "https://marunomori-glamping.com/"
+},
+{
+"name": "glampark resort アクナ浜",
+"addr": "沖縄県うるま市",
+"cat": "キャンプ・グランピング",
+"url": "https://glampark.co.jp/glampark-resort/akunahama/"
+},
+{
+"name": "くれさかの森キャンプ場 mamori",
+"addr": "群馬県中之条町",
+"cat": "キャンプ・グランピング",
+"url": "https://mamori.snack.chillnn.com/"
+},
+{
+"name": "グランピングビレッジシーグラン",
+"addr": "長崎県松浦市",
+"cat": "キャンプ・グランピング",
+"url": "https://glamping-seagrand.com/"
+},
+{
+"name": "横濱和洋屋形船ピア・フォー",
+"addr": "神奈川県横浜市神奈川区",
+"cat": "屋形船",
+"url": "http://www.yakatabune.jp"
+},
+{
+"name": "屋形船金沢八景",
+"addr": "神奈川県横浜市金沢区",
+"cat": "屋形船",
+"url": "http://www.otaya.net"
+},
+{
+"name": "屋形船  船宿  あみ武",
+"addr": "千葉県江戸川区",
+"cat": "屋形船",
+"url": "http://www.amitake.com/"
+},
+{
+"name": "美ら海BBQるぐんちゅ",
+"addr": "沖縄県本部町",
+"cat": "バーベキュー場",
+"url": "http://web.rugoos.com"
+},
+{
+"name": "青空と夜景のBBQビアガーデン 新大久保 Terrace",
+"addr": "東京都新宿区",
+"cat": "バーベキュー場",
+"url": "https://terracegarden8848.owst.jp"
+},
+{
+"name": "BBQ×ビアガーデン SKY TERRACE スカイテラス 関内",
+"addr": "神奈川県横浜市中区",
+"cat": "バーベキュー場",
+"url": "http://ripple-sound.asia/skyterrace"
+},
+{
+"name": "屋上Bbq ビアガーデン 牡蠣肉酒場 天",
+"addr": "大阪府大阪市中央区",
+"cat": "バーベキュー場",
+"url": "https://sora-terrace.foodre.jp/#info"
+},
+{
+"name": "Aha! BBQ",
+"addr": "群馬県前橋市",
+"cat": "バーベキュー場",
+"url": "https://bbq-gunma.com/"
+},
+{
+"name": "BBQ Restaurant TerraceODAWARA",
+"addr": "神奈川県小田原市",
+"cat": "バーベキュー場",
+"url": "https://alhali.jp/"
+},
+{
+"name": "GAJU CAMP",
+"addr": "和歌山県和歌山市",
+"cat": "キャンプ・グランピング",
+"url": "https://gajucamp.com"
+},
+{
+"name": "Smile Bbq(スマイルバーベキュー)",
+"addr": "神奈川県松田町",
+"cat": "バーベキュー場",
+"url": "https://geoemydidaeks.wixsite.com/smilebbq"
+},
+{
+"name": "与板中川清兵衛記念Bbqビール園",
+"addr": "新潟県長岡市",
+"cat": "バーベキュー場",
+"url": "http://www.nagaoka-yoita-beer.jp/"
+},
+{
+"name": "屋形船 あみ弁",
+"addr": "東京都板橋区",
+"cat": "屋形船",
+"url": "https://amiben.jp/"
+},
+{
+"name": "屋形船 あみ貞",
+"addr": "東京都台東区",
+"cat": "屋形船",
+"url": "http://www.amitei.jp"
+},
+{
+"name": "船宿さわ浦",
+"addr": "東京都江東区",
+"cat": "屋形船",
+"url": "http://www.sawaura.co.jp/"
+},
+{
+"name": "白馬森のわさび農園オートキャンプ場",
+"addr": "長野県白馬村",
+"cat": "キャンプ・グランピング",
+"url": "https://www.morinowasabi.com/"
+},
+{
+"name": "Wild and Raw バーベキュー場",
+"addr": "東京都江東区",
+"cat": "バーベキュー場",
+"url": "http://www.wildandraw.tokyo/"
+},
+{
+"name": "ごらく",
+"addr": "三重県志摩市",
+"cat": "バーベキュー場",
+"url": "https://goraku-shima.com/"
+},
+{
+"name": "紀の松島めぐり",
+"addr": "和歌山県那智勝浦町",
+"cat": "遊覧船・水上バス",
+"url": "http://kinomatsushima.com/index.html"
+},
+{
+"name": "門司港レトロクルーズ 遊覧船乗り場",
+"addr": "福岡県北九州市門司区",
+"cat": "遊覧船・水上バス",
+"url": "http://www.kanmon-kisen.co.jp/route/mojikou.html"
+},
+{
+"name": "天草 イルカクラブ イルカウォッチング",
+"addr": "熊本県天草市",
+"cat": "遊覧船・水上バス",
+"url": "http://we.magma.jp/~iruka/"
+},
+{
+"name": "Mt.Fujiグランピングテラス 嶺乃華",
+"addr": "山梨県富士河口湖町",
+"cat": "キャンプ・グランピング",
+"url": "https://minenohana.com/"
+},
+{
+"name": "Shizuoka BBQ TERRACE 三島広小路ウェアハウス",
+"addr": "静岡県三島市",
+"cat": "バーベキュー場",
+"url": "http://bbq.shizuoka.jp/"
+},
+{
+"name": "ファーマーズフィールズ",
+"addr": "千葉県南房総市",
+"cat": "キャンプ・グランピング",
+"url": "http://farmers-fieldz.org"
+},
+{
+"name": "横浜屋形船 はまかぜ",
+"addr": "神奈川県横浜市",
+"cat": "屋形船",
+"url": "https://hamakaze.owst.jp"
+},
+{
+"name": "室蘭グランピング",
+"addr": "北海道室蘭市",
+"cat": "キャンプ・グランピング",
+"url": "https://muroran-glamping.com"
+},
+{
+"name": "B級グルメクルーズ 拓海屋",
+"addr": "東京都江東区",
+"cat": "屋形船",
+"url": "http://www.takumiya-cruise.com"
+},
+{
+"name": "Riverside camp",
+"addr": "群馬県みなかみ町",
+"cat": "バーベキュー場",
+"url": "https://riverside-camp.com/"
+},
+{
+"name": "Villa Stella Cruise & Spa Resort",
+"addr": "岡山県備前市",
+"cat": "キャンプ・グランピング",
+"url": "http://villastella.space"
+},
+{
+"name": "THE BBQ BEACH",
+"addr": "神奈川県横浜市中区",
+"cat": "バーベキュー場",
+"url": "https://taisystem.co.jp/facilities/the-bbq-beach-the-live"
+},
+{
+"name": "KPG RIVER CRUISE GRACE GARDEN",
+"addr": "大阪府大阪市",
+"cat": "遊覧船・水上バス",
+"url": "http://kctu002.gorp.jp"
+},
+{
+"name": "美浜キャンプ場",
+"addr": "三重県志摩市",
+"cat": "バーベキュー場",
+"url": "https://isesima.jp/mihama/"
+},
+{
+"name": "Beaver Solo Campsite",
+"addr": "大分県玖珠町",
+"cat": "キャンプ・グランピング",
+"url": "https://zherenlingmu94.wixsite.com/beaver/"
+},
+{
+"name": "レッツ!グランピングin太閤山ランド",
+"addr": "富山県射水市",
+"cat": "キャンプ・グランピング",
+"url": "https://forms.gle/17JhQo2wTuNUw26T8"
+},
+{
+"name": "バーベキューハウス",
+"addr": "北海道札幌市東区",
+"cat": "バーベキュー場",
+"url": "http://satsuraku.com/sato/bbq.html"
+}
+]
