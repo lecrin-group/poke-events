@@ -180,20 +180,6 @@
    "enT": 1
   },
   {
-   "id": "pk30-4215",
-   "title": "熊野古道大辺路デジタルスタンプラリー",
-   "pref": "30",
-   "area": "田辺市",
-   "venue": "熊野古道 大辺路",
-   "cat": "フェス・祭り",
-   "start": "2026-05-01",
-   "end": "2026-12-28",
-   "url": "https://www.wakayama-kanko.or.jp/events/detail_4215.html",
-   "src": "和歌山県公式観光サイト",
-   "en": "Kumano Kodo Ohechi Digital Stamp Rally",
-   "enT": 1
-  },
-  {
    "id": "pk24-43857",
    "title": "城下町テラスー津まん中歴史資料館ー高虎PR舘",
    "pref": "24",
@@ -942,6 +928,18 @@
    "src": "山形県公式観光サイト やまがたへの旅",
    "en": "Challenge! Eat at Every Soba and Ramen Shop in Kaminoyama",
    "enT": 1
+  },
+  {
+   "id": "pk06-14328",
+   "title": "県民芸術祭",
+   "pref": "06",
+   "area": "山形市",
+   "venue": "山形市",
+   "cat": "フェス・祭り",
+   "start": "2026-09-01",
+   "end": "2027-01-31",
+   "url": "https://www.pref.yamagata.jp/020077/bunkyo/bunka/shinko/geijyutusai2.html",
+   "src": "山形県公式観光サイト やまがたへの旅"
   },
   {
    "id": "pk08-eventmodecode1401",
@@ -2030,20 +2028,6 @@
    "enT": 1
   },
   {
-   "id": "pk20-id23094",
-   "title": "すざかスイーツめぐり2026",
-   "pref": "20",
-   "area": "須坂市",
-   "venue": "須坂市内の参加店舗23店",
-   "cat": "フェス・祭り",
-   "start": "2026-10-01",
-   "end": "2026-12-28",
-   "url": "https://www.suzaka-kankokyokai.jp/event/sweets_suzaka2026/",
-   "src": "長野県公式観光サイト Go NAGANO",
-   "en": "Suzaka Sweets Tour 2026",
-   "enT": 1
-  },
-  {
    "id": "pk20-id23096",
    "title": "高橋まゆみ人形館・秋のテーマ展 「冬の日の足跡」",
    "pref": "20",
@@ -2251,34 +2235,6 @@
    "url": "https://luface.jp/business/event/collabo/hagi_gintama_goyomi/",
    "src": "おいでませ山口へ（山口県観光連盟）",
    "en": "Hagi City x TV Anime Gintama Collaboration",
-   "enT": 1
-  },
-  {
-   "id": "pk35-20029",
-   "title": "【山口DC特別企画】津和野万喫めぐり",
-   "pref": "35",
-   "area": "",
-   "venue": "山口県",
-   "cat": "フェス・祭り",
-   "start": "2026-10-01",
-   "end": "2026-12-28",
-   "url": "https://tsuwano-kanko.net/mankitumeguri/",
-   "src": "おいでませ山口へ（山口県観光連盟）",
-   "en": "Yamaguchi DC Special: Full Tsuwano Tour",
-   "enT": 1
-  },
-  {
-   "id": "pk40-17408",
-   "title": "シュガーロード周遊スタンプラリー",
-   "pref": "40",
-   "area": "飯塚市",
-   "venue": "飯塚市",
-   "cat": "フェス・祭り",
-   "start": "2026-10-01",
-   "end": "2026-12-28",
-   "url": "https://sugar-road.net/news/1821/",
-   "src": "クロスロードふくおか（福岡県観光連盟）",
-   "en": "Sugar Road Stamp Rally",
    "enT": 1
   },
   {
@@ -2505,20 +2461,6 @@
    "enT": 1
   },
   {
-   "id": "pk25b-event49549",
-   "title": "【長浜鉄道スクエア企画展】「歴史的駅舎の魅力展 ~市民に愛される鉄道遺産たち~」",
-   "pref": "25",
-   "area": "長浜市",
-   "venue": "長浜鉄道スクエア 滋賀県長浜市北船町1-41",
-   "cat": "展示会",
-   "start": "2026-10-03",
-   "end": "2026-12-28",
-   "url": "https://kitabiwako.jp/event/event_49549",
-   "src": "長浜・米原を楽しむ観光情報サイト",
-   "en": "Nagahama Railroad Square: The Charm of Historic Station Buildings",
-   "enT": 1
-  },
-  {
    "id": "pk30-3941",
    "title": "みかん狩り/観音山フルーツガーデン",
    "pref": "30",
@@ -2740,20 +2682,6 @@
    "url": "https://shiki-museum.com/event/46567/",
    "src": "松山市立子規記念博物館",
    "en": "New Acquisitions Part 2: Shiki and His Family",
-   "enT": 1
-  },
-  {
-   "id": "pk16z1-20880",
-   "title": "オープンラボ「ぽんぽんスタンプ」",
-   "pref": "16",
-   "area": "富山市",
-   "venue": "富山県美術館3階 アトリエ(ラボ)",
-   "cat": "展示会",
-   "start": "2026-10-08",
-   "end": "2026-12-28",
-   "url": "https://tad-toyama.jp/exhibition-event/20880",
-   "src": "富山県美術館",
-   "en": "Open Lab: Pon-Pon Stamps",
    "enT": 1
   },
   {
@@ -3253,20 +3181,6 @@
    "url": "https://www.kankomie.or.jp/event/43968",
    "src": "観光三重",
    "en": "Follow the Story of Todo Takayoshi! Nabari History Quiz Rally",
-   "enT": 1
-  },
-  {
-   "id": "pk34d-5856",
-   "title": "テレビ展 テレビは『イ』の字からはじまった",
-   "pref": "34",
-   "area": "庄原市",
-   "venue": "口和郷土資料館",
-   "cat": "展示会",
-   "start": "2026-10-12",
-   "end": "2026-12-28",
-   "url": "https://www.shobara-info.com/event/5856",
-   "src": "庄原観光ナビ（庄原観光推進機構）",
-   "en": "Television Exhibition: TV Began with the Letter \"I\"",
    "enT": 1
   },
   {
@@ -4805,20 +4719,6 @@
    "enT": 1
   },
   {
-   "id": "pk46-70915",
-   "title": "奄美の里ナイトガーデン2026",
-   "pref": "46",
-   "area": "鹿児島市",
-   "venue": "奄美の里",
-   "cat": "フェス・祭り",
-   "start": "2026-10-31",
-   "end": "2026-12-28",
-   "url": "https://www.amaminosato.jp/2026/10/%e5%a5%84%e7%be%8e%e3%81%ae%e9%87%8c-%e3%83%8a%e3%82%a4%e3%83%88%e3%82%ac%e3%83%bc%e3%83%87%e3%83%b3-2026%e9%96%8b%e5%82%ac%e6%b1%ba%e5%ae%9a%ef%bc%81-%ef%bc%8810-31%ef%bd%9e12-28/",
-   "src": "かごしまの旅（鹿児島県観光連盟）",
-   "en": "Amami no Sato Night Garden 2026",
-   "enT": 1
-  },
-  {
    "id": "pk47-600023086",
    "title": "令和8年度沖縄空手アカデミー",
    "pref": "47",
@@ -4897,34 +4797,6 @@
    "url": "https://osanbashi.jp/xo_event/xo_event-19961",
    "src": "https://osanbashi.jp/xo_event/xo_event-19961",
    "en": "Yokohama Port Photogenic Illumination 2026"
-  },
-  {
-   "id": "pk01-11138",
-   "title": "宮の森フランセス教会イルミネーションガーデン",
-   "pref": "01",
-   "area": "札幌市中央区",
-   "venue": "宮の森フランセス教会",
-   "cat": "公園・庭園",
-   "start": "2026-11-01",
-   "end": "2027-03-28",
-   "url": "https://www.visit-hokkaido.jp/event/detail_11138.html",
-   "src": "北海道観光機構 HOKKAIDO LOVE!",
-   "en": "Miyanomori Frances Church Illumination Garden",
-   "enT": 1
-  },
-  {
-   "id": "pk01-11140",
-   "title": "洞爺湖温泉イルミネーションストリート・イルミネーショントンネル",
-   "pref": "01",
-   "area": "洞爺湖町",
-   "venue": "洞爺湖町洞爺湖温泉",
-   "cat": "公園・庭園",
-   "start": "2026-11-01",
-   "end": "2027-04-24",
-   "url": "https://www.laketoya.com/event/illumination/",
-   "src": "北海道観光機構 HOKKAIDO LOVE!",
-   "en": "Toyako Onsen Illumination Street & Illumination Tunnel",
-   "enT": 1
   },
   {
    "id": "pk03b-61101tonomunicipalmuseum",
@@ -5300,20 +5172,6 @@
    "url": "https://area.jaf.or.jp/drive/stamp-rally/shikoku/kagawa_stamprally_no1679",
    "src": "岡山観光WEB",
    "en": "Kotohira, Naruto & Kurashiki Drive Stamp Rally",
-   "enT": 1
-  },
-  {
-   "id": "pk33-1003065",
-   "title": "倉敷駅前商店街スタンプラリー",
-   "pref": "33",
-   "area": "倉敷市",
-   "venue": "倉敷駅前商店街 参加店舗5店舗",
-   "cat": "フェス・祭り",
-   "start": "2026-11-01",
-   "end": "2026-12-28",
-   "url": "https://prtimes.jp/main/html/rd/p/000000007.000165362.html",
-   "src": "岡山観光WEB",
-   "en": "Kurashiki Station Shopping Street Stamp Rally",
    "enT": 1
   },
   {
@@ -5715,20 +5573,6 @@
    "url": "https://www.hot-ishikawa.jp/event/detail_22464.html",
    "src": "ほっと石川旅ねっと",
    "en": "Katamachi Christmas Tree & Yukitsuri Illumination",
-   "enT": 1
-  },
-  {
-   "id": "pk33-101630",
-   "title": "さんじゅーろー文化祭(高梁市武家屋敷・旧埴原家)",
-   "pref": "33",
-   "area": "高梁市",
-   "venue": "高梁市武家屋敷・旧埴原家",
-   "cat": "フェス・祭り",
-   "start": "2026-11-03",
-   "end": "2026-12-28",
-   "url": "https://www.okayama-kanko.jp/event/detail_101630.html",
-   "src": "岡山観光WEB",
-   "en": "Sanjuro Culture Festival (Takahashi Samurai Residence)",
    "enT": 1
   },
   {
@@ -6270,19 +6114,6 @@
    "src": "鳥取県立美術館公式",
    "en": "Collection Exhibition: The Power of Drawing",
    "enT": 1
-  },
-  {
-   "id": "xmas26-kobe-herb",
-   "title": "神戸クリスマスマーケット2026 -古城のクリスマス-",
-   "pref": "28",
-   "area": "神戸市中央区",
-   "venue": "神戸布引ハーブ園",
-   "cat": "フェス・祭り",
-   "start": "2026-11-07",
-   "end": "2026-12-28",
-   "url": "https://www.kobeherb.com/tips/kobechristmasmarket/",
-   "src": "https://www.kobeherb.com/tips/kobechristmasmarket/",
-   "en": "Kobe Christmas Market 2026 (Nunobiki Herb Gardens)"
   },
   {
    "id": "laguna-20261108-marinefantasia",
@@ -6857,20 +6688,6 @@
    "enT": 1
   },
   {
-   "id": "pk14e-10438ganaevent",
-   "title": "NICOLAI BERGMANN 箱根ガーデンズ 100 Christmas Discoveries",
-   "pref": "14",
-   "area": "箱根町",
-   "venue": "ニコライバーグマン箱根ガーデンズ内",
-   "cat": "フェス・祭り",
-   "start": "2026-11-14",
-   "end": "2026-12-28",
-   "url": "https://hakonegardens.jp/blogs/whatson/christmas-2026",
-   "src": "箱根町観光協会",
-   "en": "NICOLAI BERGMANN Hakone Gardens: 100 Christmas Discoveries",
-   "enT": 1
-  },
-  {
    "id": "pk17-31168",
    "title": "泉鏡花記念館 企画展「兎絵-泉名月コレクションI-」",
    "pref": "17",
@@ -6896,20 +6713,6 @@
    "url": "https://www.city.nagano.nagano.jp/n150800/kanko/p006155.html",
    "src": "長野県公式観光サイト Go NAGANO",
    "en": "Zenko-ji Omotesando Illumination",
-   "enT": 1
-  },
-  {
-   "id": "pk20a-5786",
-   "title": "発掘された日本列島",
-   "pref": "20",
-   "area": "松本市",
-   "venue": "松本市立博物館 2階 特別展示室",
-   "cat": "展示会",
-   "start": "2026-11-14",
-   "end": "2026-12-28",
-   "url": "https://matsumoto-city-museum.jp/exhibitions/5056",
-   "src": "新まつもと物語（松本観光コンベンション協会）",
-   "en": "Excavations in the Japanese Archipelago",
    "enT": 1
   },
   {
@@ -7644,18 +7447,6 @@
    "src": "北海道観光機構 HOKKAIDO LOVE!",
    "en": "Sapporo White Illumination",
    "enT": 1
-  },
-  {
-   "id": "pk01-11100",
-   "title": "JR TOWER XMAS",
-   "pref": "01",
-   "area": "札幌市中央区",
-   "venue": "JRタワー1F東コンコースイルミネーション",
-   "cat": "フェス・祭り",
-   "start": "2026-11-20",
-   "end": "2027-03-14",
-   "url": "https://www.visit-hokkaido.jp/event/detail_11100.html",
-   "src": "北海道観光機構 HOKKAIDO LOVE!"
   },
   {
    "id": "pk02-8988",
@@ -8650,20 +8441,6 @@
    "en": "Talvipuutarha Winter Garden (Spiral, Aoyama)"
   },
   {
-   "id": "pk20a-5925",
-   "title": "松本城下町ジオラマにキングギドラ降臨",
-   "pref": "20",
-   "area": "松本市",
-   "venue": "松本市立博物館 3階常設展示室",
-   "cat": "展示会",
-   "start": "2026-11-25",
-   "end": "2026-12-28",
-   "url": "https://matsumoto-city-museum.jp/events/post/5628",
-   "src": "新まつもと物語（松本観光コンベンション協会）",
-   "en": "King Ghidorah Lands on the Matsumoto Castle Town Diorama",
-   "enT": 1
-  },
-  {
    "id": "pk26h-uchujingokon",
    "title": "「宇宙人神合懇展」",
    "pref": "26",
@@ -8758,20 +8535,6 @@
    "url": "https://www.tougei.museum.ibk.ed.jp/viewer/info.html?id=643",
    "src": "茨城県陶芸美術館",
    "en": "Show Window Exhibition at Joyo Bank Head Office",
-   "enT": 1
-  },
-  {
-   "id": "pk11p-exhibition11599",
-   "title": "【季節の展示】盆栽展〈四季〉ー12月・寒樹の美",
-   "pref": "11",
-   "area": "さいたま市",
-   "venue": "さいたま市大宮盆栽美術館",
-   "cat": "展示会",
-   "start": "2026-11-27",
-   "end": "2026-12-28",
-   "url": "https://www.bonsai-art-museum.jp/ja/exhibition/exhibition-11599/",
-   "src": "さいたま市大宮盆栽美術館",
-   "en": "Seasonal Bonsai Exhibition: The Beauty of Winter Trees (December)",
    "enT": 1
   },
   {
@@ -9847,20 +9610,6 @@
    "enT": 1
   },
   {
-   "id": "pk09e-39329",
-   "title": "2026にしなすのまちめぐりデジタルスタンプラリー",
-   "pref": "09",
-   "area": "那須塩原市",
-   "venue": "那須塩原市西那須野エリア",
-   "cat": "フェス・祭り",
-   "start": "2026-12-01",
-   "end": "2026-12-28",
-   "url": "https://nasushiobara-kanko.jp/events/39329/",
-   "src": "那須塩原市観光局",
-   "en": "2026 Nishinasuno Town Digital Stamp Rally",
-   "enT": 1
-  },
-  {
    "id": "pk11b-006724",
    "title": "ZOO HOPPER GUIDE(ズーホッパーガイド)",
    "pref": "11",
@@ -10012,20 +9761,6 @@
    "url": "https://tokyo-tachikawa.org/event/18289/",
    "src": "立川観光協会",
    "en": "Tachikawa Wildlife Photo Exhibition: Creatures Living Nearby",
-   "enT": 1
-  },
-  {
-   "id": "pk13n-quolagallery",
-   "title": "大森英敏と未来を創る仲間たち展 @武蔵境QuOLa GALLERY",
-   "pref": "13",
-   "area": "武蔵野市",
-   "venue": "クオラギャラリー: 武蔵境クオラ1階【JR中央線・西武多摩川線「武蔵境駅」北口徒歩1分】",
-   "cat": "展示会",
-   "start": "2026-12-01",
-   "end": "2026-12-28",
-   "url": "https://musashino-kanko.com/musashino-event/quola-gallery/",
-   "src": "武蔵野市観光機構",
-   "en": "Hidetoshi Omori and Friends Creating the Future (Musashi-Sakai QuOLa GALLERY)",
    "enT": 1
   },
   {
@@ -10519,18 +10254,6 @@
    "enT": 1
   },
   {
-   "id": "pk34a-id4676ym202612",
-   "title": "Onomichi Hakoniwa Meguri【All Tours in English】",
-   "pref": "34",
-   "area": "尾道市",
-   "venue": "尾道市",
-   "cat": "フェス・祭り",
-   "start": "2026-12-01",
-   "end": "2026-12-28",
-   "url": "https://www.ononavi.jp/sightseeing/calendar/detail.html?detail_id=4676&ym=202612",
-   "src": "おのなび（尾道観光協会）"
-  },
-  {
    "id": "pk34c-196",
    "title": "酒めぐりスタンプラリー",
    "pref": "34",
@@ -10584,20 +10307,6 @@
    "url": "https://yamaguchi-tourism.jp/event/detail_16244.html",
    "src": "おいでませ山口へ（山口県観光連盟）",
    "en": "Yamaguchi Becomes Christmas City in December 2026",
-   "enT": 1
-  },
-  {
-   "id": "pk35-17849",
-   "title": "周南冬のツリーまつり~ウィンターイルミネーション2026~",
-   "pref": "35",
-   "area": "周南市",
-   "venue": "周南市御幸通り、青空公園、PH通り、中心市街地",
-   "cat": "公園・庭園",
-   "start": "2026-12-01",
-   "end": "2026-12-28",
-   "url": "https://tokuyama-cci.or.jp/publics/index/111/",
-   "src": "おいでませ山口へ（山口県観光連盟）",
-   "en": "Shunan Winter Tree Festival: Winter Illumination 2026",
    "enT": 1
   },
   {
@@ -10989,20 +10698,6 @@
    "url": "https://area.jaf.or.jp/drive/stamp-rally/kanto/kanagawa_stamp-rally_no1709",
    "src": "神奈川県観光協会 観光かながわNOW",
    "en": "Outings with Pets! Ashigara Area JAF Drive Stamp Rally",
-   "enT": 1
-  },
-  {
-   "id": "pk33-1003036",
-   "title": "牛窓ヨットハーバー「クリスマスイルミネーション2026」",
-   "pref": "33",
-   "area": "瀬戸内市",
-   "venue": "牛窓ヨットハーバー",
-   "cat": "公園・庭園",
-   "start": "2026-12-02",
-   "end": "2026-12-28",
-   "url": "https://www.okayama-kanko.jp/event/detail_1003036.html",
-   "src": "岡山観光WEB",
-   "en": "Ushimado Yacht Harbor Christmas Illumination 2026",
    "enT": 1
   },
   {
@@ -11736,20 +11431,6 @@
    "enT": 1
   },
   {
-   "id": "pk16-102987",
-   "title": "第3回 しあわせを伝えよう!絵てがみ展",
-   "pref": "16",
-   "area": "富山市",
-   "venue": "高志の国文学館 企画展示室(応募絵てがみ)・常設展示室(富山県・文学館ゆかりの著名人による絵てがみ)",
-   "cat": "展示会",
-   "start": "2026-12-05",
-   "end": "2026-12-28",
-   "url": "https://www.info-toyama.com/events/102987",
-   "src": "とやま観光ナビ",
-   "en": "3rd Share Happiness! Picture Letter Exhibition",
-   "enT": 1
-  },
-  {
    "id": "pk16-103729",
    "title": "「におい展」開催 三井アウトレットパーク 北陸小矢部",
    "pref": "16",
@@ -12179,20 +11860,6 @@
    "url": "https://www.kanko-miyazaki.jp/event/2258",
    "src": "みやざき観光ナビ",
    "en": "2026-2027 Shohei Yamashita Exhibition",
-   "enT": 1
-  },
-  {
-   "id": "pk47-600023477",
-   "title": "黒糖の個性を知り、味わい尽くす「黒糖ステイ」",
-   "pref": "47",
-   "area": "竹富町",
-   "venue": "西表島ホテル by 星野リゾート",
-   "cat": "フェス・祭り",
-   "start": "2026-12-05",
-   "end": "2026-12-28",
-   "url": "https://www.okinawastory.jp/event/600023477",
-   "src": "おきなわ物語（沖縄観光コンベンションビューロー）",
-   "en": "Kokuto (Brown Sugar) Stay: Savor the Character of Okinawan Brown Sugar",
    "enT": 1
   },
   {
@@ -12724,20 +12391,6 @@
    "enT": 1
   },
   {
-   "id": "pk20a-5916",
-   "title": "DRY FLOWER : f3個展「『想ひ花』をあなたに」",
-   "pref": "20",
-   "area": "松本市",
-   "venue": "手紙舎 文箱",
-   "cat": "展示会",
-   "start": "2026-12-10",
-   "end": "2026-12-28",
-   "url": "https://tegamisha.com/news/news-10587/",
-   "src": "新まつもと物語（松本観光コンベンション協会）",
-   "en": "DRY FLOWER: f3 Solo Exhibition",
-   "enT": 1
-  },
-  {
    "id": "pk24-44075",
    "title": "四日市で「食べて・泊って・めぐって」魅力を満喫! 四日市デジタルスタンプラリー 2026-2027",
    "pref": "24",
@@ -13151,20 +12804,6 @@
    "url": "https://aichinow.pref.aichi.jp/events/detail/4038/",
    "src": "Aichi Now（愛知県公式観光サイト）",
    "en": "Tahara Municipal Museum: Watanabe Kazan and Matsubayashi Keigetsu",
-   "enT": 1
-  },
-  {
-   "id": "pk24-10930",
-   "title": "おかげ横丁 歳の市",
-   "pref": "24",
-   "area": "伊勢市",
-   "venue": "おかげ横丁",
-   "cat": "フェス・祭り",
-   "start": "2026-12-12",
-   "end": "2026-12-28",
-   "url": "https://www.kankomie.or.jp/event/10930",
-   "src": "観光三重",
-   "en": "Okage Yokocho: Year-End Market",
    "enT": 1
   },
   {
@@ -15187,20 +14826,6 @@
    "enT": 1
   },
   {
-   "id": "pk01-11436",
-   "title": "ふらの歓寒村",
-   "pref": "01",
-   "area": "富良野市",
-   "venue": "新富良野プリンスホテル内ニングルテラス隣",
-   "cat": "フェス・祭り",
-   "start": "2026-12-23",
-   "end": "2027-02-28",
-   "url": "https://www.furanotourism.com/jp/spot/spot_D.php?id=477",
-   "src": "北海道観光機構 HOKKAIDO LOVE!",
-   "en": "Furano Kankan Village",
-   "enT": 1
-  },
-  {
    "id": "pk10d-13533",
    "title": "片品村の冬の名物「はげ盛」開催!!",
    "pref": "10",
@@ -15420,20 +15045,6 @@
    "en": "Illuminight Expo Drone Show 2026 Winter"
   },
   {
-   "id": "pk01a-eventscartsnum5724",
-   "title": "リアン(絆)マルシェ",
-   "pref": "01",
-   "area": "札幌市",
-   "venue": "札幌市民交流プラザ（SCARTS） SCARTSモールA",
-   "cat": "商業施設",
-   "start": "2026-12-25",
-   "end": "2026-12-28",
-   "url": "https://www.sapporo-community-plaza.jp/event_scarts.php?num=5724",
-   "src": "札幌市民交流プラザ（SCARTS）",
-   "en": "Lien (Bonds) Marche",
-   "enT": 1
-  },
-  {
    "id": "pk01b-460",
    "title": "函館大沼スノーフィールド",
    "pref": "01",
@@ -15513,20 +15124,6 @@
    "url": "https://aomori-tourism.com/event/detail_9478.html",
    "src": "青森県観光情報サイト Amazing AOMORI",
    "en": "Oirase Gorge Frozen Waterfall Tour",
-   "enT": 1
-  },
-  {
-   "id": "pk08b-id5247prevurleventlist",
-   "title": "ピカッとかがやく!「光の年賀状」",
-   "pref": "08",
-   "area": "つくば市",
-   "venue": "つくばエキスポセンター 1階 エントランスホール",
-   "cat": "フェス・祭り",
-   "start": "2026-12-25",
-   "end": "2026-12-28",
-   "url": "https://www.expocenter.or.jp/event/detail/id=5247?prev_url=eventlist",
-   "src": "つくばエキスポセンター",
-   "en": "Shining New Year Cards of Light!",
    "enT": 1
   },
   {
@@ -15653,20 +15250,6 @@
    "url": "https://www.nagasaki-tabinet.com/event/102203",
    "src": "ながさき旅ネット（長崎県観光連盟）",
    "en": "Special Exhibition: Pokemon Observatory",
-   "enT": 1
-  },
-  {
-   "id": "pk47-600023733",
-   "title": "首里城復興キャラバン<石垣島>",
-   "pref": "47",
-   "area": "石垣市",
-   "venue": "石垣市健康福祉センター",
-   "cat": "フェス・祭り",
-   "start": "2026-12-25",
-   "end": "2026-12-28",
-   "url": "https://www.okinawastory.jp/event/600023733",
-   "src": "おきなわ物語（沖縄観光コンベンションビューロー）",
-   "en": "Shuri Castle Restoration Caravan: Ishigaki Island",
    "enT": 1
   },
   {
@@ -15988,18 +15571,16 @@
    "enT": 1
   },
   {
-   "id": "pk31b-3149-1226",
-   "title": "みんなで遊ぼう!年末年始",
-   "pref": "31",
-   "area": "鳥取市",
-   "venue": "アイエム電子鳥取砂丘こどもの国",
-   "cat": "フェス・祭り",
+   "id": "pk40-16901",
+   "title": "【いのちのたび博物館】干支展示",
+   "pref": "40",
+   "area": "北九州市八幡東区",
+   "venue": "北九州市八幡東区",
+   "cat": "展示会",
    "start": "2026-12-26",
-   "end": "2026-12-28",
-   "url": "https://www.torican.jp/festival/detail_3149.html",
-   "src": "とっとり市観光コンベンション協会",
-   "en": "Year-End and New Year Fun for Everyone",
-   "enT": 1
+   "end": "2027-01-14",
+   "url": "https://www.crossroadfukuoka.jp/event/16901",
+   "src": "クロスロードふくおか（福岡県観光連盟）"
   },
   {
    "id": "pk41-cecc4da3ad500ba9b13bb7df",
@@ -16153,20 +15734,6 @@
    "enT": 1
   },
   {
-   "id": "pk46a-16834",
-   "title": "第60回 鹿児島県小学校合奏祭",
-   "pref": "46",
-   "area": "鹿児島市",
-   "venue": "宝山ホール",
-   "cat": "ライブ",
-   "start": "2026-12-27",
-   "end": "2026-12-28",
-   "url": "https://www.houzanhall.com/event/16834/",
-   "src": "宝山ホール",
-   "en": "60th Kagoshima Elementary School Ensemble Festival",
-   "enT": 1
-  },
-  {
    "id": "pk47-600023582",
    "title": "沖縄インターナショナルピースカップ2026",
    "pref": "47",
@@ -16181,19 +15748,6 @@
    "enT": 1
   },
   {
-   "id": "budokan-20261228-yellowmonkey",
-   "title": "THE YELLOW MONKEY",
-   "pref": "13",
-   "area": "千代田区",
-   "venue": "日本武道館",
-   "cat": "ライブ",
-   "start": "2026-12-28",
-   "end": "2026-12-28",
-   "url": "https://www.nipponbudokan.or.jp/",
-   "src": "https://www.nipponbudokan.or.jp/",
-   "en": "THE YELLOW MONKEY at Nippon Budokan"
-  },
-  {
    "id": "hs-soccer-105-2026",
    "title": "第105回 全国高校サッカー選手権大会",
    "pref": "13",
@@ -16205,60 +15759,6 @@
    "url": "https://www.jfa.jp/match/alljapan_highschool_2026/",
    "src": "https://www.jfa.jp/match/alljapan_highschool_2026/schedule_result/",
    "en": "105th All Japan High School Soccer Tournament"
-  },
-  {
-   "id": "pk01a-eventscartsnum5574",
-   "title": "Mi・Kamerata Vol.16",
-   "pref": "01",
-   "area": "札幌市",
-   "venue": "札幌市民交流プラザ（SCARTS） SCARTSコート",
-   "cat": "フェス・祭り",
-   "start": "2026-12-28",
-   "end": "2026-12-28",
-   "url": "https://www.sapporo-community-plaza.jp/event_scarts.php?num=5574",
-   "src": "札幌市民交流プラザ（SCARTS）"
-  },
-  {
-   "id": "pk01a-eventscartsnum5736",
-   "title": "北海道大学 珈琲研究会",
-   "pref": "01",
-   "area": "札幌市",
-   "venue": "札幌市民交流プラザ（SCARTS） SCARTSモールB",
-   "cat": "商業施設",
-   "start": "2026-12-28",
-   "end": "2026-12-28",
-   "url": "https://www.sapporo-community-plaza.jp/event_scarts.php?num=5736",
-   "src": "札幌市民交流プラザ（SCARTS）",
-   "en": "Hokkaido University Coffee Club",
-   "enT": 1
-  },
-  {
-   "id": "pk01o-eventnum7521",
-   "title": "北海道ディレクターズバンド 第32回定期演奏会",
-   "pref": "01",
-   "area": "札幌市",
-   "venue": "札幌コンサートホール Kitara 大ホール",
-   "cat": "ライブ",
-   "start": "2026-12-28",
-   "end": "2026-12-28",
-   "url": "https://www.kitara-sapporo.or.jp/event/event_detail.php?num=7521",
-   "src": "札幌コンサートホール Kitara",
-   "en": "Hokkaido Directors Band 32nd Regular Concert",
-   "enT": 1
-  },
-  {
-   "id": "pk05d-13520",
-   "title": "チャイコフスキー・バレエ劇場「白鳥の湖」",
-   "pref": "05",
-   "area": "秋田市",
-   "venue": "あきた芸術劇場ミルハス 大ホール",
-   "cat": "ライブ",
-   "start": "2026-12-28",
-   "end": "2026-12-28",
-   "url": "https://www.koransha.com/ballet/tchaikovsky/",
-   "src": "あきた芸術劇場ミルハス",
-   "en": "Tchaikovsky Ballet Theatre: Swan Lake",
-   "enT": 1
   },
   {
    "id": "pk06-13925",
@@ -16275,48 +15775,6 @@
    "enT": 1
   },
   {
-   "id": "pk07c-52277",
-   "title": "NO BORDER 3.0 ーいわきを持ち帰るー",
-   "pref": "07",
-   "area": "いわき市",
-   "venue": "いわき市",
-   "cat": "フェス・祭り",
-   "start": "2026-12-28",
-   "end": "2026-12-28",
-   "url": "https://kankou-iwaki.or.jp/event/52277",
-   "src": "いわき市観光サイト",
-   "en": "NO BORDER 3.0: Take Iwaki Home",
-   "enT": 1
-  },
-  {
-   "id": "pk09c-7306",
-   "title": "イヴァーム音楽教室 ウィンターコンサート",
-   "pref": "09",
-   "area": "宇都宮市",
-   "venue": "栃木県総合文化センター サブホール",
-   "cat": "ライブ",
-   "start": "2026-12-28",
-   "end": "2026-12-28",
-   "url": "https://www.sobun-tochigi.jp/7306.html",
-   "src": "栃木県総合文化センター",
-   "en": "Ivaamu Music School Winter Concert",
-   "enT": 1
-  },
-  {
-   "id": "pk12z1-mcid10843",
-   "title": "年越しは静かに迎えよう。~みんなで弾く、歌う、年越しコンサート~",
-   "pref": "12",
-   "area": "浦安市",
-   "venue": "J:Com 浦安音楽ホール ハーモニーホール",
-   "cat": "ライブ",
-   "start": "2026-12-28",
-   "end": "2026-12-28",
-   "url": "http://www.urayasu-concerthall.jp/ev_calendar/?mc_id=10843",
-   "src": "J:Com 浦安音楽ホール",
-   "en": "Welcome the New Year Quietly: Play and Sing Together Concert",
-   "enT": 1
-  },
-  {
    "id": "pk13m-18434",
    "title": "特別イベント お正月まつり【PLAY! PARK】",
    "pref": "13",
@@ -16328,20 +15786,6 @@
    "url": "https://tokyo-tachikawa.org/event/18434/",
    "src": "立川観光協会",
    "en": "Special Event: New Year Festival (PLAY! PARK)",
-   "enT": 1
-  },
-  {
-   "id": "pk14a-evbidyw13551",
-   "title": "アートリンク in 横浜赤レンガ倉庫 「横浜GRITSによるアイスホッケー体験教室」",
-   "pref": "14",
-   "area": "横浜市",
-   "venue": "横浜赤レンガ倉庫 イベント広場「アートリンクin横浜赤レンガ倉庫」 Google map",
-   "cat": "フェス・祭り",
-   "start": "2026-12-28",
-   "end": "2026-12-28",
-   "url": "https://akarenga-artrink.yafjp.org/archive/2026/event.php#event_3",
-   "src": "横浜市観光情報 Yokohama Official Visitors' Guide",
-   "en": "Art Rink at Yokohama Red Brick Warehouse: Ice Hockey Class with Yokohama GRITS",
    "enT": 1
   },
   {
@@ -16387,20 +15831,6 @@
    "enT": 1
   },
   {
-   "id": "pk26-singleeventid16152",
-   "title": "荻野まどか ひとり歌合戦 〜歌とチェロの饗宴〜【祇園JTN】",
-   "pref": "26",
-   "area": "京都市",
-   "venue": "祇園JTN",
-   "cat": "フェス・祭り",
-   "start": "2026-12-28",
-   "end": "2026-12-28",
-   "url": "https://ja.kyoto.travel/event/single.php?event_id=16152",
-   "src": "京都観光Navi（京都市観光協会）",
-   "en": "Madoka Ogino Solo Song Battle: A Feast of Song and Cello (Gion JTN)",
-   "enT": 1
-  },
-  {
    "id": "pk26b-eid1044",
    "title": "福知山市動物園では「年末年始イベント」",
    "pref": "26",
@@ -16429,86 +15859,6 @@
    "enT": 1
   },
   {
-   "id": "pk27i-6965",
-   "title": "EGO-WRAPPIN’ 「Midnight Dejavu」",
-   "pref": "27",
-   "area": "大阪市北区",
-   "venue": "フェスティバルホール",
-   "cat": "ライブ",
-   "start": "2026-12-28",
-   "end": "2026-12-28",
-   "url": "https://www.festivalhall.jp/events/6965/",
-   "src": "フェスティバルホール"
-  },
-  {
-   "id": "pk27m-event18269",
-   "title": "ベートーヴェン国際ピアノコンクールアジア関西予選/石井丈流ピアノリサイタル ー ベートーヴェン国際ピアノコンクールアジア優勝記念演奏会",
-   "pref": "27",
-   "area": "吹田市",
-   "venue": "吹田市文化会館 メイシアター メイシアター小ホール",
-   "cat": "ライブ",
-   "start": "2026-12-28",
-   "end": "2026-12-28",
-   "url": "https://maytheater.jp/event/2026/event-18269/",
-   "src": "吹田市文化会館 メイシアター",
-   "en": "Beethoven International Piano Competition Asia: Kansai Preliminary / Takeru Ishii Piano Recital",
-   "enT": 1
-  },
-  {
-   "id": "pk37e-id11943",
-   "title": "第14回ピティナ・ピアノコンペティション 入賞者記念コンサート",
-   "pref": "37",
-   "area": "高松市",
-   "venue": "レクザムホール（香川県県民ホール） 小ホール",
-   "cat": "ライブ",
-   "start": "2026-12-28",
-   "end": "2026-12-28",
-   "url": "https://kenminhall.com/visitors/event_detail/?id=11943",
-   "src": "レクザムホール（香川県県民ホール）",
-   "en": "14th PTNA Piano Competition Winners' Concert",
-   "enT": 1
-  },
-  {
-   "id": "pk39d-eventcgieventid3060",
-   "title": "CLÉ DE RÊVE 第10回 不定期演奏会",
-   "pref": "39",
-   "area": "高知市",
-   "venue": "高知県立県民文化ホール グリーンホール",
-   "cat": "ライブ",
-   "start": "2026-12-28",
-   "end": "2026-12-28",
-   "url": "https://kkb-hall.jp/event/event_detail.cgi?event_id=3060",
-   "src": "高知県立県民文化ホール",
-   "en": "CLÉ DE RÊVE 10th Occasional Concert",
-   "enT": 1
-  },
-  {
-   "id": "pk43j-20261220261228550",
-   "title": "THE ORAL CIGARETTES Home Sweet Home TOUR 2026",
-   "pref": "43",
-   "area": "熊本市",
-   "venue": "熊本城ホール メインホール",
-   "cat": "ライブ",
-   "start": "2026-12-28",
-   "end": "2026-12-28",
-   "url": "https://www.kumamoto-jo-hall.jp/event/202612.html#20261228-550",
-   "src": "熊本城ホール"
-  },
-  {
-   "id": "pk47-600023722",
-   "title": "2026 年 12 月 28 日(月) 琉球サクソンフォンアンサンブル 4th コンサート",
-   "pref": "47",
-   "area": "那覇市",
-   "venue": "パレット市民劇場",
-   "cat": "ライブ",
-   "start": "2026-12-28",
-   "end": "2026-12-28",
-   "url": "https://www.okinawastory.jp/event/600023722",
-   "src": "おきなわ物語（沖縄観光コンベンションビューロー）",
-   "en": "Ryukyu Saxophone Ensemble 4th Concert (Dec 28, 2026)",
-   "enT": 1
-  },
-  {
    "id": "sawara-machinami-oshogatsu-2027",
    "title": "佐原・町並み・お正月",
    "pref": "12",
@@ -16520,32 +15870,6 @@
    "url": "https://www.sawaraokami.com/",
    "src": "https://maruchiba.jp/event/detail_11530.html",
    "en": "Sawara Townscape New Year"
-  },
-  {
-   "id": "tat-20261228-newhorizon",
-   "title": "Sammy presents NEW HORIZON FEST 2026",
-   "pref": "13",
-   "area": "江東区",
-   "venue": "TOYOTA ARENA TOKYO",
-   "cat": "フェス・祭り",
-   "start": "2026-12-28",
-   "end": "2026-12-28",
-   "url": "https://www.toyota-arena-tokyo.jp/events/y-jpfllejd4",
-   "src": "https://www.toyota-arena-tokyo.jp/events/",
-   "en": "Sammy presents NEW HORIZON FEST 2026"
-  },
-  {
-   "id": "tgt-20261228-rockon",
-   "title": "Rockon Social Club Tour 2026 WARRIORS",
-   "pref": "13",
-   "area": "江東区",
-   "venue": "東京ガーデンシアター",
-   "cat": "ライブ",
-   "start": "2026-12-28",
-   "end": "2026-12-28",
-   "url": "https://www.shopping-sumitomo-rd.com/tokyo_garden_theater/schedule/5608/",
-   "src": "https://www.shopping-sumitomo-rd.com/tokyo_garden_theater/schedule/",
-   "en": "Rockon Social Club Tour 2026 WARRIORS"
   },
   {
    "id": "tif-20261228-0526",
@@ -17017,7 +16341,7 @@
   },
   {
    "id": "pk47-600023765",
-   "title": "【12月29日(火)開催】クリス・ハートが贈る冬の特別なひととき|極上の美食と名曲に包まれるプレミアムショー",
+   "title": "クリス・ハートが贈る冬の特別なひととき|極上の美食と名曲に包まれるプレミアムショー",
    "pref": "47",
    "area": "那覇市",
    "venue": "沖縄ハーバービューホテル 2階 宴会場「彩海」",
@@ -17025,9 +16349,7 @@
    "start": "2026-12-29",
    "end": "2026-12-29",
    "url": "https://www.okinawastory.jp/event/600023765",
-   "src": "おきなわ物語（沖縄観光コンベンションビューロー）",
-   "en": "Chris Hart Winter Premium Dinner Show (Dec 29)",
-   "enT": 1
+   "src": "おきなわ物語（沖縄観光コンベンションビューロー）"
   },
   {
    "id": "tokyodome-20261229-heysayjump-2",
@@ -17954,7 +17276,7 @@
   },
   {
    "id": "pk24-44105",
-   "title": "大晦日の夜から乗れる「みちくさきっぷ」を販売します!",
+   "title": "【三重交通バス】大晦日の夜から乗れる「みちくさきっぷ」を販売します!",
    "pref": "24",
    "area": "伊勢市",
    "venue": "三重交通",
@@ -17962,9 +17284,7 @@
    "start": "2026-12-31",
    "end": "2027-01-02",
    "url": "https://www.kankomie.or.jp/event/44105",
-   "src": "観光三重",
-   "en": "Michikusa Ticket: Ride from New Year's Eve Night!",
-   "enT": 1
+   "src": "観光三重"
   },
   {
    "id": "pk24-7030",
@@ -18681,6 +18001,18 @@
    "src": "おきなわ物語（沖縄観光コンベンションビューロー）",
    "en": "New Year Countdown 2026-2027",
    "enT": 1
+  },
+  {
+   "id": "pk47-600023784",
+   "title": "大晦日カウントダウンパーティー2026-2027",
+   "pref": "47",
+   "area": "那覇市",
+   "venue": "サウスゲートホテル沖縄 6階 THE BALL ROOM",
+   "cat": "フェス・祭り",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "url": "https://www.okinawastory.jp/event/600023784",
+   "src": "おきなわ物語（沖縄観光コンベンションビューロー）"
   },
   {
    "id": "tif-20261231-0623",
@@ -21018,6 +20350,42 @@
    "src": "会津若松観光ナビ",
    "en": "Tsuruga Castle New Year's Day Opening",
    "enT": 1
+  },
+  {
+   "id": "pk07c-51063",
+   "title": "道の駅いわき・ら・ら・ミュウ「新春イベント」",
+   "pref": "07",
+   "area": "いわき市",
+   "venue": "いわき市",
+   "cat": "フェス・祭り",
+   "start": "2027-01-01",
+   "end": "2027-01-03",
+   "url": "https://kankou-iwaki.or.jp/event/51063",
+   "src": "いわき市観光サイト"
+  },
+  {
+   "id": "pk07c-52497",
+   "title": "イオンモールいわき小名浜 初売り運だめしくじ!",
+   "pref": "07",
+   "area": "いわき市",
+   "venue": "いわき市",
+   "cat": "フェス・祭り",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "url": "https://kankou-iwaki.or.jp/event/52497",
+   "src": "いわき市観光サイト"
+  },
+  {
+   "id": "pk07c-52499",
+   "title": "イオンモールいわき小名浜「超!初売り」",
+   "pref": "07",
+   "area": "いわき市",
+   "venue": "いわき市",
+   "cat": "フェス・祭り",
+   "start": "2027-01-01",
+   "end": "2027-01-04",
+   "url": "https://kankou-iwaki.or.jp/event/52499",
+   "src": "いわき市観光サイト"
   },
   {
    "id": "pk08-eventmodecode1358",
@@ -23877,7 +23245,7 @@
    "enT": 1
   },
   {
-   "id": "pk31b-3149-0102",
+   "id": "pk31b-3149",
    "title": "みんなで遊ぼう!年末年始",
    "pref": "31",
    "area": "鳥取市",
@@ -25003,6 +24371,44 @@
    "en": "Bruno Mars - The Romantic Tour in Japan (Nagoya)"
   },
   {
+   "id": "pk01a-eventscartsnum5644",
+   "title": "「ビジネス交流会」やじるし会札幌",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌市民交流プラザ（SCARTS） クリエイティブスタジオ",
+   "cat": "フェス・祭り",
+   "start": "2027-01-04",
+   "end": "2027-01-04",
+   "url": "https://www.sapporo-community-plaza.jp/event_scarts.php?num=5644",
+   "src": "札幌市民交流プラザ（SCARTS）"
+  },
+  {
+   "id": "pk01a-eventscartsnum5804",
+   "title": "外国につながる子どもの絵画展示会「私のいろいろなことばの世界」",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌市民交流プラザ（SCARTS） SCARTSモールC",
+   "cat": "展示会",
+   "start": "2027-01-04",
+   "end": "2027-01-07",
+   "url": "https://www.sapporo-community-plaza.jp/event_scarts.php?num=5804",
+   "src": "札幌市民交流プラザ（SCARTS）"
+  },
+  {
+   "id": "pk01a-eventscartsnum5812",
+   "title": "リアン(絆)マルシェ",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌市民交流プラザ（SCARTS） SCARTSモールB",
+   "cat": "商業施設",
+   "start": "2027-01-04",
+   "end": "2027-01-07",
+   "url": "https://www.sapporo-community-plaza.jp/event_scarts.php?num=5812",
+   "src": "札幌市民交流プラザ（SCARTS）",
+   "en": "Lien (Bonds) Marche",
+   "enT": 1
+  },
+  {
    "id": "pk02-10177",
    "title": "あおもりホワイトビーチデイ2027",
    "pref": "02",
@@ -26064,6 +25470,18 @@
    "src": "讃岐おもちゃ美術館",
    "en": "January Crafts at Sanuki Toy Museum (Takamatsu)",
    "enT": 1
+  },
+  {
+   "id": "pk40-12140",
+   "title": "芦屋釜の里 新春特別呈茶",
+   "pref": "40",
+   "area": "芦屋町",
+   "venue": "芦屋町",
+   "cat": "フェス・祭り",
+   "start": "2027-01-05",
+   "end": "2027-01-07",
+   "url": "https://www.town.ashiya.lg.jp/site/ashiyagama/34351.html",
+   "src": "クロスロードふくおか（福岡県観光連盟）"
   },
   {
    "id": "pk40z2-fsm2290",
@@ -31567,6 +30985,20 @@
    "enT": 1
   },
   {
+   "id": "pk27b-2643",
+   "title": "【オープンハイキング】2027年1月10日(日):新年の足慣らし",
+   "pref": "27",
+   "area": "箕面市",
+   "venue": "阪急箕面駅(集合) 一目千本解散[箕面大滝まで徒歩3分・阪急箕面駅まで徒歩40分]",
+   "cat": "フェス・祭り",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "url": "https://minohkankou.net/seasonalinfo/2643/",
+   "src": "箕面市観光協会",
+   "en": "Open Hiking: New Year Warm-Up Walk (Jan 10, 2027)",
+   "enT": 1
+  },
+  {
    "id": "pk27f-78937",
    "title": "越冬昆虫の観察会<要事前申込>",
    "pref": "27",
@@ -33765,20 +33197,6 @@
    "url": "https://pia-arena-mm.jp/event/7427.html",
    "src": "https://pia-arena-mm.jp/event",
    "en": "Yuzuru Hanyu ICE STORY 4th WHITE BOX"
-  },
-  {
-   "id": "pk01-11179",
-   "title": "寒中みそぎ祭り&寒中みそぎフェスティバル",
-   "pref": "01",
-   "area": "木古内町",
-   "venue": "佐女川神社、みそぎ浜、みそぎ公園",
-   "cat": "フェス・祭り",
-   "start": "2027-01-13",
-   "end": "2027-01-15",
-   "url": "https://www.town.kikonai.hokkaido.jp/kanko/event/kantyu.html",
-   "src": "北海道観光機構 HOKKAIDO LOVE!",
-   "en": "Winter Misogi Festival",
-   "enT": 1
   },
   {
    "id": "pk01o-eventnum7470",
@@ -37132,7 +36550,7 @@
    "id": "pk43h-innadedrumevdate20270116",
    "title": "みんなで叩こう ~雨をよぶたいこものがたり~",
    "pref": "43",
-   "area": "宇土市",
+   "area": "熊本市",
    "venue": "宇土市民会館 大会議室(熊本県宇土市123)",
    "cat": "フェス・祭り",
    "start": "2027-01-16",
@@ -40367,7 +39785,7 @@
    "enT": 1
   },
   {
-   "id": "pk13z9-requestplanetarium",
+   "id": "pk13z9-requestplanetarium-0122",
    "title": "リクエストプラネタリウム",
    "pref": "13",
    "area": "港区",
@@ -40856,20 +40274,6 @@
    "url": "https://pia-arena-mm.jp/event/7266.html",
    "src": "https://pia-arena-mm.jp/event",
    "en": "Nanajigen Seitokai! Live Event at Pia Arena MM"
-  },
-  {
-   "id": "pk01-11005",
-   "title": "層雲峡温泉氷瀑まつり",
-   "pref": "01",
-   "area": "上川町",
-   "venue": "層雲峡温泉",
-   "cat": "フェス・祭り",
-   "start": "2027-01-23",
-   "end": "2027-03-07",
-   "url": "https://sounkyo.net/hyoubaku/",
-   "src": "北海道観光機構 HOKKAIDO LOVE!",
-   "en": "Sounkyo Onsen Ice Waterfall Festival",
-   "enT": 1
   },
   {
    "id": "pk01-11026",
@@ -42506,20 +41910,6 @@
    "enT": 1
   },
   {
-   "id": "pk43z1-mittsunoyubiwa",
-   "title": "令和8年熊本地震こども応援プロジェクト「三つの指環」",
-   "pref": "43",
-   "area": "熊本市",
-   "venue": "熊本市健軍文化ホール",
-   "cat": "ライブ",
-   "start": "2027-01-23",
-   "end": "2027-01-23",
-   "url": "https://kengunbunka.jp/watch/mittsunoyubiwa/",
-   "src": "熊本市健軍文化ホール",
-   "en": "Kumamoto Earthquake Children's Support Project: The Three Rings",
-   "enT": 1
-  },
-  {
    "id": "pk46-20030",
    "title": "くしら二十三や市",
    "pref": "46",
@@ -43917,6 +43307,18 @@
    "enT": 1
   },
   {
+   "id": "pk40-17505",
+   "title": "山田緑地のどんど焼き",
+   "pref": "40",
+   "area": "北九州市小倉北区",
+   "venue": "北九州市小倉北区",
+   "cat": "フェス・祭り",
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "url": "https://yamada-park.jimdofree.com/2026/12/11/%E5%B1%B1%E7%94%B0%E7%B7%91%E5%9C%B0%E3%81%AE%E3%81%A9%E3%82%93%E3%81%A9%E7%84%BC%E3%81%8D/",
+   "src": "クロスロードふくおか（福岡県観光連盟）"
+  },
+  {
    "id": "pk40z1-202610031",
    "title": "開館40周年記念 Gospel Jazz New Year Concert",
    "pref": "40",
@@ -44679,6 +44081,18 @@
    "src": "岡山観光WEB",
    "en": "Nozaki Family Hina Doll Exhibition",
    "enT": 1
+  },
+  {
+   "id": "pk40-17433",
+   "title": "【九州歴史資料館】企画展「絵図で旅する九州の古社寺 –九州歴史資料館所蔵作品から-」",
+   "pref": "40",
+   "area": "小郡市",
+   "venue": "小郡市",
+   "cat": "展示会",
+   "start": "2027-01-27",
+   "end": "2027-03-22",
+   "url": "https://www.crossroadfukuoka.jp/event/17433",
+   "src": "クロスロードふくおか（福岡県観光連盟）"
   },
   {
    "id": "pk43f-283552",
@@ -46761,7 +46175,7 @@
   },
   {
    "id": "pk45-2474",
-   "title": "「穆佐城まつり2027」",
+   "title": "穆佐城まつり2027",
    "pref": "45",
    "area": "宮崎市",
    "venue": "国史跡穆佐城跡・穆佐体育館・穆佐ひろば",
@@ -46769,9 +46183,7 @@
    "start": "2027-01-30",
    "end": "2027-01-30",
    "url": "https://www.city.miyazaki.miyazaki.jp/culture/events/419988.html",
-   "src": "みやざき観光ナビ",
-   "en": "Mukasa Castle Festival 2027",
-   "enT": 1
+   "src": "みやざき観光ナビ"
   },
   {
    "id": "pk46-70706",
@@ -48225,6 +47637,18 @@
    "enT": 1
   },
   {
+   "id": "pk47-600023787",
+   "title": "第5回 東海岸やちむん市",
+   "pref": "47",
+   "area": "西原町",
+   "venue": "西原さわふじマルシェ",
+   "cat": "フェス・祭り",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "url": "https://www.okinawastory.jp/event/600023787",
+   "src": "おきなわ物語（沖縄観光コンベンションビューロー）"
+  },
+  {
    "id": "rec-3b3577-20270131",
    "title": "都立木場公園 フリーマーケット",
    "pref": "13",
@@ -48739,20 +48163,6 @@
    "en": "Kawasaki Daishi Setsubun Bean-Throwing Ceremony"
   },
   {
-   "id": "pk01-11036",
-   "title": "洞爺湖温泉冬花火",
-   "pref": "01",
-   "area": "洞爺湖町",
-   "venue": "洞爺湖汽船本社前桟橋(洞爺湖温泉バスターミナルから徒歩約10分)",
-   "cat": "フェス・祭り",
-   "start": "2027-02-03",
-   "end": "2027-02-12",
-   "url": "https://www.laketoya.com/event/fuyuhanabi/",
-   "src": "北海道観光機構 HOKKAIDO LOVE!",
-   "en": "Toyako Onsen Winter Fireworks",
-   "enT": 1
-  },
-  {
    "id": "pk05-1548",
    "title": "第74回生徒作品展「明日のクリエーターたち」",
    "pref": "05",
@@ -48820,20 +48230,6 @@
    "url": "http://www.urayasu-concerthall.jp/ev_calendar/?mc_id=10803",
    "src": "J:Com 浦安音楽ホール",
    "en": "Satoru Shionoya Special Duo Live with Yosuke Inoue",
-   "enT": 1
-  },
-  {
-   "id": "pk15-1923",
-   "title": "本成寺鬼踊り",
-   "pref": "15",
-   "area": "三条市",
-   "venue": "三条市",
-   "cat": "フェス・祭り",
-   "start": "2027-02-03",
-   "end": "2027-02-03",
-   "url": "https://www.city.sanjo.niigata.jp/sanjonavi/events/event_info/2254.html",
-   "src": "にいがた観光ナビ",
-   "en": "Honjo-ji Temple Demon Dance",
    "enT": 1
   },
   {
@@ -49915,20 +49311,6 @@
    "url": "https://www.visit-hokkaido.jp/event/detail_11013.html",
    "src": "北海道観光機構 HOKKAIDO LOVE!",
    "en": "Asahikawa Winter Festival",
-   "enT": 1
-  },
-  {
-   "id": "pk01-11030",
-   "title": "大沼函館雪と氷の祭典",
-   "pref": "01",
-   "area": "七飯町",
-   "venue": "大沼公園広場",
-   "cat": "フェス・祭り",
-   "start": "2027-02-06",
-   "end": "2027-02-07",
-   "url": "https://www.visit-hokkaido.jp/event/detail_11030.html",
-   "src": "北海道観光機構 HOKKAIDO LOVE!",
-   "en": "Onuma Hakodate Snow and Ice Festival",
    "enT": 1
   },
   {
@@ -51406,6 +50788,20 @@
    "enT": 1
   },
   {
+   "id": "pk14e-10429ganaevent",
+   "title": "寄木コースター作り体験",
+   "pref": "14",
+   "area": "箱根町",
+   "venue": "フロントロビー",
+   "cat": "フェス・祭り",
+   "start": "2027-02-07",
+   "end": "2027-02-07",
+   "url": "https://www.hakone.or.jp/10429?gana=event",
+   "src": "箱根町観光協会",
+   "en": "Yosegi Wood Mosaic Coaster Making",
+   "enT": 1
+  },
+  {
    "id": "pk14z2-ypam2027exchange",
    "title": "横浜国際舞台芸術ミーティング2027(YPAM2027) YPAMエクスチェンジ",
    "pref": "14",
@@ -51491,7 +50887,7 @@
   },
   {
    "id": "pk23z2-1468",
-   "title": "エメラルドブラス第3回定期演奏会[12/26配布開始]",
+   "title": "エメラルドブラス第3回定期演奏会",
    "pref": "23",
    "area": "碧南市",
    "venue": "碧南市芸術文化ホール エメラルドホール",
@@ -51499,9 +50895,7 @@
    "start": "2027-02-07",
    "end": "2027-02-07",
    "url": "https://emerald-hall.jp/event/1468",
-   "src": "碧南市芸術文化ホール",
-   "en": "Emerald Brass 3rd Regular Concert",
-   "enT": 1
+   "src": "碧南市芸術文化ホール"
   },
   {
    "id": "pk24-43847",
@@ -52464,6 +51858,18 @@
    "src": "クロスロードふくおか（福岡県観光連盟）",
    "en": "Tsunashiki Tenmangu: Shiida Plum Festival",
    "enT": 1
+  },
+  {
+   "id": "pk40-17496",
+   "title": "永明寺 伝道掲示板原書展",
+   "pref": "40",
+   "area": "北九州市戸畑区",
+   "venue": "北九州市戸畑区",
+   "cat": "展示会",
+   "start": "2027-02-10",
+   "end": "2027-02-15",
+   "url": "https://www.crossroadfukuoka.jp/event/17496",
+   "src": "クロスロードふくおか（福岡県観光連盟）"
   },
   {
    "id": "yoyogi1-20270210-miyamoto",
@@ -53791,20 +53197,6 @@
    "url": "https://www.softbankhawks.co.jp/stadium/event_schedule/2027/",
    "src": "https://www.softbankhawks.co.jp/stadium/event_schedule/2027/",
    "en": "BE:FIRST 5th Anniversary DOME TOUR 2027 (Fukuoka)"
-  },
-  {
-   "id": "pk01-11034",
-   "title": "しもかわアイスキャンドルミュージアム",
-   "pref": "01",
-   "area": "下川町",
-   "venue": "にぎわいの広場(共栄町6)、まちおこしセンターコモレビ(共栄町1-1)、下川町バスターミナル",
-   "cat": "展示会",
-   "start": "2027-02-13",
-   "end": "2027-02-14",
-   "url": "https://www.shimokawa-time.net/event/ice-candle/",
-   "src": "北海道観光機構 HOKKAIDO LOVE!",
-   "en": "Shimokawa Ice Candle Museum",
-   "enT": 1
   },
   {
    "id": "pk01j-snowduathlontakino",
@@ -55243,20 +54635,6 @@
    "enT": 1
   },
   {
-   "id": "pk15-2286",
-   "title": "魚沼国際雪合戦大会",
-   "pref": "15",
-   "area": "魚沼市",
-   "venue": "魚沼市",
-   "cat": "フェス・祭り",
-   "start": "2027-02-14",
-   "end": "2027-02-14",
-   "url": "https://niigata-kankou.or.jp/event/detail_2286.html",
-   "src": "にいがた観光ナビ",
-   "en": "Uonuma International Snowball Fight Tournament",
-   "enT": 1
-  },
-  {
    "id": "pk19g-10657",
    "title": "「ドラゴンクエスト」ウインドオーケストラコンサート 吹奏楽による「ドラゴンクエストIV, V, VI」",
    "pref": "19",
@@ -55384,7 +54762,7 @@
   },
   {
    "id": "pk23z2-1498",
-   "title": "はじめてのフルート体験教室",
+   "title": "はじめてのフルート体験教室[1/16申込開始]",
    "pref": "23",
    "area": "碧南市",
    "venue": "碧南市芸術文化ホール スタジオ",
@@ -55392,9 +54770,7 @@
    "start": "2027-02-14",
    "end": "2027-02-14",
    "url": "https://emerald-hall.jp/event/1498",
-   "src": "碧南市芸術文化ホール",
-   "en": "First Flute Experience Class",
-   "enT": 1
+   "src": "碧南市芸術文化ホール"
   },
   {
    "id": "pk24z1-p29946-0214",
@@ -56310,20 +55686,6 @@
    "enT": 1
   },
   {
-   "id": "pk15-3599",
-   "title": "第78回十日町雪まつり|新潟・豪雪地で楽しむ冬の祭典",
-   "pref": "15",
-   "area": "十日町市",
-   "venue": "十日町市",
-   "cat": "フェス・祭り",
-   "start": "2027-02-19",
-   "end": "2027-02-21",
-   "url": "https://snowfes.jp/hp/",
-   "src": "にいがた観光ナビ",
-   "en": "78th Tokamachi Snow Festival",
-   "enT": 1
-  },
-  {
    "id": "pk26r-y2027m2key1183",
    "title": "木村 大×アンドリュー・ヨーク ギターコンサート",
    "pref": "26",
@@ -56392,6 +55754,18 @@
    "src": "おいでませ山口へ（山口県観光連盟）",
    "en": "Walk with an Old Map: Nishi-Agenosho (Suo-Oshima)",
    "enT": 1
+  },
+  {
+   "id": "pk40-17497",
+   "title": "ほんだ猫の絵画展",
+   "pref": "40",
+   "area": "北九州市戸畑区",
+   "venue": "北九州市戸畑区",
+   "cat": "展示会",
+   "start": "2027-02-19",
+   "end": "2027-02-23",
+   "url": "https://www.crossroadfukuoka.jp/event/17497",
+   "src": "クロスロードふくおか（福岡県観光連盟）"
   },
   {
    "id": "pk43d-1028classsetid1classid19",
@@ -57001,20 +56375,6 @@
    "enT": 1
   },
   {
-   "id": "pk15-13378-0220",
-   "title": "灯の回廊",
-   "pref": "15",
-   "area": "上越市",
-   "venue": "上越市",
-   "cat": "フェス・祭り",
-   "start": "2027-02-20",
-   "end": "2027-02-20",
-   "url": "https://joetsukankonavi.jp/tomoshibi/",
-   "src": "にいがた観光ナビ",
-   "en": "Corridor of Lights",
-   "enT": 1
-  },
-  {
    "id": "pk16-40038",
    "title": "世界遺産―相倉合掌造り集落ライトアップ",
    "pref": "16",
@@ -57209,6 +56569,20 @@
    "enT": 1
   },
   {
+   "id": "pk24-31338",
+   "title": "五十鈴川桜まつり",
+   "pref": "24",
+   "area": "伊勢市",
+   "venue": "おかげ横丁",
+   "cat": "公園・庭園",
+   "start": "2027-02-20",
+   "end": "2027-02-20",
+   "url": "https://www.kankomie.or.jp/event/31338",
+   "src": "観光三重",
+   "en": "Isuzu River Cherry Blossom Festival",
+   "enT": 1
+  },
+  {
    "id": "pk24-41170",
    "title": "おかげ横丁 ひなまつり",
    "pref": "24",
@@ -57251,18 +56625,16 @@
    "enT": 1
   },
   {
-   "id": "pk24z1-p29863",
-   "title": "ORANGE RANGE LIVE TOUR 026-027 @三重:伊賀市文化会館",
+   "id": "pk24z1-p29964-0220",
+   "title": "おひなさまカフェ",
    "pref": "24",
    "area": "伊賀市",
    "venue": "伊賀市文化会館",
-   "cat": "ライブ",
+   "cat": "フェス・祭り",
    "start": "2027-02-20",
-   "end": "2027-02-20",
-   "url": "https://www.bunto.com/?p=29863",
-   "src": "伊賀市文化会館",
-   "en": "ORANGE RANGE LIVE TOUR 026-027 @ Mie: Iga City Cultural Hall",
-   "enT": 1
+   "end": "2027-02-21",
+   "url": "https://www.bunto.com/?p=29964",
+   "src": "伊賀市文化会館"
   },
   {
    "id": "pk25-32789-0220",
@@ -57575,7 +56947,7 @@
    "title": "劇場って楽しい!!",
    "pref": "43",
    "area": "宇土市",
-   "venue": "宇土公演 宇土市民会館 大会議室(定員90名)",
+   "venue": "宇土公演 宇土市民会館 大会議室 (定員90名)",
    "cat": "フェス・祭り",
    "start": "2027-02-20",
    "end": "2027-02-21",
@@ -59462,6 +58834,20 @@
    "enT": 1
   },
   {
+   "id": "pk13z9-requestplanetarium-0226",
+   "title": "リクエストプラネタリウム",
+   "pref": "13",
+   "area": "港区",
+   "venue": "港区立みなと科学館",
+   "cat": "展示会",
+   "start": "2027-02-26",
+   "end": "2027-02-26",
+   "url": "https://minato-kagaku.tokyo/event/requestplanetarium/",
+   "src": "港区立みなと科学館",
+   "en": "Request Planetarium",
+   "enT": 1
+  },
+  {
    "id": "pk14z1-002989",
    "title": "関内ホール40周年記念CRAZY KEN BAND TOUR ? 2026-2027Presented by NISHIHARA SHOKAI",
    "pref": "14",
@@ -60072,34 +59458,6 @@
    "enT": 1
   },
   {
-   "id": "pk15-12395",
-   "title": "越後妻有 雪花火",
-   "pref": "15",
-   "area": "十日町市",
-   "venue": "ナカゴグリーンパーク(新潟県十日町市上野)",
-   "cat": "フェス・祭り",
-   "start": "2027-02-27",
-   "end": "2027-02-27",
-   "url": "https://www.echigo-tsumari.jp/event/2027yukihanabi/",
-   "src": "にいがた観光ナビ",
-   "en": "Echigo-Tsumari Snow Fireworks",
-   "enT": 1
-  },
-  {
-   "id": "pk15-13378-0227",
-   "title": "灯の回廊",
-   "pref": "15",
-   "area": "上越市",
-   "venue": "上越市",
-   "cat": "フェス・祭り",
-   "start": "2027-02-27",
-   "end": "2027-02-27",
-   "url": "https://joetsukankonavi.jp/tomoshibi/",
-   "src": "にいがた観光ナビ",
-   "en": "Corridor of Lights",
-   "enT": 1
-  },
-  {
    "id": "pk17-22104-0227",
    "title": "「金沢城・兼六園四季物語 冬の段(ライトアップ)」",
    "pref": "17",
@@ -60224,6 +59582,18 @@
    "src": "伊賀市文化会館",
    "en": "Hinami Hina Doll Tea Party 2027",
    "enT": 1
+  },
+  {
+   "id": "pk24z1-p29964-0227",
+   "title": "おひなさまカフェ",
+   "pref": "24",
+   "area": "伊賀市",
+   "venue": "伊賀市文化会館",
+   "cat": "フェス・祭り",
+   "start": "2027-02-27",
+   "end": "2027-02-28",
+   "url": "https://www.bunto.com/?p=29964",
+   "src": "伊賀市文化会館"
   },
   {
    "id": "pk26r-y2027m2key1231",
@@ -60567,6 +59937,19 @@
    "url": "https://misiasp.com/beyondfreedom2027/",
    "src": "https://misiasp.com/beyondfreedom2027/",
    "en": "MISIA BIG BAND ORCHESTRA 2027 BEYOND FREEDOM (Morioka)"
+  },
+  {
+   "id": "trx-c3f3c4-20270227",
+   "title": "大井競馬場 東京シティフリーマーケット",
+   "pref": "13",
+   "area": "品川区",
+   "venue": "大井競馬場",
+   "cat": "フェス・祭り",
+   "start": "2027-02-27",
+   "end": "2027-02-27",
+   "url": "https://trx.jp/schejule",
+   "src": "https://trx.jp/schejule",
+   "en": "Tokyo City Flea Market (Oi Racecourse)"
   },
   {
    "id": "ase-20270228-duelmasters",
@@ -61480,18 +60863,6 @@
    "src": "滋賀・びわ湖観光情報",
    "en": "Doll Memorial Service",
    "enT": 1
-  },
-  {
-   "id": "pk27b-2776",
-   "title": "【オープンハイキング】2027年3月3日(水):ピークハント・長谷山",
-   "pref": "27",
-   "area": "箕面市",
-   "venue": "阪急箕面駅(集合) 一目千本解散[箕面大滝まで徒歩3分・阪急箕面駅まで徒歩40分]",
-   "cat": "フェス・祭り",
-   "start": "2027-03-03",
-   "end": "2027-03-03",
-   "url": "https://minohkankou.net/seasonalinfo/2776/",
-   "src": "箕面市観光協会"
   },
   {
    "id": "pk27b-2777",
@@ -65683,20 +65054,6 @@
    "enT": 1
   },
   {
-   "id": "pk05d-14391",
-   "title": "舞台『リアルワールド』",
-   "pref": "05",
-   "area": "秋田市",
-   "venue": "あきた芸術劇場ミルハス 中ホール",
-   "cat": "ライブ",
-   "start": "2027-03-20",
-   "end": "2027-03-21",
-   "url": "https://akiat.jp/events/14391",
-   "src": "あきた芸術劇場ミルハス",
-   "en": "Stage Play: Real World",
-   "enT": 1
-  },
-  {
    "id": "pk05d-14495",
    "title": "中村勘九郎 中村七之助 春暁歌舞伎特別公演2027",
    "pref": "05",
@@ -66046,7 +65403,7 @@
   },
   {
    "id": "pk28z1-39318",
-   "title": "熊本マリ&桂米團治 音楽劇『二人のモーツァルト』",
+   "title": "熊本マリ&桂米團治 音楽劇『二人のモーツアルト』",
    "pref": "28",
    "area": "加古川市",
    "venue": "加古川市民会館 中ホール",
@@ -66054,9 +65411,7 @@
    "start": "2027-03-20",
    "end": "2027-03-20",
    "url": "https://www.kakogawa-shimin.jp/event/39318/",
-   "src": "加古川市民会館",
-   "en": "Mari Kumamoto & Katsura Yonedanji: Musical Play \"Two Mozarts\"",
-   "enT": 1
+   "src": "加古川市民会館"
   },
   {
    "id": "pk29-l21zdl142w-0320",
