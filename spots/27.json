@@ -1,5 +1,4 @@
 {"schema":1,"updated":"2026-12-26T00:47+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
-{"id":"of-capsule-S90001834","name":"ガシャポンバンダイオフィシャルショップ TSUTAYABOOKSTOREビバモール寝屋川店","grp":"ポップカルチャー","cat":"ガチャガチャ専門店","pref":"27","area":" 寝屋川市","lat":34.76703,"lon":135.65097,"url":"https://gashapon.jp/shop/shop.php?shop_code=S90001834","aka":"カプセルトイ ガチャガチャ ガシャポン"},
 {"id":"of-bigecho-https-3a-big-echo-jp-3fp-3d24069","name":"ビッグエコー堺筋本町安土町店","grp":"ゲーム・アミューズメント","cat":"カラオケ","pref":"27","area":"中央区","lat":34.68421,"lon":135.50632,"url":"https://big-echo.jp/?p=24069"},
 {"id":"of-hand-ov67049d385","name":"Satone Souon","grp":"観る・聴く","cat":"ライブハウス","pref":"27","area":"中央区","lat":34.68438,"lon":135.50855,"url":"http://musicspot-satone.com/"},
 {"id":"of-hand-ov3697520a1","name":"鴻臚館","grp":"観る・聴く","cat":"ライブハウス","pref":"27","area":"中央区","lat":34.68419,"lon":135.50706,"url":"http://wakameiki.com"},
@@ -6141,6 +6140,7 @@
 {"id":"n11390464814","name":"カラオケメガビッグ　寝屋川駅前店","grp":"ゲーム・アミューズメント","cat":"カラオケ","pref":"27","area":"寝屋川市","lat":34.76476,"lon":135.62139},
 {"id":"n11390464813","name":"ジャンカラ　寝屋川駅前店","grp":"ゲーム・アミューズメント","cat":"カラオケ","pref":"27","area":"寝屋川市","lat":34.76466,"lon":135.62114},
 {"id":"of-bigecho-https-3a-big-echo-jp-3fp-3d9628","name":"ビッグエコー寝屋川中木田店","grp":"ゲーム・アミューズメント","cat":"カラオケ","pref":"27","area":"寝屋川市","lat":34.75514,"lon":135.62666,"url":"https://big-echo.jp/?p=9628"},
+{"id":"of-capsule-S90001834","name":"ガシャポンバンダイオフィシャルショップ TSUTAYABOOKSTOREビバモール寝屋川店","grp":"ポップカルチャー","cat":"ガチャガチャ専門店","pref":"27","area":"寝屋川市","lat":34.76703,"lon":135.65097,"url":"https://gashapon.jp/shop/shop.php?shop_code=S90001834","aka":"カプセルトイ ガチャガチャ ガシャポン"},
 {"id":"of-fantasy-3a-www-fantasy-co-jp-shoplist-shop-2625","name":"のびっこジャンボ 島忠ホームズ寝屋川店","grp":"遊園地・テーマパーク","cat":"キッズパーク・屋内遊び場","pref":"27","area":"寝屋川市","lat":34.78197,"lon":135.62032,"url":"https://www.fantasy.co.jp/shoplist/shop-2625/"},
 {"id":"of-gigo-korien","name":"GiGOアル・プラザ香里園","grp":"ゲーム・アミューズメント","cat":"ゲームセンター","pref":"27","area":"寝屋川市","lat":34.78331,"lon":135.62241,"url":"https://www.gigo.co.jp/shops/korien"},
 {"id":"of-gigo-neyagawa-neyaminami","name":"GiGOビバモール寝屋川","grp":"ゲーム・アミューズメント","cat":"ゲームセンター","pref":"27","area":"寝屋川市","lat":34.76649,"lon":135.65167,"url":"https://www.gigo.co.jp/shops/neyagawa-neyaminami"},

@@ -1,5 +1,4 @@
 {"schema":1,"updated":"2026-12-26T00:47+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
-{"id":"of-capsule-S90001100","name":"ガシャポンバンダイオフィシャルショップ 蔦屋書店 須坂店","grp":"ポップカルチャー","cat":"ガチャガチャ専門店","pref":"20","area":" 須坂市","lat":36.63743,"lon":138.27505,"url":"https://gashapon.jp/shop/shop.php?shop_code=S90001100","aka":"カプセルトイ ガチャガチャ ガシャポン"},
 {"id":"n1675224749","name":"ひのき精香駅前店","grp":"買う・街歩き","cat":"お土産・物産館","pref":"20","area":"上松町","lat":35.78375,"lon":137.69426,"m":1},
 {"id":"n1675224744","name":"池田木材展示場","grp":"買う・街歩き","cat":"お土産・物産館","pref":"20","area":"上松町","lat":35.78348,"lon":137.69087,"m":1},
 {"id":"n1674228877","name":"cafe流れ星","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"20","area":"上松町","lat":35.77696,"lon":137.63757,"m":1},
@@ -3479,6 +3478,7 @@
 {"id":"of-banban-3a-karaoke-shin-jp-shop-list-00173-html","name":"カラオケBanBan須坂店","grp":"ゲーム・アミューズメント","cat":"カラオケ","pref":"20","area":"須坂市","lat":36.6511,"lon":138.30725,"url":"https://karaoke-shin.jp/shop-list/00173.html"},
 {"id":"of-capsule-S90001546","name":"#C-pla イオンモール須坂","grp":"ポップカルチャー","cat":"ガチャガチャ専門店","pref":"20","area":"須坂市","lat":36.64499,"lon":138.26663,"url":"https://gashapon.jp/shop/shop.php?shop_code=S90001546","aka":"カプセルトイ ガチャガチャ ガシャポン"},
 {"id":"of-capsule-S90001584","name":"ガシャポンバンダイオフィシャルショップ イオンシネマ須坂店","grp":"ポップカルチャー","cat":"ガチャガチャ専門店","pref":"20","area":"須坂市","lat":36.63951,"lon":138.27342,"url":"https://gashapon.jp/shop/shop.php?shop_code=S90001584","aka":"カプセルトイ ガチャガチャ ガシャポン"},
+{"id":"of-capsule-S90001100","name":"ガシャポンバンダイオフィシャルショップ 蔦屋書店 須坂店","grp":"ポップカルチャー","cat":"ガチャガチャ専門店","pref":"20","area":"須坂市","lat":36.63743,"lon":138.27505,"url":"https://gashapon.jp/shop/shop.php?shop_code=S90001100","aka":"カプセルトイ ガチャガチャ ガシャポン"},
 {"id":"of-hand-ov631771385","name":"Rewild Zekkei Glamping Resort","grp":"公園・自然","cat":"キャンプ・グランピング","pref":"20","area":"須坂市","lat":36.55503,"lon":138.3572,"url":"https://rewild-camping.com/glamping/zekkei/"},
 {"id":"of-fantasy-3a-www-fantasy-co-jp-shoplist-shop-3094","name":"モーリーファンタジー 須坂店","grp":"ゲーム・アミューズメント","cat":"ゲームセンター","pref":"20","area":"須坂市","lat":36.64619,"lon":138.26514,"url":"https://www.fantasy.co.jp/shoplist/shop-3094/"},
 {"id":"w1279147805","name":"イオンモール須坂","grp":"買う・街歩き","cat":"ショッピングモール","pref":"20","area":"須坂市","lat":36.63944,"lon":138.27214,"en":"Aeon Mall","wd":"Q124880188","url":"https://suzaka.aeonmall.com/"},

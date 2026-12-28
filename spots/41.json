@@ -1,5 +1,4 @@
 {"schema":1,"updated":"2026-12-26T00:47+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
-{"id":"of-capsule-S90000911","name":"ガシャポンバンダイオフィシャルショップ TSUTAYA唐津店","grp":"ポップカルチャー","cat":"ガチャガチャ専門店","pref":"41","area":" 唐津市","lat":33.44562,"lon":129.97889,"url":"https://gashapon.jp/shop/shop.php?shop_code=S90000911","aka":"カプセルトイ ガチャガチャ ガシャポン"},
 {"id":"w712601242","name":"佐賀カントリー倶楽部","grp":"スポーツ・体を動かす","cat":"ゴルフ場","pref":"41","area":"みやき町","lat":33.33845,"lon":130.46948},
 {"id":"w1204128117","name":"豆津ゴルフ場","grp":"スポーツ・体を動かす","cat":"ゴルフ場","pref":"41","area":"みやき町","lat":33.31134,"lon":130.48352},
 {"id":"w1204608356","name":"ハイパーモールメルクス","grp":"買う・街歩き","cat":"ショッピングセンター（中規模）","pref":"41","area":"みやき町","lat":33.32789,"lon":130.47614,"ha":6.0},
@@ -341,6 +340,7 @@
 {"id":"of-hand-ovd24d06619","name":"唐津市ふるさと会館アルピノ カフェコーナー","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"41","area":"唐津市","lat":33.44596,"lon":129.96973,"url":"https://www.karatsu-kankou.jp/gourmet/detail/260/Gourmet"},
 {"id":"w492714973","name":"基幸庵","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"41","area":"唐津市","lat":33.45075,"lon":129.98206,"url":"https://kikouan.com","hours":"11:00-18:00; Tu,Mo[4] off"},
 {"id":"of-manekineko-jp-locations-saga-karatsu-karatsu-store","name":"カラオケまねきねこ 唐津店","grp":"ゲーム・アミューズメント","cat":"カラオケ","pref":"41","area":"唐津市","lat":33.44893,"lon":129.96965,"url":"https://www.karaokemanekineko.jp/locations/saga/karatsu/karatsu-store/"},
+{"id":"of-capsule-S90000911","name":"ガシャポンバンダイオフィシャルショップ TSUTAYA唐津店","grp":"ポップカルチャー","cat":"ガチャガチャ専門店","pref":"41","area":"唐津市","lat":33.44562,"lon":129.97889,"url":"https://gashapon.jp/shop/shop.php?shop_code=S90000911","aka":"カプセルトイ ガチャガチャ ガシャポン"},
 {"id":"w1444668080","name":"いろは島キャンプ場","grp":"公園・自然","cat":"キャンプ・グランピング","pref":"41","area":"唐津市","lat":33.4058,"lon":129.85374,"en":"Irohajima Camping Ground"},
 {"id":"of-hand-ovd26b50bcc","name":"シーサイドグランピングヴィレッジ呼子","grp":"公園・自然","cat":"キャンプ・グランピング","pref":"41","area":"唐津市","lat":33.53394,"lon":129.88209,"url":"https://www.franping-yobuko.com/","aka":"グランピング キャンプ BBQ バーベキュー シーサイド フランピングヴィレッジ呼子","also":["バーベキュー場"]},
 {"id":"of-hand-ov31a529cea","name":"波戸岬キャンプ場","grp":"公園・自然","cat":"キャンプ・グランピング","pref":"41","area":"唐津市","lat":33.54571,"lon":129.84928,"url":"https://www.hadomisaki-camp.jp/"},

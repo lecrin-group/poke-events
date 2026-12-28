@@ -1,5 +1,4 @@
 {"schema":1,"updated":"2026-12-26T00:47+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
-{"id":"of-capsule-S90001250","name":"ガシャポンバンダイオフィシャルショップ TSUTAYA姫路広峰店","grp":"ポップカルチャー","cat":"ガチャガチャ専門店","pref":"28","area":" 姫路市","lat":34.85328,"lon":134.70393,"url":"https://gashapon.jp/shop/shop.php?shop_code=S90001250","aka":"カプセルトイ ガチャガチャ ガシャポン"},
 {"id":"n2703925349","name":"たつの市立御津体育館","grp":"スポーツ・体を動かす","cat":"アリーナ・体育館","pref":"28","area":"たつの市","lat":34.77491,"lon":134.55062,"m":1},
 {"id":"n4172735170","name":"たつの市龍野体育館","grp":"スポーツ・体を動かす","cat":"アリーナ・体育館","pref":"28","area":"たつの市","lat":34.8576,"lon":134.54367,"m":1},
 {"id":"w598479060","name":"ふれあいスポーツ交流館","grp":"スポーツ・体を動かす","cat":"アリーナ・体育館","pref":"28","area":"たつの市","lat":34.95201,"lon":134.43981,"m":1},
@@ -1229,6 +1228,7 @@
 {"id":"of-manekineko-ations-hyogo-himeji-himeji-ekimae-store","name":"カラオケまねきねこ 姫路駅前店","grp":"ゲーム・アミューズメント","cat":"カラオケ","pref":"28","area":"姫路市","lat":34.82762,"lon":134.69084,"url":"https://www.karaokemanekineko.jp/locations/hyogo/himeji/himeji-ekimae-store/"},
 {"id":"of-capsule-S90001268","name":"#C-pla 姫路駅前 みゆき通り","grp":"ポップカルチャー","cat":"ガチャガチャ専門店","pref":"28","area":"姫路市","lat":34.8286,"lon":134.69131,"url":"https://gashapon.jp/shop/shop.php?shop_code=S90001268","aka":"カプセルトイ ガチャガチャ ガシャポン"},
 {"id":"of-capsule-S90001475","name":"#C-pla 姫路駅前 みゆき通り3号","grp":"ポップカルチャー","cat":"ガチャガチャ専門店","pref":"28","area":"姫路市","lat":34.83092,"lon":134.69243,"url":"https://gashapon.jp/shop/shop.php?shop_code=S90001475","aka":"カプセルトイ ガチャガチャ ガシャポン"},
+{"id":"of-capsule-S90001250","name":"ガシャポンバンダイオフィシャルショップ TSUTAYA姫路広峰店","grp":"ポップカルチャー","cat":"ガチャガチャ専門店","pref":"28","area":"姫路市","lat":34.85328,"lon":134.70393,"url":"https://gashapon.jp/shop/shop.php?shop_code=S90001250","aka":"カプセルトイ ガチャガチャ ガシャポン"},
 {"id":"of-capsule-S90000987","name":"ガチャガチャの森 姫路店","grp":"ポップカルチャー","cat":"ガチャガチャ専門店","pref":"28","area":"姫路市","lat":34.82889,"lon":134.69257,"url":"https://gashapon.jp/shop/shop.php?shop_code=S90000987","aka":"カプセルトイ ガチャガチャ ガシャポン"},
 {"id":"n7368449785","name":"雪彦山登山口・キャンプ場","grp":"公園・自然","cat":"キャンプ・グランピング","pref":"28","area":"姫路市","lat":35.06077,"lon":134.66272},
 {"id":"n2493791407","name":"Live House Beta","grp":"夜・大人の遊び","cat":"クラブ","pref":"28","area":"姫路市","lat":34.83404,"lon":134.69315,"url":"http://www.beta-music.com/livehouse/"},

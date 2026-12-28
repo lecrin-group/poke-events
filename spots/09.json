@@ -1,7 +1,5 @@
 {"schema":1,"updated":"2026-12-26T00:47+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
 {"id":"of-hand-sk05c4fdf8","name":"今市青少年スポーツセンター屋内スケートリンク","grp":"スポーツ・体を動かす","cat":"スケートリンク","pref":"09","area":"","lat":36.56591,"lon":139.88359,"url":"http://www.tochigi-sports.jp/imaichi_outline.html"},
-{"id":"of-capsule-S90001120","name":"ガシャポンバンダイオフィシャルショップ ビッグワンTSUTAYA400号西那須野店","grp":"ポップカルチャー","cat":"ガチャガチャ専門店","pref":"09","area":" 那須塩原市","lat":36.88461,"lon":139.97298,"url":"https://gashapon.jp/shop/shop.php?shop_code=S90001120","aka":"カプセルトイ ガチャガチャ ガシャポン"},
-{"id":"of-capsule-S90001144","name":"ガシャポンバンダイオフィシャルショップ ビッグワンTSUTAYA黒磯店","grp":"ポップカルチャー","cat":"ガチャガチャ専門店","pref":"09","area":" 那須塩原市","lat":36.95595,"lon":140.04596,"url":"https://gashapon.jp/shop/shop.php?shop_code=S90001144","aka":"カプセルトイ ガチャガチャ ガシャポン"},
 {"id":"n6467962292","name":"ギフトショップ サトウ","grp":"買う・街歩き","cat":"お土産・物産館","pref":"09","area":"さくら市","lat":36.68415,"lon":139.96862,"m":1},
 {"id":"w543768820","name":"さくら市氏家体育館","grp":"スポーツ・体を動かす","cat":"アリーナ・体育館","pref":"09","area":"さくら市","lat":36.68591,"lon":139.9688,"m":1},
 {"id":"n6447597585","name":"Cafe茶茶〇","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"09","area":"さくら市","lat":36.68158,"lon":139.96336,"m":1},
@@ -1559,6 +1557,8 @@
 {"id":"of-banban-3a-karaoke-shin-jp-shop-list-00719-html","name":"ポイント西那須野店","grp":"ゲーム・アミューズメント","cat":"カラオケ","pref":"09","area":"那須塩原市","lat":36.89532,"lon":139.98399,"url":"https://karaoke-shin.jp/shop-list/00719.html"},
 {"id":"w1238882335","name":"つくるまサーキット那須","grp":"スポーツ・体を動かす","cat":"カート・サーキット","pref":"09","area":"那須塩原市","lat":36.97507,"lon":139.94044},
 {"id":"w134789172","name":"那須モータースポーツランド","grp":"スポーツ・体を動かす","cat":"カート・サーキット","pref":"09","area":"那須塩原市","lat":36.96944,"lon":140.1275},
+{"id":"of-capsule-S90001120","name":"ガシャポンバンダイオフィシャルショップ ビッグワンTSUTAYA400号西那須野店","grp":"ポップカルチャー","cat":"ガチャガチャ専門店","pref":"09","area":"那須塩原市","lat":36.88461,"lon":139.97298,"url":"https://gashapon.jp/shop/shop.php?shop_code=S90001120","aka":"カプセルトイ ガチャガチャ ガシャポン"},
+{"id":"of-capsule-S90001144","name":"ガシャポンバンダイオフィシャルショップ ビッグワンTSUTAYA黒磯店","grp":"ポップカルチャー","cat":"ガチャガチャ専門店","pref":"09","area":"那須塩原市","lat":36.95595,"lon":140.04596,"url":"https://gashapon.jp/shop/shop.php?shop_code=S90001144","aka":"カプセルトイ ガチャガチャ ガシャポン"},
 {"id":"of-hand-ova0ef67728","name":"ビーステージ那須塩原キャンプ場","grp":"公園・自然","cat":"キャンプ・グランピング","pref":"09","area":"那須塩原市","lat":36.94469,"lon":139.95274,"url":"https://bee-nasucamp.com/"},
 {"id":"w809845368","name":"塩原グリーンビレッジ","grp":"公園・自然","cat":"キャンプ・グランピング","pref":"09","area":"那須塩原市","lat":36.96209,"lon":139.84556,"en":"Shiobara-Green-Village"},
 {"id":"w1073248281","name":"那須たんぽぽ村キャンプ場","grp":"公園・自然","cat":"キャンプ・グランピング","pref":"09","area":"那須塩原市","lat":36.96676,"lon":140.09357},

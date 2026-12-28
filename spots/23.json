@@ -1,5 +1,4 @@
 {"schema":1,"updated":"2026-12-26T00:47+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
-{"id":"of-capsule-S90000382","name":"本屋さんのガシャポンのデパート TSUTAYAいまじん白揚ウイングタウン岡崎店","grp":"ポップカルチャー","cat":"ガチャガチャ専門店","pref":"23","area":" 岡崎市","lat":34.92355,"lon":137.17476,"url":"https://gashapon.jp/shop/shop.php?shop_code=S90000382","aka":"カプセルトイ ガチャガチャ ガシャポン"},
 {"id":"pk-23-914","name":"鳳凰山甚目寺(甚目寺観音)","grp":"神社・お寺","cat":"お寺","pref":"23","area":"あま市","lat":35.19512,"lon":136.82287,"url":"https://aichinow.pref.aichi.jp/spots/detail/914/"},
 {"id":"of-hand-ov97553695e","name":"Bremony","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"23","area":"あま市","lat":35.18871,"lon":136.78576,"url":"https://bremonycoffee.myshopify.com/"},
 {"id":"n11555973738","name":"MONZEN COFFEE","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"23","area":"あま市","lat":35.19484,"lon":136.82372,"m":1},
@@ -3030,6 +3029,7 @@
 {"id":"w891176395","name":"コートダジュール","grp":"ゲーム・アミューズメント","cat":"カラオケ","pref":"23","area":"岡崎市","lat":34.98104,"lon":137.16155},
 {"id":"n11622439562","name":"歌遊館やすらぎ","grp":"ゲーム・アミューズメント","cat":"カラオケ","pref":"23","area":"岡崎市","lat":34.94114,"lon":137.16391},
 {"id":"of-capsule-S90001139","name":"ガシャポンバンダイオフィシャルショップ イオンシネマ岡崎店","grp":"ポップカルチャー","cat":"ガチャガチャ専門店","pref":"23","area":"岡崎市","lat":34.9392,"lon":137.16232,"url":"https://gashapon.jp/shop/shop.php?shop_code=S90001139","aka":"カプセルトイ ガチャガチャ ガシャポン"},
+{"id":"of-capsule-S90000382","name":"本屋さんのガシャポンのデパート TSUTAYAいまじん白揚ウイングタウン岡崎店","grp":"ポップカルチャー","cat":"ガチャガチャ専門店","pref":"23","area":"岡崎市","lat":34.92355,"lon":137.17476,"url":"https://gashapon.jp/shop/shop.php?shop_code=S90000382","aka":"カプセルトイ ガチャガチャ ガシャポン"},
 {"id":"of-fantasy-3a-www-fantasy-co-jp-shoplist-shop-2106","name":"スキッズガーデン 三井アウトレットパーク岡崎店","grp":"遊園地・テーマパーク","cat":"キッズパーク・屋内遊び場","pref":"23","area":"岡崎市","lat":34.90028,"lon":137.25092,"url":"https://www.fantasy.co.jp/shoplist/shop-2106/"},
 {"id":"n5679364385","name":"くらがりキャンプセンター","grp":"公園・自然","cat":"キャンプ・グランピング","pref":"23","area":"岡崎市","lat":34.93948,"lon":137.39924,"url":"https://aichinow.pref.aichi.jp/spots/detail/3236/"},
 {"id":"n4681095177","name":"桑谷キャンプ場","grp":"公園・自然","cat":"キャンプ・グランピング","pref":"23","area":"岡崎市","lat":34.87835,"lon":137.22085,"en":"Kuwagai Campground","url":"https://www.city.okazaki.lg.jp/1100/1109/1163/p003176.html?path=C1100/C1109/C1163/P3176"},
