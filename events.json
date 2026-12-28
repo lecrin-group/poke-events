@@ -2685,6 +2685,20 @@
    "enT": 1
   },
   {
+   "id": "pk27b-2524",
+   "title": "箕面公園昆虫館 企画展「じゅえき太郎のすべて」",
+   "pref": "27",
+   "area": "箕面市",
+   "venue": "館内企画展示コーナー",
+   "cat": "展示会",
+   "start": "2026-10-06",
+   "end": "2027-01-11",
+   "url": "https://minohkankou.net/seasonalinfo/2524/",
+   "src": "箕面市観光協会",
+   "en": "Minoh Park Insects Museum Exhibition: All about Juekitaro",
+   "enT": 1
+  },
+  {
    "id": "pk10h-capsulecharm",
    "title": "光るカプセルチャーム（手作り体験）",
    "pref": "10",
@@ -18161,17 +18175,17 @@
    "enT": 1
   },
   {
-   "id": "pk27b-2757",
-   "title": "【帝釈寺】 初詣・新春行事のご案内",
+   "id": "pk27b-2756",
+   "title": "【勝尾寺】 初詣・新春行事のご案内",
    "pref": "27",
    "area": "箕面市",
-   "venue": "帝釈寺",
+   "venue": "勝尾寺",
    "cat": "フェス・祭り",
    "start": "2026-12-31",
-   "end": "2027-01-03",
-   "url": "https://minohkankou.net/seasonalinfo/2757/",
+   "end": "2027-01-05",
+   "url": "https://minohkankou.net/seasonalinfo/2756/",
    "src": "箕面市観光協会",
-   "en": "Taishaku-ji Temple: Hatsumode & New Year Events",
+   "en": "Katsuo-ji Temple: Hatsumode & New Year Events",
    "enT": 1
   },
   {
@@ -57077,15 +57091,15 @@
    "enT": 1
   },
   {
-   "id": "pk24z1-p29964-0220",
-   "title": "おひなさまカフェ",
+   "id": "pk24z1-p29863",
+   "title": "ORANGE RANGE LIVE TOUR 026-027 @三重:伊賀市文化会館",
    "pref": "24",
    "area": "伊賀市",
    "venue": "伊賀市文化会館",
-   "cat": "フェス・祭り",
+   "cat": "ライブ",
    "start": "2027-02-20",
-   "end": "2027-02-21",
-   "url": "https://www.bunto.com/?p=29964",
+   "end": "2027-02-20",
+   "url": "https://www.bunto.com/?p=29863",
    "src": "伊賀市文化会館"
   },
   {
@@ -60036,18 +60050,6 @@
    "src": "伊賀市文化会館",
    "en": "Hinami Hina Doll Tea Party 2027",
    "enT": 1
-  },
-  {
-   "id": "pk24z1-p29964-0227",
-   "title": "おひなさまカフェ",
-   "pref": "24",
-   "area": "伊賀市",
-   "venue": "伊賀市文化会館",
-   "cat": "フェス・祭り",
-   "start": "2027-02-27",
-   "end": "2027-02-28",
-   "url": "https://www.bunto.com/?p=29964",
-   "src": "伊賀市文化会館"
   },
   {
    "id": "pk26r-y2027m2key1231",
@@ -64107,18 +64109,6 @@
    "src": "観光三重",
    "en": "Ki-no-Takara Minato Market (March)",
    "enT": 1
-  },
-  {
-   "id": "pk27b-2768",
-   "title": "みのお八天石蔵ウォークトライアル【2月21日申込締切】",
-   "pref": "27",
-   "area": "箕面市",
-   "venue": "●二天巡りコース:勝尾寺園地(スタート)初心者向け 約3キロメートルで約2時間(ガイド込みの所要時間) ●三天+八天要石",
-   "cat": "フェス・祭り",
-   "start": "2027-03-13",
-   "end": "2027-03-13",
-   "url": "https://minohkankou.net/seasonalinfo/2768/",
-   "src": "箕面市観光協会"
   },
   {
    "id": "pk27l-event50803-0313",
