@@ -298,6 +298,7 @@
 {"id":"n11578005304","name":"王頭砂漠","grp":"展望・景色","cat":"観光名所","pref":"37","area":"丸亀市","lat":34.36261,"lon":133.70214,"m":1},
 {"id":"n5142156823","name":"飯野山（四合目）","grp":"展望・景色","cat":"観光名所","pref":"37","area":"丸亀市","lat":34.27486,"lon":133.84193,"m":1},
 {"id":"of-capsule-S90000916","name":"本屋さんのガシャポンのデパート TSUTAYA丸亀郡家店","grp":"ポップカルチャー","cat":"ガチャガチャ専門店","pref":"37","area":"丸亀市郡家町","lat":34.25865,"lon":133.81633,"url":"https://gashapon.jp/shop/shop.php?shop_code=S90000916","aka":"カプセルトイ ガチャガチャ ガシャポン"},
+{"id":"of-hand-ova80424ff3","name":"一穂窯","grp":"体験・つくる","cat":"体験工房","pref":"37","area":"丸亀市郡家町","lat":34.2503,"lon":133.82033,"url":"http://ichihogama.com/"},
 {"id":"of-hand-1c5e53b9","name":"西野金陵","grp":"見る・学ぶ","cat":"工場見学","pref":"37","area":"仲多度郡琴平町","lat":34.19142,"lon":133.82333,"url":"https://www.nishino-kinryo.co.jp/museum/index.html"},
 {"id":"n10828314799","name":"赤門いっぷく亭","grp":"買う・街歩き","cat":"お土産・物産館","pref":"37","area":"善通寺市","lat":34.22691,"lon":133.77791,"m":1},
 {"id":"n4435714991","name":"甲山寺 (Kōyama-ji)","grp":"神社・お寺","cat":"お寺","pref":"37","area":"善通寺市","lat":34.23307,"lon":133.76572,"en":"74 Kōyama-ji","wd":"Q11577737"},
@@ -560,6 +561,7 @@
 {"id":"of-bigecho-https-3a-big-echo-jp-3fp-3d11679","name":"バナナクラブ&ビッグエコー三木店","grp":"ゲーム・アミューズメント","cat":"カラオケ","pref":"37","area":"木田郡三木町","lat":34.26342,"lon":134.13486,"url":"https://big-echo.jp/?p=11679"},
 {"id":"w772881677","name":"かめびし屋","grp":"買う・街歩き","cat":"お土産・物産館","pref":"37","area":"東かがわ市","lat":34.22859,"lon":134.40329,"m":1},
 {"id":"of-hand-ov08606ecd2","name":"カフェ食・木の電柱","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"37","area":"東かがわ市","lat":34.23602,"lon":134.36048,"url":"http://www.shibazakurafuji.com/yamagoya_cafe"},
+{"id":"of-hand-ov7ed0c1cde","name":"ザランタン東かがわ","grp":"公園・自然","cat":"キャンプ・グランピング","pref":"37","area":"東かがわ市","lat":34.23449,"lon":134.40258,"url":"https://glampicks.jp/glamping/g269/official/","aka":"グランピング キャンプ ザランタン東かがわ(グランピング)"},
 {"id":"n11564121270","name":"田の浦野営場","grp":"公園・自然","cat":"キャンプ・グランピング","pref":"37","area":"東かがわ市","lat":34.23721,"lon":134.40411,"en":"Tanoura Camp Field"},
 {"id":"of-hand-ov532d1c164","name":"正華堂","grp":"カフェ・食べる","cat":"スイーツ","pref":"37","area":"東かがわ市","lat":34.24337,"lon":134.35835,"url":"http://seikadou66.sakura.ne.jp/annai.html"},
 {"id":"n4789974154","name":"ベッセルおおうちの湯","grp":"温泉・リラックス","cat":"スーパー銭湯・日帰り温泉","pref":"37","area":"東かがわ市","lat":34.27483,"lon":134.2978,"en":"Vessel Ōuchinoyu"},
@@ -679,6 +681,7 @@
 {"id":"w401738808","name":"李禹煥美術館","grp":"見る・学ぶ","cat":"美術館・ギャラリー","pref":"37","area":"直島町","lat":34.44909,"lon":133.9887,"en":"Lee Ufan Museum","url":"https://benesse-artsite.jp/art/lee-ufan.html","hours":"We-Mo 10:00-18:00; Tu off","wd":"Q11522528"},
 {"id":"n11919737246","name":"Cherry blossom labyrinth","grp":"展望・景色","cat":"観光名所","pref":"37","area":"直島町","lat":34.45222,"lon":133.98905,"m":1},
 {"id":"of-fantasy-3a-www-fantasy-co-jp-shoplist-shop-2039","name":"スキッズガーデン 綾川店","grp":"遊園地・テーマパーク","cat":"キッズパーク・屋内遊び場","pref":"37","area":"綾川町","lat":34.2518,"lon":133.93077,"url":"https://www.fantasy.co.jp/shoplist/shop-2039/"},
+{"id":"of-hand-tk2dfdf62b","name":"ASKIA(アスキア)","grp":"公園・自然","cat":"キャンプ・グランピング","pref":"37","area":"綾川町","lat":34.22849,"lon":133.95042,"url":"https://www.askia.jp/","aka":"グランピング 日帰りBBQ","also":["バーベキュー場"]},
 {"id":"of-fantasy-www-fantasy-co-jp-shoplist-shop-3984141","name":"Feedy Arcade 綾川店","grp":"ゲーム・アミューズメント","cat":"ゲームセンター","pref":"37","area":"綾川町","lat":34.2518,"lon":133.93077,"url":"https://www.fantasy.co.jp/shoplist/shop-3984141/"},
 {"id":"of-fantasy-www-fantasy-co-jp-shoplist-shop-2709151","name":"Feedy Diner 綾川店","grp":"ゲーム・アミューズメント","cat":"ゲームセンター","pref":"37","area":"綾川町","lat":34.2518,"lon":133.93077,"url":"https://www.fantasy.co.jp/shoplist/shop-2709151/"},
 {"id":"of-fantasy-www-fantasy-co-jp-shoplist-shop-1204041","name":"PRIZE SPOT PALO 綾川店","grp":"ゲーム・アミューズメント","cat":"ゲームセンター","pref":"37","area":"綾川町","lat":34.2518,"lon":133.93077,"url":"https://www.fantasy.co.jp/shoplist/shop-1204041/"},
@@ -1234,6 +1237,7 @@
 {"id":"n6385471242","name":"高松丸亀町壱番街前ドーム広場","grp":"展望・景色","cat":"観光名所","pref":"37","area":"高松市","lat":34.34601,"lon":134.05054,"en":"Pedestrian street","url":"https://www.kame3.jp/"},
 {"id":"n9961090028","name":"高松市埋蔵文化財センター","grp":"展望・景色","cat":"観光名所","pref":"37","area":"高松市","lat":34.34397,"lon":134.04628,"m":1},
 {"id":"n13204270601","name":"高松琴平電鉄 335号","grp":"展望・景色","cat":"観光名所","pref":"37","area":"高松市","lat":34.3344,"lon":134.15751,"hours":"24/7","m":1},
+{"id":"of-hand-ovc67abb9f3","name":"瀬戸内アイランドクルーズ","grp":"乗る・移動を楽しむ","cat":"遊覧船・水上バス","pref":"37","area":"高松市","lat":34.35416,"lon":134.01022,"url":"https://setouchi-ic.com/","aka":"クルーズ クルージング 観光船 cruise"},
 {"id":"w44120885","name":"道の駅 香南楽湯","grp":"カフェ・食べる","cat":"道の駅","pref":"37","area":"高松市","lat":34.23962,"lon":134.00706,"wd":"Q11641569","url":"https://www.souyu.co.jp/shisetsu/kounanrakuyu"},
 {"id":"n2006133535","name":"道の駅　源平の里むれ","grp":"カフェ・食べる","cat":"道の駅","pref":"37","area":"高松市","lat":34.33351,"lon":134.15705,"wd":"Q11641386","url":"https://www.genpei-mure.jp/"},
 {"id":"n761147496","name":"道の駅しおのえ","grp":"カフェ・食べる","cat":"道の駅","pref":"37","area":"高松市","lat":34.17017,"lon":134.08208,"hours":"Mo,We-Su 08:00-19:00","wd":"Q11640765","url":"http://www.skr.mlit.go.jp/road/rstation/eki/ka09_shionoe.html"},
@@ -1243,5 +1247,6 @@
 {"id":"w1120253900","name":"高松市立東部運動 公園 軟式野球場","grp":"スポーツ・体を動かす","cat":"野球場・サッカー場","pref":"37","area":"高松市","lat":34.32831,"lon":134.12257,"m":1},
 {"id":"w383471546","name":"高松市立東部運動公園 第1サッカー場","grp":"スポーツ・体を動かす","cat":"野球場・サッカー場","pref":"37","area":"高松市","lat":34.33034,"lon":134.12403,"m":1},
 {"id":"w383471549","name":"高松市立東部運動公園 第２サッカー場","grp":"スポーツ・体を動かす","cat":"野球場・サッカー場","pref":"37","area":"高松市","lat":34.32964,"lon":134.12205,"m":1},
-{"id":"n13742077167","name":"ロフト","grp":"買う・街歩き","cat":"雑貨・インテリア（大型）","pref":"37","area":"高松市","lat":34.35152,"lon":134.04659,"en":"Loft"}
+{"id":"n13742077167","name":"ロフト","grp":"買う・街歩き","cat":"雑貨・インテリア（大型）","pref":"37","area":"高松市","lat":34.35152,"lon":134.04659,"en":"Loft"},
+{"id":"of-hand-tk3dc01995","name":"ヤマハ バイクレンタル YSP香川","grp":"乗る・移動を楽しむ","cat":"高級車・バイクのレンタル","pref":"37","area":"高松市","lat":34.32864,"lon":134.09168,"url":"https://bike-rental.yamaha-motor.co.jp/jp/shop/info/detail/shopcd/S3701","aka":"レンタル レンタカー rental レンタルバイク YAMAHA ツーリング motorcycle"}
 ]}
