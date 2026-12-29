@@ -2601,20 +2601,6 @@
    "enT": 1
   },
   {
-   "id": "pk27b-2524",
-   "title": "箕面公園昆虫館 企画展「じゅえき太郎のすべて」",
-   "pref": "27",
-   "area": "箕面市",
-   "venue": "館内企画展示コーナー",
-   "cat": "展示会",
-   "start": "2026-10-06",
-   "end": "2027-01-11",
-   "url": "https://minohkankou.net/seasonalinfo/2524/",
-   "src": "箕面市観光協会",
-   "en": "Minoh Park Insects Museum Exhibition: All about Juekitaro",
-   "enT": 1
-  },
-  {
    "id": "pk10h-capsulecharm",
    "title": "光るカプセルチャーム（手作り体験）",
    "pref": "10",
@@ -17150,6 +17136,20 @@
    "enT": 1
   },
   {
+   "id": "pk27b-2756",
+   "title": "【勝尾寺】 初詣・新春行事のご案内",
+   "pref": "27",
+   "area": "箕面市",
+   "venue": "勝尾寺",
+   "cat": "フェス・祭り",
+   "start": "2026-12-31",
+   "end": "2027-01-05",
+   "url": "https://minohkankou.net/seasonalinfo/2756/",
+   "src": "箕面市観光協会",
+   "en": "Katsuo-ji Temple: Hatsumode & New Year Events",
+   "enT": 1
+  },
+  {
    "id": "pk27i-6783",
    "title": "ウルフルズ ライブ2026 大晦日にBANZAIやったっていいじゃないか!",
    "pref": "27",
@@ -17206,18 +17206,16 @@
    "enT": 1
   },
   {
-   "id": "pk29-ueqb87i2q6",
-   "title": "除夜の鐘【宝山寺(ほうざんじ)】",
+   "id": "pk29-ge84gf07nc",
+   "title": "除夜の鐘【興福寺(こうふくじ)】",
    "pref": "29",
-   "area": "生駒市",
-   "venue": "宝山寺",
+   "area": "奈良市",
+   "venue": "興福寺 南円堂・菩提院大御堂",
    "cat": "フェス・祭り",
    "start": "2026-12-31",
    "end": "2026-12-31",
-   "url": "https://yamatoji.nara-kankou.or.jp/01shaji/02tera/02west_area/hozanji/event/ueqb87i2q6/",
-   "src": "あをによし なら旅ネット（奈良県ビジターズビューロー）",
-   "en": "New Year's Eve Bell Ringing (Hozan-ji Temple)",
-   "enT": 1
+   "url": "https://yamatoji.nara-kankou.or.jp/01shaji/02tera/01north_area/kofukuji/event/ge84gf07nc/",
+   "src": "あをによし なら旅ネット（奈良県ビジターズビューロー）"
   },
   {
    "id": "pk29a-10212",
@@ -28533,20 +28531,6 @@
    "enT": 1
   },
   {
-   "id": "pk27b-1939",
-   "title": "桜井マルシェ×箕面自由学園GOLDEN BEARS",
-   "pref": "27",
-   "area": "箕面市",
-   "venue": "桜井駅前広場・プロムナード",
-   "cat": "公園・庭園",
-   "start": "2027-01-09",
-   "end": "2027-01-09",
-   "url": "https://minohkankou.net/seasonalinfo/1939/",
-   "src": "箕面市観光協会",
-   "en": "Sakurai Marche x Minoh Jiyu Gakuen GOLDEN BEARS",
-   "enT": 1
-  },
-  {
    "id": "pk27h-10443",
    "title": "アジアの彫刻",
    "pref": "27",
@@ -30778,20 +30762,6 @@
    "url": "https://www.kac.or.jp/events/1221/",
    "src": "京都芸術センター",
    "en": "Artist in Residence Program 2026: Ula Zuhra Kick-Off Talk",
-   "enT": 1
-  },
-  {
-   "id": "pk27b-2643",
-   "title": "【オープンハイキング】2027年1月10日(日):新年の足慣らし",
-   "pref": "27",
-   "area": "箕面市",
-   "venue": "阪急箕面駅(集合) 一目千本解散[箕面大滝まで徒歩3分・阪急箕面駅まで徒歩40分]",
-   "cat": "フェス・祭り",
-   "start": "2027-01-10",
-   "end": "2027-01-10",
-   "url": "https://minohkankou.net/seasonalinfo/2643/",
-   "src": "箕面市観光協会",
-   "en": "Open Hiking: New Year Warm-Up Walk (Jan 10, 2027)",
    "enT": 1
   },
   {
@@ -33575,18 +33545,6 @@
    "src": "兵庫県立芸術文化センター",
    "en": "Fresh Concert 2027: An Evening of Opera Arias and Songs",
    "enT": 1
-  },
-  {
-   "id": "pk29-4cso9insrb",
-   "title": "茅原のトンド【吉祥草寺(きっしょうそうじ)】",
-   "pref": "29",
-   "area": "御所市",
-   "venue": "吉祥草寺",
-   "cat": "フェス・祭り",
-   "start": "2027-01-14",
-   "end": "2027-01-14",
-   "url": "https://yamatoji.nara-kankou.or.jp/01shaji/02tera/02west_area/kisshosoji/event/4cso9insrb/",
-   "src": "あをによし なら旅ネット（奈良県ビジターズビューロー）"
   },
   {
    "id": "pk29-r5hsv18o4w",
@@ -36423,7 +36381,7 @@
    "id": "pk43h-innadedrumevdate20270116",
    "title": "みんなで叩こう ~雨をよぶたいこものがたり~",
    "pref": "43",
-   "area": "宇土市",
+   "area": "熊本市",
    "venue": "宇土市民会館 大会議室(熊本県宇土市123)",
    "cat": "フェス・祭り",
    "start": "2027-01-16",
@@ -37726,6 +37684,20 @@
    "url": "https://osaka-info.jp/event/nambayasaka-tsunahikishinji/",
    "src": "OSAKA-INFO（大阪観光局）",
    "en": "Namba Yasaka Shrine Tug-of-War Ritual",
+   "enT": 1
+  },
+  {
+   "id": "pk27b-2782",
+   "title": "マンスリー国際交流コンサート「本日、昭和歌謡Day 2027」",
+   "pref": "27",
+   "area": "箕面市",
+   "venue": "サンクスみのお2番館(大阪府箕面市箕面6-4-28)",
+   "cat": "ライブ",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "url": "https://minohkankou.net/seasonalinfo/2782/",
+   "src": "箕面市観光協会",
+   "en": "Monthly International Exchange Concert: Today Is Showa Kayo Day 2027",
    "enT": 1
   },
   {
@@ -39046,6 +39018,20 @@
    "enT": 1
   },
   {
+   "id": "pk12-10412",
+   "title": "季節の花「元朝桜」",
+   "pref": "12",
+   "area": "南房総市",
+   "venue": "抱湖園",
+   "cat": "公園・庭園",
+   "start": "2027-01-20",
+   "end": "2027-02-28",
+   "url": "https://www.mboso-etoko.jp/mboso_map/detail.php?poi=22",
+   "src": "まるごとe! ちば（千葉県公式観光サイト）",
+   "en": "Seasonal Flower: Gancho-zakura (New Year Cherry)",
+   "enT": 1
+  },
+  {
    "id": "pk12-11802",
    "title": "小塚大師初大師",
    "pref": "12",
@@ -39057,6 +39043,20 @@
    "url": "https://maruchiba.jp/event/detail_11802.html",
    "src": "まるごとe! ちば（千葉県公式観光サイト）",
    "en": "Kozuka Daishi: First Daishi Day",
+   "enT": 1
+  },
+  {
+   "id": "pk12-12535",
+   "title": "季節の花「菜の花」",
+   "pref": "12",
+   "area": "館山市",
+   "venue": "房総フラワーライン",
+   "cat": "公園・庭園",
+   "start": "2027-01-20",
+   "end": "2027-02-28",
+   "url": "https://tateyamacity.com/archives/292",
+   "src": "まるごとe! ちば（千葉県公式観光サイト）",
+   "en": "Seasonal Flower: Nanohana (Rapeseed Blossoms)",
    "enT": 1
   },
   {
@@ -42548,6 +42548,20 @@
    "enT": 1
   },
   {
+   "id": "pk12-13468",
+   "title": "梅園",
+   "pref": "12",
+   "area": "千葉市中央区",
+   "venue": "千葉県立青葉の森公園 梅園",
+   "cat": "公園・庭園",
+   "start": "2027-01-24",
+   "end": "2027-02-28",
+   "url": "https://maruchiba.jp/event/detail_13468.html",
+   "src": "まるごとe! ちば（千葉県公式観光サイト）",
+   "en": "Plum Garden",
+   "enT": 1
+  },
+  {
    "id": "pk12z1-mcid10834",
    "title": "フルートとギターで奏でる魅惑の旅",
    "pref": "12",
@@ -43342,6 +43356,18 @@
    "src": "長崎県美術館",
    "en": "Family Viewing: Make a Magnifying Glass (Nihonga Masterpieces Exhibition)",
    "enT": 1
+  },
+  {
+   "id": "pk42c-60138",
+   "title": "第3回長崎スタジアムシティ U-18ファイナルカップ ~聖地で決める長崎No.1、そして未来へ~",
+   "pref": "42",
+   "area": "長崎市",
+   "venue": "長崎スタジアムシティ",
+   "cat": "スポーツ",
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "url": "https://www.nagasakistadiumcity.com/event/60138/",
+   "src": "長崎スタジアムシティ"
   },
   {
    "id": "pk43h-rakurakugoevdate20270124",
@@ -48463,15 +48489,15 @@
    "enT": 1
   },
   {
-   "id": "pk12-10837",
+   "id": "pk12-10841",
    "title": "節分会",
    "pref": "12",
    "area": "成田市",
-   "venue": "宗吾霊堂",
+   "venue": "成田山新勝寺",
    "cat": "フェス・祭り",
    "start": "2027-02-03",
    "end": "2027-02-03",
-   "url": "https://www.nrtk.jp/enjoy/shikisaisai/setsubune.html",
+   "url": "https://maruchiba.jp/event/detail_10841.html",
    "src": "まるごとe! ちば（千葉県公式観光サイト）",
    "en": "Setsubun Ceremony",
    "enT": 1
@@ -52908,6 +52934,18 @@
    "src": "滋賀・びわ湖観光情報",
    "en": "Bianca Immersive Dinner Cruise: Lake Biwa Wonder Night",
    "enT": 1
+  },
+  {
+   "id": "pk27b-2774",
+   "title": "【オープンハイキング】2027年2月11日(木・祝):林野庁勝尾寺園地と参道",
+   "pref": "27",
+   "area": "箕面市",
+   "venue": "北大阪急行箕面萱野駅 北改札口前(集合) 皿池公園[外院バス停まで徒歩4分](解散)",
+   "cat": "公園・庭園",
+   "start": "2027-02-11",
+   "end": "2027-02-11",
+   "url": "https://minohkankou.net/seasonalinfo/2774/",
+   "src": "箕面市観光協会"
   },
   {
    "id": "pk27l-event52567",
@@ -61513,20 +61551,6 @@
    "url": "https://www.biwako-visitors.jp/event/detail/31342/",
    "src": "滋賀・びわ湖観光情報",
    "en": "Doll Memorial Service",
-   "enT": 1
-  },
-  {
-   "id": "pk27b-2776",
-   "title": "【オープンハイキング】2027年3月3日(水):ピークハント・長谷山",
-   "pref": "27",
-   "area": "箕面市",
-   "venue": "阪急箕面駅(集合) 一目千本解散[箕面大滝まで徒歩3分・阪急箕面駅まで徒歩40分]",
-   "cat": "フェス・祭り",
-   "start": "2027-03-03",
-   "end": "2027-03-03",
-   "url": "https://minohkankou.net/seasonalinfo/2776/",
-   "src": "箕面市観光協会",
-   "en": "Open Hiking: Peak Hunting in the Minoh Hills (Mar 3, 2027)",
    "enT": 1
   },
   {

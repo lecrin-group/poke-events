@@ -3888,6 +3888,7 @@
 {"id":"n8043740415","name":"タミヤショップ","grp":"ポップカルチャー","cat":"アニメ・ホビーショップ","pref":"22","area":"静岡市駿河区","lat":34.96895,"lon":138.41912,"en":"Tamiya Shop","url":"https://www.tamiya.com/japan/company/visit/shop.html"},
 {"id":"n11189934838","name":"静岡鑑定団","grp":"ポップカルチャー","cat":"アニメ・ホビーショップ","pref":"22","area":"静岡市駿河区","lat":34.96586,"lon":138.40048,"hours":"Mo-Su 10:00-00:00","m":1},
 {"id":"w701143779","name":"草薙総合運動場","grp":"スポーツ・体を動かす","cat":"アリーナ・体育館","pref":"22","area":"静岡市駿河区","lat":34.98935,"lon":138.42968,"wd":"Q11663253","url":"http://www.kusanagi-sportscomplex.jp/"},
+{"id":"of-hand-an11cc2460","name":"わした静岡店","grp":"買う・街歩き","cat":"アンテナショップ","pref":"22","area":"静岡市駿河区","lat":34.97177,"lon":138.40446,"url":"https://corp.washita.co.jp/shop/shizuoka/","en":"Washita Shizuoka","aka":"アンテナショップ 物産館 特産品 沖縄県 わしたショップ"},
 {"id":"w1514025895","name":"ツインメッセ静岡","grp":"観る・聴く","cat":"イベントホール・展示場","pref":"22","area":"静岡市駿河区","lat":34.97162,"lon":138.40594,"en":"Twinmesse Shizuoka","url":"https://www.t-messe.or.jp/","ha":6.6},
 {"id":"w140474811","name":"北館","grp":"観る・聴く","cat":"イベントホール・展示場","pref":"22","area":"静岡市駿河区","lat":34.97216,"lon":138.40566},
 {"id":"w140471849","name":"南館","grp":"観る・聴く","cat":"イベントホール・展示場","pref":"22","area":"静岡市駿河区","lat":34.97129,"lon":138.40647},

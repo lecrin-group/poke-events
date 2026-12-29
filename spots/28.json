@@ -3150,6 +3150,8 @@
 {"id":"n10222679452","name":"菊水模型","grp":"ポップカルチャー","cat":"アニメ・ホビーショップ","pref":"28","area":"神戸市中央区","lat":34.68045,"lon":135.17342,"m":1},
 {"id":"n13226992683","name":"北野 CONDOR GOLF CLUB","grp":"スポーツ・体を動かす","cat":"アリーナ・体育館","pref":"28","area":"神戸市中央区","lat":34.69792,"lon":135.19094,"m":1},
 {"id":"w99555132","name":"神戸市立中央体育館","grp":"スポーツ・体を動かす","cat":"アリーナ・体育館","pref":"28","area":"神戸市中央区","lat":34.68279,"lon":135.17445,"hours":"Mo-Su 09:00-22:00","wd":"Q11589940"},
+{"id":"of-hand-an85af31dd","name":"ひょうごふるさと館","grp":"買う・街歩き","cat":"アンテナショップ","pref":"28","area":"神戸市中央区","lat":34.69273,"lon":135.19572,"url":"https://www.hyogo-bussan.or.jp/","en":"Hyogo Furusato-kan","aka":"アンテナショップ 物産館 特産品 兵庫県 神戸阪急 三宮"},
+{"id":"of-hand-anba2e7713","name":"わした神戸三宮店","grp":"買う・街歩き","cat":"アンテナショップ","pref":"28","area":"神戸市中央区","lat":34.69118,"lon":135.19096,"url":"https://corp.washita.co.jp/shop/kobe_sannomiya/","en":"Washita Kobe Sannomiya","aka":"アンテナショップ 物産館 特産品 沖縄県 わしたショップ"},
 {"id":"w336602636","name":"神戸国際展示場","grp":"観る・聴く","cat":"イベントホール・展示場","pref":"28","area":"神戸市中央区","lat":34.66411,"lon":135.21191,"en":"Kobe International Exhibition Hall","url":"http://kobe-cc.jp/tenji/index.html","wd":"Q11589839"},
 {"id":"n13226840571","name":"神戸市教育会館","grp":"観る・聴く","cat":"イベントホール・展示場","pref":"28","area":"神戸市中央区","lat":34.69383,"lon":135.18578},
 {"id":"n12049313489","name":"108抹茶茶廊","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"28","area":"神戸市中央区","lat":34.69273,"lon":135.19245,"hours":"11:00-23:00","m":1},

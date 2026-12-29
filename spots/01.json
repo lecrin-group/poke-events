@@ -3964,6 +3964,7 @@
 {"id":"w194519643","name":"射撃場エアーライフル","grp":"スポーツ・体を動かす","cat":"アリーナ・体育館","pref":"01","area":"札幌市北区","lat":43.07902,"lon":141.33137,"m":1},
 {"id":"w303453664","name":"小体育館","grp":"スポーツ・体を動かす","cat":"アリーナ・体育館","pref":"01","area":"札幌市北区","lat":43.08034,"lon":141.34152,"m":1},
 {"id":"n9950326103","name":"札幌市北区体育館","grp":"スポーツ・体を動かす","cat":"アリーナ・体育館","pref":"01","area":"札幌市北区","lat":43.11269,"lon":141.33396,"hours":"09:00-21:00","wd":"Q11521255"},
+{"id":"of-hand-an4e77bb80","name":"北海道どさんこプラザ 札幌店","grp":"買う・街歩き","cat":"アンテナショップ","pref":"01","area":"札幌市北区","lat":43.06846,"lon":141.34924,"url":"https://dousanhin.jp/store-information/sapporo/","en":"Hokkaido Dosanko Plaza Sapporo","aka":"アンテナショップ 物産館 特産品 北海道 札幌駅"},
 {"id":"w988857409","name":"フェアリーフォンテーヌ","grp":"遊園地・テーマパーク","cat":"ウォーターパーク","pref":"01","area":"札幌市北区","lat":43.17239,"lon":141.35591,"en":"Fairy Fountain","url":"http://www.gateauxkingdom.com/pool-spa/"},
 {"id":"n7290691437","name":"35stock","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"01","area":"札幌市北区","lat":43.10335,"lon":141.33477,"m":1},
 {"id":"of-hand-ov2fb32e44b","name":"Cafe Blancheur","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"01","area":"札幌市北区","lat":43.09828,"lon":141.33886,"url":"https://and-cafe-blancheur.com/"},
