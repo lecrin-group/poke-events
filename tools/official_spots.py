@@ -705,6 +705,7 @@ def main():
             s.pop("url", None)
         elif s["id"] in seu:
             s["url"] = seu[s["id"]]
+        spot_fix.spa(s)   # 2026-12-30 スパ・岩盤浴・サウナを分ける
     global ALIAS
     ALIAS = {k: v for k, v in json.load(open(ALIAS_P, encoding="utf-8")).items() if not k.startswith("_")} if os.path.exists(ALIAS_P) else {}
     by = {}
@@ -712,6 +713,7 @@ def main():
         by.setdefault(s["pref"], []).append(s)
     idx_p = os.path.join(ROOT, "spots", "index.json")
     idx = json.load(open(idx_p, encoding="utf-8"))
+    spot_fix.spa_index(idx)
     g = idx["groups"].setdefault("神社・お寺", [])   # 小さい神社・お寺（tools/spot_fix.py）は「お寺」のすぐ後ろ
     if spot_fix.SMALL_WORSHIP not in g:
         g.insert(g.index("お寺") + 1 if "お寺" in g else len(g), spot_fix.SMALL_WORSHIP)

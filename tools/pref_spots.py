@@ -57,6 +57,7 @@ def main():
             mv = MOVEC.get(pref + "|" + r["cat"] + "|" + r["name"])
             if mv:
                 r = dict(r, cat=mv[1])
+            r = spot_fix.spa(dict(r))   # 2026-12-30 スパ・岩盤浴・サウナを分ける。地図側の同じ所と見くらべる前に（江の島アイランドスパが2つになるため）
             cand = near(r)
             hit = next((s for s in cand if same(r, s)), None)
             if hit:
@@ -67,6 +68,8 @@ def main():
                 continue
             a = next((x for x in areas if x in r["addr"]), None) or min(cand, key=lambda s: dist(r, s)).get("area", "")
             s = {"id": r.get("id") or f"pk-{pref}-{re.findall(r'[0-9]+', r['url'])[-1]}", "name": r["name"], "grp": (G.get(r["cat"]) or mv[0]), "cat": r["cat"], "pref": pref, "area": a, "lat": r["lat"], "lon": r["lon"], "url": r["url"]}
+            if r.get("also"):
+                s["also"] = r["also"]
             spot_fix.tag(s)
             lst.append(s); put(s); add += 1
         lst.sort(key=lambda s: (s.get("area", ""), s["cat"], s["name"]))

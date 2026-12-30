@@ -177,6 +177,40 @@ MID_NG = re.compile(r"^(?!イオン|イトーヨーカ|アピタ|マルイ|シ�
 SETNAME = {"w136692134": "渋谷モディ", "n1423610946": "備前市美術館",
            "n2925674896": "京都伝統産業ミュージアム", "n1423779055": "久留米市美術館", "n3011799969": "石橋正二郎記念館", "w878877822": "織の戸 -Ori no To-", "n1421002647": "ミュージアム飛騨"}   # 中の店（BINGO）の名前が建物に付いていた。店は閉店、建物は営業中
 
+# 2026-12-30 ナギサ「スパはスパ。マッサージ店とも別、サウナとも全然違う。明確に分けて」
+# 「スパ」＝お風呂・温泉・プールなどでゆっくりする施設で、店が自分で「スパ」と名乗っている所。地図では「スーパー銭湯・日帰り温泉」に埋もれていた
+# 入れない：サウナ専門店（名前にサウナ）・岩盤浴だけの店（→ 岩盤浴）・足湯・酵素風呂・エステ・宿・スポーツクラブ。英語名だけに Spa と付く普通の温泉も入れない
+SPA = "スパ"; STONE = "岩盤浴"; RELAX = "温泉・リラックス"
+SPA_FROM = {"スーパー銭湯・日帰り温泉", "サウナ", "温泉"}   # このジャンルの中だけ、名前で見分ける
+SPA_RX = re.compile(r"(?<![A-Za-z])(?:SPA|Spa)(?![A-Za-z])|SPAJ|ReSpa|スパ(?![ーイゲズニンク]|ロウ|ロー)")
+SPA_NG = re.compile(r"サウナ|SAUNA|Sauna|フットスパ|足湯|酵素|アビスパ|マルシンスパ|Nagashima Spa|貸切露天")
+SPA_YES = {   # (県, 名前)：名前だけでは決められないが、スパの施設
+    ("27", "SPA&SAUNA水春 服部緑地"), ("27", "箕面温泉スパーガーデン"), ("27", "天然露天溫泉SPA住之江"), ("14", "THERMAL SPA S.WAVE"),
+}
+SPA_ALSO = {("07", "スパリゾートハワイアンズ"), ("01", "道の駅 ガーデンスパ十勝川温泉"), ("34", "道の駅 スパ羅漢")}   # 元のジャンルのまま、スパにも出す
+
+def spa(s):
+    k = (s["pref"], s["name"])
+    if s["cat"] == "スパ・岩盤浴" or (s["cat"] in SPA_FROM and re.search(r"岩盤温?浴", s["name"])):   # 前のジャンル名。中身は全部、岩盤浴の店だった
+        s["grp"], s["cat"] = RELAX, STONE
+    elif s["cat"] == "サウナ" and "酵素" in s["name"]:
+        s["cat"] = "酵素風呂"
+    elif k in SPA_ALSO:
+        s["also"] = sorted(set(s.get("also") or []) | {SPA})
+    elif k in SPA_YES or (s["cat"] in SPA_FROM and SPA_RX.search(s["name"]) and not SPA_NG.search(s["name"])):
+        s["also"] = sorted((set(s.get("also") or []) | ({"スーパー銭湯・日帰り温泉"} if s["cat"] != "温泉" else {"温泉"})) - {SPA})   # 温泉・日帰り温泉を探す人にも出す。「サウナ」には出さない
+        s["grp"], s["cat"] = RELAX, SPA
+    return s
+
+def spa_index(idx):
+    """絞り込みのジャンル名：「スパ・岩盤浴」を「スパ」「岩盤浴」の2つに"""
+    for l in (idx["groups"].setdefault(RELAX, []), idx["genres"]):
+        i = l.index("スパ・岩盤浴") if "スパ・岩盤浴" in l else len(l)
+        l[:] = [c for c in l if c != "スパ・岩盤浴"]
+        for c in (STONE, SPA):
+            if c not in l:
+                l.insert(i, c)
+
 _al = None
 
 def tag(s):
@@ -191,7 +225,7 @@ def tag(s):
     a = _al.get(s["pref"] + "|" + s["name"]) or _al.get(s["name"])   # 同じ名前のお寺が別の県にもあるので「県|名前」が先
     if a:
         s["aka"] = a
-    return s
+    return spa(s)
 
 def dead(s):
     """閉店・ちがうもの。公式の店や県のサイトの所にも使う（tools/pref_spots.py）"""
@@ -229,8 +263,6 @@ def fix(s):
         if "テネブラエ" in s["name"] or "アルティマ" in s["name"]:
             return None
         s["grp"], s["cat"] = "カフェ・食べる", "カフェ・喫茶店"
-    if "岩盤浴" in s["name"] and s["cat"] in ("サウナ", "スーパー銭湯・日帰り温泉"):      # 2026-12-24 名前に岩盤浴とある店。ジャンルはあるのに全国0件だった
-        s["grp"], s["cat"] = "温泉・リラックス", "スパ・岩盤浴"
     if re.search(r"TEA ?CEREMONY", s["name"], re.I) and s["cat"] == "観光名所":      # 茶道体験（舞子屋）
         s["grp"], s["cat"] = "体験・インバウンド", "茶道・書道・和菓子体験"
     k = (s["pref"], s["name"])
@@ -244,4 +276,4 @@ def fix(s):
             s["grp"], s["cat"] = g, c
     if ALSO.get(k):
         s["also"] = sorted((set(s.get("also") or []) | set(ALSO[k])) - {s["cat"]})
-    return s
+    return spa(s)

@@ -308,7 +308,7 @@
 {"id":"w1030693729","name":"TAMARU Camping Park","grp":"公園・自然","cat":"キャンプ・グランピング","pref":"47","area":"今帰仁村","lat":26.68316,"lon":127.92838},
 {"id":"of-hand-ov674371ca1","name":"The Lodge Okinawa","grp":"公園・自然","cat":"キャンプ・グランピング","pref":"47","area":"今帰仁村","lat":26.69035,"lon":127.92425,"url":"http://www.lodge.okinawa","aka":"キャンプ"},
 {"id":"n4883138710","name":"なきじんキャンプ場","grp":"公園・自然","cat":"キャンプ・グランピング","pref":"47","area":"今帰仁村","lat":26.65824,"lon":127.99052},
-{"id":"n13021850933","name":"SPA JUNGLIA","grp":"温泉・リラックス","cat":"スーパー銭湯・日帰り温泉","pref":"47","area":"今帰仁村","lat":26.6388,"lon":127.96709},
+{"id":"n13021850933","name":"SPA JUNGLIA","grp":"温泉・リラックス","cat":"スパ","pref":"47","area":"今帰仁村","lat":26.6388,"lon":127.96709,"also":["スーパー銭湯・日帰り温泉"]},
 {"id":"n14348982658","name":"エモンズ","grp":"スポーツ・体を動かす","cat":"ダイビング","pref":"47","area":"今帰仁村","lat":26.7246,"lon":128.03008,"en":"USS Emmons"},
 {"id":"n14395019301","name":"Junglia Okinawa","grp":"遊園地・テーマパーク","cat":"テーマパーク・遊園地","pref":"47","area":"今帰仁村","lat":26.64173,"lon":127.97391,"url":"https://junglia.jp/en"},
 {"id":"w1281984233","name":"ジャングリア沖縄","grp":"遊園地・テーマパーク","cat":"テーマパーク・遊園地","pref":"47","area":"今帰仁村","lat":26.64198,"lon":127.97068,"en":"Junglia Okinawa","url":"https://junglia.jp/","wd":"Q133878783"},
