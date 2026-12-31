@@ -1402,6 +1402,20 @@
    "enT": 1
   },
   {
+   "id": "pk27b-2574",
+   "title": "大阪国際空港周辺デジタルスタンプラリー",
+   "pref": "27",
+   "area": "箕面市",
+   "venue": "7市(箕面市、池田市、伊丹市、川西市、吹田市、宝塚市、豊中市)合計29スポット",
+   "cat": "フェス・祭り",
+   "start": "2026-09-14",
+   "end": "2027-01-12",
+   "url": "https://minohkankou.net/seasonalinfo/2574/",
+   "src": "箕面市観光協会",
+   "en": "Osaka International Airport Area Digital Stamp Rally",
+   "enT": 1
+  },
+  {
    "id": "pk28b-1985",
    "title": "ひめのみち",
    "pref": "28",
@@ -16554,7 +16568,9 @@
    "start": "2026-12-31",
    "end": "2026-12-31",
    "url": "https://www.muse-tokorozawa.or.jp/event/detail/20261231/",
-   "src": "所沢市民文化センターミューズ"
+   "src": "所沢市民文化センターミューズ",
+   "en": "2026 Zoorasian Brass Silvester Music Festival",
+   "enT": 1
   },
   {
    "id": "pk12-13481",
@@ -20120,7 +20136,9 @@
    "start": "2027-01-01",
    "end": "2027-01-01",
    "url": "https://kankou-iwaki.or.jp/event/51093",
-   "src": "いわき市観光サイト"
+   "src": "いわき市観光サイト",
+   "en": "Onahama Suwa Shrine New Year Festival",
+   "enT": 1
   },
   {
    "id": "pk07c-52497",
@@ -21243,17 +21261,17 @@
    "enT": 1
   },
   {
-   "id": "pk27b-2755",
-   "title": "【聖天宮 西江寺】 初詣・新春行事のご案内",
+   "id": "pk27b-2748",
+   "title": "【箕面山 瀧安寺】 初詣・新春行事のご案内",
    "pref": "27",
    "area": "箕面市",
-   "venue": "聖天宮 西江寺",
+   "venue": "箕面山 瀧安寺",
    "cat": "フェス・祭り",
    "start": "2027-01-01",
-   "end": "2027-01-15",
-   "url": "https://minohkankou.net/seasonalinfo/2755/",
+   "end": "2027-01-07",
+   "url": "https://minohkankou.net/seasonalinfo/2748/",
    "src": "箕面市観光協会",
-   "en": "Shotengu Saiko-ji Temple: New Year Visit (Hatsumode) and New Year Events",
+   "en": "Minoh Ryuan-ji Temple: Hatsumode & New Year Events",
    "enT": 1
   },
   {
@@ -21812,7 +21830,9 @@
    "start": "2027-01-01",
    "end": "2027-01-01",
    "url": "https://www.ononavi.jp/sightseeing/calendar/detail.html?detail_id=4683&ym=202701",
-   "src": "おのなび（尾道観光協会）"
+   "src": "おのなび（尾道観光協会）",
+   "en": "Kosan-ji Temple New Year's Day Service (Gantan-e)",
+   "enT": 1
   },
   {
    "id": "pk34d-5895",
@@ -21824,7 +21844,9 @@
    "start": "2027-01-01",
    "end": "2027-01-01",
    "url": "https://www.shobara-info.com/event/5895",
-   "src": "庄原観光ナビ（庄原観光推進機構）"
+   "src": "庄原観光ナビ（庄原観光推進機構）",
+   "en": "New Year Lucky Draw (Garapon Lottery)",
+   "enT": 1
   },
   {
    "id": "pk34e-8329",
@@ -23074,7 +23096,9 @@
    "start": "2027-01-02",
    "end": "2027-01-02",
    "url": "https://www.kankomie.or.jp/event/44117",
-   "src": "観光三重"
+   "src": "観光三重",
+   "en": "Aquaignis: New Year Rice Cake Pounding and Taiko Drumming",
+   "enT": 1
   },
   {
    "id": "pk25-32915",
@@ -24132,7 +24156,9 @@
    "start": "2027-01-03",
    "end": "2027-01-03",
    "url": "https://www.shobara-info.com/event/5896",
-   "src": "庄原観光ナビ（庄原観光推進機構）"
+   "src": "庄原観光ナビ（庄原観光推進機構）",
+   "en": "New Year Joint Performance by Three Groups",
+   "enT": 1
   },
   {
    "id": "pk34d-5897",
@@ -24144,7 +24170,9 @@
    "start": "2027-01-03",
    "end": "2027-01-03",
    "url": "https://www.shobara-info.com/event/5897",
-   "src": "庄原観光ナビ（庄原観光推進機構）"
+   "src": "庄原観光ナビ（庄原観光推進機構）",
+   "en": "Daikagura Performance (Traditional Sacred Entertainment)",
+   "enT": 1
   },
   {
    "id": "pk36-75786",
@@ -25760,7 +25788,9 @@
    "start": "2027-01-06",
    "end": "2027-01-07",
    "url": "https://www.sapporo-community-plaza.jp/event_scarts.php?num=5572",
-   "src": "札幌市民交流プラザ（SCARTS）"
+   "src": "札幌市民交流プラザ（SCARTS）",
+   "en": "Shitorasu no Kai: Kimono and Handmade Market",
+   "enT": 1
   },
   {
    "id": "pk01a-eventscartsnum5580",
@@ -25772,7 +25802,9 @@
    "start": "2027-01-06",
    "end": "2027-01-09",
    "url": "https://www.sapporo-community-plaza.jp/event_scarts.php?num=5580",
-   "src": "札幌市民交流プラザ（SCARTS）"
+   "src": "札幌市民交流プラザ（SCARTS）",
+   "en": "52nd Koshoken Exhibition",
+   "enT": 1
   },
   {
    "id": "pk01o-eventnum7447",
@@ -26754,7 +26786,9 @@
    "start": "2027-01-08",
    "end": "2027-01-09",
    "url": "https://kankou-iwaki.or.jp/event/51093",
-   "src": "いわき市観光サイト"
+   "src": "いわき市観光サイト",
+   "en": "Onahama Suwa Shrine New Year Festival",
+   "enT": 1
   },
   {
    "id": "pk09b-1672",
@@ -27088,7 +27122,9 @@
    "start": "2027-01-08",
    "end": "2027-01-08",
    "url": "https://www.ononavi.jp/sightseeing/calendar/detail.html?detail_id=4680&ym=202701",
-   "src": "おのなび（尾道観光協会）"
+   "src": "おのなび（尾道観光協会）",
+   "en": "Saikoku-ji Temple Saito Goma Fire Ritual (Fire Walking)",
+   "enT": 1
   },
   {
    "id": "pk37c-003639",
@@ -29283,7 +29319,9 @@
    "start": "2027-01-09",
    "end": "2027-01-23",
    "url": "https://www.shobara-info.com/event/5898",
-   "src": "庄原観光ナビ（庄原観光推進機構）"
+   "src": "庄原観光ナビ（庄原観光推進機構）",
+   "en": "Snowshoe Hike in Hiroshima Kenmin no Mori",
+   "enT": 1
   },
   {
    "id": "pk34i-18018",
@@ -29393,7 +29431,9 @@
    "start": "2027-01-09",
    "end": "2027-01-09",
    "url": "https://www.iyokannet.jp/event/5305",
-   "src": "いよ観ネット（愛媛県観光物産協会）"
+   "src": "いよ観ネット（愛媛県観光物産協会）",
+   "en": "Snow Carnival in Ishizuchi",
+   "enT": 1
   },
   {
    "id": "pk38-6009-0109",
@@ -31609,7 +31649,9 @@
    "start": "2027-01-10",
    "end": "2027-01-10",
    "url": "https://www.ononavi.jp/sightseeing/calendar/detail.html?detail_id=4681&ym=202701",
-   "src": "おのなび（尾道観光協会）"
+   "src": "おのなび（尾道観光協会）",
+   "en": "Sanba Tondo Bonfire Festival (Shinmei Festival)",
+   "enT": 1
   },
   {
    "id": "pk34g-e5b3b6e3839ee38384e38380",
@@ -33567,7 +33609,9 @@
    "start": "2027-01-12",
    "end": "2027-01-12",
    "url": "https://kankou-iwaki.or.jp/event/51093",
-   "src": "いわき市観光サイト"
+   "src": "いわき市観光サイト",
+   "en": "Onahama Suwa Shrine New Year Festival",
+   "enT": 1
   },
   {
    "id": "pk13m-18062",
@@ -37133,7 +37177,7 @@
    "id": "pk43h-innadedrumevdate20270116",
    "title": "みんなで叩こう ~雨をよぶたいこものがたり~",
    "pref": "43",
-   "area": "熊本市",
+   "area": "宇土市",
    "venue": "宇土市民会館 大会議室(熊本県宇土市123)",
    "cat": "フェス・祭り",
    "start": "2027-01-16",
@@ -38492,20 +38536,6 @@
    "enT": 1
   },
   {
-   "id": "pk27b-2782",
-   "title": "マンスリー国際交流コンサート「本日、昭和歌謡Day 2027」",
-   "pref": "27",
-   "area": "箕面市",
-   "venue": "サンクスみのお2番館(大阪府箕面市箕面6-4-28)",
-   "cat": "ライブ",
-   "start": "2027-01-17",
-   "end": "2027-01-17",
-   "url": "https://minohkankou.net/seasonalinfo/2782/",
-   "src": "箕面市観光協会",
-   "en": "Monthly International Exchange Concert: Today Is Showa Kayo Day 2027",
-   "enT": 1
-  },
-  {
    "id": "pk27e-50319",
    "title": "成人の日記念イベント【未来への第一歩 in 天王寺動物園】",
    "pref": "27",
@@ -38809,7 +38839,9 @@
    "start": "2027-01-17",
    "end": "2027-01-17",
    "url": "https://www.ononavi.jp/sightseeing/calendar/detail.html?detail_id=4682&ym=202701",
-   "src": "おのなび（尾道観光協会）"
+   "src": "おのなび（尾道観光協会）",
+   "en": "Momoshima Hachiman Shrine Oyumi Archery Ritual",
+   "enT": 1
   },
   {
    "id": "pk34d-5894",
@@ -38821,7 +38853,9 @@
    "start": "2027-01-17",
    "end": "2027-01-17",
    "url": "https://www.shobara-info.com/event/5894",
-   "src": "庄原観光ナビ（庄原観光推進機構）"
+   "src": "庄原観光ナビ（庄原観光推進機構）",
+   "en": "Tojo Music Concert 2027",
+   "enT": 1
   },
   {
    "id": "pk34g-4a7e4bc9ae38080momijicup",
@@ -39380,6 +39414,18 @@
    "enT": 1
   },
   {
+   "id": "pk28c-2999-0118",
+   "title": "西宮の1月イベントまとめ!2027年1月に楽しみたいお祭り・グルメ情報",
+   "pref": "28",
+   "area": "西宮市",
+   "venue": "西宮市",
+   "cat": "フェス・祭り",
+   "start": "2027-01-18",
+   "end": "2027-01-19",
+   "url": "https://nishinomiya-kanko.jp/event/2999/",
+   "src": "西宮観光協会"
+  },
+  {
    "id": "pk30-3994",
    "title": "紀三井寺 初観音",
    "pref": "30",
@@ -39582,6 +39628,18 @@
    "src": "新宿観光振興協会",
    "en": "1st Shinjuku LOFT PRESENTS 10-Month Series: Road To ZeppShinjuku",
    "enT": 1
+  },
+  {
+   "id": "pk13m-18572",
+   "title": "コトブキコウ個展 — Glisten",
+   "pref": "13",
+   "area": "立川市",
+   "venue": "立川アートスペース",
+   "cat": "展示会",
+   "start": "2027-01-19",
+   "end": "2027-01-24",
+   "url": "https://tokyo-tachikawa.org/event/18572/",
+   "src": "立川観光協会"
   },
   {
    "id": "pk13z2-1008545-0119",
@@ -45202,6 +45260,18 @@
    "enT": 1
   },
   {
+   "id": "pk13m-18575",
+   "title": "第2回TAS-ZERO-SM展",
+   "pref": "13",
+   "area": "立川市",
+   "venue": "立川アートスペース",
+   "cat": "展示会",
+   "start": "2027-01-28",
+   "end": "2027-02-07",
+   "url": "https://tokyo-tachikawa.org/event/18575/",
+   "src": "立川観光協会"
+  },
+  {
    "id": "pk13z2-1009686",
    "title": "武蔵野市内小中学校 出張演奏会(このイベントは非公開です)",
    "pref": "13",
@@ -46329,34 +46399,6 @@
    "url": "https://www.shinagawa-culture.or.jp/event/2026/0130.html",
    "src": "しながわ観光協会",
    "en": "Hiromichi Onii-san Lecture: Health and Exercise 10 Years from Now",
-   "enT": 1
-  },
-  {
-   "id": "pk13m-16555",
-   "title": "りそなグループ B.LEAGUE 2026-27 B.LEAGUE ONE リーグ戦 立川ダイスvsバンビシャス奈良 GAME1/GAME2",
-   "pref": "13",
-   "area": "立川市",
-   "venue": "アリーナ立川立飛",
-   "cat": "フェス・祭り",
-   "start": "2027-01-30",
-   "end": "2027-01-31",
-   "url": "https://tokyo-tachikawa.org/event/16555/",
-   "src": "立川観光協会",
-   "en": "Resona Group B.LEAGUE 2026-27 B.LEAGUE ONE: Tachikawa Dice vs Bambitious Nara, GAME1/GAME2",
-   "enT": 1
-  },
-  {
-   "id": "pk13m-18484",
-   "title": "グランマルシェ・メゾン 2027",
-   "pref": "13",
-   "area": "立川市",
-   "venue": "国営昭和記念公園 みどりの文化ゾーン 花みどり文化センター",
-   "cat": "フェス・祭り",
-   "start": "2027-01-30",
-   "end": "2027-01-31",
-   "url": "https://tokyo-tachikawa.org/event/18484/",
-   "src": "立川観光協会",
-   "en": "Grand Marche Maison 2027",
    "enT": 1
   },
   {
@@ -47932,7 +47974,9 @@
    "start": "2027-01-31",
    "end": "2027-01-31",
    "url": "https://www.chofu-culture-community.org/events/archives/44134",
-   "src": "調布市文化会館 たづくり"
+   "src": "調布市文化会館 たづくり",
+   "en": "Chofu Hanashi no Ryoken: Rakugo Show, 5th Performance",
+   "enT": 1
   },
   {
    "id": "pk13z2-1009641-0131",
@@ -49864,7 +49908,9 @@
    "start": "2027-02-03",
    "end": "2027-02-03",
    "url": "https://www.ononavi.jp/sightseeing/calendar/detail.html?detail_id=4277&ym=202702",
-   "src": "おのなび（尾道観光協会）"
+   "src": "おのなび（尾道観光協会）",
+   "en": "Saikoku-ji Temple Star Festival and Setsubun Ceremony",
+   "enT": 1
   },
   {
    "id": "pk34a-id4684ym202702",
@@ -49876,7 +49922,9 @@
    "start": "2027-02-03",
    "end": "2027-02-03",
    "url": "https://www.ononavi.jp/sightseeing/calendar/detail.html?detail_id=4684&ym=202702",
-   "src": "おのなび（尾道観光協会）"
+   "src": "おのなび（尾道観光協会）",
+   "en": "Jodo-ji Temple Star Festival and Setsubun Ceremony",
+   "enT": 1
   },
   {
    "id": "pk34g-383bce4bd9ce59381e5b1952",
@@ -51480,7 +51528,9 @@
    "start": "2027-02-06",
    "end": "2027-02-06",
    "url": "https://www.tokinosumika.com/10565/",
-   "src": "時之栖アリーナ"
+   "src": "時之栖アリーナ",
+   "en": "Limited Event: Fountain Laser Show x Fireworks Collaboration",
+   "enT": 1
   },
   {
    "id": "pk23-1219",
@@ -54144,20 +54194,6 @@
    "enT": 1
   },
   {
-   "id": "pk27b-2774",
-   "title": "【オープンハイキング】2027年2月11日(木・祝):林野庁勝尾寺園地と参道",
-   "pref": "27",
-   "area": "箕面市",
-   "venue": "北大阪急行箕面萱野駅 北改札口前(集合) 皿池公園[外院バス停まで徒歩4分](解散)",
-   "cat": "公園・庭園",
-   "start": "2027-02-11",
-   "end": "2027-02-11",
-   "url": "https://minohkankou.net/seasonalinfo/2774/",
-   "src": "箕面市観光協会",
-   "en": "Open Hiking: Katsuo-ji Forest Area and Temple Approach (Feb 11, 2027)",
-   "enT": 1
-  },
-  {
    "id": "pk27l-event52567",
    "title": "森 悠翔 バストロンボーンリサイタル2027",
    "pref": "27",
@@ -55580,7 +55616,9 @@
    "start": "2027-02-13",
    "end": "2027-02-13",
    "url": "https://www.tokinosumika.com/10565/",
-   "src": "時之栖アリーナ"
+   "src": "時之栖アリーナ",
+   "en": "Limited Event: Fountain Laser Show x Fireworks Collaboration",
+   "enT": 1
   },
   {
    "id": "pk23-1989",
@@ -58495,7 +58533,9 @@
    "start": "2027-02-20",
    "end": "2027-02-20",
    "url": "https://www.tokinosumika.com/10565/",
-   "src": "時之栖アリーナ"
+   "src": "時之栖アリーナ",
+   "en": "Limited Event: Fountain Laser Show x Fireworks Collaboration",
+   "enT": 1
   },
   {
    "id": "pk23-2045",
@@ -61008,6 +61048,18 @@
    "enT": 1
   },
   {
+   "id": "pk28c-2999-0226",
+   "title": "西宮の1月イベントまとめ!2027年1月に楽しみたいお祭り・グルメ情報",
+   "pref": "28",
+   "area": "西宮市",
+   "venue": "西宮市",
+   "cat": "フェス・祭り",
+   "start": "2027-02-26",
+   "end": "2027-02-26",
+   "url": "https://nishinomiya-kanko.jp/event/2999/",
+   "src": "西宮観光協会"
+  },
+  {
    "id": "pk28e-d5066110201sid0000000001",
    "title": "たのしいリサイタルシリーズ第27弾!イエス!上方 男四人衆+1!",
    "pref": "28",
@@ -61667,7 +61719,9 @@
    "start": "2027-02-27",
    "end": "2027-02-27",
    "url": "https://www.tokinosumika.com/10565/",
-   "src": "時之栖アリーナ"
+   "src": "時之栖アリーナ",
+   "en": "Limited Event: Fountain Laser Show x Fireworks Collaboration",
+   "enT": 1
   },
   {
    "id": "pk23-3211",
@@ -61943,7 +61997,9 @@
    "start": "2027-02-27",
    "end": "2027-02-28",
    "url": "https://www.crossroadfukuoka.jp/event/11302",
-   "src": "クロスロードふくおか（福岡県観光連盟）"
+   "src": "クロスロードふくおか（福岡県観光連盟）",
+   "en": "Grand Monju Festival of Wisdom (Special Viewing of the Monju Bosatsu Statue)",
+   "enT": 1
   },
   {
    "id": "pk40z2-fsm2455",
@@ -62695,7 +62751,9 @@
    "start": "2027-02-28",
    "end": "2027-02-28",
    "url": "https://www.shobara-info.com/event/5890",
-   "src": "庄原観光ナビ（庄原観光推進機構）"
+   "src": "庄原観光ナビ（庄原観光推進機構）",
+   "en": "Yin and Yang: Joint Kagura Performance",
+   "enT": 1
   },
   {
    "id": "pk34g-e69db1e5ba83e5b3b6e38080",
@@ -63114,17 +63172,17 @@
    "enT": 1
   },
   {
-   "id": "pk27b-2776",
-   "title": "【オープンハイキング】2027年3月3日(水):ピークハント・長谷山",
+   "id": "pk27b-2777",
+   "title": "【オープンハイキング】2027年3月21日(日):六個山とわくわく展望台",
    "pref": "27",
    "area": "箕面市",
-   "venue": "阪急箕面駅(集合) 一目千本解散[箕面大滝まで徒歩3分・阪急箕面駅まで徒歩40分]",
+   "venue": "阪急箕面駅(集合) 瀧安寺前広場解散(阪急箕面駅まで徒歩15分)",
    "cat": "フェス・祭り",
    "start": "2027-03-03",
    "end": "2027-03-03",
-   "url": "https://minohkankou.net/seasonalinfo/2776/",
+   "url": "https://minohkankou.net/seasonalinfo/2777/",
    "src": "箕面市観光協会",
-   "en": "Open Hiking: Peak Hunting in the Minoh Hills (Mar 3, 2027)",
+   "en": "Open Hiking: Rokkoyama and Wakuwaku Observation Deck (Mar 21, 2027)",
    "enT": 1
   },
   {
@@ -69777,7 +69835,9 @@
    "start": "2027-03-27",
    "end": "2027-03-27",
    "url": "https://www.crossroadfukuoka.jp/event/14033",
-   "src": "クロスロードふくおか（福岡県観光連盟）"
+   "src": "クロスロードふくおか（福岡県観光連盟）",
+   "en": "3.27 Peace Candle",
+   "enT": 1
   },
   {
    "id": "pk40z1-202610041",
@@ -71090,7 +71150,9 @@
    "start": "2027-04-05",
    "end": "2027-04-05",
    "url": "https://minohkankou.net/seasonalinfo/2779/",
-   "src": "箕面市観光協会"
+   "src": "箕面市観光協会",
+   "en": "Open Hiking: In Search of Cherry Blossoms (Apr 5, 2027)",
+   "enT": 1
   },
   {
    "id": "pk28e-d5070711401sid0000000001",
@@ -73130,7 +73192,9 @@
    "start": "2027-04-30",
    "end": "2027-04-30",
    "url": "https://www1.gcenter-hyogo.jp/contents_parts/ConcertDetail.aspx?kid=5076110406&sid=0000000001",
-   "src": "兵庫県立芸術文化センター"
+   "src": "兵庫県立芸術文化センター",
+   "en": "3rd Festival of Japanese Arts (Wa no Saiten)",
+   "enT": 1
   },
   {
    "id": "tour-misia-20270501",
