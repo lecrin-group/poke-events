@@ -83,7 +83,7 @@ def _og_image(page):
                 if c:
                     u = urllib.parse.urljoin(base, c.group(1).strip().replace("&amp;", "&"))
                     # ロゴやアイコンっぽいもの・http のものは使わない
-                    if u.startswith("https://") and not re.search(r"logo|favicon|icon|noimage|no_image|default", u, re.I):
+                    if u.startswith("https://") and not re.search(r"logo|favicon|icon|noimage|no_image|default|dummy|placeholder", u, re.I):
                         return u
                     return ""
     return ""
