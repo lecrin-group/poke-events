@@ -1,4 +1,4 @@
-{"schema":1,"updated":"2026-12-26T00:47+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
+{"schema":1,"updated":"2027-01-01T10:06+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
 {"id":"w712601242","name":"佐賀カントリー倶楽部","grp":"スポーツ・体を動かす","cat":"ゴルフ場","pref":"41","area":"みやき町","lat":33.33845,"lon":130.46948},
 {"id":"w1204128117","name":"豆津ゴルフ場","grp":"スポーツ・体を動かす","cat":"ゴルフ場","pref":"41","area":"みやき町","lat":33.31134,"lon":130.48352},
 {"id":"w1204608356","name":"ハイパーモールメルクス","grp":"買う・街歩き","cat":"ショッピングセンター（中規模）","pref":"41","area":"みやき町","lat":33.32789,"lon":130.47614,"ha":6.0},
@@ -118,7 +118,6 @@
 {"id":"w590320222","name":"遊道楽嘉瀬店","grp":"ゲーム・アミューズメント","cat":"カラオケ","pref":"41","area":"佐賀市","lat":33.24192,"lon":130.25647},
 {"id":"of-hand-ovda60de5f1","name":"オーシャンカートランド","grp":"スポーツ・体を動かす","cat":"カート・サーキット","pref":"41","area":"佐賀市","lat":33.40029,"lon":130.27264,"url":"https://oceankartland.com/"},
 {"id":"of-cpla-1906d13309","name":"#C-pla 2nd モラージュ佐賀店","grp":"ポップカルチャー","cat":"ガチャガチャ専門店","pref":"41","area":"佐賀市","lat":33.25534,"lon":130.32138,"url":"https://toshin.jpn.com/shop/c-pla-2nd-%e3%83%a2%e3%83%a9%e3%83%bc%e3%82%b8%e3%83%a5%e4%bd%90%e8%b3%80%e5%ba%97/","aka":"シープラ カプセルトイ ガチャガチャ"},
-{"id":"of-cpla-4cb8b3f929","name":"#C-pla ゆめタウン佐賀店","grp":"ポップカルチャー","cat":"ガチャガチャ専門店","pref":"41","area":"佐賀市","lat":33.27565,"lon":130.30818,"url":"https://toshin.jpn.com/shop/%e3%82%86%e3%82%81%e3%82%bf%e3%82%a6%e3%83%b3%e4%bd%90%e8%b3%80%e5%ba%97/","aka":"シープラ カプセルトイ ガチャガチャ"},
 {"id":"of-capsule-S90001437","name":"#C-pla モラージュ佐賀","grp":"ポップカルチャー","cat":"ガチャガチャ専門店","pref":"41","area":"佐賀市","lat":33.2513,"lon":130.31926,"url":"https://gashapon.jp/shop/shop.php?shop_code=S90001437","aka":"カプセルトイ ガチャガチャ ガシャポン"},
 {"id":"of-cpla-d5f385dfc1","name":"#C-pla モラージュ佐賀店","grp":"ポップカルチャー","cat":"ガチャガチャ専門店","pref":"41","area":"佐賀市","lat":33.25534,"lon":130.32138,"url":"https://toshin.jpn.com/shop/%e3%83%a2%e3%83%a9%e3%83%bc%e3%82%b8%e3%83%a5%e4%bd%90%e8%b3%80%e5%ba%97/","aka":"シープラ カプセルトイ ガチャガチャ"},
 {"id":"of-hand-ov145fad5bf","name":"Mitsuse base camp","grp":"公園・自然","cat":"キャンプ・グランピング","pref":"41","area":"佐賀市","lat":33.41056,"lon":130.27352,"url":"https://mitsuse.thisis-me.jp/"},

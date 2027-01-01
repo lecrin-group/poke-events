@@ -1,4 +1,4 @@
-{"schema":1,"updated":"2026-12-26T00:47+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
+{"schema":1,"updated":"2027-01-01T10:06+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
 {"id":"w404327817","name":"三川町役場 町民体育館","grp":"スポーツ・体を動かす","cat":"アリーナ・体育館","pref":"06","area":"三川町","lat":38.78513,"lon":139.84593,"en":"Mikawa Town Gymansium","url":"http://town.mikawa.yamagata.jp/kurashi/sports/taiikukan.html","hours":"09:00-21:30"},
 {"id":"of-gigo-shonai","name":"GiGO庄内","grp":"ゲーム・アミューズメント","cat":"ゲームセンター","pref":"06","area":"三川町","lat":38.82028,"lon":139.83405,"url":"https://www.gigo.co.jp/shops/shonai"},
 {"id":"of-fantasy-www-fantasy-co-jp-shoplist-shop-1055041","name":"PRIZE SPOT PALO 三川店","grp":"ゲーム・アミューズメント","cat":"ゲームセンター","pref":"06","area":"三川町","lat":38.81575,"lon":139.83566,"url":"https://www.fantasy.co.jp/shoplist/shop-1055041/"},
@@ -570,7 +570,7 @@
 {"id":"of-gigo-kita-yamagata","name":"GiGO北山形","grp":"ゲーム・アミューズメント","cat":"ゲームセンター","pref":"06","area":"山形市","lat":38.26846,"lon":140.33124,"url":"https://www.gigo.co.jp/shops/kita-yamagata"},
 {"id":"of-fantasy-www-fantasy-co-jp-shoplist-shop-1052031","name":"TOYS SPOT PALO 山形南店","grp":"ゲーム・アミューズメント","cat":"ゲームセンター","pref":"06","area":"山形市","lat":38.22593,"lon":140.30771,"url":"https://www.fantasy.co.jp/shoplist/shop-1052031/"},
 {"id":"of-namco-NAM00388","name":"namcoイオンモール山形南店","grp":"ゲーム・アミューズメント","cat":"ゲームセンター","pref":"06","area":"山形市","lat":38.22699,"lon":140.30449,"url":"https://bandainamco-am.co.jp/game_center/loc/yamagata-minami/"},
-{"id":"w864858476","name":"あそビレッジ山形店","grp":"ゲーム・アミューズメント","cat":"ゲームセンター","pref":"06","area":"山形市","lat":38.20855,"lon":140.31775,"hours":"Mo-Su,PH 10:00-24:00"},
+{"id":"w864858476","name":"あそビレッジ 成沢店","grp":"ゲーム・アミューズメント","cat":"ゲームセンター","pref":"06","area":"山形市","lat":38.20855,"lon":140.31775,"hours":"Mo-Su,PH 10:00-24:00"},
 {"id":"w303165276","name":"ゲームプラザＢｅｉｎ２","grp":"ゲーム・アミューズメント","cat":"ゲームセンター","pref":"06","area":"山形市","lat":38.22977,"lon":140.30405},
 {"id":"of-fantasy-3a-www-fantasy-co-jp-shoplist-shop-1031","name":"モーリーファンタジー 山形北店","grp":"ゲーム・アミューズメント","cat":"ゲームセンター","pref":"06","area":"山形市","lat":38.28225,"lon":140.32993,"url":"https://www.fantasy.co.jp/shoplist/shop-1031/"},
 {"id":"of-fantasy-3a-www-fantasy-co-jp-shoplist-shop-1052","name":"モーリーファンタジー 山形南店","grp":"ゲーム・アミューズメント","cat":"ゲームセンター","pref":"06","area":"山形市","lat":38.22593,"lon":140.30771,"url":"https://www.fantasy.co.jp/shoplist/shop-1052/"},
