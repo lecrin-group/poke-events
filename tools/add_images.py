@@ -3,8 +3,9 @@
 # 出力: images.json（{"events": {id: 画像URL}, "spots": {id: 画像URL}}）
 # ⚠️ 画像そのものはコピーしない。公式サイトの画像の URL を記録して、サイトはそれを直接表示するだけ（2026-11-26 ナギサ決定）
 # ⚠️ 権利者から「外して」と言われたら noimage.txt に id かドメインを1行足して push する（images.yml がすぐ動いて消える）
-import sys, os, re, json, datetime, urllib.request, urllib.parse
+import sys, os, re, json, time, datetime, urllib.request, urllib.parse
 import concurrent.futures as cf
+from itertools import zip_longest
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -87,27 +88,37 @@ def _og_image(page):
                     return ""
     return ""
 
-def collect(items, cache, bl):
+START, BUDGET = time.time(), int(os.environ.get("IMG_BUDGET", 1500))   # 秒。images.yml の timeout（40分）より短く
+def collect(items, cache, bl, first=None):
     """items: [(id, ページURL)] → {id: 画像URL}"""
     todo = []
     for key, page in items:
         c = cache.get(page)
         if not c or (TODAY - datetime.date.fromisoformat(c[1])).days > REFRESH_DAYS:
             todo.append(page)
-    todo = sorted(set(todo))
+    # 2027-01-01 全部を調べきれずに時間切れになると、集めた分まで捨てていた（12/25 から）→ 先に調べたい順（first）に少しずつ調べ、時間が来たらそこまでを残す。残りは次の日に続きから
+    first = {p: i for i, p in enumerate(first or [])}
+    todo = sorted(set(todo), key=lambda p: (first.get(p, 1e9), p in cache, p))
     print(f"調べるページ {len(todo)} / 全体 {len(items)}", flush=True)
-    with cf.ThreadPoolExecutor(10) as ex:
-        for page, img in zip(todo, ex.map(og_image, todo)):
-            if img is not None:
-                cache[page] = [img, str(TODAY)]
-    # 画像が本当に表示できるかを確かめる（まだ確かめていないものだけ。サイトは「写真あり」を上に並べるので、リンク切れが上に来ないように）
-    check = sorted({cache[p][0] for _, p in items if p in cache and cache[p][0] and len(cache[p]) < 3})
-    print(f"画像を確かめる {len(check)}", flush=True)
-    with cf.ThreadPoolExecutor(16) as ex:
-        okmap = dict(zip(check, ex.map(img_ok, check)))
-    for page, c in cache.items():
-        if c[0] in okmap:
-            cache[page] = [c[0] if okmap[c[0]] else "", c[1], 1]
+    def verify(pages):   # 画像が本当に表示できるかを確かめる（まだ確かめていないものだけ。サイトは「写真あり」を上に並べるので、リンク切れが上に来ないように）
+        check = sorted({cache[p][0] for p in pages if p in cache and cache[p][0] and len(cache[p]) < 3})
+        with cf.ThreadPoolExecutor(16) as ex:
+            okmap = dict(zip(check, ex.map(img_ok, check)))
+        for p in pages:
+            if p in cache and cache[p][0] in okmap:
+                cache[p] = [cache[p][0] if okmap[cache[p][0]] else "", cache[p][1], 1]
+    verify({p for _, p in items})
+    done = 0
+    for i in range(0, len(todo), 100):
+        if time.time() - START > BUDGET:
+            break
+        part = todo[i:i + 100]
+        with cf.ThreadPoolExecutor(10) as ex:
+            for page, img in zip(part, ex.map(og_image, part)):
+                if img is not None:
+                    cache[page] = [img, str(TODAY)]
+        verify(part); done += len(part)
+    print(f"調べた {done} / 残り {len(todo) - done}（次の回に続きから）", flush=True)
     # サイト共通の画像（ロゴなど）は使わない：同じ画像が2つ以上のちがうページで使われていたら外す
     from collections import Counter
     uses = Counter()
@@ -174,7 +185,9 @@ def main():
                 for s in load(os.path.join(sd, f), {"spots": []})["spots"]:
                     if s.get("url"):
                         items.append((s["id"], s["url"]))
-        res["spots"] = collect(items, cache, bl)
+        top = [x[0] for l in zip_longest(*load(os.path.join(sd, "popular.json"), {}).values()) for x in l if x]   # トップに出る定番から先に
+        url = dict(items)
+        res["spots"] = collect(items, cache, bl, [url[i] for i in top if i in url])
         hand(res["spots"], items, cache, bl)
         print("スポットの画像", len(res["spots"]), "/", len(items))
     else:
