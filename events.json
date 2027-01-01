@@ -1176,6 +1176,20 @@
    "enT": 1
   },
   {
+   "id": "pk27b-2574",
+   "title": "大阪国際空港周辺デジタルスタンプラリー",
+   "pref": "27",
+   "area": "箕面市",
+   "venue": "7市(箕面市、池田市、伊丹市、川西市、吹田市、宝塚市、豊中市)合計29スポット",
+   "cat": "フェス・祭り",
+   "start": "2026-09-14",
+   "end": "2027-01-12",
+   "url": "https://minohkankou.net/seasonalinfo/2574/",
+   "src": "箕面市観光協会",
+   "en": "Osaka International Airport Area Digital Stamp Rally",
+   "enT": 1
+  },
+  {
    "id": "pk28b-1985",
    "title": "ひめのみち",
    "pref": "28",
@@ -2313,6 +2327,20 @@
    "enT": 1
   },
   {
+   "id": "pk27b-2524",
+   "title": "箕面公園昆虫館 企画展「じゅえき太郎のすべて」",
+   "pref": "27",
+   "area": "箕面市",
+   "venue": "館内企画展示コーナー",
+   "cat": "展示会",
+   "start": "2026-10-06",
+   "end": "2027-01-11",
+   "url": "https://minohkankou.net/seasonalinfo/2524/",
+   "src": "箕面市観光協会",
+   "en": "Minoh Park Insects Museum Exhibition: All about Juekitaro",
+   "enT": 1
+  },
+  {
    "id": "izumo-yayoi-urushi-2026",
    "title": "出雲弥生の森博物館 ギャラリー展「出雲のうるし～伝統工芸の源流を探る～」",
    "pref": "32",
@@ -2721,6 +2749,20 @@
    "url": "https://aichinow.pref.aichi.jp/events/detail/4033/",
    "src": "Aichi Now（愛知県公式観光サイト）",
    "en": "Setogura Museum: Poetry of Clay - Aito Union Ceramics Club",
+   "enT": 1
+  },
+  {
+   "id": "pk24-41677",
+   "title": "心・技・体 伊賀忍者道場",
+   "pref": "24",
+   "area": "伊賀市",
+   "venue": "伊賀市中心市街地",
+   "cat": "フェス・祭り",
+   "start": "2026-10-10",
+   "end": "2027-07-22",
+   "url": "https://www.kankomie.or.jp/event/41677",
+   "src": "観光三重",
+   "en": "Iga Ninja Dojo: Mind, Skill and Body",
    "enT": 1
   },
   {
@@ -5796,6 +5838,20 @@
    "url": "https://aichinow.pref.aichi.jp/events/detail/4191/",
    "src": "Aichi Now（愛知県公式観光サイト）",
    "en": "Exhibition: How to See Radio (Showa Everyday Life Museum)",
+   "enT": 1
+  },
+  {
+   "id": "pk26b-eid999",
+   "title": "【加悦鉄道開業100周年プロジェクト実行委員会】11/7より 加悦鉄道開業100周年記念スタンプラリー",
+   "pref": "26",
+   "area": "与謝野町",
+   "venue": "与謝野町",
+   "cat": "フェス・祭り",
+   "start": "2026-11-07",
+   "end": "2027-03-28",
+   "url": "https://yosano-kankou.net/latestinfo/%e3%80%90%e5%8a%a0%e6%82%a6%e9%89%84%e9%81%93%e9%96%8b%e6%a5%ad100%e5%91%a8%e5%b9%b4%e3%83%97%e3%83%ad%e3%82%b8%e3%82%a7%e3%82%af%e3%83%88%e5%ae%9f%e8%a1%8c%e5%a7%94%e5%93%a1%e4%bc%9a%e3%80%9111-7/",
+   "src": "海の京都（海の京都DMO）",
+   "en": "Kaya Railway 100th Anniversary Stamp Rally",
    "enT": 1
   },
   {
@@ -9849,6 +9905,20 @@
    "enT": 1
   },
   {
+   "id": "pk26b-eid1056",
+   "title": "福知山城天守閣再建40周年記念特別展 第3弾「福知山城天守閣 再建工事写真」展開催中",
+   "pref": "26",
+   "area": "福知山市",
+   "venue": "福知山市",
+   "cat": "展示会",
+   "start": "2026-12-01",
+   "end": "2027-03-31",
+   "url": "https://dokkoise.com/%e7%a6%8f%e7%9f%a5%e5%b1%b1%e5%9f%8e%e5%a4%a9%e5%ae%88%e9%96%a3%e5%86%8d%e5%bb%ba40%e5%91%a8%e5%b9%b4%e8%a8%98%e5%bf%b5%e7%89%b9%e5%88%a5%e5%b1%95%e3%80%80%e7%ac%ac3%e5%bc%be%e3%80%8c%e7%a6%8f/",
+   "src": "海の京都（海の京都DMO）",
+   "en": "Fukuchiyama Castle Keep 40th Anniversary Part 3: Reconstruction Photo Exhibition",
+   "enT": 1
+  },
+  {
    "id": "pk28d-10042",
    "title": "トワイライトチケット",
    "pref": "28",
@@ -12000,7 +12070,7 @@
   },
   {
    "id": "pk46c-kikakutenswordsofsatsuma",
-   "title": "黎明館企画展「さつまの刀-900年の匠のしごと-」",
+   "title": "鹿児島県/黎明館企画展「さつまの刀-900年の匠のしごと-」",
    "pref": "46",
    "area": "鹿児島市",
    "venue": "黎明館3階企画展示室",
@@ -12008,9 +12078,7 @@
    "start": "2026-12-10",
    "end": "2027-02-28",
    "url": "https://www.pref.kagoshima.jp/reimeikan/kikakuten_swordsofsatsuma.html",
-   "src": "黎明館",
-   "en": "Reimeikan Exhibition: Swords of Satsuma - 900 Years of Craftsmanship",
-   "enT": 1
+   "src": "黎明館"
   },
   {
    "id": "pk02-6836",
@@ -12452,6 +12520,20 @@
    "url": "https://www.himeji-kanko.jp/event/2054/",
    "src": "姫路観光なび（姫路観光コンベンションビューロー）",
    "en": "Hime no Michi (Princess Road)",
+   "enT": 1
+  },
+  {
+   "id": "pk29-sleo46h62c",
+   "title": "特別陳列 春日若宮おん祭の信仰と美術【奈良国立博物館(ならこくりつはくぶつかん)】",
+   "pref": "29",
+   "area": "奈良市",
+   "venue": "奈良国立博物館 新館 第3室",
+   "cat": "フェス・祭り",
+   "start": "2026-12-12",
+   "end": "2027-01-17",
+   "url": "https://yamatoji.nara-kankou.or.jp/04public/02museum/01north_area/nara-kokuritsuhakubutsukan/event/sleo46h62c/",
+   "src": "あをによし なら旅ネット（奈良県ビジターズビューロー）",
+   "en": "Special Display: Faith and Art of the Kasuga Wakamiya On-Matsuri (Nara National Museum)",
    "enT": 1
   },
   {
@@ -14519,6 +14601,18 @@
    "enT": 1
   },
   {
+   "id": "pk14e-10469ganaevent",
+   "title": "雪・そり遊び広場",
+   "pref": "14",
+   "area": "箱根町",
+   "venue": "箱根園",
+   "cat": "フェス・祭り",
+   "start": "2026-12-24",
+   "end": "2027-02-23",
+   "url": "https://www.hakone.or.jp/10469?gana=event",
+   "src": "箱根町観光協会"
+  },
+  {
    "id": "pk18-8510",
    "title": "パネル展「福井の地理~福井県ってどんなトコ?~」",
    "pref": "18",
@@ -15100,20 +15194,6 @@
    "enT": 1
   },
   {
-   "id": "pk24-8192",
-   "title": "【頭之宮四方神社】 社頭修祓",
-   "pref": "24",
-   "area": "大紀町",
-   "venue": "頭之宮四方神社",
-   "cat": "フェス・祭り",
-   "start": "2026-12-26",
-   "end": "2027-01-12",
-   "url": "https://www.kankomie.or.jp/event/8192",
-   "src": "観光三重",
-   "en": "Kobenomiya Yomo Shrine: Purification Ritual in Front of the Shrine",
-   "enT": 1
-  },
-  {
    "id": "pk24-8193",
    "title": "【頭之宮四方神社】 水取神事(如月神事)",
    "pref": "24",
@@ -15457,19 +15537,6 @@
    "enT": 1
   },
   {
-   "id": "tokyodome-20261229-heysayjump-2",
-   "title": "Hey! Say! JUMP DOME TOUR 2026-2027 Juliet（東京）",
-   "pref": "13",
-   "area": "文京区",
-   "venue": "東京ドーム",
-   "cat": "ライブ",
-   "start": "2026-12-29",
-   "end": "2027-01-01",
-   "url": "https://starto.jp/s/p/live/10602",
-   "src": "https://www.tokyo-dome.co.jp/dome/event/schedule.html?date=2027-01-01",
-   "en": "Hey! Say! JUMP DOME TOUR 2026-2027 Juliet (Tokyo Dome)"
-  },
-  {
    "id": "yumeminato-hitsuji-2027",
    "title": "なりきり！ひつじランド",
    "pref": "31",
@@ -15538,89 +15605,6 @@
    "enT": 1
   },
   {
-   "title": "大本山永平寺 初詣",
-   "pref": "18",
-   "area": "永平寺町",
-   "venue": "大本山永平寺",
-   "start": "2026-12-31",
-   "end": "2027-01-01",
-   "url": "https://daihonzan-eiheiji.com/news35.html",
-   "src": "大本山永平寺",
-   "id": "hm-d4ac7c0a",
-   "cat": "フェス・祭り",
-   "en": "Eihei-ji Temple New Year Visit (Hatsumode)",
-   "enT": 1
-  },
-  {
-   "id": "kyoceradome-20261231-naniwadanshi",
-   "title": "なにわ男子 DOME LIVE 2026-2027「ND⁵+」～あけおめぇ 初夢ぇ Stay with MEE～",
-   "pref": "27",
-   "area": "大阪市西区",
-   "venue": "京セラドーム大阪",
-   "cat": "ライブ",
-   "start": "2026-12-31",
-   "end": "2027-01-01",
-   "url": "https://www.kyoceradome-osaka.jp/events/?yearId=2026&monthId=12&cat=",
-   "src": "https://www.kyoceradome-osaka.jp/events/?yearId=2026&monthId=12&cat=",
-   "en": "Naniwa Danshi DOME LIVE 2026-2027 ND5+ (Kyocera Dome Osaka)"
-  },
-  {
-   "id": "pk02-9715",
-   "title": "2027八甲田丸カウントダウン",
-   "pref": "02",
-   "area": "青森市",
-   "venue": "青函連絡船メモリアルシップ八甲田丸",
-   "cat": "フェス・祭り",
-   "start": "2026-12-31",
-   "end": "2027-01-01",
-   "url": "https://www.city.aomori.aomori.jp/bunka_sports_kankou/bunka_geijutsu/events/1009345.html",
-   "src": "青森県観光情報サイト Amazing AOMORI",
-   "en": "2027 Hakkoda-maru Countdown",
-   "enT": 1
-  },
-  {
-   "id": "pk04-id4387",
-   "title": "瑞巌寺の除夜の鐘・火鈴呪法(こうりんじゅほう)",
-   "pref": "04",
-   "area": "松島町",
-   "venue": "宮城郡松島町松島字町内91",
-   "cat": "フェス・祭り",
-   "start": "2026-12-31",
-   "end": "2027-01-01",
-   "url": "https://www.miyagi-kankou.or.jp/kakikomi/detail.php?id=4387",
-   "src": "宮城まるごと探訪（宮城県観光連盟）",
-   "en": "Zuigan-ji Temple New Year's Eve Bell & Fire Bell Ritual",
-   "enT": 1
-  },
-  {
-   "id": "pk04-id7248",
-   "title": "除夜の鐘を鳴らす会",
-   "pref": "04",
-   "area": "白石市",
-   "venue": "宮城県白石市益岡町1-16",
-   "cat": "フェス・祭り",
-   "start": "2026-12-31",
-   "end": "2027-01-01",
-   "url": "https://www.miyagi-kankou.or.jp/kakikomi/detail.php?id=7248",
-   "src": "宮城まるごと探訪（宮城県観光連盟）",
-   "en": "New Year's Eve Bell Ringing",
-   "enT": 1
-  },
-  {
-   "id": "pk05-1139",
-   "title": "一日市裸参り",
-   "pref": "05",
-   "area": "八郎潟町",
-   "venue": "一日市コミュニティ防災センターで水垢離がスタートし、町内の神社を参拝します。",
-   "cat": "フェス・祭り",
-   "start": "2026-12-31",
-   "end": "2027-01-01",
-   "url": "https://www.town.hachirogata.akita.jp/chosei/1001525/1001526/1001753.html",
-   "src": "秋田県公式観光サイト アキタファン",
-   "en": "Tsuitachi-ichi Naked Shrine Visit",
-   "enT": 1
-  },
-  {
    "id": "pk12-13481",
    "title": "令和9年 上総国一之宮玉前神社初詣",
    "pref": "12",
@@ -15632,76 +15616,6 @@
    "url": "https://tamasaki.org/index.htm",
    "src": "まるごとe! ちば（千葉県公式観光サイト）",
    "en": "Kazusa Ichinomiya Tamasaki Shrine New Year Visit (Hatsumode)",
-   "enT": 1
-  },
-  {
-   "id": "pk13f-article7080",
-   "title": "カウントダウンパーティー 2026 / 2027",
-   "pref": "13",
-   "area": "新宿区",
-   "venue": "新宿区",
-   "cat": "フェス・祭り",
-   "start": "2026-12-31",
-   "end": "2027-01-01",
-   "url": "https://www.kanko-shinjuku.jp/event/-/article_7080.html",
-   "src": "新宿観光振興協会",
-   "en": "Countdown Party 2026 / 2027",
-   "enT": 1
-  },
-  {
-   "id": "pk13o-8638",
-   "title": "第六回 竹灯籠回廊",
-   "pref": "13",
-   "area": "青梅市",
-   "venue": "下山八幡神社",
-   "cat": "フェス・祭り",
-   "start": "2026-12-31",
-   "end": "2027-01-01",
-   "url": "https://www.omekanko.gr.jp/event/8638/",
-   "src": "青梅市観光協会",
-   "en": "6th Bamboo Lantern Corridor",
-   "enT": 1
-  },
-  {
-   "id": "pk14-7923",
-   "title": "リザーブドクルーズ 「2026~2027カウントダウンクルーズ」",
-   "pref": "14",
-   "area": "横浜市西区",
-   "venue": "リザーブドクルーズ 「2026~2027カウントダウンクルーズ」【横浜市】",
-   "cat": "フェス・祭り",
-   "start": "2026-12-31",
-   "end": "2027-01-01",
-   "url": "https://reservedcruise.com/countdown-cruise.html?ref=top_banner_countdown",
-   "src": "神奈川県観光協会 観光かながわNOW",
-   "en": "Reserved Cruise: 2026-2027 Countdown Cruise",
-   "enT": 1
-  },
-  {
-   "id": "pk14a-evbidyw11973",
-   "title": "ザ・カハラ・ホテル&リゾート 横浜 華やかな年越しの夜「Count Down Party 2026-2027」",
-   "pref": "14",
-   "area": "横浜市",
-   "venue": "THE KAHALA Lounge(ザ・カハラ・ホテル&リゾート 横浜 14階) Google map",
-   "cat": "フェス・祭り",
-   "start": "2026-12-31",
-   "end": "2027-01-01",
-   "url": "https://thekahala.jp/yokohama/event/5494/",
-   "src": "横浜市観光情報 Yokohama Official Visitors' Guide",
-   "en": "The Kahala Hotel & Resort Yokohama: Count Down Party 2026-2027",
-   "enT": 1
-  },
-  {
-   "id": "pk14a-evbidyw13563",
-   "title": "イヤーエンド&カウントダウンパーティー 2026-2027 The Union Bar & Lounge (ザ・ユニオンバー&ラウンジ)",
-   "pref": "14",
-   "area": "横浜市",
-   "venue": "ハイアット リージェンシー 横浜 1階 The Union Bar & Lounge ザ・ユニオン バー & ラウンジ ",
-   "cat": "フェス・祭り",
-   "start": "2026-12-31",
-   "end": "2027-01-01",
-   "url": "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw13563",
-   "src": "横浜市観光情報 Yokohama Official Visitors' Guide",
-   "en": "Year-End & Countdown Party 2026-2027 (The Union Bar & Lounge)",
    "enT": 1
   },
   {
@@ -15730,34 +15644,6 @@
    "url": "https://www.moeginomura.co.jp/event/detail/shinshun2027/",
    "src": "萌木の村",
    "en": "The World of Music Boxes with a Musician",
-   "enT": 1
-  },
-  {
-   "id": "pk23-1901",
-   "title": "三ヶ根山スカイライン 初日の出を見に行こう",
-   "pref": "23",
-   "area": "西尾市",
-   "venue": "三ヶ根山スカイライン山頂駐車場",
-   "cat": "フェス・祭り",
-   "start": "2026-12-31",
-   "end": "2027-01-01",
-   "url": "https://aichinow.pref.aichi.jp/events/detail/1901/",
-   "src": "Aichi Now（愛知県公式観光サイト）",
-   "en": "Mt. Sangane Skyline: Let's Go See the First Sunrise",
-   "enT": 1
-  },
-  {
-   "id": "pk23-2878",
-   "title": "ごせんだらまつり",
-   "pref": "23",
-   "area": "田原市",
-   "venue": "伊良湖神社",
-   "cat": "フェス・祭り",
-   "start": "2026-12-31",
-   "end": "2027-01-01",
-   "url": "https://aichinow.pref.aichi.jp/events/detail/2878/",
-   "src": "Aichi Now（愛知県公式観光サイト）",
-   "en": "Gosendara Festival",
    "enT": 1
   },
   {
@@ -15957,16 +15843,18 @@
    "enT": 1
   },
   {
-   "id": "pk26b-eid1022",
-   "title": "TANGO COUNTDOWN 2026 to 2027",
-   "pref": "26",
-   "area": "京丹後市",
-   "venue": "京丹後市",
+   "id": "pk27b-2757",
+   "title": "【帝釈寺】 初詣・新春行事のご案内",
+   "pref": "27",
+   "area": "箕面市",
+   "venue": "帝釈寺",
    "cat": "フェス・祭り",
    "start": "2026-12-31",
-   "end": "2027-01-01",
-   "url": "https://www.kyotango.gr.jp/events/event/55625/",
-   "src": "海の京都（海の京都DMO）"
+   "end": "2027-01-03",
+   "url": "https://minohkankou.net/seasonalinfo/2757/",
+   "src": "箕面市観光協会",
+   "en": "Taishaku-ji Temple: Hatsumode & New Year Events",
+   "enT": 1
   },
   {
    "id": "pk29-1aiejo5ney",
@@ -15980,20 +15868,6 @@
    "url": "https://yamatoji.nara-kankou.or.jp/01shaji/02tera/03east_area/hasedera/event/1aiejo5ney/",
    "src": "あをによし なら旅ネット（奈良県ビジターズビューロー）",
    "en": "Kannon Mando-e: Ten Thousand Lights (Hase-dera Temple)",
-   "enT": 1
-  },
-  {
-   "id": "pk29a-10319",
-   "title": "徹宵坐禅会/三松寺",
-   "pref": "29",
-   "area": "奈良市",
-   "venue": "三松寺",
-   "cat": "フェス・祭り",
-   "start": "2026-12-31",
-   "end": "2027-01-01",
-   "url": "https://narashikanko.or.jp/event/detail_10319.html",
-   "src": "奈良市観光協会",
-   "en": "All-Night Zazen Meditation (Sansho-ji Temple)",
    "enT": 1
   },
   {
@@ -16011,102 +15885,6 @@
    "enT": 1
   },
   {
-   "id": "pk33-15453",
-   "title": "ブラジリアンパーク鷲羽山ハイランド COUNT DOWN 2027 NEW YEAR",
-   "pref": "33",
-   "area": "倉敷市",
-   "venue": "ブラジリアンパーク鷲羽山ハイランド",
-   "cat": "フェス・祭り",
-   "start": "2026-12-31",
-   "end": "2027-01-01",
-   "url": "https://www.w-highland.co.jp/news/?#an1796889577_1514",
-   "src": "岡山観光WEB",
-   "en": "Brazilian Park Washuzan Highland COUNT DOWN 2027 NEW YEAR",
-   "enT": 1
-  },
-  {
-   "id": "pk33-15891",
-   "title": "上寺山両詣りライトアップ",
-   "pref": "33",
-   "area": "瀬戸内市",
-   "venue": "上寺山頂",
-   "cat": "公園・庭園",
-   "start": "2026-12-31",
-   "end": "2027-01-01",
-   "url": "https://yokeiji.or.jp/topics/#topicsID1423",
-   "src": "岡山観光WEB",
-   "en": "Kamiderayama Ryo-mairi Light-Up",
-   "enT": 1
-  },
-  {
-   "id": "pk35-18888",
-   "title": "カウントダウン花火2027 in UBE",
-   "pref": "35",
-   "area": "宇部市",
-   "venue": "宇部港埠頭",
-   "cat": "フェス・祭り",
-   "start": "2026-12-31",
-   "end": "2027-01-01",
-   "url": "https://www.yckk.jp/ken-nan/",
-   "src": "おいでませ山口へ（山口県観光連盟）",
-   "en": "Countdown Fireworks 2027 in UBE",
-   "enT": 1
-  },
-  {
-   "id": "pk36-1851",
-   "title": "TOKUSHIMA COUNTDOWN 2027",
-   "pref": "36",
-   "area": "徳島市",
-   "venue": "徳島市 万代中央ふ頭",
-   "cat": "フェス・祭り",
-   "start": "2026-12-31",
-   "end": "2027-01-01",
-   "url": "https://www.awanavi.jp/archives/event/1851",
-   "src": "阿波ナビ（徳島県観光情報サイト）"
-  },
-  {
-   "id": "pk40-10992",
-   "title": "上久原白山神社獅子舞",
-   "pref": "40",
-   "area": "久山町",
-   "venue": "久山町",
-   "cat": "フェス・祭り",
-   "start": "2026-12-31",
-   "end": "2027-01-01",
-   "url": "https://www.town.hisayama.fukuoka.jp/soshiki/keiei_design/gyomu/kanko_joho/kanko_spot/matsuri/754.html",
-   "src": "クロスロードふくおか（福岡県観光連盟）",
-   "en": "Kamikubara Hakusan Shrine Lion Dance",
-   "enT": 1
-  },
-  {
-   "id": "pk40-11858",
-   "title": "皿倉山初日の出",
-   "pref": "40",
-   "area": "北九州市八幡東区",
-   "venue": "北九州市八幡東区",
-   "cat": "フェス・祭り",
-   "start": "2026-12-31",
-   "end": "2027-01-01",
-   "url": "https://www.crossroadfukuoka.jp/event/11858",
-   "src": "クロスロードふくおか（福岡県観光連盟）",
-   "en": "Mt. Sarakura First Sunrise",
-   "enT": 1
-  },
-  {
-   "id": "pk47-600023213",
-   "title": "琉球の宴 in 万国津梁館",
-   "pref": "47",
-   "area": "名護市",
-   "venue": "ザ・ブセナテラス 万国津梁館 サミットホール",
-   "cat": "フェス・祭り",
-   "start": "2026-12-31",
-   "end": "2027-01-01",
-   "url": "https://www.okinawastory.jp/event/600023213",
-   "src": "おきなわ物語（沖縄観光コンベンションビューロー）",
-   "en": "Ryukyu Banquet at Bankoku Shinryokan",
-   "enT": 1
-  },
-  {
    "id": "pk47-600023563",
    "title": "RYUKYU GRAND LUNCH BUFFET ~New Year Holiday~",
    "pref": "47",
@@ -16117,34 +15895,6 @@
    "end": "2027-01-03",
    "url": "https://www.okinawastory.jp/event/600023563",
    "src": "おきなわ物語（沖縄観光コンベンションビューロー）"
-  },
-  {
-   "id": "pk47-600023569",
-   "title": "摩文仁・火と鐘のまつり",
-   "pref": "47",
-   "area": "糸満市",
-   "venue": "沖縄平和祈念堂",
-   "cat": "フェス・祭り",
-   "start": "2026-12-31",
-   "end": "2027-01-01",
-   "url": "https://www.okinawastory.jp/event/600023569",
-   "src": "おきなわ物語（沖縄観光コンベンションビューロー）",
-   "en": "Mabuni Festival of Fire and Bells",
-   "enT": 1
-  },
-  {
-   "id": "pk47-600023667",
-   "title": "ロワジールで過ごす、特別な年越し。カウントダウンパーティー&新春イベント開催",
-   "pref": "47",
-   "area": "那覇市",
-   "venue": "ロワジールホテル那覇 1階ロビー",
-   "cat": "フェス・祭り",
-   "start": "2026-12-31",
-   "end": "2027-01-01",
-   "url": "https://www.okinawastory.jp/event/600023667",
-   "src": "おきなわ物語（沖縄観光コンベンションビューロー）",
-   "en": "Loisir Hotel Countdown Party & New Year Event",
-   "enT": 1
   },
   {
    "id": "pk47-600023671",
@@ -16161,19 +15911,6 @@
    "enT": 1
   },
   {
-   "id": "yokosuka-countdown-2027",
-   "title": "よこすかカウントダウン2027",
-   "pref": "14",
-   "area": "横須賀市",
-   "venue": "ヴェルニー・小栗公園 いこいの広場",
-   "cat": "フェス・祭り",
-   "start": "2026-12-31",
-   "end": "2027-01-01",
-   "url": "https://www.cocoyoko.net/event/countdown.html",
-   "src": "https://www.cocoyoko.net/event/countdown.html",
-   "en": "Yokosuka Countdown 2027"
-  },
-  {
    "id": "aquas-newyear-2027",
    "title": "しまね海洋館アクアス 2027年 新春イベント",
    "pref": "32",
@@ -16185,32 +15922,6 @@
    "url": "https://www.kankou-shimane.com/events/85994",
    "src": "https://www.kankou-shimane.com/events/85994",
    "en": "AQUAS Shimane Aquarium New Year Event 2027"
-  },
-  {
-   "id": "budokan-20270101-tmr",
-   "title": "T.M.R. NEW YEAR PARTY '27 LIVE REVOLUTION",
-   "pref": "13",
-   "area": "千代田区",
-   "venue": "日本武道館",
-   "cat": "ライブ",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.sonymusic.co.jp/artist/TMRevolution/info/589047",
-   "src": "https://www.nipponbudokan.or.jp/",
-   "en": "T.M.R. NEW YEAR PARTY '27 LIVE REVOLUTION"
-  },
-  {
-   "id": "emperorscup-106-final-2027",
-   "title": "天皇杯 JFA 第106回全日本サッカー選手権大会 決勝",
-   "pref": "13",
-   "area": "新宿区",
-   "venue": "MUFGスタジアム（国立競技場）",
-   "cat": "スポーツ",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.jfa.jp/match/emperorscup_2026/news/00037037/",
-   "src": "https://www.jfa.jp/match/emperorscup_2026/",
-   "en": "Emperor's Cup JFA 106th Japan Football Championship Final"
   },
   {
    "title": "誕生寺 初詣",
@@ -16269,20 +15980,6 @@
    "enT": 1
   },
   {
-   "title": "亀岡神社 初詣",
-   "pref": "42",
-   "area": "平戸市",
-   "venue": "亀岡神社",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://kameoka-j.jp/pages/18/",
-   "src": "亀岡神社",
-   "id": "hm-0ed13b33",
-   "cat": "フェス・祭り",
-   "en": "Kameoka Shrine New Year Visit (Hatsumode)",
-   "enT": 1
-  },
-  {
    "title": "武蔵一宮 氷川神社 初詣",
    "pref": "11",
    "area": "さいたま市大宮区",
@@ -16294,20 +15991,6 @@
    "id": "hm-10411c27",
    "cat": "フェス・祭り",
    "en": "Musashi Ichinomiya Hikawa Shrine New Year Visit (Hatsumode)",
-   "enT": 1
-  },
-  {
-   "title": "石鎚神社 初詣",
-   "pref": "38",
-   "area": "西条市",
-   "venue": "石鎚神社",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://ishizuchisan.jp/event/event01/",
-   "src": "石鎚神社",
-   "id": "hm-14d181ca",
-   "cat": "フェス・祭り",
-   "en": "Ishizuchi Shrine New Year Visit (Hatsumode)",
    "enT": 1
   },
   {
@@ -16549,20 +16232,6 @@
    "enT": 1
   },
   {
-   "title": "長谷寺 初詣",
-   "pref": "29",
-   "area": "桜井市",
-   "venue": "長谷寺",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.hasedera.or.jp/",
-   "src": "長谷寺",
-   "id": "hm-33b6f6de",
-   "cat": "フェス・祭り",
-   "en": "Hase-dera Temple New Year Visit (Hatsumode)",
-   "enT": 1
-  },
-  {
    "title": "観心寺 初詣",
    "pref": "27",
    "area": "河内長野市",
@@ -16661,20 +16330,6 @@
    "enT": 1
   },
   {
-   "title": "射水神社 初詣",
-   "pref": "16",
-   "area": "高岡市",
-   "venue": "射水神社",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.imizujinjya.or.jp/",
-   "src": "射水神社",
-   "id": "hm-43d5805c",
-   "cat": "フェス・祭り",
-   "en": "Imizu Shrine New Year Visit (Hatsumode)",
-   "enT": 1
-  },
-  {
    "title": "宇佐神宮 初詣",
    "pref": "44",
    "area": "宇佐市",
@@ -16728,20 +16383,6 @@
    "id": "hm-4e4afdb1",
    "cat": "フェス・祭り",
    "en": "Oarai Isosaki Shrine New Year Visit (Hatsumode)",
-   "enT": 1
-  },
-  {
-   "title": "日枝神社 初詣",
-   "pref": "13",
-   "area": "千代田区",
-   "venue": "日枝神社",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.hiejinja.net/",
-   "src": "日枝神社",
-   "id": "hm-50c829b6",
-   "cat": "フェス・祭り",
-   "en": "Hie Shrine New Year Visit (Hatsumode)",
    "enT": 1
   },
   {
@@ -16868,20 +16509,6 @@
    "id": "hm-67a4b875",
    "cat": "フェス・祭り",
    "en": "Otori Taisha New Year Visit (Hatsumode)",
-   "enT": 1
-  },
-  {
-   "title": "岩木山神社 初詣",
-   "pref": "02",
-   "area": "弘前市",
-   "venue": "岩木山神社",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://iwakiyamajinja.or.jp/saitenreki/",
-   "src": "岩木山神社",
-   "id": "hm-681c56b1",
-   "cat": "フェス・祭り",
-   "en": "Iwakiyama Shrine New Year Visit (Hatsumode)",
    "enT": 1
   },
   {
@@ -17039,20 +16666,6 @@
    "enT": 1
   },
   {
-   "title": "門戸厄神 東光寺 初詣",
-   "pref": "28",
-   "area": "西宮市",
-   "venue": "門戸厄神 東光寺",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://mondoyakujin.or.jp/event/",
-   "src": "門戸厄神 東光寺",
-   "id": "hm-78c27418",
-   "cat": "フェス・祭り",
-   "en": "Mondo Yakujin Toko-ji Temple New Year Visit (Hatsumode)",
-   "enT": 1
-  },
-  {
    "title": "鑁阿寺 初詣",
    "pref": "09",
    "area": "足利市",
@@ -17078,34 +16691,6 @@
    "id": "hm-7ad53124",
    "cat": "フェス・祭り",
    "en": "Hofu Tenmangu New Year Visit (Hatsumode)",
-   "enT": 1
-  },
-  {
-   "title": "善知鳥神社 初詣",
-   "pref": "02",
-   "area": "青森市",
-   "venue": "善知鳥神社",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://utojinja.sakura.ne.jp/about.html",
-   "src": "善知鳥神社",
-   "id": "hm-7c1f7857",
-   "cat": "フェス・祭り",
-   "en": "Uto Shrine New Year Visit (Hatsumode)",
-   "enT": 1
-  },
-  {
-   "title": "中尊寺 初詣",
-   "pref": "03",
-   "area": "平泉町",
-   "venue": "中尊寺",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.chusonji.or.jp/event/index.html",
-   "src": "中尊寺",
-   "id": "hm-7ed4d278",
-   "cat": "フェス・祭り",
-   "en": "Chuson-ji Temple New Year Visit (Hatsumode)",
    "enT": 1
   },
   {
@@ -17221,20 +16806,6 @@
    "enT": 1
   },
   {
-   "title": "神田明神 初詣",
-   "pref": "13",
-   "area": "千代田区",
-   "venue": "神田明神",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.kandamyoujin.or.jp/event/detail/?id=2",
-   "src": "神田明神",
-   "id": "hm-8f5fcab8",
-   "cat": "フェス・祭り",
-   "en": "Kanda Myojin New Year Visit (Hatsumode)",
-   "enT": 1
-  },
-  {
    "title": "久能山東照宮 初詣",
    "pref": "22",
    "area": "静岡市駿河区",
@@ -17246,20 +16817,6 @@
    "id": "hm-908c2eae",
    "cat": "フェス・祭り",
    "en": "Kunozan Toshogu New Year Visit (Hatsumode)",
-   "enT": 1
-  },
-  {
-   "title": "太皷谷稲成神社 初詣",
-   "pref": "32",
-   "area": "津和野町",
-   "venue": "太皷谷稲成神社",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://taikodani.jp/pages/57/",
-   "src": "太皷谷稲成神社",
-   "id": "hm-91f5cae7",
-   "cat": "フェス・祭り",
-   "en": "Taikodani Inari Shrine New Year Visit (Hatsumode)",
    "enT": 1
   },
   {
@@ -17557,20 +17114,6 @@
    "enT": 1
   },
   {
-   "title": "城南宮 初詣",
-   "pref": "26",
-   "area": "京都市伏見区",
-   "venue": "城南宮",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.jonangu.com/hatsumoude.html",
-   "src": "城南宮",
-   "id": "hm-af95eefc",
-   "cat": "フェス・祭り",
-   "en": "Jonangu Shrine New Year Visit (Hatsumode)",
-   "enT": 1
-  },
-  {
    "title": "草戸稲荷神社 初詣",
    "pref": "34",
    "area": "福山市",
@@ -17582,20 +17125,6 @@
    "id": "hm-b151f843",
    "cat": "フェス・祭り",
    "en": "Kusado Inari Shrine New Year Visit (Hatsumode)",
-   "enT": 1
-  },
-  {
-   "title": "劔神社 初詣",
-   "pref": "18",
-   "area": "越前町",
-   "venue": "劔神社",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.tsurugi-jinja.jp/hatsumode/",
-   "src": "劔神社",
-   "id": "hm-b24ff18c",
-   "cat": "フェス・祭り",
-   "en": "Tsurugi Shrine New Year Visit (Hatsumode)",
    "enT": 1
   },
   {
@@ -17624,20 +17153,6 @@
    "id": "hm-b6080ca8",
    "cat": "フェス・祭り",
    "en": "Negoro-ji Temple New Year Visit (Hatsumode)",
-   "enT": 1
-  },
-  {
-   "title": "高徳院（鎌倉大仏） 初詣",
-   "pref": "14",
-   "area": "鎌倉市",
-   "venue": "高徳院（鎌倉大仏）",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.kotoku-in.jp/site/",
-   "src": "高徳院（鎌倉大仏）",
-   "id": "hm-b9d85f92",
-   "cat": "フェス・祭り",
-   "en": "Kotoku-in Temple (Great Buddha of Kamakura) New Year Visit (Hatsumode)",
    "enT": 1
   },
   {
@@ -17725,20 +17240,6 @@
    "enT": 1
   },
   {
-   "title": "藤崎八旛宮 初詣",
-   "pref": "43",
-   "area": "熊本市中央区",
-   "venue": "藤崎八旛宮",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://fujisakigu.or.jp/schedule/1_saitansai-2027/",
-   "src": "藤崎八旛宮",
-   "id": "hm-c35dd10c",
-   "cat": "フェス・祭り",
-   "en": "Fujisaki Hachimangu New Year Visit (Hatsumode)",
-   "enT": 1
-  },
-  {
    "title": "伏見稲荷大社 初詣",
    "pref": "26",
    "area": "京都市伏見区",
@@ -17750,20 +17251,6 @@
    "id": "hm-c45b6ef0",
    "cat": "フェス・祭り",
    "en": "Fushimi Inari Taisha New Year Visit (Hatsumode)",
-   "enT": 1
-  },
-  {
-   "title": "平安神宮 初詣",
-   "pref": "26",
-   "area": "京都市左京区",
-   "venue": "平安神宮",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.pref.kyoto.jp/fukei/kotu/kisei_k/rinji_kisei/index.html",
-   "src": "京都府警察（年末年始の臨時交通規制）",
-   "id": "hm-c5823f9b",
-   "cat": "フェス・祭り",
-   "en": "Heian Jingu New Year Visit (Hatsumode)",
    "enT": 1
   },
   {
@@ -17806,20 +17293,6 @@
    "id": "hm-cbba004a",
    "cat": "フェス・祭り",
    "en": "Kotohira-gu Shrine (Konpira-san) New Year Visit (Hatsumode)",
-   "enT": 1
-  },
-  {
-   "title": "日光東照宮 初詣",
-   "pref": "09",
-   "area": "日光市",
-   "venue": "日光東照宮",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.toshogu.jp/pages/24?detail=1&b_id=117&r_id=51",
-   "src": "日光東照宮",
-   "id": "hm-cbe5bed2",
-   "cat": "フェス・祭り",
-   "en": "Nikko Toshogu New Year Visit (Hatsumode)",
    "enT": 1
   },
   {
@@ -17921,20 +17394,6 @@
    "enT": 1
   },
   {
-   "title": "來宮神社 初詣",
-   "pref": "22",
-   "area": "熱海市",
-   "venue": "來宮神社",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://kinomiya.or.jp/top/overview/annual_event/",
-   "src": "來宮神社",
-   "id": "hm-d688d9f7",
-   "cat": "フェス・祭り",
-   "en": "Kinomiya Shrine New Year Visit (Hatsumode)",
-   "enT": 1
-  },
-  {
    "title": "大神神社 初詣",
    "pref": "29",
    "area": "桜井市",
@@ -17960,6 +17419,20 @@
    "id": "hm-d7a991d3",
    "cat": "フェス・祭り",
    "en": "Yasaka Shrine New Year Visit (Hatsumode)",
+   "enT": 1
+  },
+  {
+   "title": "春日大社 初詣",
+   "pref": "29",
+   "area": "奈良市",
+   "venue": "春日大社",
+   "start": "2027-01-01",
+   "end": "2027-01-03",
+   "url": "https://www.kasugataisha.or.jp/news/2026/9854/",
+   "src": "春日大社",
+   "id": "hm-d96a129a",
+   "cat": "フェス・祭り",
+   "en": "Kasuga Taisha New Year Visit (Hatsumode)",
    "enT": 1
   },
   {
@@ -18103,20 +17576,6 @@
    "enT": 1
   },
   {
-   "title": "宇都宮二荒山神社 初詣",
-   "pref": "09",
-   "area": "宇都宮市",
-   "venue": "宇都宮二荒山神社",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://futaarayamajinja.jp/nenkan/",
-   "src": "宇都宮二荒山神社",
-   "id": "hm-ed5e6434",
-   "cat": "フェス・祭り",
-   "en": "Utsunomiya Futaarayama Shrine New Year Visit (Hatsumode)",
-   "enT": 1
-  },
-  {
    "title": "立木観音 初詣",
    "pref": "25",
    "area": "大津市",
@@ -18156,20 +17615,6 @@
    "id": "hm-f23d576e",
    "cat": "フェス・祭り",
    "en": "Koma Shrine New Year Visit (Hatsumode)",
-   "enT": 1
-  },
-  {
-   "title": "水澤観世音 初詣",
-   "pref": "10",
-   "area": "渋川市",
-   "venue": "水澤観世音",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://mizusawakannon.or.jp/",
-   "src": "水澤観世音",
-   "id": "hm-f2551dbe",
-   "cat": "フェス・祭り",
-   "en": "Mizusawa Kannon New Year Visit (Hatsumode)",
    "enT": 1
   },
   {
@@ -18271,71 +17716,6 @@
    "enT": 1
   },
   {
-   "id": "katori-jingu-hatsumode-2027",
-   "title": "香取神宮 初詣（令和9年）",
-   "pref": "12",
-   "area": "香取市",
-   "venue": "香取神宮",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://katori-jingu.or.jp/2026/12/21/%e4%bb%a4%e5%92%8c9%e5%b9%b4%e5%88%9d%e8%a9%a3%e6%83%85%e5%a0%b1/",
-   "src": "https://katori-jingu.or.jp/2026/12/21/%e4%bb%a4%e5%92%8c9%e5%b9%b4%e5%88%9d%e8%a9%a3%e6%83%85%e5%a0%b1/",
-   "en": "New Year Shrine Visit at Katori Jingu 2027"
-  },
-  {
-   "id": "kawasakidaishi-ganchoo-2027",
-   "title": "川崎大師 元朝大護摩供（初詣）",
-   "pref": "14",
-   "area": "川崎市川崎区",
-   "venue": "川崎大師平間寺 大本堂",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.kawasakidaishi.com/event/jan/",
-   "src": "https://www.kawasakidaishi.com/event/jan/",
-   "en": "Kawasaki Daishi New Year's Day Grand Goma Ritual (Hatsumode)"
-  },
-  {
-   "id": "mimata-kagura-2027",
-   "title": "美又温泉 新春神楽公演",
-   "pref": "32",
-   "area": "浜田市",
-   "venue": "美又まちづくりセンター",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://kankou-hamada.or.jp/archives/19392",
-   "src": "https://kankou-hamada.or.jp/archives/19392",
-   "en": "Mimata Onsen New Year Kagura"
-  },
-  {
-   "id": "miraitower-hatsuhinode-2027",
-   "title": "中部電力 MIRAI TOWER 2027年 展望台初日の出営業",
-   "pref": "23",
-   "area": "名古屋市中区",
-   "venue": "中部電力 MIRAI TOWER",
-   "cat": "商業施設",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.nagoya-tv-tower.co.jp/",
-   "src": "https://www.nagoya-tv-tower.co.jp/",
-   "en": "MIRAI TOWER New Year's First Sunrise Opening 2027"
-  },
-  {
-   "id": "mitoonsen-kagura-2027",
-   "title": "美都温泉 新春神楽公演2027",
-   "pref": "32",
-   "area": "益田市",
-   "venue": "美都温泉 湯元館",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.kankou-shimane.com/events/86207",
-   "src": "https://www.kankou-shimane.com/events/86207",
-   "en": "Mito Onsen New Year Kagura 2027"
-  },
-  {
    "id": "miyako-shichifukujin-2027",
    "title": "都七福神まいり",
    "pref": "26",
@@ -18388,140 +17768,6 @@
    "en": "Miyazaki City Phoenix Zoo New Year Events 2027"
   },
   {
-   "id": "pk01g-1154",
-   "title": "初日の出inてっぺん",
-   "pref": "01",
-   "area": "稚内市",
-   "venue": "宗谷岬",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.north-hokkaido.com/event/detail_1154.html",
-   "src": "稚内観光協会",
-   "en": "First Sunrise at the Summit",
-   "enT": 1
-  },
-  {
-   "id": "pk03-8936",
-   "title": "三鉄お座敷列車 初日の出号",
-   "pref": "03",
-   "area": "",
-   "venue": "三陸鉄道久慈駅~野田玉川駅~普代駅~鵜鳥神社~普代駅~久慈駅",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.sanrikutetsudou.com/2026/11/24/%e5%88%9d%e6%97%a5%e3%81%ae%e5%87%ba%e5%8f%b7%e3%80%80%e9%81%8b%e8%a1%8c%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/",
-   "src": "岩手県公式観光サイト いわての旅"
-  },
-  {
-   "id": "pk03b-hachimangugantansai",
-   "title": "遠野郷八幡宮元旦祭",
-   "pref": "03",
-   "area": "遠野市",
-   "venue": "遠野郷八幡宮",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://tonojikan.jp/event/hachimangu-gantansai/",
-   "src": "遠野時間（遠野市観光協会）"
-  },
-  {
-   "id": "pk04-id1324",
-   "title": "松島湾初日の出クルーズ",
-   "pref": "04",
-   "area": "塩竈市",
-   "venue": "塩竈市",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.miyagi-kankou.or.jp/kakikomi/detail.php?id=1324",
-   "src": "宮城まるごと探訪（宮城県観光連盟）"
-  },
-  {
-   "id": "pk04-id13494",
-   "title": "黄金山神社 初詣歳旦祭",
-   "pref": "04",
-   "area": "石巻市",
-   "venue": "宮城県石巻市鮎川浜金華山5番地",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.miyagi-kankou.or.jp/kakikomi/detail.php?id=13494",
-   "src": "宮城まるごと探訪（宮城県観光連盟）"
-  },
-  {
-   "id": "pk04-id15273",
-   "title": "令和9年元旦 日本三大渓「嵯峨渓」遊覧船 初日の出クルーズ出航決定!!",
-   "pref": "04",
-   "area": "東松島市",
-   "venue": "東松島市宮戸字川原5-1(あおみな内)",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.miyagi-kankou.or.jp/kakikomi/detail.php?id=15273",
-   "src": "宮城まるごと探訪（宮城県観光連盟）"
-  },
-  {
-   "id": "pk04-id16062",
-   "title": "瑞巌寺 初詣",
-   "pref": "04",
-   "area": "松島町",
-   "venue": "宮城郡松島町松島字町内91",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.miyagi-kankou.or.jp/kakikomi/detail.php?id=16062",
-   "src": "宮城まるごと探訪（宮城県観光連盟）"
-  },
-  {
-   "id": "pk04-id21917",
-   "title": "加護坊山 初日の出",
-   "pref": "04",
-   "area": "大崎市",
-   "venue": "大崎市加護坊山自然公園",
-   "cat": "公園・庭園",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.miyagi-kankou.or.jp/kakikomi/detail.php?id=21917",
-   "src": "宮城まるごと探訪（宮城県観光連盟）"
-  },
-  {
-   "id": "pk04-id6040",
-   "title": "鹽竈神社 初詣 しおがまさま",
-   "pref": "04",
-   "area": "塩竈市",
-   "venue": "塩竈市一森山1-1",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.miyagi-kankou.or.jp/kakikomi/detail.php?id=6040",
-   "src": "宮城まるごと探訪（宮城県観光連盟）"
-  },
-  {
-   "id": "pk04-id8817",
-   "title": "奥州柳津虚空蔵尊 初詣特別祈願祭",
-   "pref": "04",
-   "area": "登米市",
-   "venue": "登米市津山町柳津字大柳津63",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.miyagi-kankou.or.jp/kakikomi/detail.php?id=8817",
-   "src": "宮城まるごと探訪（宮城県観光連盟）"
-  },
-  {
-   "id": "pk04-id8847",
-   "title": "金蛇水神社 歳旦祭・初詣",
-   "pref": "04",
-   "area": "岩沼市",
-   "venue": "岩沼市三色吉字水神7",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.miyagi-kankou.or.jp/kakikomi/detail.php?id=8847",
-   "src": "宮城まるごと探訪（宮城県観光連盟）"
-  },
-  {
    "id": "pk05a-5000044279",
    "title": "セリオンおみくじ",
    "pref": "05",
@@ -18536,48 +17782,6 @@
    "enT": 1
   },
   {
-   "id": "pk06-11355",
-   "title": "2027初日の出スノーシューハイク ~新年の朝、雪山から望む初日の出~",
-   "pref": "06",
-   "area": "川西町",
-   "venue": "川西町",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://yamagatakanko.com/festivals/detail_11355.html",
-   "src": "山形県公式観光サイト やまがたへの旅",
-   "en": "2027 First Sunrise Snowshoe Hike",
-   "enT": 1
-  },
-  {
-   "id": "pk06-12338",
-   "title": "上山城 元旦登城",
-   "pref": "06",
-   "area": "上山市",
-   "venue": "上山市",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://yamagatakanko.com/festivals/detail_12338.html",
-   "src": "山形県公式観光サイト やまがたへの旅",
-   "en": "Kaminoyama Castle New Year's Day Opening",
-   "enT": 1
-  },
-  {
-   "id": "pk07a-89",
-   "title": "鶴ヶ城元旦登閣",
-   "pref": "07",
-   "area": "会津若松市",
-   "venue": "鶴ヶ城元旦登閣",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.tsurugajo.com/tsurugajo-event/24696/",
-   "src": "会津若松観光ナビ",
-   "en": "Tsuruga Castle New Year's Day Opening",
-   "enT": 1
-  },
-  {
    "id": "pk07c-51063",
    "title": "道の駅いわき・ら・ら・ミュウ「新春イベント」",
    "pref": "07",
@@ -18589,34 +17793,6 @@
    "url": "https://kankou-iwaki.or.jp/event/51063",
    "src": "いわき市観光サイト",
    "en": "New Year Event at Roadside Station Iwaki La La Mew",
-   "enT": 1
-  },
-  {
-   "id": "pk07c-51093-0101",
-   "title": "小名浜諏訪神社 正月祭",
-   "pref": "07",
-   "area": "いわき市",
-   "venue": "いわき市",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://kankou-iwaki.or.jp/event/51093",
-   "src": "いわき市観光サイト",
-   "en": "Onahama Suwa Shrine New Year Festival",
-   "enT": 1
-  },
-  {
-   "id": "pk07c-52497",
-   "title": "イオンモールいわき小名浜 初売り運だめしくじ!",
-   "pref": "07",
-   "area": "いわき市",
-   "venue": "いわき市",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://kankou-iwaki.or.jp/event/52497",
-   "src": "いわき市観光サイト",
-   "en": "AEON Mall Iwaki Onahama: New Year First Sale Lucky Draw",
    "enT": 1
   },
   {
@@ -18690,20 +17866,6 @@
    "enT": 1
   },
   {
-   "id": "pk10a-2023",
-   "title": "ニューイヤー駅伝",
-   "pref": "10",
-   "area": "前橋市",
-   "venue": "ニューイヤー駅伝",
-   "cat": "スポーツ",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.pref.gunma.jp/page/778045.html",
-   "src": "前橋まるごとガイド（前橋観光コンベンション協会）",
-   "en": "New Year Ekiden (Relay Race)",
-   "enT": 1
-  },
-  {
    "id": "pk11a-789b9e588a5e585ace9968b5",
    "title": "仙波浅間神社 社殿特別公開",
    "pref": "11",
@@ -18760,20 +17922,6 @@
    "enT": 1
   },
   {
-   "id": "pk12-11711",
-   "title": "九十九里町元旦祭",
-   "pref": "12",
-   "area": "九十九里町",
-   "venue": "片貝中央海岸",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://maruchiba.jp/event/detail_11711.html",
-   "src": "まるごとe! ちば（千葉県公式観光サイト）",
-   "en": "Kujukuri New Year's Day Festival",
-   "enT": 1
-  },
-  {
    "id": "pk12-13516",
    "title": "笑うアシカと初笑いコンテスト 2027",
    "pref": "12",
@@ -18785,48 +17933,6 @@
    "url": "https://www.kamogawa-seaworld.jp/event/event_info/16610/",
    "src": "まるごとe! ちば（千葉県公式観光サイト）",
    "en": "Laughing Sea Lion & First Laugh Contest 2027",
-   "enT": 1
-  },
-  {
-   "id": "pk12-15191",
-   "title": "初日の出スポット",
-   "pref": "12",
-   "area": "銚子市",
-   "venue": "地球の丸く見える丘展望館",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://maruchiba.jp/event/detail_15191.html",
-   "src": "まるごとe! ちば（千葉県公式観光サイト）",
-   "en": "First Sunrise Spots",
-   "enT": 1
-  },
-  {
-   "id": "pk12-16189",
-   "title": "鋸山ロープウェー「初日の出」早朝運転",
-   "pref": "12",
-   "area": "富津市",
-   "venue": "鋸山ロープウェー山頂駅展望台",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.mt-nokogiri.co.jp/pc/topics.php?cateid=1&infoid=1151",
-   "src": "まるごとe! ちば（千葉県公式観光サイト）",
-   "en": "Nokogiriyama Ropeway First Sunrise Early Service",
-   "enT": 1
-  },
-  {
-   "id": "pk13a-id202701010714",
-   "title": "「ドラゴンクエスト」ウインドオーケストラコンサート",
-   "pref": "13",
-   "area": "千代田区",
-   "venue": "ホールC",
-   "cat": "ライブ",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20270101_0714",
-   "src": "東京国際フォーラム",
-   "en": "Dragon Quest Wind Orchestra Concert",
    "enT": 1
   },
   {
@@ -18855,20 +17961,6 @@
    "url": "https://koto-kanko.jp/event/detail.php?eid=2409",
    "src": "江東区観光協会",
    "en": "Fukagawa Tokyo Modern Hall: January Events",
-   "enT": 1
-  },
-  {
-   "id": "pk13c-id152",
-   "title": "迎光祭(令和9年1月1日)",
-   "pref": "13",
-   "area": "八王子市",
-   "venue": "髙尾山薬王院 御護摩受付所前広場",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.hkc.or.jp/event/detail.php?id=152",
-   "src": "八王子観光コンベンション協会",
-   "en": "Geiko-sai: Welcoming the Light Festival (January 1, 2027)",
    "enT": 1
   },
   {
@@ -18942,34 +18034,6 @@
    "enT": 1
   },
   {
-   "id": "pk14a-evbidyw11964",
-   "title": "横浜マリンタワーで楽しむ、2027年の初日の出",
-   "pref": "14",
-   "area": "横浜市",
-   "venue": "横浜マリンタワー Google map",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://marinetower.yokohama/events/202611053867/",
-   "src": "横浜市観光情報 Yokohama Official Visitors' Guide",
-   "en": "First Sunrise of 2027 at Yokohama Marine Tower",
-   "enT": 1
-  },
-  {
-   "id": "pk14a-evbidyw12068",
-   "title": "横浜ベイホテル東急 「お正月イベント 2027」",
-   "pref": "14",
-   "area": "横浜市",
-   "venue": "横浜ベイホテル東急 地下2階 宴会場フロア Google map",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.tokyuhotels.co.jp/yokohamabay-h/feature/newyear-event-2027/index.html",
-   "src": "横浜市観光情報 Yokohama Official Visitors' Guide",
-   "en": "The Yokohama Bay Hotel Tokyu: New Year Event 2027",
-   "enT": 1
-  },
-  {
    "id": "pk14b-id92",
    "title": "鎌倉えびす<初えびす>(本覚寺)",
    "pref": "14",
@@ -18981,20 +18045,6 @@
    "url": "https://www.trip-kamakura.com/event/detail.php?id=92",
    "src": "鎌倉市観光協会",
    "en": "Kamakura Ebisu: First Ebisu (Hongaku-ji Temple)",
-   "enT": 1
-  },
-  {
-   "id": "pk14e-10471ganaevent",
-   "title": "初日の出 特別運行",
-   "pref": "14",
-   "area": "箱根町",
-   "venue": "箱根 駒ヶ岳ロープウェー",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.hakone.or.jp/10471?gana=event",
-   "src": "箱根町観光協会",
-   "en": "First Sunrise Special Service",
    "enT": 1
   },
   {
@@ -19026,76 +18076,6 @@
    "enT": 1
   },
   {
-   "id": "pk15-15191",
-   "title": "Befcoばかうけ展望室 「初日の出鑑賞」",
-   "pref": "15",
-   "area": "新潟市中央区",
-   "venue": "Befcoばかうけ展望室(朱鷺メッセ展望室)",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.hotelnikkoniigata.jp/observatory/",
-   "src": "にいがた観光ナビ",
-   "en": "First Sunrise Viewing at Befco Bakauke Observation Deck",
-   "enT": 1
-  },
-  {
-   "id": "pk15-15192",
-   "title": "新潟県庁 18階展望回廊 年末年始開放",
-   "pref": "15",
-   "area": "新潟市中央区",
-   "venue": "新潟県庁18階 展望回廊",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.pref.niigata.lg.jp/sec/kanzai/1356854527496.html",
-   "src": "にいがた観光ナビ",
-   "en": "Niigata Prefectural Office 18F Observation Corridor: New Year Holiday Opening",
-   "enT": 1
-  },
-  {
-   "id": "pk15-43846",
-   "title": "【湯沢冬花火】中里スノーウッドスキー場",
-   "pref": "15",
-   "area": "湯沢町",
-   "venue": "湯沢町",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.angel-g.co.jp/snowinformation/ski_guide/",
-   "src": "にいがた観光ナビ",
-   "en": "Yuzawa Winter Fireworks: Nakazato Snowwood Ski Resort",
-   "enT": 1
-  },
-  {
-   "id": "pk15-43853",
-   "title": "【湯沢冬花火】湯沢中里スノーリゾート",
-   "pref": "15",
-   "area": "湯沢町",
-   "venue": "湯沢町",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://niigata-kankou.or.jp/event/detail_43853.html",
-   "src": "にいがた観光ナビ",
-   "en": "Yuzawa Winter Fireworks: Yuzawa Nakazato Snow Resort",
-   "enT": 1
-  },
-  {
-   "id": "pk15-45258",
-   "title": "元旦初日の出ファーストトラック/池の平温泉アルペンブリックスキー場",
-   "pref": "15",
-   "area": "妙高市",
-   "venue": "池の平温泉アルペンブリックスキー場",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://alpenblick-resort.com/eventcampaign/newyear27",
-   "src": "にいがた観光ナビ",
-   "en": "New Year's Day First Sunrise First Tracks (Ikenotaira Onsen Alpen Blick Ski Resort)",
-   "enT": 1
-  },
-  {
    "id": "pk18-8479",
    "title": "え、地図までカニ!? 鯖街道のまち、冬はカニ街道。",
    "pref": "18",
@@ -19107,48 +18087,6 @@
    "url": "https://wakasa-obama.jp/special/wakasa-crab-road-fair/",
    "src": "ふくいドットコム（福井県観光連盟）",
    "en": "Mackerel Road Town in Winter: The Crab Road",
-   "enT": 1
-  },
-  {
-   "id": "pk19d-10598",
-   "title": "元旦熱気球フライト",
-   "pref": "19",
-   "area": "山中湖村",
-   "venue": "山中湖交流プラザきらら 原っぱ",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://lake-yamanakako.com/event/10598",
-   "src": "山中湖観光協会",
-   "en": "New Year's Day Hot Air Balloon Flight",
-   "enT": 1
-  },
-  {
-   "id": "pk20a-5874",
-   "title": "松本城 新春イベント 新春開門の儀",
-   "pref": "20",
-   "area": "松本市",
-   "venue": "松本城 黒門二の門前",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://visitmatsumoto.com/event/detail_5874.html",
-   "src": "新まつもと物語（松本観光コンベンション協会）",
-   "en": "Matsumoto Castle New Year Event: Gate Opening Ceremony",
-   "enT": 1
-  },
-  {
-   "id": "pk20a-5875",
-   "title": "松本城 新春イベント 新春書初め",
-   "pref": "20",
-   "area": "松本市",
-   "venue": "松本城 本丸庭園",
-   "cat": "公園・庭園",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://visitmatsumoto.com/event/detail_5875.html",
-   "src": "新まつもと物語（松本観光コンベンション協会）",
-   "en": "Matsumoto Castle New Year Event: First Calligraphy",
    "enT": 1
   },
   {
@@ -19194,48 +18132,6 @@
    "enT": 1
   },
   {
-   "id": "pk22b-40108",
-   "title": "新年初だたき",
-   "pref": "22",
-   "area": "沼津市",
-   "venue": "戸田漁協ガソリンスタンド、道の駅くるら戸田",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://numazukanko.jp/event/40108",
-   "src": "沼津観光ポータル",
-   "en": "New Year's First Drumming",
-   "enT": 1
-  },
-  {
-   "id": "pk22b-40109",
-   "title": "第50回千本浜元旦水泳",
-   "pref": "22",
-   "area": "沼津市",
-   "venue": "千本浜海岸",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://numazukanko.jp/event/40109",
-   "src": "沼津観光ポータル",
-   "en": "50th Senbonhama New Year's Day Swim",
-   "enT": 1
-  },
-  {
-   "id": "pk22b-50106",
-   "title": "初詣",
-   "pref": "22",
-   "area": "沼津市",
-   "venue": "城岡神社",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://numazukanko.jp/event/50106",
-   "src": "沼津観光ポータル",
-   "en": "New Year Visit (Hatsumode)",
-   "enT": 1
-  },
-  {
    "id": "pk22f-46340",
    "title": "新春お年玉企画!",
    "pref": "22",
@@ -19261,104 +18157,6 @@
    "url": "https://aichinow.pref.aichi.jp/events/detail/1897/",
    "src": "Aichi Now（愛知県公式観光サイト）",
    "en": "Masumida Shrine: Walking Through the Ring of Fire",
-   "enT": 1
-  },
-  {
-   "id": "pk23-1900",
-   "title": "2027年元旦洋上初日の出クルーズ",
-   "pref": "23",
-   "area": "田原市",
-   "venue": "田原市",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://aichinow.pref.aichi.jp/events/detail/1900/",
-   "src": "Aichi Now（愛知県公式観光サイト）",
-   "en": "New Year's Day 2027 First Sunrise Cruise",
-   "enT": 1
-  },
-  {
-   "id": "pk23-1902",
-   "title": "恵比寿海水浴場 初日の出を見に行こう",
-   "pref": "23",
-   "area": "西尾市",
-   "venue": "恵比寿海水浴場管理棟付近",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://aichinow.pref.aichi.jp/events/detail/1902/",
-   "src": "Aichi Now（愛知県公式観光サイト）",
-   "en": "Ebisu Beach: Let's Go See the First Sunrise",
-   "enT": 1
-  },
-  {
-   "id": "pk23-1905",
-   "title": "夏焼城ヶ山元旦登山",
-   "pref": "23",
-   "area": "豊田市",
-   "venue": "夏焼城ヶ山 山頂",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://aichinow.pref.aichi.jp/events/detail/1905/",
-   "src": "Aichi Now（愛知県公式観光サイト）",
-   "en": "Mt. Natsuyake-Jogayama New Year's Day Hike",
-   "enT": 1
-  },
-  {
-   "id": "pk23-1956",
-   "title": "ツインアーチ138で迎える初日の出",
-   "pref": "23",
-   "area": "一宮市",
-   "venue": "ツインアーチ138 展望階",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://aichinow.pref.aichi.jp/events/detail/1956/",
-   "src": "Aichi Now（愛知県公式観光サイト）",
-   "en": "First Sunrise at Twin Arch 138",
-   "enT": 1
-  },
-  {
-   "id": "pk23-1957",
-   "title": "ミッドランドスクエアから初日の出を見よう2027",
-   "pref": "23",
-   "area": "名古屋市中村区",
-   "venue": "オフィス棟44F~46F(入口は42F)",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://aichinow.pref.aichi.jp/events/detail/1957/",
-   "src": "Aichi Now（愛知県公式観光サイト）",
-   "en": "First Sunrise from Midland Square 2027",
-   "enT": 1
-  },
-  {
-   "id": "pk23-1969",
-   "title": "尾張万歳新春奉納公演",
-   "pref": "23",
-   "area": "知多市",
-   "venue": "尾張八幡神社境内",
-   "cat": "ライブ",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://aichinow.pref.aichi.jp/events/detail/1969/",
-   "src": "Aichi Now（愛知県公式観光サイト）",
-   "en": "Owari Manzai New Year Performance",
-   "enT": 1
-  },
-  {
-   "id": "pk23-2456",
-   "title": "真清田神社 若水祭",
-   "pref": "23",
-   "area": "一宮市",
-   "venue": "真清田神社 本殿",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://aichinow.pref.aichi.jp/events/detail/2456/",
-   "src": "Aichi Now（愛知県公式観光サイト）",
-   "en": "Masumida Shrine: Wakamizu First Water Festival",
    "enT": 1
   },
   {
@@ -19404,62 +18202,6 @@
    "enT": 1
   },
   {
-   "id": "pk24-17003",
-   "title": "【多度大社】 新春開運初神楽",
-   "pref": "24",
-   "area": "桑名市",
-   "venue": "多度大社 神楽殿",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.kankomie.or.jp/event/17003",
-   "src": "観光三重",
-   "en": "Tado Taisha: New Year's First Kagura for Good Luck",
-   "enT": 1
-  },
-  {
-   "id": "pk24-18444",
-   "title": "【大淀海岸】 2027初日の出を迎える会",
-   "pref": "24",
-   "area": "明和町",
-   "venue": "大淀海岸(大淀ふれあいキャンプ場前)",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.kankomie.or.jp/event/18444",
-   "src": "観光三重",
-   "en": "2027 First Sunrise Gathering at Oyodo Beach",
-   "enT": 1
-  },
-  {
-   "id": "pk24-19880",
-   "title": "霊山初詣登山大会",
-   "pref": "24",
-   "area": "伊賀市",
-   "venue": "霊山",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.kankomie.or.jp/event/19880",
-   "src": "観光三重",
-   "en": "Ryozen New Year Mountain Climb",
-   "enT": 1
-  },
-  {
-   "id": "pk24-38320",
-   "title": "おおやまだ元日マラソン",
-   "pref": "24",
-   "area": "伊賀市",
-   "venue": "伊賀の国大山田温泉さるびの",
-   "cat": "スポーツ",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.kankomie.or.jp/event/38320",
-   "src": "観光三重",
-   "en": "Oyamada New Year's Day Marathon",
-   "enT": 1
-  },
-  {
    "id": "pk24-38469",
    "title": "子安観音寺の正月修正会",
    "pref": "24",
@@ -19485,34 +18227,6 @@
    "url": "https://www.kankomie.or.jp/event/38600",
    "src": "観光三重",
    "en": "Fudan-zakura Cherry Tree Memorial Service",
-   "enT": 1
-  },
-  {
-   "id": "pk24-38740",
-   "title": "歳旦祭 【伊勢神宮】",
-   "pref": "24",
-   "area": "伊勢市",
-   "venue": "伊勢神宮(内宮)",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.kankomie.or.jp/event/38740",
-   "src": "観光三重",
-   "en": "Saitansai New Year's Day Ceremony (Ise Jingu)",
-   "enT": 1
-  },
-  {
-   "id": "pk24-39562",
-   "title": "2027年元日洋上初日の出クルーズ!!",
-   "pref": "24",
-   "area": "鳥羽市",
-   "venue": "伊勢湾フェリー船内",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.kankomie.or.jp/event/39562",
-   "src": "観光三重",
-   "en": "2027 New Year's Day First Sunrise Cruise at Sea",
    "enT": 1
   },
   {
@@ -19600,46 +18314,6 @@
    "enT": 1
   },
   {
-   "id": "pk24-7108",
-   "title": "神内神社(子安神社)初詣",
-   "pref": "24",
-   "area": "紀宝町",
-   "venue": "神内神社(子安神社)",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.kankomie.or.jp/event/7108",
-   "src": "観光三重",
-   "en": "Kouchi Shrine (Koyasu Shrine) New Year Visit (Hatsumode)",
-   "enT": 1
-  },
-  {
-   "id": "pk24a-2400",
-   "title": "伊勢湾フェリー洋上初日の出クルーズ!!",
-   "pref": "24",
-   "area": "鳥羽市",
-   "venue": "鳥羽市",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.iseshima-kanko.jp/event/2400",
-   "src": "伊勢志摩観光コンベンション機構",
-   "en": "Ise-wan Ferry First Sunrise Cruise!!",
-   "enT": 1
-  },
-  {
-   "id": "pk26-singleeventid11207",
-   "title": "ニデック京都タワー 元旦初のぼり2027",
-   "pref": "26",
-   "area": "京都市",
-   "venue": "【鑑賞場所】",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.kyoto-tower.jp/event/newyear2027/",
-   "src": "京都観光Navi（京都市観光協会）"
-  },
-  {
    "id": "pk26-singleeventid13014",
    "title": "新年企画 老松「花びら餅」とお抹茶 ~3階望楼見学付~【旧三井家下鴨別邸】",
    "pref": "26",
@@ -19661,30 +18335,6 @@
    "start": "2027-01-01",
    "end": "2027-01-03",
    "url": "https://murin-an.jp/events/event20270101-03/",
-   "src": "京都観光Navi（京都市観光協会）"
-  },
-  {
-   "id": "pk26-singleeventid16171",
-   "title": "歳旦祭",
-   "pref": "26",
-   "area": "京都市",
-   "venue": "満足稲荷神社",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://ja.kyoto.travel/event/single.php?event_id=16171",
-   "src": "京都観光Navi（京都市観光協会）"
-  },
-  {
-   "id": "pk26-singleeventid16262",
-   "title": "2027年初日の出は嵐山-高雄パークウエイから。【嵐山-高雄パークウエイ 愛宕前展望台】",
-   "pref": "26",
-   "area": "京都市",
-   "venue": "嵐山-高雄パークウエイ 愛宕前展望台",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://ja.kyoto.travel/event/single.php?event_id=16262",
    "src": "京都観光Navi（京都市観光協会）"
   },
   {
@@ -19714,34 +18364,6 @@
    "src": "京都観光Navi（京都市観光協会）"
   },
   {
-   "id": "pk26b-eid1039",
-   "title": "元旦イベント「福が実る!丹後王国でお年玉!」",
-   "pref": "26",
-   "area": "京丹後市",
-   "venue": "京丹後市",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.kyotango.gr.jp/events/event/55934/",
-   "src": "海の京都（海の京都DMO）",
-   "en": "New Year's Day Event: Lucky Gifts at Tango Kingdom!",
-   "enT": 1
-  },
-  {
-   "id": "pk26b-eid1061",
-   "title": "1/1(祝)「開運!新春元伊勢ウォーキング」開催",
-   "pref": "26",
-   "area": "福知山市",
-   "venue": "福知山市",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://dokkoise.com/16289-2/",
-   "src": "海の京都（海の京都DMO）",
-   "en": "1/1 New Year Moto-Ise Good Luck Walk",
-   "enT": 1
-  },
-  {
    "id": "pk26g-wgt953i51n5n",
    "title": "飼育スタッフ考案!なりきりスティック",
    "pref": "26",
@@ -19753,20 +18375,6 @@
    "url": "https://www.kyoto-aquarium.com/event/wgt953i51n5n/",
    "src": "京都水族館",
    "en": "Zookeepers' Idea! Pretend-Play Stick",
-   "enT": 1
-  },
-  {
-   "id": "pk27-11136",
-   "title": "住吉大社 若水の儀",
-   "pref": "27",
-   "area": "大阪市住吉区",
-   "venue": "大阪市住吉区",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://osaka-info.jp/event/sumiyoshitaisha-wakamizunogi/",
-   "src": "OSAKA-INFO（大阪観光局）",
-   "en": "Sumiyoshi Taisha First Water of the Year Ceremony",
    "enT": 1
   },
   {
@@ -19784,6 +18392,20 @@
    "enT": 1
   },
   {
+   "id": "pk27b-2755",
+   "title": "【聖天宮 西江寺】 初詣・新春行事のご案内",
+   "pref": "27",
+   "area": "箕面市",
+   "venue": "聖天宮 西江寺",
+   "cat": "フェス・祭り",
+   "start": "2027-01-01",
+   "end": "2027-01-15",
+   "url": "https://minohkankou.net/seasonalinfo/2755/",
+   "src": "箕面市観光協会",
+   "en": "Shotengu Saiko-ji Temple: New Year Visit (Hatsumode) and New Year Events",
+   "enT": 1
+  },
+  {
    "id": "pk27e-50179",
    "title": "「推しが見つかる♡天王寺動物園ビンゴ」を実施します。",
    "pref": "27",
@@ -19795,34 +18417,6 @@
    "url": "https://www.tennojizoo.jp/event-info/50179/",
    "src": "天王寺動物園",
    "en": "Find Your Favorite: Tennoji Zoo Bingo",
-   "enT": 1
-  },
-  {
-   "id": "pk28-6855",
-   "title": "2027年元旦限定「初日の出クルーズ」特別運航",
-   "pref": "28",
-   "area": "南あわじ市",
-   "venue": "うずしおクルーズ",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.uzu-shio.com/specialcruise/firstsunrise/kanrinmaru/",
-   "src": "兵庫県公式観光サイト 兵庫観光ナビ",
-   "en": "New Year's Day 2027 Special First Sunrise Cruise",
-   "enT": 1
-  },
-  {
-   "id": "pk28f-50145",
-   "title": "2027年元旦早朝営業「ハーブ園から初日の出を見よう」",
-   "pref": "28",
-   "area": "神戸市",
-   "venue": "神戸布引ハーブ園",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.kobeherb.com/topics/50145",
-   "src": "神戸布引ハーブ園",
-   "en": "New Year's Day 2027 Early Opening: First Sunrise from the Herb Garden",
    "enT": 1
   },
   {
@@ -19840,18 +18434,6 @@
    "enT": 1
   },
   {
-   "id": "pk29-z03r30hn2h",
-   "title": "元旦初詣【春日大社(かすがたいしゃ)】",
-   "pref": "29",
-   "area": "奈良市",
-   "venue": "春日大社",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://yamatoji.nara-kankou.or.jp/01shaji/01jinja/01north_area/kasugataisha/event/z03r30hn2h/",
-   "src": "あをによし なら旅ネット（奈良県ビジターズビューロー）"
-  },
-  {
    "id": "pk29a-10215",
    "title": "修正会/大安寺",
    "pref": "29",
@@ -19863,20 +18445,6 @@
    "url": "https://narashikanko.or.jp/event/detail_10215.html",
    "src": "奈良市観光協会",
    "en": "Shushoe New Year Ceremony (Daian-ji Temple)",
-   "enT": 1
-  },
-  {
-   "id": "pk29a-10216",
-   "title": "修正会/唐招提寺",
-   "pref": "29",
-   "area": "奈良市",
-   "venue": "唐招提寺",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://narashikanko.or.jp/event/detail_10216.html",
-   "src": "奈良市観光協会",
-   "en": "Shushoe New Year Ceremony (Toshodai-ji Temple)",
    "enT": 1
   },
   {
@@ -19894,20 +18462,6 @@
    "enT": 1
   },
   {
-   "id": "pk29a-10275",
-   "title": "初詣/東大寺大仏殿",
-   "pref": "29",
-   "area": "奈良市",
-   "venue": "東大寺",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://narashikanko.or.jp/event/detail_10275.html",
-   "src": "奈良市観光協会",
-   "en": "New Year Temple Visit: Todai-ji Great Buddha Hall",
-   "enT": 1
-  },
-  {
    "id": "pk29a-10280",
    "title": "修正会/薬師寺",
    "pref": "29",
@@ -19919,34 +18473,6 @@
    "url": "https://narashikanko.or.jp/event/detail_10280.html",
    "src": "奈良市観光協会",
    "en": "Shushoe New Year Ceremony (Yakushi-ji Temple)",
-   "enT": 1
-  },
-  {
-   "id": "pk30-3017",
-   "title": "和歌山城 新春初登閣",
-   "pref": "30",
-   "area": "和歌山市",
-   "venue": "和歌山城天守閣",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.wakayama-kanko.or.jp/events/detail_3017.html",
-   "src": "和歌山県公式観光サイト",
-   "en": "Wakayama Castle: First Castle Climb of the New Year",
-   "enT": 1
-  },
-  {
-   "id": "pk30-3019",
-   "title": "第48回新春つれもて歩こう走ろう会",
-   "pref": "30",
-   "area": "和歌山市",
-   "venue": "(集合場所)和歌山城砂の丸広場",
-   "cat": "スポーツ",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.city.wakayama.wakayama.jp/kankou/1010182/1049808.html",
-   "src": "和歌山県公式観光サイト",
-   "en": "48th New Year Walk and Run Together",
    "enT": 1
   },
   {
@@ -20062,48 +18588,6 @@
    "enT": 1
   },
   {
-   "id": "pk30-3990",
-   "title": "神倉神社初日の出",
-   "pref": "30",
-   "area": "新宮市",
-   "venue": "神倉神社",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.wakayama-kanko.or.jp/events/detail_3990.html",
-   "src": "和歌山県公式観光サイト",
-   "en": "Kamikura Shrine First Sunrise",
-   "enT": 1
-  },
-  {
-   "id": "pk30-3991",
-   "title": "王子ヶ浜初日の出",
-   "pref": "30",
-   "area": "新宮市",
-   "venue": "王子ヶ浜",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.wakayama-kanko.or.jp/events/detail_3991.html",
-   "src": "和歌山県公式観光サイト",
-   "en": "Ojigahama Beach First Sunrise",
-   "enT": 1
-  },
-  {
-   "id": "pk30-3995",
-   "title": "和歌の浦 初日の出",
-   "pref": "30",
-   "area": "和歌山市",
-   "venue": "和歌の浦",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.wakayama-kanko.or.jp/events/detail_3995.html",
-   "src": "和歌山県公式観光サイト",
-   "en": "Wakanoura First Sunrise",
-   "enT": 1
-  },
-  {
    "id": "pk30-4525",
    "title": "くじらの博物館のお正月",
    "pref": "30",
@@ -20129,20 +18613,6 @@
    "url": "https://izumo-kankou.gr.jp/event/10080",
    "src": "出雲観光ガイド（出雲観光協会）",
    "en": "Museum of Ancient Izumo: New Year Festival 2027",
-   "enT": 1
-  },
-  {
-   "id": "pk32e-8bb8ae692aee5bdb1e4bc9a3",
-   "title": "駅前D51夜汽車撮影会 - ゆーにしんさい",
-   "pref": "32",
-   "area": "津和野町",
-   "venue": "津和野町",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://tsuwano-kanko.net/xo_event/%e5%a4%9c%e6%b1%bd%e8%bb%8a%e6%92%ae%e5%bd%b1%e4%bc%9a-3/",
-   "src": "津和野町観光協会",
-   "en": "D51 Night Train Photo Session at the Station: Yuni Shinsai",
    "enT": 1
   },
   {
@@ -20174,118 +18644,6 @@
    "enT": 1
   },
   {
-   "id": "pk33-12784",
-   "title": "【要予約】初日の出と瀬戸大橋を遊覧船でクルージング",
-   "pref": "33",
-   "area": "倉敷市",
-   "venue": "瀬戸大橋観光船協会",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.okayama-kanko.jp/event/detail_12784.html",
-   "src": "岡山観光WEB",
-   "en": "First Sunrise and Seto Ohashi Bridge Cruise (Reservation Required)",
-   "enT": 1
-  },
-  {
-   "id": "pk33-12786",
-   "title": "元旦福山登山",
-   "pref": "33",
-   "area": "総社市",
-   "venue": "福山山頂",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.city.soja.okayama.jp/site/kanko/3698.html",
-   "src": "岡山観光WEB",
-   "en": "New Year's Day Mt. Fukuyama Climb",
-   "enT": 1
-  },
-  {
-   "id": "pk33-12788",
-   "title": "神道山 日拝式(初日の出)",
-   "pref": "33",
-   "area": "岡山市北区",
-   "venue": "神道山",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.okayama-kanko.jp/event/detail_12788.html",
-   "src": "岡山観光WEB",
-   "en": "Mt. Shinto First Sunrise Worship",
-   "enT": 1
-  },
-  {
-   "id": "pk33-12789",
-   "title": "秋葉山 初日の出参拝式",
-   "pref": "33",
-   "area": "総社市",
-   "venue": "秋葉山",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.okayama-kanko.jp/event/detail_12789.html",
-   "src": "岡山観光WEB",
-   "en": "Mt. Akiha First Sunrise Worship",
-   "enT": 1
-  },
-  {
-   "id": "pk33-12790",
-   "title": "大芦高原 初日の出まつり",
-   "pref": "33",
-   "area": "美作市",
-   "venue": "大芦高原キャンプ場",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.okayama-kanko.jp/event/detail_12790.html",
-   "src": "岡山観光WEB",
-   "en": "Oashi Kogen First Sunrise Festival",
-   "enT": 1
-  },
-  {
-   "id": "pk33-12791",
-   "title": "赤磐市竜天天文台公園 初日の出を迎える会",
-   "pref": "33",
-   "area": "赤磐市",
-   "venue": "赤磐市竜天天文台公園",
-   "cat": "公園・庭園",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.city.akaiwa.lg.jp/kankou/index.html",
-   "src": "岡山観光WEB",
-   "en": "Akaiwa Ryuten Observatory Park: First Sunrise Gathering",
-   "enT": 1
-  },
-  {
-   "id": "pk33-12793",
-   "title": "牛窓オリーブ園 「初日の出を見る会」",
-   "pref": "33",
-   "area": "瀬戸内市",
-   "venue": "牛窓オリーブ園 山頂芝生広場",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.okayama-kanko.jp/event/detail_12793.html",
-   "src": "岡山観光WEB",
-   "en": "Ushimado Olive Garden: First Sunrise Gathering",
-   "enT": 1
-  },
-  {
-   "id": "pk33-12794",
-   "title": "弥高山 日の出祭(初日の出)",
-   "pref": "33",
-   "area": "高梁市",
-   "venue": "弥高山頂上",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.yataka654.com/modules/contents/index.php.html",
-   "src": "岡山観光WEB",
-   "en": "Mt. Yataka Hinode Festival (First Sunrise)",
-   "enT": 1
-  },
-  {
    "id": "pk33-12795",
    "title": "岡山城「烏城初夢まつり」",
    "pref": "33",
@@ -20300,34 +18658,6 @@
    "enT": 1
   },
   {
-   "id": "pk33-14630",
-   "title": "那岐山麓 山の駅 元日特別営業",
-   "pref": "33",
-   "area": "奈義町",
-   "venue": "那岐山麓 山の駅",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.town.nagi.okayama.jp/yamanoeki/",
-   "src": "岡山観光WEB",
-   "en": "Yama no Eki (Mt. Nagi Foothills): New Year's Day Special Opening",
-   "enT": 1
-  },
-  {
-   "id": "pk33-15261",
-   "title": "鷲羽山 初日の出を見る会",
-   "pref": "33",
-   "area": "倉敷市",
-   "venue": "鷲羽山第二展望台",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.okayama-kanko.jp/event/detail_15261.html",
-   "src": "岡山観光WEB",
-   "en": "Mt. Washu First Sunrise Viewing",
-   "enT": 1
-  },
-  {
    "id": "pk33-15506",
    "title": "招き猫美術館でめでたい初詣2027",
    "pref": "33",
@@ -20339,118 +18669,6 @@
    "url": "https://www.okayama-kanko.jp/event/detail_15506.html",
    "src": "岡山観光WEB",
    "en": "Lucky New Year Visit 2027 at the Manekineko Museum",
-   "enT": 1
-  },
-  {
-   "id": "pk34a-id4683ym202701",
-   "title": "耕三寺「元旦会」",
-   "pref": "34",
-   "area": "尾道市",
-   "venue": "耕三寺",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.ononavi.jp/sightseeing/calendar/detail.html?detail_id=4683&ym=202701",
-   "src": "おのなび（尾道観光協会）",
-   "en": "Kosan-ji Temple New Year's Day Service (Gantan-e)",
-   "enT": 1
-  },
-  {
-   "id": "pk34d-5895",
-   "title": "新春運試し『ガラポン抽選会』",
-   "pref": "34",
-   "area": "庄原市",
-   "venue": "庄原市",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.shobara-info.com/event/5895",
-   "src": "庄原観光ナビ（庄原観光推進機構）",
-   "en": "New Year Lucky Draw (Garapon Lottery)",
-   "enT": 1
-  },
-  {
-   "id": "pk34e-8329",
-   "title": "黒滝山 元旦登拝",
-   "pref": "34",
-   "area": "竹原市",
-   "venue": "黒滝山パノラマステージ(山頂)",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.takeharakankou.jp/event/8329/",
-   "src": "竹原市観光協会",
-   "en": "Mt. Kurotaki New Year's Day Climb",
-   "enT": 1
-  },
-  {
-   "id": "pk35-11328",
-   "title": "2027岩国城ロープウエー初日の出運転",
-   "pref": "35",
-   "area": "岩国市",
-   "venue": "岩国城ロープウエー山麓駅",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://yamaguchi-tourism.jp/event/detail_11328.html",
-   "src": "おいでませ山口へ（山口県観光連盟）",
-   "en": "2027 Iwakuni Castle Ropeway First Sunrise Service",
-   "enT": 1
-  },
-  {
-   "id": "pk35-19262",
-   "title": "秋吉台「龍護峰」初日の出を見に行こう",
-   "pref": "35",
-   "area": "美祢市",
-   "venue": "秋吉台龍護峰",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://a-kazoku.com/cms/2026091514264389.html",
-   "src": "おいでませ山口へ（山口県観光連盟）",
-   "en": "Akiyoshidai Mt. Ryugoho: Let's Go See the First Sunrise",
-   "enT": 1
-  },
-  {
-   "id": "pk36-1250",
-   "title": "初日の出in渦の道",
-   "pref": "36",
-   "area": "鳴門市",
-   "venue": "鳴門市 渦の道",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.awanavi.jp/archives/event/1250",
-   "src": "阿波ナビ（徳島県観光情報サイト）",
-   "en": "First Sunrise at Uzu-no-Michi",
-   "enT": 1
-  },
-  {
-   "id": "pk36-1660",
-   "title": "日和佐冬まつり",
-   "pref": "36",
-   "area": "美波町",
-   "venue": "美波町 日和佐八幡神社",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.awanavi.jp/archives/event/1660",
-   "src": "阿波ナビ（徳島県観光情報サイト）",
-   "en": "Hiwasa Winter Festival",
-   "enT": 1
-  },
-  {
-   "id": "pk36-1829",
-   "title": "眉山ロープウェイ初日の出運転",
-   "pref": "36",
-   "area": "徳島市",
-   "venue": "徳島市 あわぎん眉山ロープウェイ",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.awanavi.jp/archives/event/1829",
-   "src": "阿波ナビ（徳島県観光情報サイト）",
-   "en": "Mt. Bizan Ropeway First Sunrise Service",
    "enT": 1
   },
   {
@@ -20482,46 +18700,6 @@
    "enT": 1
   },
   {
-   "id": "pk39-searcheventid18924",
-   "title": "第十二回かとり神社の初詣2027",
-   "pref": "39",
-   "area": "香南市",
-   "venue": "かとり神社(香南消防署の裏山)",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://kochi-tabi.jp/search_event.html?id=18924",
-   "src": "こうち旅ネット（高知県観光コンベンション協会）"
-  },
-  {
-   "id": "pk40-11291",
-   "title": "築上町カウントダウン花火",
-   "pref": "40",
-   "area": "築上町",
-   "venue": "築上町",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://chikujokanko.com/event/",
-   "src": "クロスロードふくおか（福岡県観光連盟）",
-   "en": "Chikujo Town Countdown Fireworks",
-   "enT": 1
-  },
-  {
-   "id": "pk40-11442",
-   "title": "【香椎宮】歳旦祭",
-   "pref": "40",
-   "area": "福岡市東区",
-   "venue": "福岡市東区",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.crossroadfukuoka.jp/event/11442",
-   "src": "クロスロードふくおか（福岡県観光連盟）",
-   "en": "Kashii-gu Shrine: New Year's Day Ceremony (Saitansai)",
-   "enT": 1
-  },
-  {
    "id": "pk40-11456",
    "title": "「博多町家」ふるさと館 正月開館",
    "pref": "40",
@@ -20533,34 +18711,6 @@
    "url": "https://hakatamachiya.com/event/2612152/",
    "src": "クロスロードふくおか（福岡県観光連盟）",
    "en": "Hakata Machiya Folk Museum New Year Opening",
-   "enT": 1
-  },
-  {
-   "id": "pk40-11859",
-   "title": "平尾台初日の出会",
-   "pref": "40",
-   "area": "北九州市小倉南区",
-   "venue": "北九州市小倉南区",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.crossroadfukuoka.jp/event/11859",
-   "src": "クロスロードふくおか（福岡県観光連盟）",
-   "en": "Hiraodai First Sunrise Gathering",
-   "enT": 1
-  },
-  {
-   "id": "pk40-13558",
-   "title": "伊加利人形芝居",
-   "pref": "40",
-   "area": "田川市",
-   "venue": "田川市",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.joho.tagawa.fukuoka.jp/kiji00346/index.html",
-   "src": "クロスロードふくおか（福岡県観光連盟）",
-   "en": "Ikari Puppet Theater",
    "enT": 1
   },
   {
@@ -20620,20 +18770,6 @@
    "enT": 1
   },
   {
-   "id": "pk42-101907",
-   "title": "【九十九島遊覧船】初日の出クルーズ",
-   "pref": "42",
-   "area": "佐世保市",
-   "venue": "佐世保市",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.nagasaki-tabinet.com/event/101907",
-   "src": "ながさき旅ネット（長崎県観光連盟）",
-   "en": "Kujukushima Cruise: First Sunrise Cruise",
-   "enT": 1
-  },
-  {
    "id": "pk42b-100422",
    "title": "【九十九島動植物園森きらら】森きららのお正月",
    "pref": "42",
@@ -20648,44 +18784,6 @@
    "enT": 1
   },
   {
-   "id": "pk44-14581",
-   "title": "明けまして豊後二見~ニューイヤー花火~",
-   "pref": "44",
-   "area": "佐伯市",
-   "venue": "豊後二見ヶ浦(大分県佐伯市上浦大字浅海井浦)",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.visit-oita.jp/events/detail/14581",
-   "src": "日本一のおんせん県 大分県の観光情報"
-  },
-  {
-   "id": "pk44-14592",
-   "title": "あさひ初日の出鑑賞会 重藤海岸",
-   "pref": "44",
-   "area": "国東市",
-   "venue": "重藤海岸(大分県国東市国東町重藤旭日地区)",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.visit-oita.jp/events/detail/14592",
-   "src": "日本一のおんせん県 大分県の観光情報"
-  },
-  {
-   "id": "pk44b-15699",
-   "title": "JX金属 関崎みらい海星館「初日の出観望会」",
-   "pref": "44",
-   "area": "大分市",
-   "venue": "JX金属 関崎みらい海星館",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://kaiseikan.jp/events/6395/",
-   "src": "大分市観光協会",
-   "en": "JX Metals Sekizaki Mirai Kaiseikan: First Sunrise Viewing",
-   "enT": 1
-  },
-  {
    "id": "pk45-2323",
    "title": "真冬のフラワーショー",
    "pref": "45",
@@ -20697,34 +18795,6 @@
    "url": "https://www.kanko-miyazaki.jp/event/2323",
    "src": "みやざき観光ナビ",
    "en": "Midwinter Flower Show",
-   "enT": 1
-  },
-  {
-   "id": "pk47-600023525",
-   "title": "おきなわ初日の出ヨガ 2027",
-   "pref": "47",
-   "area": "沖縄市",
-   "venue": "コザしんきんドーム",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.okinawastory.jp/event/600023525",
-   "src": "おきなわ物語（沖縄観光コンベンションビューロー）",
-   "en": "Okinawa First Sunrise Yoga 2027",
-   "enT": 1
-  },
-  {
-   "id": "pk47-600023526",
-   "title": "第9回 初日の出ヨガ 〜浦添のていだを浴びながら〜",
-   "pref": "47",
-   "area": "浦添市",
-   "venue": "ANA BALL PARK 浦添",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.okinawastory.jp/event/600023526",
-   "src": "おきなわ物語（沖縄観光コンベンションビューロー）",
-   "en": "9th First Sunrise Yoga in Urasoe",
    "enT": 1
   },
   {
@@ -20753,20 +18823,6 @@
    "url": "https://www.okinawastory.jp/event/600023566",
    "src": "おきなわ物語（沖縄観光コンベンションビューロー）",
    "en": "Garden Bonfire Lounge with Cherry Blossoms and Constellations",
-   "enT": 1
-  },
-  {
-   "id": "pk47-600023642",
-   "title": "元日エイサー演舞",
-   "pref": "47",
-   "area": "名護市",
-   "venue": "TWIN-LINE HOTEL YANBARU OKINAWA JAPAN アネックス棟前「ガーデンエリア」",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.okinawastory.jp/event/600023642",
-   "src": "おきなわ物語（沖縄観光コンベンションビューロー）",
-   "en": "New Year's Day Eisa Dance",
    "enT": 1
   },
   {
@@ -20957,19 +19013,6 @@
    "url": "https://www.yomiuriland.com/event/syougatsu2027/",
    "src": "https://www.yomiuriland.com/event/",
    "en": "Yomiuriland New Year 2027"
-  },
-  {
-   "id": "zepp-162107",
-   "title": "鈴木愛理 LIVE PARTY No Live, No Life 元旦SP",
-   "pref": "13",
-   "area": "江東区",
-   "venue": "Zepp DiverCity(TOKYO)",
-   "cat": "ライブ",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "url": "https://www.zepp.co.jp/hall/divercity/schedule/single/?rid=162107",
-   "src": "https://www.zepp.co.jp/hall/divercity/schedule/single/?rid=162107",
-   "en": "Airi Suzuki LIVE PARTY No Live, No Life New Year's Day Special (Zepp DiverCity)"
   },
   {
    "id": "edotokyo-dentogeinosai-opening-2027",
@@ -21604,18 +19647,16 @@
    "enT": 1
   },
   {
-   "id": "pk23-165",
-   "title": "花祭(設楽町 津具)",
+   "id": "pk23-1648",
+   "title": "花祭 (東栄町 古戸)",
    "pref": "23",
-   "area": "設楽町",
-   "venue": "白鳥神社舞庭",
+   "area": "東栄町",
+   "venue": "古戸会館",
    "cat": "フェス・祭り",
    "start": "2027-01-02",
-   "end": "2027-01-02",
-   "url": "https://aichinow.pref.aichi.jp/events/detail/165/",
-   "src": "Aichi Now（愛知県公式観光サイト）",
-   "en": "Hana Matsuri (Tsugu, Shitara Town)",
-   "enT": 1
+   "end": "2027-01-03",
+   "url": "https://aichinow.pref.aichi.jp/events/detail/1648/",
+   "src": "Aichi Now（愛知県公式観光サイト）"
   },
   {
    "id": "pk23-1833",
@@ -23590,6 +21631,18 @@
    "enT": 1
   },
   {
+   "id": "pk26b-eid1040",
+   "title": "第23回 京都・久美浜 雛祭",
+   "pref": "26",
+   "area": "京丹後市",
+   "venue": "京丹後市",
+   "cat": "フェス・祭り",
+   "start": "2027-01-04",
+   "end": "2027-04-03",
+   "url": "https://www.kyotango.gr.jp/events/event/55931/",
+   "src": "海の京都（海の京都DMO）"
+  },
+  {
    "id": "pk27i-6967",
    "title": "Billboard Live presents Little Feat “The Last Farewell Tour”",
    "pref": "27",
@@ -24380,7 +22433,7 @@
    "cat": "フェス・祭り",
    "start": "2027-01-05",
    "end": "2027-01-05",
-   "url": "https://www.kamigamojinja.jp/hitotose/",
+   "url": "https://ja.kyoto.travel/event/single.php?event_id=3975",
    "src": "京都観光Navi（京都市観光協会）"
   },
   {
@@ -25328,6 +23381,30 @@
    "src": "びわ湖ホール"
   },
   {
+   "id": "pk26-singleeventid3976",
+   "title": "白馬奏覧神事(はくばそうらんじんじ)【上賀茂神社】",
+   "pref": "26",
+   "area": "京都市",
+   "venue": "上賀茂神社",
+   "cat": "フェス・祭り",
+   "start": "2027-01-07",
+   "end": "2027-01-07",
+   "url": "https://ja.kyoto.travel/event/single.php?event_id=3976",
+   "src": "京都観光Navi（京都市観光協会）"
+  },
+  {
+   "id": "pk26-singleeventid4355",
+   "title": "若菜節句祭【西院春日神社】",
+   "pref": "26",
+   "area": "京都市",
+   "venue": "西院春日神社",
+   "cat": "フェス・祭り",
+   "start": "2027-01-07",
+   "end": "2027-01-07",
+   "url": "https://ja.kyoto.travel/event/single.php?event_id=4355",
+   "src": "京都観光Navi（京都市観光協会）"
+  },
+  {
    "id": "pk26b-eid1060",
    "title": "新春企画「羽子板展」開催",
    "pref": "26",
@@ -25723,6 +23800,32 @@
    "url": "https://www.kyoto-ebisu.jp/tooka.html",
    "src": "https://www.kyoto-ebisu.jp/",
    "en": "Toka Ebisu Grand Festival at Kyoto Ebisu Shrine"
+  },
+  {
+   "id": "pk01a-eventscartsnum5617",
+   "title": "わそんの味かく",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌市民交流プラザ（SCARTS） SCARTSモールA",
+   "cat": "商業施設",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "url": "https://www.sapporo-community-plaza.jp/event_scarts.php?num=5617",
+   "src": "札幌市民交流プラザ（SCARTS）"
+  },
+  {
+   "id": "pk01a-eventscartsnum5819",
+   "title": "リアン(絆)マルシェ",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌市民交流プラザ（SCARTS） SCARTSモールB",
+   "cat": "商業施設",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "url": "https://www.sapporo-community-plaza.jp/event_scarts.php?num=5819",
+   "src": "札幌市民交流プラザ（SCARTS）",
+   "en": "Lien (Bonds) Marche",
+   "enT": 1
   },
   {
    "id": "pk01b-456-0108",
@@ -28043,7 +26146,7 @@
    "venue": "高田本山専修寺",
    "cat": "フェス・祭り",
    "start": "2027-01-09",
-   "end": "2027-01-16",
+   "end": "2027-01-15",
    "url": "https://www.kankomie.or.jp/event/39604",
    "src": "観光三重",
    "en": "Takada Honzan Senju-ji: Morning Porridge, 16 Market & Unyuen Garden Tour",
@@ -28085,7 +26188,7 @@
    "venue": "高田本山専修寺",
    "cat": "フェス・祭り",
    "start": "2027-01-09",
-   "end": "2027-01-15",
+   "end": "2027-01-16",
    "url": "https://www.kankomie.or.jp/event/43652",
    "src": "観光三重",
    "en": "Lotus Flowers at Takada Honzan",
@@ -28209,20 +26312,6 @@
    "url": "https://www.sakai-tcb.or.jp/event/detail/896",
    "src": "堺観光コンベンション協会",
    "en": "THIS IS KOBUKURO'S HOMETOWN SAKAIHIGASHI Exhibition",
-   "enT": 1
-  },
-  {
-   "id": "pk27b-1939",
-   "title": "桜井マルシェ×箕面自由学園GOLDEN BEARS",
-   "pref": "27",
-   "area": "箕面市",
-   "venue": "桜井駅前広場・プロムナード",
-   "cat": "公園・庭園",
-   "start": "2027-01-09",
-   "end": "2027-01-09",
-   "url": "https://minohkankou.net/seasonalinfo/1939/",
-   "src": "箕面市観光協会",
-   "en": "Sakurai Marche x Minoh Jiyu Gakuen GOLDEN BEARS",
    "enT": 1
   },
   {
@@ -30746,20 +28835,6 @@
    "end": "2027-01-10",
    "url": "https://rohmtheatrekyoto.jp/event/160641/",
    "src": "ロームシアター京都"
-  },
-  {
-   "id": "pk27b-2643",
-   "title": "【オープンハイキング】2027年1月10日(日):新年の足慣らし",
-   "pref": "27",
-   "area": "箕面市",
-   "venue": "阪急箕面駅(集合) 一目千本解散[箕面大滝まで徒歩3分・阪急箕面駅まで徒歩40分]",
-   "cat": "フェス・祭り",
-   "start": "2027-01-10",
-   "end": "2027-01-10",
-   "url": "https://minohkankou.net/seasonalinfo/2643/",
-   "src": "箕面市観光協会",
-   "en": "Open Hiking: New Year Warm-Up Walk (Jan 10, 2027)",
-   "enT": 1
   },
   {
    "id": "pk27f-78937",
@@ -37356,7 +35431,7 @@
    "id": "pk43h-innadedrumevdate20270116",
    "title": "みんなで叩こう ~雨をよぶたいこものがたり~",
    "pref": "43",
-   "area": "熊本市",
+   "area": "宇土市",
    "venue": "宇土市民会館 大会議室(熊本県宇土市123)",
    "cat": "フェス・祭り",
    "start": "2027-01-16",
@@ -41218,20 +39293,6 @@
    "enT": 1
   },
   {
-   "id": "pk27b-2709",
-   "title": "【オープンハイキング】2027年1月22日(金):天上ヶ岳に登る",
-   "pref": "27",
-   "area": "箕面市",
-   "venue": "阪急箕面駅前",
-   "cat": "フェス・祭り",
-   "start": "2027-01-22",
-   "end": "2027-01-22",
-   "url": "https://minohkankou.net/seasonalinfo/2709/",
-   "src": "箕面市観光協会",
-   "en": "Open Hiking: Climb Mt. Tenjogatake (Jan 22, 2027)",
-   "enT": 1
-  },
-  {
    "id": "pk27h-nightmuseum",
    "title": "大阪市立美術館 ナイトミュージアム",
    "pref": "27",
@@ -41686,20 +39747,6 @@
    "url": "https://pia-arena-mm.jp/event/7266.html",
    "src": "https://pia-arena-mm.jp/event",
    "en": "Nanajigen Seitokai! Live Event at Pia Arena MM"
-  },
-  {
-   "id": "pk01-11005",
-   "title": "層雲峡温泉氷瀑まつり",
-   "pref": "01",
-   "area": "上川町",
-   "venue": "層雲峡温泉",
-   "cat": "フェス・祭り",
-   "start": "2027-01-23",
-   "end": "2027-03-07",
-   "url": "https://sounkyo.net/hyoubaku/",
-   "src": "北海道観光機構 HOKKAIDO LOVE!",
-   "en": "Sounkyo Onsen Ice Waterfall Festival",
-   "enT": 1
   },
   {
    "id": "pk01-11026",
@@ -50148,20 +48195,6 @@
    "enT": 1
   },
   {
-   "id": "pk01-11028",
-   "title": "阿寒湖ICE・愛す・阿寒「冬華美」",
-   "pref": "01",
-   "area": "釧路市",
-   "venue": "阿寒湖氷上特設会場",
-   "cat": "フェス・祭り",
-   "start": "2027-02-01",
-   "end": "2027-02-28",
-   "url": "https://ja.kushiro-lakeakan.com/things_to_do/1855/",
-   "src": "北海道観光機構 HOKKAIDO LOVE!",
-   "en": "Lake Akan ICE Ai-su Akan: Winter Fireworks \"Fuyu Hanabi\"",
-   "enT": 1
-  },
-  {
    "id": "pk01g-1157",
    "title": "宗谷ふれあい公園スノーランド",
    "pref": "01",
@@ -50230,6 +48263,18 @@
    "src": "まるごとe! ちば（千葉県公式観光サイト）",
    "en": "Baby Sheep Growing House",
    "enT": 1
+  },
+  {
+   "id": "pk15-14578",
+   "title": "越後つばめの天神講",
+   "pref": "15",
+   "area": "燕市",
+   "venue": "燕市",
+   "cat": "フェス・祭り",
+   "start": "2027-02-01",
+   "end": "2027-02-25",
+   "url": "https://www.city.tsubame.niigata.jp/soshiki/sangyo_shinko/2/kougyou/12113.html",
+   "src": "にいがた観光ナビ"
   },
   {
    "id": "pk21-1291",
@@ -50978,6 +49023,18 @@
    "src": "にいがた観光ナビ",
    "en": "Honjo-ji Temple Demon Dance",
    "enT": 1
+  },
+  {
+   "id": "pk15-3772",
+   "title": "菅谷不動尊千日参り節分会",
+   "pref": "15",
+   "area": "新発田市",
+   "venue": "菅谷不動尊 菅谷寺",
+   "cat": "フェス・祭り",
+   "start": "2027-02-03",
+   "end": "2027-02-03",
+   "url": "https://niigata-kankou.or.jp/event/detail_3772.html",
+   "src": "にいがた観光ナビ"
   },
   {
    "id": "pk17-22438",
@@ -52834,6 +50891,30 @@
    "src": "港南区民文化センター ひまわりの郷",
    "en": "Mathieu Dufour Flute Recital",
    "enT": 1
+  },
+  {
+   "id": "pk15-2231",
+   "title": "乙宝寺おまんだら祭り",
+   "pref": "15",
+   "area": "胎内市",
+   "venue": "乙宝寺",
+   "cat": "フェス・祭り",
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "url": "https://niigata-kankou.or.jp/event/detail_2231.html",
+   "src": "にいがた観光ナビ"
+  },
+  {
+   "id": "pk15-42197",
+   "title": "御田植神事",
+   "pref": "15",
+   "area": "佐渡市",
+   "venue": "佐渡市",
+   "cat": "フェス・祭り",
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "url": "https://www.visitsado.com/event/8301/",
+   "src": "にいがた観光ナビ"
   },
   {
    "id": "pk15-43561-0206",
@@ -55767,20 +53848,6 @@
    "url": "https://www.biwakokisen.co.jp/wonder-night/",
    "src": "滋賀・びわ湖観光情報",
    "en": "Bianca Immersive Dinner Cruise: Lake Biwa Wonder Night",
-   "enT": 1
-  },
-  {
-   "id": "pk27b-2774",
-   "title": "【オープンハイキング】2027年2月11日(木・祝):林野庁勝尾寺園地と参道",
-   "pref": "27",
-   "area": "箕面市",
-   "venue": "北大阪急行箕面萱野駅 北改札口前(集合) 皿池公園[外院バス停まで徒歩4分](解散)",
-   "cat": "公園・庭園",
-   "start": "2027-02-11",
-   "end": "2027-02-11",
-   "url": "https://minohkankou.net/seasonalinfo/2774/",
-   "src": "箕面市観光協会",
-   "en": "Open Hiking: Katsuo-ji Forest Area and Temple Approach (Feb 11, 2027)",
    "enT": 1
   },
   {
@@ -60403,20 +58470,6 @@
    "enT": 1
   },
   {
-   "id": "pk24-31338",
-   "title": "五十鈴川桜まつり",
-   "pref": "24",
-   "area": "伊勢市",
-   "venue": "おかげ横丁",
-   "cat": "公園・庭園",
-   "start": "2027-02-20",
-   "end": "2027-02-20",
-   "url": "https://www.kankomie.or.jp/event/31338",
-   "src": "観光三重",
-   "en": "Isuzu River Cherry Blossom Festival",
-   "enT": 1
-  },
-  {
    "id": "pk24-41170",
    "title": "おかげ横丁 ひなまつり",
    "pref": "24",
@@ -64671,7 +62724,7 @@
    "title": "第39回日本クラリネットフェスティバル in 東広島 ~くらら、クラまみれ~",
    "pref": "34",
    "area": "東広島市",
-   "venue": "東広島芸術文化ホール くらら 大ホール、小ホール",
+   "venue": "東広島芸術文化ホール くらら 大ホール",
    "cat": "ライブ",
    "start": "2027-02-28",
    "end": "2027-02-28",
@@ -65080,20 +63133,6 @@
    "url": "https://www.biwako-visitors.jp/event/detail/31342/",
    "src": "滋賀・びわ湖観光情報",
    "en": "Doll Memorial Service",
-   "enT": 1
-  },
-  {
-   "id": "pk27b-2776",
-   "title": "【オープンハイキング】2027年3月3日(水):ピークハント・長谷山",
-   "pref": "27",
-   "area": "箕面市",
-   "venue": "阪急箕面駅(集合) 一目千本解散[箕面大滝まで徒歩3分・阪急箕面駅まで徒歩40分]",
-   "cat": "フェス・祭り",
-   "start": "2027-03-03",
-   "end": "2027-03-03",
-   "url": "https://minohkankou.net/seasonalinfo/2776/",
-   "src": "箕面市観光協会",
-   "en": "Open Hiking: Peak Hunting in the Minoh Hills (Mar 3, 2027)",
    "enT": 1
   },
   {
@@ -69895,6 +67934,18 @@
    "enT": 1
   },
   {
+   "id": "pk40-17487",
+   "title": "【いのちのたび博物館】春の特別展 にょろにょろ生きもの展",
+   "pref": "40",
+   "area": "北九州市八幡東区",
+   "venue": "北九州市八幡東区",
+   "cat": "展示会",
+   "start": "2027-03-20",
+   "end": "2027-05-09",
+   "url": "https://www.crossroadfukuoka.jp/event/17487",
+   "src": "クロスロードふくおか（福岡県観光連盟）"
+  },
+  {
    "id": "pk42a-31870",
    "title": "アートボランティアによるギャラリートーク",
    "pref": "42",
@@ -73116,6 +71167,20 @@
    "enT": 1
   },
   {
+   "id": "pk27b-2779",
+   "title": "【オープンハイキング】2027年4月5日(月):桜を求めて",
+   "pref": "27",
+   "area": "箕面市",
+   "venue": "阪急箕面駅(集合) 瀧安寺前広場解散(阪急箕面駅まで徒歩15分)",
+   "cat": "公園・庭園",
+   "start": "2027-04-05",
+   "end": "2027-04-05",
+   "url": "https://minohkankou.net/seasonalinfo/2779/",
+   "src": "箕面市観光協会",
+   "en": "Open Hiking: In Search of Cherry Blossoms (Apr 5, 2027)",
+   "enT": 1
+  },
+  {
    "id": "pk28e-d5070711401sid0000000001",
    "title": "ワンコイン・コンサート 大同理紗~華麗な音で魅了するピアノ",
    "pref": "28",
@@ -75289,6 +73354,80 @@
    "end": "2027-05-02",
    "url": "https://starto.jp/s/p/live/10616?ima=3122&amp;artist=",
    "src": "大阪城ホール"
+  },
+  {
+   "id": "pk17-30315-0502",
+   "title": "金沢能楽会定例能",
+   "pref": "17",
+   "area": "金沢市",
+   "venue": "金沢市",
+   "cat": "フェス・祭り",
+   "start": "2027-05-02",
+   "end": "2027-05-02",
+   "url": "https://www.kanazawanohgakukai.jp/schedule/",
+   "src": "ほっと石川旅ねっと",
+   "en": "Kanazawa Nohgaku-kai Regular Noh",
+   "enT": 1
+  },
+  {
+   "id": "pk24-4975",
+   "title": "金魚まつり",
+   "pref": "24",
+   "area": "桑名市",
+   "venue": "鎮国守国神社を中心とした一帯",
+   "cat": "フェス・祭り",
+   "start": "2027-05-02",
+   "end": "2027-05-03",
+   "url": "https://www.kankomie.or.jp/event/4975",
+   "src": "観光三重"
+  },
+  {
+   "id": "pk29a-10185",
+   "title": "聖武天皇祭/東大寺",
+   "pref": "29",
+   "area": "奈良市",
+   "venue": "東大寺",
+   "cat": "フェス・祭り",
+   "start": "2027-05-02",
+   "end": "2027-05-02",
+   "url": "https://narashikanko.or.jp/event/detail_10185.html",
+   "src": "奈良市観光協会"
+  },
+  {
+   "id": "pk35-10440",
+   "title": "しものせき海峡まつり",
+   "pref": "35",
+   "area": "下関市",
+   "venue": "姉妹都市ひろば・赤間神宮 ほか",
+   "cat": "フェス・祭り",
+   "start": "2027-05-02",
+   "end": "2027-05-04",
+   "url": "https://shimonoseki.travel/kaikyo_fes/",
+   "src": "おいでませ山口へ（山口県観光連盟）"
+  },
+  {
+   "id": "pk43a-1266",
+   "title": "Ciegsオンリーワン",
+   "pref": "43",
+   "area": "熊本市西区",
+   "venue": "熊本市西区",
+   "cat": "フェス・祭り",
+   "start": "2027-05-02",
+   "end": "2027-05-03",
+   "url": "https://koni.moo.jp/ciegs/only-one/",
+   "src": "熊本市観光ガイド"
+  },
+  {
+   "id": "pk46-52104",
+   "title": "2027 吹上浜砂の祭典",
+   "pref": "46",
+   "area": "南さつま市",
+   "venue": "南さつま市役所所を中心とした「まちなか」",
+   "cat": "フェス・祭り",
+   "start": "2027-05-02",
+   "end": "2027-05-04",
+   "url": "https://www.kagoshima-kankou.com/event/52104",
+   "src": "かごしまの旅（鹿児島県観光連盟）"
   },
   {
    "id": "vn-gmoarena-92a1f579",
