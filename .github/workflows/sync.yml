@@ -57,6 +57,10 @@ jobs:
         run: python3 tools/pref_spots.py
       - name: 道の駅を全国「道の駅」連絡会の公式一覧（tools/michinoeki.json）に合わせる（重なり・入口などを外し、抜けを足す）
         run: python3 tools/michinoeki.py
+      - name: トップの「人気のスポット」と、イベントの大きさの点数を作る（tools/popular.py・tools/home_events.py。2027-01-01）
+        run: timeout -k 20 9m python3 tools/popular.py; python3 tools/home_events.py
+        continue-on-error: true
+        timeout-minutes: 10
       - name: スポットの全国検索の索引（spots/search.json）を作り直す
         run: python3 tools/build_search.py
       - name: どこまで調べたかの表（COVERAGE.md）を作り直す
