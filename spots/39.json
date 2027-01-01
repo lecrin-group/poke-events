@@ -1,4 +1,4 @@
-{"schema":1,"updated":"2026-12-26T00:47+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
+{"schema":1,"updated":"2027-01-01T10:06+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
 {"id":"w1568178904","name":"レストパークいの","grp":"買う・街歩き","cat":"お土産・物産館","pref":"39","area":"いの町","lat":33.55007,"lon":133.44077,"m":1},
 {"id":"n8064244285","name":"白猪谷オートキャンプ場","grp":"公園・自然","cat":"キャンプ・グランピング","pref":"39","area":"いの町","lat":33.75204,"lon":133.19792},
 {"id":"w690497249","name":"天然の湯;吾北むささび温泉","grp":"温泉・リラックス","cat":"スーパー銭湯・日帰り温泉","pref":"39","area":"いの町","lat":33.62677,"lon":133.30017},
@@ -291,7 +291,6 @@
 {"id":"n8016516466","name":"笹ヶ峰","grp":"公園・自然","cat":"山","pref":"39","area":"大豊町","lat":33.88222,"lon":133.64189,"en":"Mt. Sasagamine","m":1},
 {"id":"n12169215264","name":"鉢ヶ森","grp":"公園・自然","cat":"山","pref":"39","area":"大豊町","lat":33.72539,"lon":133.77606,"m":1},
 {"id":"of-hand-tke6a36f2e","name":"ハッピーラフト","grp":"公園・自然","cat":"川遊び・カヌー","pref":"39","area":"大豊町","lat":33.81473,"lon":133.78342,"url":"http://www.happyraft.com","aka":"カヌー カヤック SUP ラフティング 吉野川"},
-{"id":"w480765143","name":"四国吉野川ラフティング　ラッキーラフト","grp":"公園・自然","cat":"川遊び・カヌー","pref":"39","area":"大豊町","lat":33.77034,"lon":133.658,"url":"https://luckyraft.com/","ha":0.1},
 {"id":"n13358745434","name":"龍王の滝","grp":"展望・景色","cat":"滝","pref":"39","area":"大豊町","lat":33.76237,"lon":133.76091,"en":"Ryuono Falls"},
 {"id":"n7271772385","name":"Happy Raft","grp":"展望・景色","cat":"観光名所","pref":"39","area":"大豊町","lat":33.8216,"lon":133.78605,"en":"Happy raft","url":"https://www.happyraft.com/"},
 {"id":"n4972946621","name":"Sugi no Osugi 杉の大スギ","grp":"展望・景色","cat":"観光名所","pref":"39","area":"大豊町","lat":33.7547,"lon":133.66236,"wd":"Q11521661"},
@@ -609,7 +608,7 @@
 {"id":"of-hand-ov66e930de6","name":"Sanroku Coffee","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"39","area":"高知市","lat":33.56117,"lon":133.54886,"url":"https://sanrokucoffee.com"},
 {"id":"n14358249817","name":"St. Marc Cafe","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"39","area":"高知市","lat":33.56058,"lon":133.53864,"m":1},
 {"id":"w689946505","name":"Tarte de Torta","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"39","area":"高知市","lat":33.63525,"lon":133.52779,"m":1},
-{"id":"n11224413398","name":"en. 珈琲焙煎所","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"39","area":"高知市","lat":33.55948,"lon":133.53641,"en":"en. Coffee Roastery","hours":"Mo, Tu, Th-Su 11:00-18:00","m":1},
+{"id":"n11224413398","name":"en. 珈琲焙煎所","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"39","area":"高知市","lat":33.55948,"lon":133.53641,"en":"en. Coffee Roastery","url":"https://en-coffee.jp/","hours":"Mo-Tu,Th-Su 11:00-18:00"},
 {"id":"w632431013","name":"mimiusagi","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"39","area":"高知市","lat":33.57781,"lon":133.55041,"m":1},
 {"id":"n13277608173","name":"sommarlek coffee HORAGASHIMA","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"39","area":"高知市","lat":33.56574,"lon":133.53305,"m":1},
 {"id":"n1539171089","name":"あんてぃーくかふぇ 陽だまり縁","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"39","area":"高知市","lat":33.57302,"lon":133.53802,"m":1},
@@ -711,7 +710,7 @@
 {"id":"n1423747784","name":"高知市立龍馬の生まれたまち記念館","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"39","area":"高知市","lat":33.55641,"lon":133.52459,"wd":"Q11672372","url":"https://ryoma-hometown.com/"},
 {"id":"n1423748051","name":"高知県懐徳館","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"39","area":"高知市","lat":33.56066,"lon":133.5315},
 {"id":"w250513019","name":"高知県立坂本龍馬記念館","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"39","area":"高知市","lat":33.49637,"lon":133.57192,"en":"Sakamoto Ryoma Memorial museum","url":"https://www.ryoma-kinenkan.jp/","hours":"09:00-17:30","wd":"Q5965394"},
-{"id":"r8319667","name":"高知県立文学館","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"39","area":"高知市","lat":33.5618,"lon":133.53343,"en":"Kochi Literary Museum","wd":"Q11672460","url":"https://www.kochi-bungaku.com/"},
+{"id":"r8319667","name":"高知県立文学館","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"39","area":"高知市","lat":33.5618,"lon":133.53343,"en":"Kochi Literary Museum","url":"https://www.kochi-bungaku.com/","wd":"Q11672460"},
 {"id":"n5348708708","name":"朝倉城址","grp":"見る・学ぶ","cat":"城・城跡","pref":"39","area":"高知市","lat":33.54928,"lon":133.48002},
 {"id":"n5379614951","name":"浦戸城跡","grp":"見る・学ぶ","cat":"城・城跡","pref":"39","area":"高知市","lat":33.4979,"lon":133.57248},
 {"id":"n5488047073","name":"行川城址","grp":"見る・学ぶ","cat":"城・城跡","pref":"39","area":"高知市","lat":33.58495,"lon":133.45917},

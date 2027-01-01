@@ -1,4 +1,4 @@
-{"schema":1,"updated":"2026-12-26T00:47+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
+{"schema":1,"updated":"2027-01-01T10:06+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
 {"id":"of-hand-ovdf8a385d0","name":"お食事 喫茶 フレンド","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"32","area":"仁多郡奥出雲町","lat":35.17795,"lon":133.09267,"url":"https://okuizumo.org/jp/guide/detail/274"},
 {"id":"n11502771562","name":"しまね寶楽庵","grp":"買う・街歩き","cat":"お土産・物産館","pref":"32","area":"出雲市","lat":35.36075,"lon":132.75707,"en":"Shimane Ho rakuan","m":1},
 {"id":"n11502771563","name":"すうべにあ出雲","grp":"買う・街歩き","cat":"お土産・物産館","pref":"32","area":"出雲市","lat":35.36086,"lon":132.75704,"en":"Souvenir Izumo","m":1},
@@ -170,6 +170,7 @@
 {"id":"of-hand-ovae932d43f","name":"スイングカフェ","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"32","area":"境港市","lat":35.51993,"lon":133.20652,"url":"https://swing-c.jp/"},
 {"id":"n11505563653","name":"銀山みやげ JR大田市駅店","grp":"買う・街歩き","cat":"お土産・物産館","pref":"32","area":"大田市","lat":35.20101,"lon":132.49976,"hours":"Mar-Nov Su-Sa,PH 08:30-16:30; Dec-Feb Su-Sa,PH 10:00-15:00; Dec Sa[-1]-Jan Mo[1] off","m":1},
 {"id":"n12852607931","name":"Cafe Asbach","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"32","area":"大田市","lat":35.16987,"lon":132.4843,"m":1},
+{"id":"n12724480805","name":"Eis&Café Hidaka","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"32","area":"大田市","lat":35.11941,"lon":132.44612,"url":"https://bkhidaka.com"},
 {"id":"n12483907363","name":"La Pigna Cafe & Sweets","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"32","area":"大田市","lat":35.14437,"lon":132.40221,"url":"https://lapigna.shop"},
 {"id":"n12856772096","name":"喫茶・軽食 チャティ","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"32","area":"大田市","lat":35.20338,"lon":132.49852,"m":1},
 {"id":"w1275087480","name":"三瓶山北の原キャンプ場","grp":"公園・自然","cat":"キャンプ・グランピング","pref":"32","area":"大田市","lat":35.1558,"lon":132.61969,"url":"https://www.nature-sanbe.jp/camp/"},

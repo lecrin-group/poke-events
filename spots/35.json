@@ -1,4 +1,4 @@
-{"schema":1,"updated":"2026-12-26T00:47+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
+{"schema":1,"updated":"2027-01-01T10:06+09:00","source":"© OpenStreetMap contributors (ODbL 1.0)","spots":[
 {"id":"of-hand-ov0d5fb649b","name":"カフェレストラン瀬里家","grp":"カフェ・食べる","cat":"カフェ・喫茶店","pref":"35","area":"上関町","lat":33.82884,"lon":132.11269,"url":"http://www.caferest-serika.com/"},
 {"id":"n4375080890","name":"八島キャンプ場","grp":"公園・自然","cat":"キャンプ・グランピング","pref":"35","area":"上関町","lat":33.75246,"lon":132.145},
 {"id":"w689317211","name":"上関海峡温泉;鳩子の湯","grp":"温泉・リラックス","cat":"スーパー銭湯・日帰り温泉","pref":"35","area":"上関町","lat":33.83268,"lon":132.1171},
@@ -639,10 +639,10 @@
 {"id":"n1423654032","name":"中原中也記念館","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"35","area":"山口市","lat":34.16478,"lon":131.45788,"wd":"Q11363110","url":"https://chuyakan.jp"},
 {"id":"n1423655655","name":"山口市小郡文化資料館","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"35","area":"山口市","lat":34.10248,"lon":131.39366,"en":"Ogori Cultural Museum","url":"http://cmogori.ec-net.jp/","wd":"Q104783864"},
 {"id":"n1423655658","name":"山口市歴史民俗資料館","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"35","area":"山口市","lat":34.1828,"lon":131.47022,"wd":"Q104783674","url":"https://yrekimin.jp"},
-{"id":"w239844964","name":"山口情報芸術センター[YCAM]","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"35","area":"山口市","lat":34.16955,"lon":131.46726,"en":"Yamaguchi Center for Arts and Media [YCAM]","url":"https://www.ycam.jp/","hours":"We-Mo 10:00-20:00","wd":"Q11466848"},
+{"id":"w239844964","name":"山口情報芸術センター","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"35","area":"山口市","lat":34.16955,"lon":131.46726,"en":"Yamaguchi Center for Arts and Media","url":"https://www.ycam.jp/","hours":"We-Mo 10:00-20:00","wd":"Q11466848"},
 {"id":"w248187404","name":"山口県立山口博物館","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"35","area":"山口市","lat":34.18246,"lon":131.47274,"wd":"Q4707661","url":"https://www.yamahaku.pref.yamaguchi.lg.jp/"},
 {"id":"n5437366406","name":"歴史民俗資料館","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"35","area":"山口市","lat":34.01579,"lon":131.4378},
-{"id":"n1423659848","name":"瑠璃光寺資料館","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"35","area":"山口市","lat":34.18952,"lon":131.47212,"en":"Rurikōji Museum","wd":"Q132478312"},
+{"id":"n1423659848","name":"瑠璃光寺資料館","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"35","area":"山口市","lat":34.18952,"lon":131.47212,"en":"Rurikōji Tempel Museum","wd":"Q132478312"},
 {"id":"w709535892","name":"鋳銭司郷土館","grp":"見る・学ぶ","cat":"博物館・記念館","pref":"35","area":"山口市","lat":34.0759,"lon":131.46467},
 {"id":"n5767526756","name":"多聞寺跡","grp":"見る・学ぶ","cat":"史跡・遺跡","pref":"35","area":"山口市","lat":34.13965,"lon":131.48289,"m":1},
 {"id":"wd-Q11432542","name":"大内氏館","grp":"見る・学ぶ","cat":"城・城跡","pref":"35","area":"山口市","lat":34.18411,"lon":131.48044},
