@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2027-01-01T15:51:00+09:00",
+ "updated": "2027-01-01T16:30:00+09:00",
  "events": [
   {
    "id": "toyotomi-museum-nagoya-2026",
@@ -1176,20 +1176,6 @@
    "enT": 1
   },
   {
-   "id": "pk27b-2574",
-   "title": "大阪国際空港周辺デジタルスタンプラリー",
-   "pref": "27",
-   "area": "箕面市",
-   "venue": "7市(箕面市、池田市、伊丹市、川西市、吹田市、宝塚市、豊中市)合計29スポット",
-   "cat": "フェス・祭り",
-   "start": "2026-09-14",
-   "end": "2027-01-12",
-   "url": "https://minohkankou.net/seasonalinfo/2574/",
-   "src": "箕面市観光協会",
-   "en": "Osaka International Airport Area Digital Stamp Rally",
-   "enT": 1
-  },
-  {
    "id": "pk28b-1985",
    "title": "ひめのみち",
    "pref": "28",
@@ -2324,20 +2310,6 @@
    "url": "https://htma.rtg.jp/event/detail/?event=00043",
    "src": "飛騨高山観光コンベンション協会",
    "en": "Museum Mystery: Try to Solve the Puzzles!",
-   "enT": 1
-  },
-  {
-   "id": "pk27b-2524",
-   "title": "箕面公園昆虫館 企画展「じゅえき太郎のすべて」",
-   "pref": "27",
-   "area": "箕面市",
-   "venue": "館内企画展示コーナー",
-   "cat": "展示会",
-   "start": "2026-10-06",
-   "end": "2027-01-11",
-   "url": "https://minohkankou.net/seasonalinfo/2524/",
-   "src": "箕面市観光協会",
-   "en": "Minoh Park Insects Museum Exhibition: All about Juekitaro",
    "enT": 1
   },
   {
@@ -19812,20 +19784,6 @@
    "enT": 1
   },
   {
-   "id": "pk27b-2755",
-   "title": "【聖天宮 西江寺】 初詣・新春行事のご案内",
-   "pref": "27",
-   "area": "箕面市",
-   "venue": "聖天宮 西江寺",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-15",
-   "url": "https://minohkankou.net/seasonalinfo/2755/",
-   "src": "箕面市観光協会",
-   "en": "Shotengu Saiko-ji Temple: New Year Visit (Hatsumode) and New Year Events",
-   "enT": 1
-  },
-  {
    "id": "pk27e-50179",
    "title": "「推しが見つかる♡天王寺動物園ビンゴ」を実施します。",
    "pref": "27",
@@ -28251,6 +28209,20 @@
    "url": "https://www.sakai-tcb.or.jp/event/detail/896",
    "src": "堺観光コンベンション協会",
    "en": "THIS IS KOBUKURO'S HOMETOWN SAKAIHIGASHI Exhibition",
+   "enT": 1
+  },
+  {
+   "id": "pk27b-1939",
+   "title": "桜井マルシェ×箕面自由学園GOLDEN BEARS",
+   "pref": "27",
+   "area": "箕面市",
+   "venue": "桜井駅前広場・プロムナード",
+   "cat": "公園・庭園",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "url": "https://minohkankou.net/seasonalinfo/1939/",
+   "src": "箕面市観光協会",
+   "en": "Sakurai Marche x Minoh Jiyu Gakuen GOLDEN BEARS",
    "enT": 1
   },
   {
@@ -41243,6 +41215,20 @@
    "url": "https://natalie.mu/stage/news/703245",
    "src": "京都芸術センター",
    "en": "Co-program 2026 Category A: Yuika Uchida \"Respect Peoplez\"",
+   "enT": 1
+  },
+  {
+   "id": "pk27b-2709",
+   "title": "【オープンハイキング】2027年1月22日(金):天上ヶ岳に登る",
+   "pref": "27",
+   "area": "箕面市",
+   "venue": "阪急箕面駅前",
+   "cat": "フェス・祭り",
+   "start": "2027-01-22",
+   "end": "2027-01-22",
+   "url": "https://minohkankou.net/seasonalinfo/2709/",
+   "src": "箕面市観光協会",
+   "en": "Open Hiking: Climb Mt. Tenjogatake (Jan 22, 2027)",
    "enT": 1
   },
   {
@@ -65097,6 +65083,20 @@
    "enT": 1
   },
   {
+   "id": "pk27b-2776",
+   "title": "【オープンハイキング】2027年3月3日(水):ピークハント・長谷山",
+   "pref": "27",
+   "area": "箕面市",
+   "venue": "阪急箕面駅(集合) 一目千本解散[箕面大滝まで徒歩3分・阪急箕面駅まで徒歩40分]",
+   "cat": "フェス・祭り",
+   "start": "2027-03-03",
+   "end": "2027-03-03",
+   "url": "https://minohkankou.net/seasonalinfo/2776/",
+   "src": "箕面市観光協会",
+   "en": "Open Hiking: Peak Hunting in the Minoh Hills (Mar 3, 2027)",
+   "enT": 1
+  },
+  {
    "id": "pk27b-2777",
    "title": "【オープンハイキング】2027年3月21日(日):六個山とわくわく展望台",
    "pref": "27",
@@ -75559,6 +75559,19 @@
    "end": "2027-06-27",
    "url": "https://arena.gmo/schedule/candy-tune-4th-anniversary-live-2027/",
    "src": "GMOアリーナさいたま"
+  },
+  {
+   "id": "comiket-c110-2027",
+   "title": "コミックマーケット110",
+   "pref": "13",
+   "area": "江東区",
+   "venue": "東京ビッグサイト全館",
+   "cat": "展示会",
+   "start": "2027-08-14",
+   "end": "2027-08-15",
+   "url": "https://www.comiket.co.jp/",
+   "src": "https://www.comiket.co.jp/",
+   "en": "Comic Market 110 (Tokyo Big Sight)"
   },
   {
    "id": "comitia-161",
