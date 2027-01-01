@@ -1908,5 +1908,5 @@
 {"cat": "アンテナショップ", "name": "徳島県名古屋物産センター", "addr": "愛知県名古屋市中区栄4-1-1", "url": "https://tokushima-bussan.com/archives/13579/", "en": "Tokushima Nagoya Bussan Center", "aka": "アンテナショップ 物産館 特産品 徳島県 中日ビル", "key": "ane06323a2"},
 {"cat": "アンテナショップ", "name": "ひょうごふるさと館", "addr": "兵庫県神戸市中央区御幸通8-1-26", "url": "https://www.hyogo-bussan.or.jp/", "en": "Hyogo Furusato-kan", "aka": "アンテナショップ 物産館 特産品 兵庫県 神戸阪急 三宮", "key": "an85af31dd"},
 {"cat": "アンテナショップ", "name": "みちのく夢プラザ", "addr": "福岡県福岡市中央区天神2-7-148", "url": "https://www.shintencho.or.jp/s053/", "en": "Michinoku Yume Plaza", "aka": "アンテナショップ 物産館 特産品 青森県 岩手県 秋田県 新天町 天神", "key": "an98d7f627"},
-{"cat": "スパ", "name": "カーブドッチ ヴィネスパ", "addr": "新潟県新潟市西蒲区角田浜1661", "url": "https://www.docci.com/vinespa/", "en": "Cave d'Occi Vinespa"}
+{"cat": "スパ", "name": "カーブドッチ ヴィネスパ", "addr": "新潟県新潟市西蒲区角田浜1661", "url": "https://www.docci.com/vinespa/", "en": "Cave d'Occi Vinespa", "key": "sp76c2a1f4"}
 ]
