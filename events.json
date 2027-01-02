@@ -1178,20 +1178,6 @@
    "enT": 1
   },
   {
-   "id": "pk27b-2574",
-   "title": "大阪国際空港周辺デジタルスタンプラリー",
-   "pref": "27",
-   "area": "箕面市",
-   "venue": "7市(箕面市、池田市、伊丹市、川西市、吹田市、宝塚市、豊中市)合計29スポット",
-   "cat": "フェス・祭り",
-   "start": "2026-09-14",
-   "end": "2027-01-12",
-   "url": "https://minohkankou.net/seasonalinfo/2574/",
-   "src": "箕面市観光協会",
-   "en": "Osaka International Airport Area Digital Stamp Rally",
-   "enT": 1
-  },
-  {
    "id": "pk28b-1985",
    "title": "ひめのみち",
    "pref": "28",
@@ -10392,20 +10378,6 @@
    "enT": 1
   },
   {
-   "id": "pk13z1-43352",
-   "title": "【リトルギャラリー】niwa-coya presents「多角形の仕事」",
-   "pref": "13",
-   "area": "調布市",
-   "venue": "調布市文化会館 たづくり 調布市文化会館たづくり",
-   "cat": "フェス・祭り",
-   "start": "2026-12-02",
-   "end": "2027-01-30",
-   "url": "https://www.chofu-culture-community.org/events/archives/43352",
-   "src": "調布市文化会館 たづくり",
-   "en": "Little Gallery: niwa-coya presents \"Polygonal Work\"",
-   "enT": 1
-  },
-  {
    "id": "pk14-7918",
    "title": "ペットと一緒におでかけ♪あしがら地域JAFドライブスタンプラリー開催中",
    "pref": "14",
@@ -13064,6 +13036,18 @@
    "enT": 1
   },
   {
+   "id": "pk14e-10480ganaevent",
+   "title": "12月16日(水)~2月28日(日)謎解き関所",
+   "pref": "14",
+   "area": "箱根町",
+   "venue": "箱根関所",
+   "cat": "フェス・祭り",
+   "start": "2026-12-16",
+   "end": "2027-02-28",
+   "url": "https://www.hakone.or.jp/10480?gana=event",
+   "src": "箱根町観光協会"
+  },
+  {
    "id": "pk33-16514",
    "title": "夢二生家記念館・少年山荘 企画展「雪の朝、花の暮」",
    "pref": "33",
@@ -14673,20 +14657,6 @@
    "enT": 1
   },
   {
-   "id": "pk36-1667",
-   "title": "鬼籠野 灯りのオブジェ",
-   "pref": "36",
-   "area": "神山町",
-   "venue": "神山町 鬼籠野小学校周辺",
-   "cat": "フェス・祭り",
-   "start": "2026-12-24",
-   "end": "2027-01-02",
-   "url": "https://www.awanavi.jp/archives/event/1667",
-   "src": "阿波ナビ（徳島県観光情報サイト）",
-   "en": "Orono Light Objects",
-   "enT": 1
-  },
-  {
    "id": "pk38-6945",
    "title": "来島海峡大橋イルミネーション",
    "pref": "38",
@@ -15527,20 +15497,6 @@
    "enT": 1
   },
   {
-   "id": "pk40-10894",
-   "title": "清水寺 竹灯籠",
-   "pref": "40",
-   "area": "宮若市",
-   "venue": "宮若市",
-   "cat": "フェス・祭り",
-   "start": "2026-12-29",
-   "end": "2027-01-02",
-   "url": "https://www.crossroadfukuoka.jp/event/10894",
-   "src": "クロスロードふくおか（福岡県観光連盟）",
-   "en": "Kiyomizu-dera Temple Bamboo Lanterns",
-   "enT": 1
-  },
-  {
    "id": "pk40-16744",
    "title": "【マリンワールド海の中道】干支のいきもの展「ヒツジの皮を被ったオオカミ展~生きもののウラの顔~」",
    "pref": "40",
@@ -15581,20 +15537,6 @@
    "en": "PAW Patrol Pawfect Festival"
   },
   {
-   "id": "pk14e-10431ganaevent",
-   "title": "ひのきメッセージ風呂",
-   "pref": "14",
-   "area": "箱根町",
-   "venue": "共同浴場",
-   "cat": "フェス・祭り",
-   "start": "2026-12-30",
-   "end": "2027-01-02",
-   "url": "https://www.hakone.or.jp/10431?gana=event",
-   "src": "箱根町観光協会",
-   "en": "Hinoki Cypress Message Bath",
-   "enT": 1
-  },
-  {
    "id": "pk35-18743",
    "title": "秋芳洞『光響FANTASY』",
    "pref": "35",
@@ -15606,20 +15548,6 @@
    "url": "https://karusuto.com/event/kokyo-fantasy2026-27/",
    "src": "おいでませ山口へ（山口県観光連盟）",
    "en": "Akiyoshido Cave: Light and Sound FANTASY",
-   "enT": 1
-  },
-  {
-   "id": "pk47-600023554",
-   "title": "年末年始イベント 2026-2027",
-   "pref": "47",
-   "area": "名護市",
-   "venue": "オリエンタルホテル 沖縄リゾート&スパ",
-   "cat": "フェス・祭り",
-   "start": "2026-12-30",
-   "end": "2027-01-02",
-   "url": "https://www.okinawastory.jp/event/600023554",
-   "src": "おきなわ物語（沖縄観光コンベンションビューロー）",
-   "en": "Year-End & New Year Event 2026-2027",
    "enT": 1
   },
   {
@@ -15777,20 +15705,6 @@
    "enT": 1
   },
   {
-   "id": "pk24-44105",
-   "title": "【三重交通バス】大晦日の夜から乗れる「みちくさきっぷ」を販売します!",
-   "pref": "24",
-   "area": "伊勢市",
-   "venue": "三重交通",
-   "cat": "フェス・祭り",
-   "start": "2026-12-31",
-   "end": "2027-01-02",
-   "url": "https://www.kankomie.or.jp/event/44105",
-   "src": "観光三重",
-   "en": "Michikusa Ticket: Ride from New Year's Eve Night! (Mie Kotsu Bus)",
-   "enT": 1
-  },
-  {
    "id": "pk24-7030",
    "title": "菅原神社(上野天神宮)初詣",
    "pref": "24",
@@ -15861,17 +15775,17 @@
    "enT": 1
   },
   {
-   "id": "pk27b-2757",
-   "title": "【帝釈寺】 初詣・新春行事のご案内",
+   "id": "pk27b-2756",
+   "title": "【勝尾寺】 初詣・新春行事のご案内",
    "pref": "27",
    "area": "箕面市",
-   "venue": "帝釈寺",
+   "venue": "勝尾寺",
    "cat": "フェス・祭り",
    "start": "2026-12-31",
-   "end": "2027-01-03",
-   "url": "https://minohkankou.net/seasonalinfo/2757/",
+   "end": "2027-01-05",
+   "url": "https://minohkankou.net/seasonalinfo/2756/",
    "src": "箕面市観光協会",
-   "en": "Taishaku-ji Temple: Hatsumode & New Year Events",
+   "en": "Katsuo-ji Temple: Hatsumode & New Year Events",
    "enT": 1
   },
   {
@@ -17059,34 +16973,6 @@
    "id": "hm-a87dc36a",
    "cat": "フェス・祭り",
    "en": "Yushima Tenmangu New Year Visit (Hatsumode)",
-   "enT": 1
-  },
-  {
-   "title": "日枝神社 初詣",
-   "pref": "16",
-   "area": "富山市",
-   "venue": "日枝神社",
-   "start": "2027-01-01",
-   "end": "2027-01-02",
-   "url": "https://www.hie.jp/worship/first-prayer/",
-   "src": "日枝神社",
-   "id": "hm-a9dabeef",
-   "cat": "フェス・祭り",
-   "en": "Hie Shrine New Year Visit (Hatsumode)",
-   "enT": 1
-  },
-  {
-   "title": "新潟縣護國神社 初詣",
-   "pref": "15",
-   "area": "新潟市中央区",
-   "venue": "新潟縣護國神社",
-   "start": "2027-01-01",
-   "end": "2027-01-02",
-   "url": "https://www.niigata-gokoku.or.jp/newyear/",
-   "src": "新潟縣護國神社",
-   "id": "hm-a9e7045e",
-   "cat": "フェス・祭り",
-   "en": "Niigata Gokoku Shrine New Year Visit (Hatsumode)",
    "enT": 1
   },
   {
@@ -18584,31 +18470,17 @@
    "enT": 1
   },
   {
-   "id": "pk27b-2748",
-   "title": "【箕面山 瀧安寺】 初詣・新春行事のご案内",
+   "id": "pk27b-2755",
+   "title": "【聖天宮 西江寺】 初詣・新春行事のご案内",
    "pref": "27",
    "area": "箕面市",
-   "venue": "箕面山 瀧安寺",
+   "venue": "聖天宮 西江寺",
    "cat": "フェス・祭り",
    "start": "2027-01-01",
-   "end": "2027-01-07",
-   "url": "https://minohkankou.net/seasonalinfo/2748/",
+   "end": "2027-01-15",
+   "url": "https://minohkankou.net/seasonalinfo/2755/",
    "src": "箕面市観光協会",
-   "en": "Minoh Ryuan-ji Temple: Hatsumode & New Year Events",
-   "enT": 1
-  },
-  {
-   "id": "pk27e-50179",
-   "title": "「推しが見つかる♡天王寺動物園ビンゴ」を実施します。",
-   "pref": "27",
-   "area": "大阪市天王寺区",
-   "venue": "天王寺動物園",
-   "cat": "公園・庭園",
-   "start": "2027-01-01",
-   "end": "2027-03-31",
-   "url": "https://www.tennojizoo.jp/event-info/50179/",
-   "src": "天王寺動物園",
-   "en": "Find Your Favorite: Tennoji Zoo Bingo",
+   "en": "Shotengu Saiko-ji Temple: New Year Visit (Hatsumode) and New Year Events",
    "enT": 1
   },
   {
@@ -19126,19 +18998,6 @@
    "en": "Sumida River Seven Lucky Gods Pilgrimage 2027"
   },
   {
-   "id": "takasaki-darumaichi-2027",
-   "title": "高崎だるま市 2027",
-   "pref": "10",
-   "area": "高崎市",
-   "venue": "高崎駅西口駅前通り",
-   "cat": "フェス・祭り",
-   "start": "2027-01-01",
-   "end": "2027-01-02",
-   "url": "https://takasaki-darumaichi.com/",
-   "src": "https://takasaki-darumaichi.com/",
-   "en": "Takasaki Daruma Market 2027"
-  },
-  {
    "id": "tsukuba-fukure-2027",
    "title": "つくば福来紀行〜福物語2027〜",
    "pref": "08",
@@ -19563,19 +19422,6 @@
    "en": "Lucky New Year Exhibition at Kochi Castle Museum of History"
   },
   {
-   "id": "kamakura-funaoroshi-2027",
-   "title": "船おろし（坂ノ下海岸・材木座海岸）",
-   "pref": "14",
-   "area": "鎌倉市",
-   "venue": "坂ノ下海岸・材木座海岸",
-   "cat": "フェス・祭り",
-   "start": "2027-01-02",
-   "end": "2027-01-02",
-   "url": "https://www.trip-kamakura.com/event/detail.php?id=93",
-   "src": "https://www.trip-kamakura.com/event/detail.php?id=93",
-   "en": "Funaoroshi New Year Boat Blessing (Kamakura)"
-  },
-  {
    "id": "kasai-suizokuen-oshogatsu-2027",
    "title": "葛西臨海水族園 水族園のお正月2027",
    "pref": "13",
@@ -19600,73 +19446,6 @@
    "url": "https://www.tokyo-midtown.com/jp/event/8242/",
    "src": "https://www.tokyo-midtown.com/jp/event/",
    "en": "New Year at Tokyo Midtown 2027"
-  },
-  {
-   "id": "misumi-shrine-kagura-2027",
-   "title": "新春奉納神楽 三隅神社",
-   "pref": "32",
-   "area": "浜田市",
-   "venue": "三隅神社 神楽殿",
-   "cat": "フェス・祭り",
-   "start": "2027-01-02",
-   "end": "2027-01-02",
-   "url": "https://www.kankou-shimane.com/events/78155",
-   "src": "https://www.kankou-shimane.com/events/78155",
-   "en": "New Year Dedicated Kagura at Misumi Shrine"
-  },
-  {
-   "id": "nagasawa-kagura-2027",
-   "title": "新春石見神楽公演（石見神楽長澤社中）",
-   "pref": "32",
-   "area": "浜田市",
-   "venue": "石見まちづくりセンター長沢サブセンター",
-   "cat": "フェス・祭り",
-   "start": "2027-01-02",
-   "end": "2027-01-02",
-   "url": "https://www.kankou-shimane.com/events/86340",
-   "src": "https://www.kankou-shimane.com/events/86340",
-   "en": "New Year Iwami Kagura by Nagasawa Shachu"
-  },
-  {
-   "id": "nk-motegi-hanabi27",
-   "title": "New Year HANABI（花火の祭典 冬）",
-   "pref": "09",
-   "area": "茂木町",
-   "venue": "モビリティリゾートもてぎ",
-   "cat": "フェス・祭り",
-   "start": "2027-01-02",
-   "end": "2027-01-02",
-   "url": "https://www.mr-motegi.jp/fireworks/winter.html",
-   "src": "モビリティリゾートもてぎ公式",
-   "en": "New Year HANABI (Winter Fireworks Festival)",
-   "enT": 1
-  },
-  {
-   "id": "okami-kagura-2027",
-   "title": "岡見神遊座 新春石見神楽舞い",
-   "pref": "32",
-   "area": "浜田市",
-   "venue": "岡見まちづくりセンター",
-   "cat": "フェス・祭り",
-   "start": "2027-01-02",
-   "end": "2027-01-02",
-   "url": "https://www.kankou-shimane.com/events/86342",
-   "src": "https://www.kankou-shimane.com/events/86342",
-   "en": "Okami New Year Iwami Kagura"
-  },
-  {
-   "id": "pk01d-26172-0102",
-   "title": "博物館資料を守るための工夫(同日2回開催)",
-   "pref": "01",
-   "area": "札幌市",
-   "venue": "北海道博物館 総合展示室1F 交流ゾーン",
-   "cat": "展示会",
-   "start": "2027-01-02",
-   "end": "2027-01-02",
-   "url": "https://www.hm.pref.hokkaido.lg.jp/event/26172/",
-   "src": "北海道博物館",
-   "en": "How the Museum Protects Its Materials",
-   "enT": 1
   },
   {
    "id": "pk01l-688",
@@ -19694,76 +19473,6 @@
    "url": "https://kokukagaku.jp/event/11320/",
    "src": "青森県立三沢航空科学館",
    "en": "New Year Event: Mochi Pounding Together",
-   "enT": 1
-  },
-  {
-   "id": "pk03a-eventid314m",
-   "title": "早池峰神楽(大償神楽)舞初め",
-   "pref": "03",
-   "area": "花巻市",
-   "venue": "大迫",
-   "cat": "フェス・祭り",
-   "start": "2027-01-02",
-   "end": "2027-01-02",
-   "url": "https://www.city.hanamaki.iwate.jp/kanko/oshirase/1017549.html",
-   "src": "花巻観光協会",
-   "en": "Hayachine Kagura (Otsugunai Kagura): First Dance of the Year",
-   "enT": 1
-  },
-  {
-   "id": "pk04-id6044",
-   "title": "第59回みちのく金田郷土芸能初舞大会",
-   "pref": "04",
-   "area": "栗原市",
-   "venue": "宮城県栗原市一迫字川口",
-   "cat": "フェス・祭り",
-   "start": "2027-01-02",
-   "end": "2027-01-02",
-   "url": "https://www.miyagi-kankou.or.jp/kakikomi/detail.php?id=6044",
-   "src": "宮城まるごと探訪（宮城県観光連盟）",
-   "en": "59th Michinoku Kannari Folk Performing Arts New Year Dance Festival",
-   "enT": 1
-  },
-  {
-   "id": "pk04-id6069",
-   "title": "もくもくランド初売り",
-   "pref": "04",
-   "area": "登米市",
-   "venue": "登米市津山町横山字細屋26-1",
-   "cat": "フェス・祭り",
-   "start": "2027-01-02",
-   "end": "2027-01-02",
-   "url": "https://www.miyagi-kankou.or.jp/kakikomi/detail.php?id=6069",
-   "src": "宮城まるごと探訪（宮城県観光連盟）",
-   "en": "Mokumoku Land New Year Sale",
-   "enT": 1
-  },
-  {
-   "id": "pk04-id730",
-   "title": "弥治郎こけし初挽き",
-   "pref": "04",
-   "area": "白石市",
-   "venue": "白石市福岡八宮字弥治郎北72-1 (弥治郎こけし村)",
-   "cat": "フェス・祭り",
-   "start": "2027-01-02",
-   "end": "2027-01-02",
-   "url": "https://www.miyagi-kankou.or.jp/kakikomi/detail.php?id=730",
-   "src": "宮城まるごと探訪（宮城県観光連盟）",
-   "en": "Yajiro Kokeshi: First Doll Turning of the Year",
-   "enT": 1
-  },
-  {
-   "id": "pk05-309",
-   "title": "本海獅子舞番楽正月公演",
-   "pref": "05",
-   "area": "由利本荘市",
-   "venue": "由利本荘市民俗芸能伝承館「まいーれ」",
-   "cat": "ライブ",
-   "start": "2027-01-02",
-   "end": "2027-01-02",
-   "url": "https://akita-fun.jp/events/309",
-   "src": "秋田県公式観光サイト アキタファン",
-   "en": "Honkai Lion Dance Bangaku: New Year Performance",
    "enT": 1
   },
   {
@@ -19876,20 +19585,6 @@
    "url": "https://www.flower-park.jp/activity/tako-2027/",
    "src": "ぐんまフラワーパーク",
    "en": "Draw Your Own Kite (Handmade Experience)",
-   "enT": 1
-  },
-  {
-   "id": "pk11b-004551-0102",
-   "title": "工作教室",
-   "pref": "11",
-   "area": "東松山市",
-   "venue": "埼玉県こども動物自然公園",
-   "cat": "公園・庭園",
-   "start": "2027-01-02",
-   "end": "2027-01-02",
-   "url": "https://www.parks.or.jp/sczoo/event/004/004551.html",
-   "src": "埼玉県こども動物自然公園",
-   "en": "Craft Class",
    "enT": 1
   },
   {
@@ -20031,20 +19726,6 @@
    "enT": 1
   },
   {
-   "id": "pk15-3318",
-   "title": "栃尾「岩戸舞」",
-   "pref": "15",
-   "area": "長岡市",
-   "venue": "長岡市",
-   "cat": "フェス・祭り",
-   "start": "2027-01-02",
-   "end": "2027-01-02",
-   "url": "https://niigata-kankou.or.jp/event/detail_3318.html",
-   "src": "にいがた観光ナビ",
-   "en": "Tochio Iwato-mai Dance",
-   "enT": 1
-  },
-  {
    "id": "pk15-42319",
    "title": "国営越後丘陵公園「もちつき体験」",
    "pref": "15",
@@ -20056,34 +19737,6 @@
    "url": "https://niigata-kankou.or.jp/event/detail_42319.html",
    "src": "にいがた観光ナビ",
    "en": "Echigo Hillside Park: Mochi Pounding Experience",
-   "enT": 1
-  },
-  {
-   "id": "pk17-6887",
-   "title": "山中座舞台開き 新春 舞初め鑑賞会",
-   "pref": "17",
-   "area": "加賀市",
-   "venue": "山中座",
-   "cat": "フェス・祭り",
-   "start": "2027-01-02",
-   "end": "2027-01-02",
-   "url": "https://www.hot-ishikawa.jp/event/detail_6887.html",
-   "src": "ほっと石川旅ねっと",
-   "en": "Yamanaka-za Stage Opening: First Dance of the New Year",
-   "enT": 1
-  },
-  {
-   "id": "pk20a-5877",
-   "title": "松本城 新春イベント 書道パフォーマンス",
-   "pref": "20",
-   "area": "松本市",
-   "venue": "松本城 本丸庭園",
-   "cat": "公園・庭園",
-   "start": "2027-01-02",
-   "end": "2027-01-02",
-   "url": "https://visitmatsumoto.com/event/detail_5877.html",
-   "src": "新まつもと物語（松本観光コンベンション協会）",
-   "en": "Matsumoto Castle New Year Event: Calligraphy Performance",
    "enT": 1
   },
   {
@@ -20213,34 +19866,6 @@
    "enT": 1
   },
   {
-   "id": "pk23z2-1433-0102",
-   "title": "シアターサウス映画館「劇場版 冬のソナタ 日本特別版」",
-   "pref": "23",
-   "area": "碧南市",
-   "venue": "碧南市芸術文化ホール シアターサウス",
-   "cat": "ライブ",
-   "start": "2027-01-02",
-   "end": "2027-01-02",
-   "url": "https://emerald-hall.jp/event/1433",
-   "src": "碧南市芸術文化ホール",
-   "en": "Theater South Cinema: Winter Sonata, Japan Special Edition",
-   "enT": 1
-  },
-  {
-   "id": "pk24-44117",
-   "title": "【アクアイグニス】新春お餅つきと太鼓演奏",
-   "pref": "24",
-   "area": "菰野町",
-   "venue": "アクアイグニス",
-   "cat": "フェス・祭り",
-   "start": "2027-01-02",
-   "end": "2027-01-02",
-   "url": "https://www.kankomie.or.jp/event/44117",
-   "src": "観光三重",
-   "en": "Aquaignis: New Year Rice Cake Pounding and Taiko Drumming",
-   "enT": 1
-  },
-  {
    "id": "pk25-32915",
    "title": "むかしあそび大会",
    "pref": "25",
@@ -20339,20 +19964,6 @@
    "enT": 1
   },
   {
-   "id": "pk26-singleeventid7434",
-   "title": "釿始め【千本釈迦堂】",
-   "pref": "26",
-   "area": "京都市",
-   "venue": "千本釈迦堂",
-   "cat": "フェス・祭り",
-   "start": "2027-01-02",
-   "end": "2027-01-02",
-   "url": "https://ja.kyoto.travel/event/single.php?event_id=7434",
-   "src": "京都観光Navi（京都市観光協会）",
-   "en": "Chona-hajime First Adze Ritual (Senbon Shakado Temple)",
-   "enT": 1
-  },
-  {
    "id": "pk27n-02",
    "title": "「米朝一門会」",
    "pref": "27",
@@ -20364,20 +19975,6 @@
    "url": "https://www.sankeihallbreeze.com/schedule/202701/02/",
    "src": "サンケイホールブリーゼ",
    "en": "Katsura Beicho Company Rakugo",
-   "enT": 1
-  },
-  {
-   "id": "pk30-3042",
-   "title": "和歌浦天満宮 席上書初揮毫大会",
-   "pref": "30",
-   "area": "和歌山市",
-   "venue": "和歌浦天満宮",
-   "cat": "フェス・祭り",
-   "start": "2027-01-02",
-   "end": "2027-01-02",
-   "url": "https://www.wakayama-kanko.or.jp/events/detail_3042.html",
-   "src": "和歌山県公式観光サイト",
-   "en": "Wakaura Tenmangu: New Year Calligraphy Contest",
    "enT": 1
   },
   {
@@ -20493,48 +20090,6 @@
    "enT": 1
   },
   {
-   "id": "pk38-6807",
-   "title": "闘牛(牛の突きあい習俗)",
-   "pref": "38",
-   "area": "宇和島市",
-   "venue": "宇和島市営闘牛場",
-   "cat": "フェス・祭り",
-   "start": "2027-01-02",
-   "end": "2027-01-02",
-   "url": "https://www.iyokannet.jp/event/6807",
-   "src": "いよ観ネット（愛媛県観光物産協会）",
-   "en": "Bullfighting (Traditional Ox Sparring)",
-   "enT": 1
-  },
-  {
-   "id": "pk38-7022",
-   "title": "愛媛県総合科学博物館 お正月イベント「めでたやもちつきパフォーマンス」",
-   "pref": "38",
-   "area": "新居浜市",
-   "venue": "愛媛県総合科学博物館 エントランス周辺",
-   "cat": "展示会",
-   "start": "2027-01-02",
-   "end": "2027-01-02",
-   "url": "https://www.iyokannet.jp/event/7022",
-   "src": "いよ観ネット（愛媛県観光物産協会）",
-   "en": "Ehime Prefectural Science Museum New Year Event: Mochi Pounding Performance",
-   "enT": 1
-  },
-  {
-   "id": "pk38b-mec16442",
-   "title": "新春ステージライブ",
-   "pref": "38",
-   "area": "新居浜市",
-   "venue": "あかがねミュージアム",
-   "cat": "ライブ",
-   "start": "2027-01-02",
-   "end": "2027-01-02",
-   "url": "https://akaganemuseum.jp/events/mec-events-16442",
-   "src": "あかがねミュージアム",
-   "en": "New Year Stage Live",
-   "enT": 1
-  },
-  {
    "id": "pk39-searcheventid18884",
    "title": "【のいち動物公園】お正月2027",
    "pref": "39",
@@ -20560,34 +20115,6 @@
    "url": "https://noichizoo.or.jp/event/entry-1793.html",
    "src": "のいち動物公園",
    "en": "New Year at Noichi Zoological Park 2027",
-   "enT": 1
-  },
-  {
-   "id": "pk40-16873",
-   "title": "【福岡市動植物園】新春お年玉イベント",
-   "pref": "40",
-   "area": "福岡市中央区",
-   "venue": "福岡市中央区",
-   "cat": "公園・庭園",
-   "start": "2027-01-02",
-   "end": "2027-01-02",
-   "url": "https://zoo.city.fukuoka.lg.jp/information/detail/1218",
-   "src": "クロスロードふくおか（福岡県観光連盟）",
-   "en": "Fukuoka City Zoo & Botanical Garden: New Year Gift Event",
-   "enT": 1
-  },
-  {
-   "id": "pk40-16874",
-   "title": "【大牟田市動物園】動物かるたとり",
-   "pref": "40",
-   "area": "大牟田市",
-   "venue": "大牟田市",
-   "cat": "公園・庭園",
-   "start": "2027-01-02",
-   "end": "2027-01-02",
-   "url": "https://omutacityzoo.org/announce/?p=7373",
-   "src": "クロスロードふくおか（福岡県観光連盟）",
-   "en": "Omuta City Zoo: Animal Karuta Card Game",
    "enT": 1
   },
   {
@@ -20619,20 +20146,6 @@
    "enT": 1
   },
   {
-   "id": "pk40-17460",
-   "title": "大丸別荘 新春もちつき",
-   "pref": "40",
-   "area": "筑紫野市",
-   "venue": "筑紫野市",
-   "cat": "フェス・祭り",
-   "start": "2027-01-02",
-   "end": "2027-01-02",
-   "url": "https://www.crossroadfukuoka.jp/event/17460",
-   "src": "クロスロードふくおか（福岡県観光連盟）",
-   "en": "Daimaru Besso New Year Mochi Pounding",
-   "enT": 1
-  },
-  {
    "id": "pk40-17464",
    "title": "【海の中道海浜公園】うみなかのお正月イベント",
    "pref": "40",
@@ -20644,20 +20157,6 @@
    "url": "https://uminaka-park.jp/event/all/month/?month=01",
    "src": "クロスロードふくおか（福岡県観光連盟）",
    "en": "Uminonakamichi Seaside Park: New Year Events",
-   "enT": 1
-  },
-  {
-   "id": "pk40-17476",
-   "title": "【旧藏内邸】迎春 神楽公演",
-   "pref": "40",
-   "area": "築上町",
-   "venue": "築上町",
-   "cat": "ライブ",
-   "start": "2027-01-02",
-   "end": "2027-01-02",
-   "url": "https://www.chikujo-rekishi.jp/event-k/202712.html",
-   "src": "クロスロードふくおか（福岡県観光連盟）",
-   "en": "Former Kurauchi Residence: New Year Kagura Performance",
    "enT": 1
   },
   {
@@ -20686,20 +20185,6 @@
    "url": "https://hibikinadagp.org/events/event/kabukuwa/",
    "src": "クロスロードふくおか（福岡県観光連盟）",
    "en": "Hibikinada Green Park: Beetle & Stag Beetle Museum",
-   "enT": 1
-  },
-  {
-   "id": "pk47-600023267",
-   "title": "2027年 南城市新春マラソン大会",
-   "pref": "47",
-   "area": "南城市",
-   "venue": "南城市役所公共駐車場周辺",
-   "cat": "スポーツ",
-   "start": "2027-01-02",
-   "end": "2027-01-02",
-   "url": "https://www.okinawastory.jp/event/600023267",
-   "src": "おきなわ物語（沖縄観光コンベンションビューロー）",
-   "en": "2027 Nanjo City New Year Marathon",
    "enT": 1
   },
   {
@@ -20831,19 +20316,6 @@
    "url": "https://www.metro.tokyo.lg.jp/information/press/2026/11/2026112505",
    "src": "https://www.metro.tokyo.lg.jp/information/press/2026/11/2026112505",
    "en": "New Year at Tokyo Metropolitan Gardens: Tonogayato Gardens"
-  },
-  {
-   "id": "univ-rugby-63-semifinal-2027",
-   "title": "第63回全国大学ラグビーフットボール選手権大会 準決勝",
-   "pref": "13",
-   "area": "新宿区",
-   "venue": "MUFGスタジアム（国立競技場）",
-   "cat": "スポーツ",
-   "start": "2027-01-02",
-   "end": "2027-01-02",
-   "url": "https://www.rugby-japan.jp/tournament/8959",
-   "src": "https://www.rugby-japan.jp/tournament/8959",
-   "en": "63rd All-Japan University Rugby Championship: Semifinals"
   },
   {
    "id": "yagiyama-zoo-newyear-2027",
@@ -21242,6 +20714,30 @@
    "src": "会津若松観光ナビ",
    "en": "Oyakuen First Tea Ceremony of the Year",
    "enT": 1
+  },
+  {
+   "id": "pk07c-52261",
+   "title": "冬休みクラフト教室 「宿題の書初めを練習しよう!」《要事前申込》",
+   "pref": "07",
+   "area": "いわき市",
+   "venue": "いわき市",
+   "cat": "フェス・祭り",
+   "start": "2027-01-03",
+   "end": "2027-01-03",
+   "url": "https://kankou-iwaki.or.jp/event/52261",
+   "src": "いわき市観光サイト"
+  },
+  {
+   "id": "pk07c-52491",
+   "title": "ビッグブラザーコンサート 開催",
+   "pref": "07",
+   "area": "いわき市",
+   "venue": "いわき市",
+   "cat": "ライブ",
+   "start": "2027-01-03",
+   "end": "2027-01-03",
+   "url": "https://kankou-iwaki.or.jp/event/52491",
+   "src": "いわき市観光サイト"
   },
   {
    "id": "pk08-eventmodecode1471",
@@ -24145,6 +23641,18 @@
    "enT": 1
   },
   {
+   "id": "pk26-singleeventid16040",
+   "title": "1月イエス、能。「宇髙竜成の部屋」【無鄰菴】",
+   "pref": "26",
+   "area": "京都市",
+   "venue": "無鄰菴",
+   "cat": "フェス・祭り",
+   "start": "2027-01-07",
+   "end": "2027-01-07",
+   "url": "https://murin-an.jp/events/event-20270107/",
+   "src": "京都観光Navi（京都市観光協会）"
+  },
+  {
    "id": "pk26-singleeventid3976",
    "title": "白馬奏覧神事(はくばそうらんじんじ)【上賀茂神社】",
    "pref": "26",
@@ -25817,6 +25325,32 @@
    "en": "Yuzuru Hanyu ICE STORY 4th WHITE BOX"
   },
   {
+   "id": "pk01a-eventscartsnum5546",
+   "title": "サステナ KIDS AWARD 2027 表彰式",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌市民交流プラザ（SCARTS） SCARTSモールA SCARTSモールB",
+   "cat": "商業施設",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "url": "https://switch.bio/kidsaward-sapporo-third/",
+   "src": "札幌市民交流プラザ（SCARTS）"
+  },
+  {
+   "id": "pk01a-eventscartsnum5820",
+   "title": "リアン(絆)マルシェ",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "札幌市民交流プラザ（SCARTS） SCARTSモールB",
+   "cat": "商業施設",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "url": "https://www.sapporo-community-plaza.jp/event_scarts.php?num=5820",
+   "src": "札幌市民交流プラザ（SCARTS）",
+   "en": "Lien (Bonds) Marche",
+   "enT": 1
+  },
+  {
    "id": "pk01k-a6e382a9e383bce382af2027",
    "title": "芸森かんじきウォーク2027",
    "pref": "01",
@@ -27125,20 +26659,6 @@
    "enT": 1
   },
   {
-   "id": "pk27b-1939",
-   "title": "桜井マルシェ×箕面自由学園GOLDEN BEARS",
-   "pref": "27",
-   "area": "箕面市",
-   "venue": "桜井駅前広場・プロムナード",
-   "cat": "公園・庭園",
-   "start": "2027-01-09",
-   "end": "2027-01-09",
-   "url": "https://minohkankou.net/seasonalinfo/1939/",
-   "src": "箕面市観光協会",
-   "en": "Sakurai Marche x Minoh Jiyu Gakuen GOLDEN BEARS",
-   "enT": 1
-  },
-  {
    "id": "pk27h-10443",
    "title": "アジアの彫刻",
    "pref": "27",
@@ -27655,6 +27175,18 @@
    "src": "クロスロードふくおか（福岡県観光連盟）",
    "en": "Fukuoka City Science Museum: Star Talk 2027 New Year Special",
    "enT": 1
+  },
+  {
+   "id": "pk40-17434",
+   "title": "【九州歴史資料館】九歴講座「福岡の縄文文化」",
+   "pref": "40",
+   "area": "小郡市",
+   "venue": "小郡市",
+   "cat": "フェス・祭り",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "url": "https://www.crossroadfukuoka.jp/event/17434",
+   "src": "クロスロードふくおか（福岡県観光連盟）"
   },
   {
    "id": "pk40-17479",
@@ -29687,20 +29219,6 @@
    "enT": 1
   },
   {
-   "id": "pk27b-2643",
-   "title": "【オープンハイキング】2027年1月10日(日):新年の足慣らし",
-   "pref": "27",
-   "area": "箕面市",
-   "venue": "阪急箕面駅(集合) 一目千本解散[箕面大滝まで徒歩3分・阪急箕面駅まで徒歩40分]",
-   "cat": "フェス・祭り",
-   "start": "2027-01-10",
-   "end": "2027-01-10",
-   "url": "https://minohkankou.net/seasonalinfo/2643/",
-   "src": "箕面市観光協会",
-   "en": "Open Hiking: New Year Warm-Up Walk (Jan 10, 2027)",
-   "enT": 1
-  },
-  {
    "id": "pk27f-78937",
    "title": "越冬昆虫の観察会<要事前申込>",
    "pref": "27",
@@ -30878,7 +30396,7 @@
    "en": "Yuzuru Hanyu ICE STORY 4th WHITE BOX"
   },
   {
-   "id": "pk01d-26172-0111",
+   "id": "pk01d-26172",
    "title": "博物館資料を守るための工夫(同日2回開催)",
    "pref": "01",
    "area": "札幌市",
@@ -36397,7 +35915,7 @@
    "id": "pk43h-innadedrumevdate20270116",
    "title": "みんなで叩こう ~雨をよぶたいこものがたり~",
    "pref": "43",
-   "area": "宇土市",
+   "area": "熊本市",
    "venue": "宇土市民会館 大会議室(熊本県宇土市123)",
    "cat": "フェス・祭り",
    "start": "2027-01-16",
@@ -40788,20 +40306,6 @@
    "url": "https://sounkyo.net/hyoubaku/",
    "src": "北海道観光機構 HOKKAIDO LOVE!",
    "en": "Sounkyo Onsen Ice Waterfall Festival",
-   "enT": 1
-  },
-  {
-   "id": "pk01-11026",
-   "title": "おとふけ十勝川白鳥まつり「彩凛華」®",
-   "pref": "01",
-   "area": "音更町",
-   "venue": "十勝が丘公園",
-   "cat": "フェス・祭り",
-   "start": "2027-01-23",
-   "end": "2027-02-14",
-   "url": "https://www.tokachigawa.net/event/sairinka.html",
-   "src": "北海道観光機構 HOKKAIDO LOVE!",
-   "en": "Otofuke Tokachigawa Swan Festival: Sairinka",
    "enT": 1
   },
   {
@@ -46179,20 +45683,6 @@
    "en": "Colorful Peach ARENA TOUR 2026 (Additional Shows)"
   },
   {
-   "id": "pk01-11029",
-   "title": "千歳・支笏湖氷濤まつり〜氷の美術館〜",
-   "pref": "01",
-   "area": "千歳市",
-   "venue": "支笏湖温泉",
-   "cat": "フェス・祭り",
-   "start": "2027-01-30",
-   "end": "2027-02-23",
-   "url": "https://www.visit-hokkaido.jp/event/detail_11029.html",
-   "src": "北海道観光機構 HOKKAIDO LOVE!",
-   "en": "Chitose Lake Shikotsu Ice Festival: Museum of Ice",
-   "enT": 1
-  },
-  {
    "id": "pk01-11291",
    "title": "流氷物語号",
    "pref": "01",
@@ -47069,7 +46559,7 @@
    "enT": 1
   },
   {
-   "id": "pk23z2-1433-0130",
+   "id": "pk23z2-1433",
    "title": "シアターサウス映画館「劇場版 冬のソナタ 日本特別版」",
    "pref": "23",
    "area": "碧南市",
@@ -50183,6 +49673,30 @@
    "enT": 1
   },
   {
+   "id": "pk13z1-44146",
+   "title": "MIMI&HOSHI☆プレゼンツ NAGANO AMTRS LIVE",
+   "pref": "13",
+   "area": "調布市",
+   "venue": "調布市文化会館 たづくり 調布市せんがわ劇場",
+   "cat": "ライブ",
+   "start": "2027-02-03",
+   "end": "2027-02-03",
+   "url": "https://www.chofu-culture-community.org/events/archives/44146",
+   "src": "調布市文化会館 たづくり"
+  },
+  {
+   "id": "pk13z1-44185",
+   "title": "喫煙マナー・都市美化啓発 ポスター・標語展",
+   "pref": "13",
+   "area": "調布市",
+   "venue": "調布市文化会館 たづくり 調布市文化会館たづくり",
+   "cat": "展示会",
+   "start": "2027-02-03",
+   "end": "2027-02-09",
+   "url": "https://www.chofu-culture-community.org/events/archives/44185",
+   "src": "調布市文化会館 たづくり"
+  },
+  {
    "id": "pk15-1923",
    "title": "本成寺鬼踊り",
    "pref": "15",
@@ -52105,6 +51619,18 @@
    "src": "にいがた観光ナビ",
    "en": "Tsunan Lanterns and Lights in the Night Sky",
    "enT": 1
+  },
+  {
+   "id": "pk15-51614",
+   "title": "2027 新潟ほろよいフェス",
+   "pref": "15",
+   "area": "新潟市中央区",
+   "venue": "【ANAクラウンプラザホテル新潟 3階 飛翔】",
+   "cat": "フェス・祭り",
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "url": "https://www.anacrowneplaza-niigata.jp/topics/2027horoyoi.html",
+   "src": "にいがた観光ナビ"
   },
   {
    "id": "pk16-50055",
@@ -55032,20 +54558,6 @@
    "url": "https://www.biwakokisen.co.jp/wonder-night/",
    "src": "滋賀・びわ湖観光情報",
    "en": "Bianca Immersive Dinner Cruise: Lake Biwa Wonder Night",
-   "enT": 1
-  },
-  {
-   "id": "pk27b-2774",
-   "title": "【オープンハイキング】2027年2月11日(木・祝):林野庁勝尾寺園地と参道",
-   "pref": "27",
-   "area": "箕面市",
-   "venue": "北大阪急行箕面萱野駅 北改札口前(集合) 皿池公園[外院バス停まで徒歩4分](解散)",
-   "cat": "公園・庭園",
-   "start": "2027-02-11",
-   "end": "2027-02-11",
-   "url": "https://minohkankou.net/seasonalinfo/2774/",
-   "src": "箕面市観光協会",
-   "en": "Open Hiking: Katsuo-ji Forest Area and Temple Approach (Feb 11, 2027)",
    "enT": 1
   },
   {
@@ -64366,6 +63878,20 @@
    "enT": 1
   },
   {
+   "id": "pk27b-2776",
+   "title": "【オープンハイキング】2027年3月3日(水):ピークハント・長谷山",
+   "pref": "27",
+   "area": "箕面市",
+   "venue": "阪急箕面駅(集合) 一目千本解散[箕面大滝まで徒歩3分・阪急箕面駅まで徒歩40分]",
+   "cat": "フェス・祭り",
+   "start": "2027-03-03",
+   "end": "2027-03-03",
+   "url": "https://minohkankou.net/seasonalinfo/2776/",
+   "src": "箕面市観光協会",
+   "en": "Open Hiking: Peak Hunting in the Minoh Hills (Mar 3, 2027)",
+   "enT": 1
+  },
+  {
    "id": "pk30-3136",
    "title": "淡嶋神社 雛流し",
    "pref": "30",
@@ -64406,6 +63932,18 @@
    "src": "東広島芸術文化ホール くらら",
    "en": "Bird Carving, Wild Bird and Nature Photo Exhibition",
    "enT": 1
+  },
+  {
+   "id": "pk40-11878",
+   "title": "粟島神社大祭",
+   "pref": "40",
+   "area": "筑後市",
+   "venue": "筑後市",
+   "cat": "フェス・祭り",
+   "start": "2027-03-03",
+   "end": "2027-03-03",
+   "url": "https://www.city.chikugo.lg.jp/kanko/_9658/_11477/_21206.html",
+   "src": "クロスロードふくおか（福岡県観光連盟）"
   },
   {
    "id": "mmesse-8994",
@@ -72397,6 +71935,20 @@
    "enT": 1
   },
   {
+   "id": "pk27b-2779",
+   "title": "【オープンハイキング】2027年4月5日(月):桜を求めて",
+   "pref": "27",
+   "area": "箕面市",
+   "venue": "阪急箕面駅(集合) 瀧安寺前広場解散(阪急箕面駅まで徒歩15分)",
+   "cat": "公園・庭園",
+   "start": "2027-04-05",
+   "end": "2027-04-05",
+   "url": "https://minohkankou.net/seasonalinfo/2779/",
+   "src": "箕面市観光協会",
+   "en": "Open Hiking: In Search of Cherry Blossoms (Apr 5, 2027)",
+   "enT": 1
+  },
+  {
    "id": "pk28e-d5070711401sid0000000001",
    "title": "ワンコイン・コンサート 大同理紗~華麗な音で魅了するピアノ",
    "pref": "28",
@@ -72813,6 +72365,18 @@
    "src": "兵庫県立芸術文化センター",
    "en": "Amii Ozaki 50th Amii-versary Concert Tour 2027",
    "enT": 1
+  },
+  {
+   "id": "pk28e-d5076110413sid0000000001",
+   "title": "ブリランテ・コンサート",
+   "pref": "28",
+   "area": "西宮市",
+   "venue": "兵庫県立芸術文化センター 神戸女学院 小ホール",
+   "cat": "ライブ",
+   "start": "2027-04-10",
+   "end": "2027-04-10",
+   "url": "https://www1.gcenter-hyogo.jp/contents_parts/ConcertDetail.aspx?kid=5076110413&sid=0000000001",
+   "src": "兵庫県立芸術文化センター"
   },
   {
    "id": "pk29a-10290",
@@ -74670,6 +74234,32 @@
    "end": "2027-05-05",
    "url": "https://arena.gmo/schedule/viva-la-rock-2027/",
    "src": "GMOアリーナさいたま"
+  },
+  {
+   "id": "pk15-45286-0503",
+   "title": "天領の里 あんこう祭りだヨ!全員集GO!!",
+   "pref": "15",
+   "area": "出雲崎町",
+   "venue": "道の駅 越後出雲崎天領の里",
+   "cat": "フェス・祭り",
+   "start": "2027-05-03",
+   "end": "2027-05-03",
+   "url": "https://niigata-kankou.or.jp/event/detail_45286.html",
+   "src": "にいがた観光ナビ",
+   "en": "Tenryo no Sato Monkfish Festival: Everybody Let's GO!!",
+   "enT": 1
+  },
+  {
+   "id": "pk35-18305",
+   "title": "佐波川こいながし",
+   "pref": "35",
+   "area": "防府市",
+   "venue": "防府市奈美中央橋付近(佐波川小野水辺の楽校)",
+   "cat": "フェス・祭り",
+   "start": "2027-05-03",
+   "end": "2027-05-05",
+   "url": "https://visit-hofu.jp/event/koinagashi/",
+   "src": "おいでませ山口へ（山口県観光連盟）"
   },
   {
    "id": "vn-johall-e78b6da3",
