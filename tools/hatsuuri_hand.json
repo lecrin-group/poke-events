@@ -1,0 +1,495 @@
+{
+ "note": "大型店（百貨店・大きなショッピングモール・アウトレット）の初売り・福袋。お店の公式ページで日付を確かめた所だけ（2027-01-02 ナギサ「大型店だけでいい」）。まとめサイトの情報は使わない。公式に終わりの日が無い店は、確かめられた初売りの日だけにした。終わったら自動で出なくなる。来年は12月に日付を確かめ直して書きかえる",
+ "events": [
+  {
+   "title": "伊勢丹新宿店 初売り",
+   "pref": "13",
+   "area": "新宿区",
+   "venue": "伊勢丹新宿店",
+   "start": "2027-01-02",
+   "end": "2027-01-05",
+   "url": "https://www.mistore.jp/store/shinjuku.html",
+   "src": "伊勢丹新宿店"
+  },
+  {
+   "title": "日本橋三越本店 初売り・福袋（新春祭）",
+   "pref": "13",
+   "area": "中央区",
+   "venue": "日本橋三越本店",
+   "start": "2027-01-02",
+   "end": "2027-01-04",
+   "url": "https://www.mistore.jp/store/nihombashi/event_calendar/newyear.html",
+   "src": "日本橋三越本店"
+  },
+  {
+   "title": "銀座三越 初売り（新春祭）",
+   "pref": "13",
+   "area": "中央区",
+   "venue": "銀座三越",
+   "start": "2027-01-02",
+   "end": "2027-01-04",
+   "url": "https://www.mistore.jp/store/ginza/event_calendar/newyear_51.html",
+   "src": "銀座三越"
+  },
+  {
+   "title": "新宿高島屋 初売り・福袋",
+   "pref": "13",
+   "area": "渋谷区",
+   "venue": "新宿高島屋",
+   "start": "2027-01-03",
+   "end": "2027-01-04",
+   "url": "https://www.takashimaya.co.jp/shinjuku/fukubukuro/",
+   "src": "新宿高島屋"
+  },
+  {
+   "title": "日本橋高島屋 初売り・福袋",
+   "pref": "13",
+   "area": "中央区",
+   "venue": "日本橋高島屋S.C.",
+   "start": "2027-01-03",
+   "end": "2027-01-04",
+   "url": "https://www.takashimaya.co.jp/nihombashi/departmentstore/special/fukubukuro/index.html",
+   "src": "日本橋高島屋S.C."
+  },
+  {
+   "title": "大丸東京店 初売り・福袋",
+   "pref": "13",
+   "area": "千代田区",
+   "venue": "大丸東京店",
+   "start": "2027-01-03",
+   "end": "2027-01-03",
+   "url": "https://www.daimaru.co.jp/tokyo/fukubukuro/",
+   "src": "大丸東京店"
+  },
+  {
+   "title": "松坂屋上野店 初売り・福袋",
+   "pref": "13",
+   "area": "台東区",
+   "venue": "松坂屋上野店",
+   "start": "2027-01-03",
+   "end": "2027-01-05",
+   "url": "https://www.matsuzakaya.co.jp/ueno/topics/ueno_fukubukuro.html",
+   "src": "松坂屋上野店"
+  },
+  {
+   "title": "西武池袋本店 初売り・福袋大市",
+   "pref": "13",
+   "area": "豊島区",
+   "venue": "西武池袋本店",
+   "start": "2027-01-02",
+   "end": "2027-01-03",
+   "url": "https://www.sogo-seibu.jp/ikebukuro/topics/fukubukuro-2027",
+   "src": "西武池袋本店"
+  },
+  {
+   "title": "東武百貨店 池袋店 初売り・福袋",
+   "pref": "13",
+   "area": "豊島区",
+   "venue": "東武百貨店 池袋店",
+   "start": "2027-01-03",
+   "end": "2027-01-03",
+   "url": "https://www.tobu-dept.jp/ikebukuro/event/detail/9253",
+   "src": "東武百貨店 池袋店"
+  },
+  {
+   "title": "小田急百貨店 新宿店 福袋（新春夢袋）",
+   "pref": "13",
+   "area": "新宿区",
+   "venue": "小田急百貨店 新宿店",
+   "start": "2027-01-02",
+   "end": "2027-01-05",
+   "url": "https://www.odakyu-dept.co.jp/shinjuku/yume/index.html",
+   "src": "小田急百貨店 新宿店"
+  },
+  {
+   "title": "ラフォーレ原宿 初売り・福袋",
+   "pref": "13",
+   "area": "渋谷区",
+   "venue": "ラフォーレ原宿",
+   "start": "2027-01-01",
+   "end": "2027-01-03",
+   "url": "https://www.laforet.ne.jp/fukubukuro2027/",
+   "src": "ラフォーレ原宿"
+  },
+  {
+   "title": "東京スカイツリータウン 福袋2027",
+   "pref": "13",
+   "area": "墨田区",
+   "venue": "東京スカイツリータウン・東京ソラマチ",
+   "start": "2027-01-01",
+   "end": "2027-01-03",
+   "url": "https://www.tokyo-solamachi.jp/event/20261219_fukubukuro/",
+   "src": "東京スカイツリータウン・東京ソラマチ"
+  },
+  {
+   "title": "サンシャインシティ アルパ 福袋市",
+   "pref": "13",
+   "area": "豊島区",
+   "venue": "サンシャインシティ 専門店街アルパ",
+   "start": "2026-12-01",
+   "end": "2027-01-03",
+   "url": "https://sunshinecity.jp/campaign/entry-39164.html",
+   "src": "サンシャインシティ 専門店街アルパ"
+  },
+  {
+   "title": "横浜高島屋 初売り・福袋",
+   "pref": "14",
+   "area": "横浜市西区",
+   "venue": "横浜高島屋",
+   "start": "2027-01-03",
+   "end": "2027-01-04",
+   "url": "https://www.takashimaya.co.jp/yokohama/special/fukubukuro/",
+   "src": "横浜高島屋"
+  },
+  {
+   "title": "そごう横浜店 初売り・福袋大市",
+   "pref": "14",
+   "area": "横浜市西区",
+   "venue": "そごう横浜店",
+   "start": "2027-01-02",
+   "end": "2027-01-04",
+   "url": "https://www.sogo-seibu.jp/yokohama/topics/fukubukuro-2027",
+   "src": "そごう横浜店"
+  },
+  {
+   "title": "伊勢丹浦和店 初売り（新春祭）",
+   "pref": "11",
+   "area": "さいたま市浦和区",
+   "venue": "伊勢丹浦和店",
+   "start": "2027-01-02",
+   "end": "2027-01-05",
+   "url": "https://www.isetan.mistore.jp/urawa.html",
+   "src": "伊勢丹浦和店"
+  },
+  {
+   "title": "ららぽーとTOKYO-BAY 福袋",
+   "pref": "12",
+   "area": "船橋市",
+   "venue": "ららぽーとTOKYO-BAY",
+   "start": "2026-12-26",
+   "end": "2027-01-03",
+   "url": "https://mitsui-shopping-park.com/lalaport/tokyo-bay/event/3709760.html",
+   "src": "ららぽーとTOKYO-BAY"
+  },
+  {
+   "title": "ジェイアール名古屋タカシマヤ 初売り・福袋",
+   "pref": "23",
+   "area": "名古屋市中村区",
+   "venue": "ジェイアール名古屋タカシマヤ",
+   "start": "2027-01-03",
+   "end": "2027-01-04",
+   "url": "https://www.jr-takashimaya.co.jp/cp/2027fukubukuro/",
+   "src": "ジェイアール名古屋タカシマヤ"
+  },
+  {
+   "title": "松坂屋名古屋店 初売り・福袋",
+   "pref": "23",
+   "area": "名古屋市中区",
+   "venue": "松坂屋名古屋店",
+   "start": "2027-01-03",
+   "end": "2027-01-03",
+   "url": "https://www.matsuzakaya.co.jp/nagoya/promo/5/sale/fukubukuro/shinshun/2027/",
+   "src": "松坂屋名古屋店"
+  },
+  {
+   "title": "名古屋栄三越 初売り・福袋",
+   "pref": "23",
+   "area": "名古屋市中区",
+   "venue": "名古屋栄三越",
+   "start": "2027-01-02",
+   "end": "2027-01-03",
+   "url": "https://www.mitsukoshi.mistore.jp/nagoya.html",
+   "src": "名古屋栄三越"
+  },
+  {
+   "title": "阪急うめだ本店 初売り・福袋",
+   "pref": "27",
+   "area": "大阪市北区",
+   "venue": "阪急うめだ本店",
+   "start": "2027-01-03",
+   "end": "2027-01-04",
+   "url": "https://www.hankyu-dept.co.jp/honten/shopnews/detail/12719432_2067.html",
+   "src": "阪急うめだ本店"
+  },
+  {
+   "title": "阪神梅田本店 初売り・福袋",
+   "pref": "27",
+   "area": "大阪市北区",
+   "venue": "阪神梅田本店",
+   "start": "2027-01-03",
+   "end": "2027-01-04",
+   "url": "https://website.hanshin-dept.jp/hshonten/contents/store/fukubukuro/special.html",
+   "src": "阪神梅田本店"
+  },
+  {
+   "title": "大丸梅田店 初売り・福袋",
+   "pref": "27",
+   "area": "大阪市北区",
+   "venue": "大丸梅田店",
+   "start": "2027-01-03",
+   "end": "2027-01-03",
+   "url": "https://www.daimaru.co.jp/umedamise/fukubukuro/",
+   "src": "大丸梅田店"
+  },
+  {
+   "title": "大丸心斎橋店 初売り・福袋",
+   "pref": "27",
+   "area": "大阪市中央区",
+   "venue": "大丸心斎橋店",
+   "start": "2027-01-03",
+   "end": "2027-01-03",
+   "url": "https://www.daimaru.co.jp/shinsaibashi/newyear2027/",
+   "src": "大丸心斎橋店"
+  },
+  {
+   "title": "大阪高島屋 初売り・福袋",
+   "pref": "27",
+   "area": "大阪市中央区",
+   "venue": "大阪高島屋",
+   "start": "2027-01-03",
+   "end": "2027-01-04",
+   "url": "https://www.takashimaya.co.jp/osaka/special/fukubukuro/index.html",
+   "src": "大阪高島屋"
+  },
+  {
+   "title": "あべのハルカス近鉄本店 初売り・福袋",
+   "pref": "27",
+   "area": "大阪市阿倍野区",
+   "venue": "あべのハルカス近鉄本店",
+   "start": "2027-01-02",
+   "end": "2027-01-03",
+   "url": "https://abenoharukas.d-kintetsu.co.jp/pages/202701newyear_event/index.html",
+   "src": "あべのハルカス近鉄本店"
+  },
+  {
+   "title": "ルクア大阪 初売りバーゲン・福袋",
+   "pref": "27",
+   "area": "大阪市北区",
+   "venue": "ルクア大阪",
+   "start": "2027-01-02",
+   "end": "2027-01-24",
+   "url": "https://www.lucua.jp/topics/topic-1776680_1.html",
+   "src": "ルクア大阪"
+  },
+  {
+   "title": "京都高島屋S.C. 初売り・福袋",
+   "pref": "26",
+   "area": "京都市下京区",
+   "venue": "京都高島屋S.C.",
+   "start": "2027-01-03",
+   "end": "2027-01-04",
+   "url": "https://www.takashimaya.co.jp/kyoto/departmentstore/special/hatsuuri_270103/index.html",
+   "src": "京都高島屋S.C."
+  },
+  {
+   "title": "大丸京都店 初売り・福袋",
+   "pref": "26",
+   "area": "京都市下京区",
+   "venue": "大丸京都店",
+   "start": "2027-01-03",
+   "end": "2027-01-03",
+   "url": "https://www.daimaru.co.jp/kyoto/fukubukuro/",
+   "src": "大丸京都店"
+  },
+  {
+   "title": "大丸神戸店 初売り・福袋",
+   "pref": "28",
+   "area": "神戸市中央区",
+   "venue": "大丸神戸店",
+   "start": "2027-01-03",
+   "end": "2027-01-03",
+   "url": "https://www.daimaru.co.jp/kobe/fukubukuro/",
+   "src": "大丸神戸店"
+  },
+  {
+   "title": "大丸札幌店 初売り・福袋",
+   "pref": "01",
+   "area": "札幌市中央区",
+   "venue": "大丸札幌店",
+   "start": "2027-01-03",
+   "end": "2027-01-03",
+   "url": "https://www.daimaru.co.jp/sapporo/fukubukuro/",
+   "src": "大丸札幌店"
+  },
+  {
+   "title": "丸井今井札幌本店 初売り",
+   "pref": "01",
+   "area": "札幌市中央区",
+   "venue": "丸井今井札幌本店",
+   "start": "2027-01-02",
+   "end": "2027-01-04",
+   "url": "https://www.maruiimai.mistore.jp/sapporo.html",
+   "src": "丸井今井札幌本店"
+  },
+  {
+   "title": "札幌三越 初売り",
+   "pref": "01",
+   "area": "札幌市中央区",
+   "venue": "札幌三越",
+   "start": "2027-01-02",
+   "end": "2027-01-04",
+   "url": "https://www.mitsukoshi.mistore.jp/sapporo.html",
+   "src": "札幌三越"
+  },
+  {
+   "title": "仙台三越 伊達な初売り",
+   "pref": "04",
+   "area": "仙台市青葉区",
+   "venue": "仙台三越",
+   "start": "2027-01-02",
+   "end": "2027-01-03",
+   "url": "https://www.mitsukoshi.mistore.jp/sendai.html",
+   "src": "仙台三越"
+  },
+  {
+   "title": "広島三越 初売り・福袋（新春祭）",
+   "pref": "34",
+   "area": "広島市中区",
+   "venue": "広島三越",
+   "start": "2027-01-02",
+   "end": "2027-01-03",
+   "url": "https://www.mitsukoshi.mistore.jp/hiroshima.html",
+   "src": "広島三越"
+  },
+  {
+   "title": "博多阪急 初売り・福袋",
+   "pref": "40",
+   "area": "福岡市博多区",
+   "venue": "博多阪急",
+   "start": "2027-01-02",
+   "end": "2027-01-03",
+   "url": "https://website.hankyu-dept.co.jp/hakata/h/2026/1208newyear/",
+   "src": "博多阪急"
+  },
+  {
+   "title": "岩田屋本店 初売り・福袋（新春祭）",
+   "pref": "40",
+   "area": "福岡市中央区",
+   "venue": "岩田屋本店",
+   "start": "2027-01-02",
+   "end": "2027-01-05",
+   "url": "https://www.iwataya-mitsukoshi.mistore.jp/iwataya/event_calendar/newyear.html",
+   "src": "岩田屋本店"
+  },
+  {
+   "title": "福岡三越 初売り（新春祭）",
+   "pref": "40",
+   "area": "福岡市中央区",
+   "venue": "福岡三越",
+   "start": "2027-01-02",
+   "end": "2027-01-05",
+   "url": "https://www.iwataya-mitsukoshi.mistore.jp/mitsukoshi.html",
+   "src": "福岡三越"
+  },
+  {
+   "title": "キャナルシティ博多 初売り・福袋",
+   "pref": "40",
+   "area": "福岡市博多区",
+   "venue": "キャナルシティ博多",
+   "start": "2027-01-01",
+   "end": "2027-01-11",
+   "url": "https://canalcity.co.jp/sale/detail/newyearsale2027",
+   "src": "キャナルシティ博多"
+  },
+  {
+   "title": "御殿場プレミアム・アウトレット 初売りセール・福袋",
+   "pref": "22",
+   "area": "御殿場市",
+   "venue": "御殿場プレミアム・アウトレット",
+   "start": "2027-01-01",
+   "end": "2027-01-03",
+   "url": "https://www.premiumoutlets.co.jp/gotemba/sp/202701newyear/",
+   "src": "御殿場プレミアム・アウトレット"
+  },
+  {
+   "title": "りんくうプレミアム・アウトレット 初売りセール・福袋",
+   "pref": "27",
+   "area": "泉佐野市",
+   "venue": "りんくうプレミアム・アウトレット",
+   "start": "2027-01-01",
+   "end": "2027-01-03",
+   "url": "https://www.premiumoutlets.co.jp/rinku/sp/202701newyear/",
+   "src": "りんくうプレミアム・アウトレット"
+  },
+  {
+   "title": "佐野プレミアム・アウトレット 初売りセール・福袋",
+   "pref": "09",
+   "area": "佐野市",
+   "venue": "佐野プレミアム・アウトレット",
+   "start": "2027-01-01",
+   "end": "2027-01-03",
+   "url": "https://www.premiumoutlets.co.jp/sano/sp/202701newyear/",
+   "src": "佐野プレミアム・アウトレット"
+  },
+  {
+   "title": "鳥栖プレミアム・アウトレット 初売りセール・福袋",
+   "pref": "41",
+   "area": "鳥栖市",
+   "venue": "鳥栖プレミアム・アウトレット",
+   "start": "2027-01-01",
+   "end": "2027-01-03",
+   "url": "https://www.premiumoutlets.co.jp/tosu/sp/202701newyear/",
+   "src": "鳥栖プレミアム・アウトレット"
+  },
+  {
+   "title": "神戸三田プレミアム・アウトレット 初売りセール・福袋",
+   "pref": "28",
+   "area": "神戸市北区",
+   "venue": "神戸三田プレミアム・アウトレット",
+   "start": "2027-01-01",
+   "end": "2027-01-03",
+   "url": "https://www.premiumoutlets.co.jp/kobesanda/sp/202701newyear/",
+   "src": "神戸三田プレミアム・アウトレット"
+  },
+  {
+   "title": "酒々井プレミアム・アウトレット 初売りセール・福袋",
+   "pref": "12",
+   "area": "酒々井町",
+   "venue": "酒々井プレミアム・アウトレット",
+   "start": "2027-01-01",
+   "end": "2027-01-03",
+   "url": "https://www.premiumoutlets.co.jp/shisui/sp/202701newyear/",
+   "src": "酒々井プレミアム・アウトレット"
+  },
+  {
+   "title": "仙台泉プレミアム・アウトレット 初売りセール・福袋",
+   "pref": "04",
+   "area": "仙台市泉区",
+   "venue": "仙台泉プレミアム・アウトレット",
+   "start": "2027-01-02",
+   "end": "2027-01-03",
+   "url": "https://www.premiumoutlets.co.jp/sendaiizumi/sp/202701newyear/",
+   "src": "仙台泉プレミアム・アウトレット"
+  },
+  {
+   "title": "土岐プレミアム・アウトレット 初売りセール・福袋",
+   "pref": "21",
+   "area": "土岐市",
+   "venue": "土岐プレミアム・アウトレット",
+   "start": "2027-01-01",
+   "end": "2027-01-03",
+   "url": "https://www.premiumoutlets.co.jp/toki/sp/202701newyear/",
+   "src": "土岐プレミアム・アウトレット"
+  },
+  {
+   "title": "あみプレミアム・アウトレット 初売りセール・福袋",
+   "pref": "08",
+   "area": "阿見町",
+   "venue": "あみプレミアム・アウトレット",
+   "start": "2027-01-01",
+   "end": "2027-01-03",
+   "url": "https://www.premiumoutlets.co.jp/ami/sp/202701newyear/",
+   "src": "あみプレミアム・アウトレット"
+  },
+  {
+   "title": "ふかや花園プレミアム・アウトレット 初売りセール・福袋",
+   "pref": "11",
+   "area": "深谷市",
+   "venue": "ふかや花園プレミアム・アウトレット",
+   "start": "2027-01-01",
+   "end": "2027-01-03",
+   "url": "https://www.premiumoutlets.co.jp/fukayahanazono/sp/202701newyear/",
+   "src": "ふかや花園プレミアム・アウトレット"
+  }
+ ]
+}
