@@ -2331,20 +2331,6 @@
    "enT": 1
   },
   {
-   "id": "pk27b-2524",
-   "title": "箕面公園昆虫館 企画展「じゅえき太郎のすべて」",
-   "pref": "27",
-   "area": "箕面市",
-   "venue": "館内企画展示コーナー",
-   "cat": "展示会",
-   "start": "2026-10-06",
-   "end": "2027-01-11",
-   "url": "https://minohkankou.net/seasonalinfo/2524/",
-   "src": "箕面市観光協会",
-   "en": "Minoh Park Insects Museum Exhibition: All about Juekitaro",
-   "enT": 1
-  },
-  {
    "id": "izumo-yayoi-urushi-2026",
    "title": "出雲弥生の森博物館 ギャラリー展「出雲のうるし～伝統工芸の源流を探る～」",
    "pref": "32",
@@ -10559,20 +10545,6 @@
    "enT": 1
   },
   {
-   "id": "sc-teikyo-u-42c84500",
-   "title": "板橋キャンパスにてWinter Illumination Teikyo University 2026",
-   "pref": "13",
-   "area": "板橋区",
-   "venue": "帝京大学板橋キャンパス 芝生広場1段目",
-   "cat": "フェス・祭り",
-   "start": "2026-12-03",
-   "end": "2027-01-11",
-   "url": "https://www.teikyo-u.ac.jp/topics/2026/1204",
-   "src": "帝京大学",
-   "en": "Winter Illumination Teikyo University 2026 (Itabashi Campus)",
-   "enT": 1
-  },
-  {
    "id": "america-yama-winter-illumi-2026",
    "title": "アメリカ山公園 ウインターイルミネーション",
    "pref": "14",
@@ -18612,17 +18584,17 @@
    "enT": 1
   },
   {
-   "id": "pk27b-2755",
-   "title": "【聖天宮 西江寺】 初詣・新春行事のご案内",
+   "id": "pk27b-2748",
+   "title": "【箕面山 瀧安寺】 初詣・新春行事のご案内",
    "pref": "27",
    "area": "箕面市",
-   "venue": "聖天宮 西江寺",
+   "venue": "箕面山 瀧安寺",
    "cat": "フェス・祭り",
    "start": "2027-01-01",
-   "end": "2027-01-15",
-   "url": "https://minohkankou.net/seasonalinfo/2755/",
+   "end": "2027-01-07",
+   "url": "https://minohkankou.net/seasonalinfo/2748/",
    "src": "箕面市観光協会",
-   "en": "Shotengu Saiko-ji Temple: New Year Visit (Hatsumode) and New Year Events",
+   "en": "Minoh Ryuan-ji Temple: Hatsumode & New Year Events",
    "enT": 1
   },
   {
@@ -19975,6 +19947,18 @@
    "src": "東武動物公園",
    "en": "Treasure Hunt (Limited Time): January Opening Days",
    "enT": 1
+  },
+  {
+   "id": "pk11e-13981",
+   "title": "獅子舞 練り歩きイベント",
+   "pref": "11",
+   "area": "宮代町",
+   "venue": "東武動物公園 ハートフルガーデン前~動物園、遊園地エリア",
+   "cat": "公園・庭園",
+   "start": "2027-01-02",
+   "end": "2027-01-03",
+   "url": "https://www.tobuzoo.com/event/13981.html",
+   "src": "東武動物公園"
   },
   {
    "id": "pk12a-0421",
@@ -25847,6 +25831,18 @@
    "enT": 1
   },
   {
+   "id": "pk01l-699",
+   "title": "サッポロファクトリーカードセゾン 新規入会で1,000円分のJCBギフトカードプレゼント!",
+   "pref": "01",
+   "area": "札幌市",
+   "venue": "サッポロファクトリー 2条館B1 特設カウンター",
+   "cat": "フェス・祭り",
+   "start": "2027-01-09",
+   "end": "2027-01-11",
+   "url": "https://sapporofactory.jp/event/detail/699",
+   "src": "サッポロファクトリー"
+  },
+  {
    "id": "pk01l-701",
    "title": "『僕のヒーローアカデミア』POP UP",
    "pref": "01",
@@ -26307,6 +26303,18 @@
    "src": "東武動物公園",
    "en": "Treasure Hunt (Limited Time): January Opening Days",
    "enT": 1
+  },
+  {
+   "id": "pk11e-13968",
+   "title": "ショートバックヤードツアー開催!1月9日(土)",
+   "pref": "11",
+   "area": "宮代町",
+   "venue": "東武動物公園 カバ展示場横 集合",
+   "cat": "公園・庭園",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "url": "https://www.tobuzoo.com/event/13968.html",
+   "src": "東武動物公園"
   },
   {
    "id": "pk12-10379",
@@ -27114,6 +27122,20 @@
    "url": "https://www.sakai-tcb.or.jp/event/detail/896",
    "src": "堺観光コンベンション協会",
    "en": "THIS IS KOBUKURO'S HOMETOWN SAKAIHIGASHI Exhibition",
+   "enT": 1
+  },
+  {
+   "id": "pk27b-1939",
+   "title": "桜井マルシェ×箕面自由学園GOLDEN BEARS",
+   "pref": "27",
+   "area": "箕面市",
+   "venue": "桜井駅前広場・プロムナード",
+   "cat": "公園・庭園",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "url": "https://minohkankou.net/seasonalinfo/1939/",
+   "src": "箕面市観光協会",
+   "en": "Sakurai Marche x Minoh Jiyu Gakuen GOLDEN BEARS",
    "enT": 1
   },
   {
@@ -29662,6 +29684,20 @@
    "url": "https://rohmtheatrekyoto.jp/event/160641/",
    "src": "ロームシアター京都",
    "en": "Private Event (Not Open to the Public)",
+   "enT": 1
+  },
+  {
+   "id": "pk27b-2643",
+   "title": "【オープンハイキング】2027年1月10日(日):新年の足慣らし",
+   "pref": "27",
+   "area": "箕面市",
+   "venue": "阪急箕面駅(集合) 一目千本解散[箕面大滝まで徒歩3分・阪急箕面駅まで徒歩40分]",
+   "cat": "フェス・祭り",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "url": "https://minohkankou.net/seasonalinfo/2643/",
+   "src": "箕面市観光協会",
+   "en": "Open Hiking: New Year Warm-Up Walk (Jan 10, 2027)",
    "enT": 1
   },
   {
@@ -40267,6 +40303,20 @@
    "enT": 1
   },
   {
+   "id": "pk27b-2709",
+   "title": "【オープンハイキング】2027年1月22日(金):天上ヶ岳に登る",
+   "pref": "27",
+   "area": "箕面市",
+   "venue": "阪急箕面駅前",
+   "cat": "フェス・祭り",
+   "start": "2027-01-22",
+   "end": "2027-01-22",
+   "url": "https://minohkankou.net/seasonalinfo/2709/",
+   "src": "箕面市観光協会",
+   "en": "Open Hiking: Climb Mt. Tenjogatake (Jan 22, 2027)",
+   "enT": 1
+  },
+  {
    "id": "pk27h-nightmuseum",
    "title": "大阪市立美術館 ナイトミュージアム",
    "pref": "27",
@@ -40725,6 +40775,20 @@
    "url": "https://pia-arena-mm.jp/event/7266.html",
    "src": "https://pia-arena-mm.jp/event",
    "en": "Nanajigen Seitokai! Live Event at Pia Arena MM"
+  },
+  {
+   "id": "pk01-11005",
+   "title": "層雲峡温泉氷瀑まつり",
+   "pref": "01",
+   "area": "上川町",
+   "venue": "層雲峡温泉",
+   "cat": "フェス・祭り",
+   "start": "2027-01-23",
+   "end": "2027-03-07",
+   "url": "https://sounkyo.net/hyoubaku/",
+   "src": "北海道観光機構 HOKKAIDO LOVE!",
+   "en": "Sounkyo Onsen Ice Waterfall Festival",
+   "enT": 1
   },
   {
    "id": "pk01-11026",
@@ -49287,6 +49351,20 @@
    "enT": 1
   },
   {
+   "id": "pk01-11028",
+   "title": "阿寒湖ICE・愛す・阿寒「冬華美」",
+   "pref": "01",
+   "area": "釧路市",
+   "venue": "阿寒湖氷上特設会場",
+   "cat": "フェス・祭り",
+   "start": "2027-02-01",
+   "end": "2027-02-28",
+   "url": "https://ja.kushiro-lakeakan.com/things_to_do/1855/",
+   "src": "北海道観光機構 HOKKAIDO LOVE!",
+   "en": "Lake Akan ICE Ai-su Akan: Winter Fireworks \"Fuyu Hanabi\"",
+   "enT": 1
+  },
+  {
    "id": "pk01g-1157",
    "title": "宗谷ふれあい公園スノーランド",
    "pref": "01",
@@ -54957,6 +55035,20 @@
    "enT": 1
   },
   {
+   "id": "pk27b-2774",
+   "title": "【オープンハイキング】2027年2月11日(木・祝):林野庁勝尾寺園地と参道",
+   "pref": "27",
+   "area": "箕面市",
+   "venue": "北大阪急行箕面萱野駅 北改札口前(集合) 皿池公園[外院バス停まで徒歩4分](解散)",
+   "cat": "公園・庭園",
+   "start": "2027-02-11",
+   "end": "2027-02-11",
+   "url": "https://minohkankou.net/seasonalinfo/2774/",
+   "src": "箕面市観光協会",
+   "en": "Open Hiking: Katsuo-ji Forest Area and Temple Approach (Feb 11, 2027)",
+   "enT": 1
+  },
+  {
    "id": "pk27l-event52567",
    "title": "森 悠翔 バストロンボーンリサイタル2027",
    "pref": "27",
@@ -58888,6 +58980,18 @@
    "enT": 1
   },
   {
+   "id": "pk02z1-10937",
+   "title": "おもいっきり!プラレールであそぼう!",
+   "pref": "02",
+   "area": "三沢市",
+   "venue": "青森県立三沢航空科学館",
+   "cat": "展示会",
+   "start": "2027-02-20",
+   "end": "2027-02-20",
+   "url": "https://kokukagaku.jp/event/10937/",
+   "src": "青森県立三沢航空科学館"
+  },
+  {
    "id": "pk03a-eventid1251m-0220",
    "title": "【宮沢賢治記念館】特別展「セロ弾きのはなし」",
    "pref": "03",
@@ -59786,6 +59890,18 @@
    "src": "東広島芸術文化ホール くらら",
    "en": "Improvisation Concert Vol.9 x Dance",
    "enT": 1
+  },
+  {
+   "id": "pk34i-18418",
+   "title": "勉強会:やさしい日本語を学ぼう",
+   "pref": "34",
+   "area": "広島市南区",
+   "venue": "広島市現代美術館 モカモカ",
+   "cat": "展示会",
+   "start": "2027-02-20",
+   "end": "2027-02-20",
+   "url": "https://www.hiroshima-moca.jp/event/18418",
+   "src": "広島市現代美術館"
   },
   {
    "id": "pk34z1-id52401",
@@ -64247,20 +64363,6 @@
    "url": "https://www.biwako-visitors.jp/event/detail/31342/",
    "src": "滋賀・びわ湖観光情報",
    "en": "Doll Memorial Service",
-   "enT": 1
-  },
-  {
-   "id": "pk27b-2777",
-   "title": "【オープンハイキング】2027年3月21日(日):六個山とわくわく展望台",
-   "pref": "27",
-   "area": "箕面市",
-   "venue": "阪急箕面駅(集合) 瀧安寺前広場解散(阪急箕面駅まで徒歩15分)",
-   "cat": "フェス・祭り",
-   "start": "2027-03-03",
-   "end": "2027-03-03",
-   "url": "https://minohkankou.net/seasonalinfo/2777/",
-   "src": "箕面市観光協会",
-   "en": "Open Hiking: Rokkoyama and Wakuwaku Observation Deck (Mar 21, 2027)",
    "enT": 1
   },
   {
@@ -71440,6 +71542,18 @@
    "enT": 1
   },
   {
+   "id": "pk34i-18289",
+   "title": "学芸員によるギャラリートーク ソム・スパパリンヤ:ノンフィクション",
+   "pref": "34",
+   "area": "広島市南区",
+   "venue": "広島市現代美術館 展示室B-2、B-3",
+   "cat": "展示会",
+   "start": "2027-03-28",
+   "end": "2027-03-28",
+   "url": "https://www.hiroshima-moca.jp/event/18289",
+   "src": "広島市現代美術館"
+  },
+  {
    "id": "pk37-4101",
    "title": "吉田松陰先生が歩んだ金毘羅街道を行く 大麻~市役所",
    "pref": "37",
@@ -72280,20 +72394,6 @@
    "url": "https://www.greens-corp.co.jp/schedule/info/index.php?event_id=14385",
    "src": "大阪城ホール",
    "en": "Humbreaders",
-   "enT": 1
-  },
-  {
-   "id": "pk27b-2779",
-   "title": "【オープンハイキング】2027年4月5日(月):桜を求めて",
-   "pref": "27",
-   "area": "箕面市",
-   "venue": "阪急箕面駅(集合) 瀧安寺前広場解散(阪急箕面駅まで徒歩15分)",
-   "cat": "公園・庭園",
-   "start": "2027-04-05",
-   "end": "2027-04-05",
-   "url": "https://minohkankou.net/seasonalinfo/2779/",
-   "src": "箕面市観光協会",
-   "en": "Open Hiking: In Search of Cherry Blossoms (Apr 5, 2027)",
    "enT": 1
   },
   {
@@ -74447,6 +74547,18 @@
    "end": "2027-05-01",
    "url": "https://www1.gcenter-hyogo.jp/contents_parts/ConcertDetail.aspx?kid=5070311512&sid=0000000001",
    "src": "兵庫県立芸術文化センター"
+  },
+  {
+   "id": "pk34i-18294",
+   "title": "学芸員によるギャラリートーク ソム・スパパリンヤ:ノンフィクション",
+   "pref": "34",
+   "area": "広島市南区",
+   "venue": "広島市現代美術館 展示室B-2、B-3",
+   "cat": "展示会",
+   "start": "2027-05-01",
+   "end": "2027-05-01",
+   "url": "https://www.hiroshima-moca.jp/event/18294",
+   "src": "広島市現代美術館"
   },
   {
    "id": "tour-misia-20270501",
